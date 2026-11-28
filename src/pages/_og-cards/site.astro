@@ -1,0 +1,30 @@
+---
+// Source for public/og-site.png (1200×630; og-default.png is a copy for old links). To re-render: rename
+// _og-cards → og-cards, npm run build, serve dist/, then headless Chrome at 1200×630 with
+// --virtual-time-budget=5000 (so web fonts load) on /og-cards/site/. Rename back afterward.
+import '../../styles/main.css';
+import Monogram from '../../components/Monogram.astro';
+import HeroBand from '../../components/HeroBand.astro';
+---
+<html lang="en"><head><meta charset="utf-8" /><meta name="robots" content="noindex" /></head>
+<body style="margin:0">
+<div class="card">
+  <div class="top">
+    <div class="id"><Monogram width={92} track="#E2231A" /><div><strong>Rob Mitchum</strong><span>Writer and editor</span><span>Oak Park, Illinois</span></div></div>
+    <span class="url">robmitchum.com</span>
+  </div>
+  <div class="band"><HeroBand /></div>
+  <h1>Music writing, science writing,<br />and side projects</h1>
+</div>
+</body></html>
+<style is:global>
+  .card { width: 1200px; height: 630px; box-sizing: border-box; padding: 56px 72px; background: var(--paper); color: var(--ink);
+    font-family: var(--font); display: flex; flex-direction: column; overflow: hidden; }
+  .top { display: flex; justify-content: space-between; align-items: flex-start; }
+  .id { display: flex; gap: 18px; align-items: center; font-size: 22px; line-height: 1.25; }
+  .id div { display: flex; flex-direction: column; }
+  .id strong { font-weight: 800; }
+  .url { font-weight: 800; font-size: 22px; }
+  .band { margin: 44px 0 0; }
+  .card h1 { margin: auto 0 0; font-size: 66px; line-height: 1.04; letter-spacing: -0.02em; font-weight: 800; }
+</style>
