@@ -4,7 +4,7 @@ import ChartHead from '../../../../components/aoty/ChartHead.astro';
 import ChartRow from '../../../../components/aoty/ChartRow.astro';
 import PickOne from '../../../../components/aoty/PickOne.astro';
 import Sleepers from '../../../../components/aoty/Sleepers.astro';
-import Outliers from '../../../../components/aoty/Outliers.astro';
+import Publications from '../../../../components/aoty/Publications.astro';
 import { CHART_SIZE, MISS, years, hasChart, loadYear, sheetUrl } from '../../../../lib/aoty';
 
 export function getStaticPaths() {
@@ -46,8 +46,8 @@ const live = meta.status === 'live';
       </section>
       <aside class="aoty-side" aria-label="More from this year">
         <PickOne year={year} />
+        <Publications year={year} />
         <Sleepers year={year} />
-        <Outliers year={year} />
       </aside>
     </div>
 

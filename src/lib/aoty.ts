@@ -80,9 +80,9 @@ export interface Publication {
   url?: string;
   idx: number;
   size: number; // albums on the list
-  avgPos: number; // average Consensus position of its albums (higher = more unique)
+  avgScore: number; // average Consensus Score of its albums (higher = more unique)
   solo: number;
-  outlier: number; // Outliers position
+  outlier: number; // position in the Publications ranking (1 = most unique)
   top: { rank: number; album: Album }[];
 }
 export interface Year {
@@ -196,13 +196,13 @@ export function loadYear(year: number): Year {
     return {
       abbr: p.abbr, name: p.short ?? p.name, url: p.url, idx,
       size: on.length,
-      avgPos: on.reduce((s, a) => s + a.pos, 0) / on.length,
+      avgScore: on.reduce((s, a) => s + a.score, 0) / on.length,
       solo: on.filter((a) => a.solo).length,
       outlier: 0,
       top: top.slice(0, 10),
     };
   });
-  const outliers = [...pubs].sort((a, b) => b.avgPos - a.avgPos);
+  const outliers = [...pubs].sort((a, b) => b.avgScore - a.avgScore || b.solo - a.solo || a.name.localeCompare(b.name));
   outliers.forEach((p, i) => { p.outlier = i + 1; });
 
   const y: Year = { meta, pubs, albums, sleepers, outliers, gainer, prevLabel };
