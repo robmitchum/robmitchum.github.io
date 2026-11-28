@@ -12,7 +12,7 @@ const filters = [
   ['three', 'On 3 or more lists'],
   ['top10', "Made somebody's top 10"],
   ['no1', "Somebody's No. 1"],
-  ['sleeper', 'Sleepers'],
+  ...(year.sleepers.length ? [['sleeper', 'Sleepers']] : []),
   ['solo', 'Solo picks (one list only)'],
 ];
 const data = {

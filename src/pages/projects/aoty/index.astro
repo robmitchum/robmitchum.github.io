@@ -3,7 +3,7 @@
 // Main-site look with the green Consensus-chart pieces embedded (notes/phase-5-aoty-archive.md).
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import PickOne from '../../../components/aoty/PickOne.astro';
-import { years, hasChart, loadYear, sheetUrl, hubText, inline, fmt1, CHART_SIZE } from '../../../lib/aoty';
+import { years, hasChart, loadYear, sheetUrl, hubText, inline, fmt1, CHART_SIZE, SLEEPER_LISTS } from '../../../lib/aoty';
 import '../../../styles/aoty.css';
 
 const charted = years.filter((y) => hasChart(y.year));
@@ -63,9 +63,14 @@ const cover = (y: (typeof years)[number]) => y.no1Cover ?? (hasChart(y.year) ? l
           <PickOne year={current} />
           <a class="tile" href={`/projects/aoty/${current.meta.year}/#sleepers-h`}>
             <span class="tile-head anton">Sleepers</span>
+            {sleeper ? <>
             <span class="kick tile-k">Top sleeper: few lists, high marks</span>
             <span class="nc tile-t">{sleeper.title} <span class="tile-a">· {sleeper.artist}</span></span>
             <span class="tile-m">{sleeper.lists} lists · average spot {fmt1(sleeper.avg)}</span>
+            </> : <>
+            <span class="kick tile-k">Few lists, high marks</span>
+            <span class="tile-m">Albums that appear on fewer lists, but are usually highly ranked. Will start populating after {SLEEPER_LISTS} lists have been added.</span>
+            </>}
           </a>
         </div>
       </div>

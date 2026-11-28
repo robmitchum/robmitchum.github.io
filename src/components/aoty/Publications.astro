@@ -6,7 +6,7 @@ const { year } = Astro.props;
 <section aria-labelledby="publications-h">
   <div class="side-head"><span class="kick">The lists, most to least unique</span><h2 class="anton" id="publications-h">Publications</h2></div>
   <div class="bar-under"></div>
-  <p class="side-note">In order of most unique list, as calculated by Consensus Score: each publication’s number is the average Consensus Score of the albums on its list. Usually a lower score is better, but here a higher score means a more unique list. Solo picks are albums no other list included. Click a publication for its top 10.</p>
+  <p class="side-note">The lists included in the overall tally, in order of most unique list. Each publication is ranked by its average Consensus Score with a higher score meaning a more unique list. Solo picks are albums no other list included. Click a publication for its top 10.</p>
   <div class="mini outliers" role="table" aria-label={`Publications, ${year.meta.year}`}>
     <div class="hd" role="row">
       <span role="columnheader" style="text-align:center">No.</span>

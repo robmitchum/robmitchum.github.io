@@ -36,7 +36,7 @@ const live = meta.status === 'live';
     <div class="aoty-cols">
       <section class="aoty-main" aria-label="The Consensus 200">
         <div class="legend">
-          <span>{showPrev && <><span class="dot">●</span> Moved up 3 or more places since the last update · </>}<strong>Sleeper</strong> also in the Sleepers top 10 · click an album to see every list it made</span>
+          <span>{showPrev && <><span class="dot">●</span> Moved up 3 or more places since the last update · </>}{year.sleepers.length > 0 && <><strong>Sleeper</strong> also in the Sleepers top 10 · </>}click an album to see every list it made</span>
           <span style="font-style:italic">Score: average position across all {year.pubs.length} lists, {MISS} for each list missed. Lower is better.</span>
         </div>
         <div class="chart" role="table" aria-label={`The Consensus 200, ${meta.year}`} data-chart data-page={PAGE}>

@@ -15,6 +15,8 @@ export const SLEEPER_MIN = 3;
 export const SLEEPER_MAX = 8;
 export const SLEEPERS_SHOWN = 25;
 export const SLEEPER_TAGGED = 10;
+// Sleepers stay empty ("coming soon") until this many lists are in.
+export const SLEEPER_LISTS = 10;
 
 const YearMeta = z.object({
   year: z.number(),
@@ -183,7 +185,7 @@ export function loadYear(year: number): Year {
     .filter((a) => a.prev !== null && a.prev <= CHART_SIZE && a.prev - a.pos > 0)
     .sort((a, b) => (b.prev! - b.pos) - (a.prev! - a.pos) || a.pos - b.pos)[0] ?? null;
 
-  const sleepers = albums
+  const sleepers = n < SLEEPER_LISTS ? [] : albums
     .filter((a) => a.lists >= SLEEPER_MIN && a.lists <= SLEEPER_MAX)
     .sort((a, b) => a.avg - b.avg || b.lists - a.lists || a.pos - b.pos)
     .slice(0, SLEEPERS_SHOWN);
