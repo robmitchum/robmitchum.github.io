@@ -1,0 +1,37 @@
+---
+// Source for public/og-aoty.png (1200×630), used on all Albums of the Year pages. Re-render the same
+// way as site.astro (/og-cards/aoty/).
+import '../../styles/main.css';
+import '../../styles/aoty.css';
+import Monogram from '../../components/Monogram.astro';
+const facts = [['Every December', 'since 2013'], ['Dozens of lists', 'from music publications'], ['One ranking', 'by Consensus Score']];
+---
+<html lang="en"><head><meta charset="utf-8" /><meta name="robots" content="noindex" /></head>
+<body class="aoty" style="margin:0">
+<div class="ogc">
+  <div class="ogstrip"><Monogram width={56} track="var(--projects)" /><span>robmitchum.com</span></div>
+  <div class="ogmast">
+    <span class="ogkick">Albums of the Year</span>
+    <span class="anton ogtitle">The Consensus 200</span>
+    <span class="ogsub">Year-end album lists, compiled into one chart</span>
+  </div>
+  <div class="ogbar"></div>
+  <div class="ogfacts">
+    {facts.map(([a, b]) => <div class="ogfact"><strong>{a}</strong><span>{b}</span></div>)}
+  </div>
+</div>
+</body></html>
+<style is:global>
+  .ogc { width: 1200px; height: 630px; box-sizing: border-box; background: var(--paper); color: var(--ink); overflow: hidden; display: flex; flex-direction: column; }
+  .ogstrip { display: flex; align-items: center; gap: 14px; padding: 18px 48px; border-bottom: 3px solid var(--ink); font-family: var(--font); font-weight: 800; font-size: 26px; }
+  .ogmast { background: var(--green); color: #fff; padding: 26px 48px 24px; display: flex; flex-direction: column; gap: 6px; }
+  .ogkick { font-family: var(--font); font-weight: 800; font-size: 22px; letter-spacing: 0.08em; text-transform: uppercase; }
+  .ogtitle { font-size: 132px; line-height: 0.95; letter-spacing: 0.01em; }
+  .ogsub { font-family: 'Libre Franklin Variable', sans-serif; font-size: 26px; font-weight: 600; }
+  .ogbar { height: 10px; background: var(--ink); }
+  .ogfacts { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); }
+  .ogfact { display: flex; flex-direction: column; justify-content: center; gap: 8px; padding: 0 40px 0 48px; border-right: 1px solid var(--ink); }
+  .ogfact:last-child { border-right: 0; }
+  .ogfact strong { font-family: 'News Cycle', 'Libre Franklin Variable', sans-serif; text-transform: uppercase; font-weight: 700; font-size: 42px; line-height: 1.05; color: var(--green); white-space: nowrap; }
+  .ogfact span { font-family: 'Libre Franklin Variable', sans-serif; font-size: 26px; font-weight: 500; }
+</style>
