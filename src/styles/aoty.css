@@ -60,7 +60,13 @@
 .chart { --cols: 64px 36px 36px minmax(0, 1fr) 40px 40px 56px; }
 .chart .hd, .chart .row { display: grid; grid-template-columns: var(--cols); gap: 0 10px; }
 .chart .hd { align-items: end; padding: 10px 0 8px; border-bottom: 6px solid var(--ink); font-weight: 800; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; }
-.chart .hd .v { writing-mode: vertical-rl; transform: rotate(180deg); height: 84px; justify-self: center; }
+.chart .hd .v { writing-mode: vertical-rl; transform: rotate(180deg); height: 96px; justify-self: center; white-space: nowrap; line-height: 1; }
+/* Line headers up with their numbers: "This year" skips the climb-dot slot (10px + 3px gap)
+   in front of the position; Score is right-aligned like its column. */
+.chart .hd .v.pos { margin-left: 13px; }
+.chart .hd .v.sc { justify-self: end; }
+/* No "Last update" column until a year has an earlier set of lists to compare with. */
+.chart.noprev { --cols: 64px 36px minmax(0, 1fr) 40px 40px 56px; }
 .chart .grp { border-bottom: 1px solid var(--ink); }
 .chart .grp.ten { border-bottom-width: 4px; }
 .chart .grp.one { background: var(--tint); }
@@ -92,7 +98,8 @@ a.chip:hover { border-color: var(--green); }
 
 @media (max-width: 720px) {
   .chart { --cols: 44px 30px minmax(0, 1fr) 44px; }
-  .chart .hd .v { height: 70px; }
+  .chart.noprev { --cols: 44px minmax(0, 1fr) 44px; }
+  .chart .hd .v.pos { margin-left: 9px; }
   .chart .c.li, .chart .c.tt, .chart .c.o, .chart .hd .li, .chart .hd .tt, .chart .hd .o { display: none; }
   .chart .n { font-size: 24px; }
   .chart .n .b { width: 6px; font-size: 9px; }

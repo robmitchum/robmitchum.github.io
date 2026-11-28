@@ -3,15 +3,15 @@ import type { Year } from '../../lib/aoty';
 interface Props { year: Year }
 const { year } = Astro.props;
 ---
-<section aria-labelledby="outliers-h">
-  <div class="side-head"><span class="kick">The publications, most to least unique</span><h2 class="anton" id="outliers-h">Outliers</h2></div>
+<section aria-labelledby="publications-h">
+  <div class="side-head"><span class="kick">The lists, most to least unique</span><h2 class="anton" id="publications-h">Publications</h2></div>
   <div class="bar-under"></div>
-  <p class="side-note">Ranked by the average Consensus position of the albums on each list: the higher the number, the further it strays from the pack. Solo picks are albums no other list included. Click a publication for its top 10.</p>
-  <div class="mini outliers" role="table" aria-label={`Outliers, ${year.meta.year}`}>
+  <p class="side-note">The lists included in the overall tally, in order of most unique list. Each publication is ranked by its average Consensus Score with a higher score meaning a more unique list. Solo picks are albums no other list included. Click a publication for its top 10.</p>
+  <div class="mini outliers" role="table" aria-label={`Publications, ${year.meta.year}`}>
     <div class="hd" role="row">
       <span role="columnheader" style="text-align:center">No.</span>
       <span role="columnheader">Publication</span>
-      <span role="columnheader" style="text-align:right">Avg. spot</span>
+      <span role="columnheader" style="text-align:right">Avg. score</span>
       <span role="columnheader" style="text-align:right">Solo</span>
     </div>
     {year.outliers.map((p) => (
@@ -21,7 +21,7 @@ const { year } = Astro.props;
           <span role="cell" style="min-width:0">
             <button type="button" class="open-btn" aria-expanded="false" aria-controls={`pub-${p.abbr}`}><span class="t nc">{p.name}</span></button>
           </span>
-          <span class="r tnum" role="cell" style="font-weight:600">{Math.round(p.avgPos)}</span>
+          <span class="r tnum" role="cell" style="font-weight:600">{p.avgScore.toFixed(1)}</span>
           <span class="r tnum" role="cell">{p.solo}</span>
         </div>
         <div class="breakdown" id={`pub-${p.abbr}`} hidden>

@@ -32,7 +32,7 @@ const showPrev = year.prevLabel !== null;
       </label>
       <span style="font-style:italic">Score: average position across all {year.pubs.length} lists, {MISS} for each list missed. Lower is better.</span>
     </div>
-    <div class="chart" role="table" aria-label={`Every album, ${meta.year}`} data-list>
+    <div class:list={['chart', { noprev: !showPrev }]} role="table" aria-label={`Every album, ${meta.year}`} data-list>
       <ChartHead showPrev={showPrev} />
       {year.albums.map((a) => <ChartRow album={a} year={year} showPrev={showPrev} />)}
     </div>

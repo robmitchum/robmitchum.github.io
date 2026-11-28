@@ -1,5 +1,5 @@
 ---
-import { SLEEPER_MIN, SLEEPER_MAX, fmt1, type Year } from '../../lib/aoty';
+import { SLEEPER_LISTS, SLEEPER_MIN, SLEEPER_MAX, fmt1, type Year } from '../../lib/aoty';
 import BuyListen from './BuyListen.astro';
 import Breakdown from './Breakdown.astro';
 interface Props { year: Year }
@@ -8,6 +8,9 @@ const { year } = Astro.props;
 <section aria-labelledby="sleepers-h">
   <div class="side-head"><span class="kick">Few lists, high marks</span><h2 class="anton" id="sleepers-h">Sleepers</h2></div>
   <div class="bar-under"></div>
+  {year.sleepers.length === 0 ? (
+    <p class="side-note">Albums that appear on fewer lists, but are usually highly ranked. Will start populating after {SLEEPER_LISTS} lists have been added.</p>
+  ) : (<>
   <p class="side-note">Albums on {SLEEPER_MIN} to {SLEEPER_MAX} of the {year.pubs.length} lists, ranked by their average position on the lists that picked them. Click one to see its lists.</p>
   <div class="mini" role="table" aria-label={`Sleepers, ${year.meta.year}`}>
     <div class="hd" role="row">
@@ -33,4 +36,5 @@ const { year } = Astro.props;
       </div>
     ))}
   </div>
+  </>)}
 </section>

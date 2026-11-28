@@ -12,7 +12,7 @@ const filters = [
   ['three', 'On 3 or more lists'],
   ['top10', "Made somebody's top 10"],
   ['no1', "Somebody's No. 1"],
-  ['sleeper', 'Sleepers'],
+  ...(year.sleepers.length ? [['sleeper', 'Sleepers']] : []),
   ['solo', 'Solo picks (one list only)'],
 ];
 const data = {
@@ -31,7 +31,7 @@ const data = {
   <div class="pick-body">
     <label>Pick from
       <select data-filter>
-        {filters.map(([id, label]) => <option value={id} selected={id === 'top10'}>{label}</option>)}
+        {filters.map(([id, label]) => <option value={id} selected={id === 'any'}>{label}</option>)}
       </select>
     </label>
     <label>On whose list

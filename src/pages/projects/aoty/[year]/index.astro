@@ -4,7 +4,7 @@ import ChartHead from '../../../../components/aoty/ChartHead.astro';
 import ChartRow from '../../../../components/aoty/ChartRow.astro';
 import PickOne from '../../../../components/aoty/PickOne.astro';
 import Sleepers from '../../../../components/aoty/Sleepers.astro';
-import Outliers from '../../../../components/aoty/Outliers.astro';
+import Publications from '../../../../components/aoty/Publications.astro';
 import { CHART_SIZE, MISS, years, hasChart, loadYear, sheetUrl } from '../../../../lib/aoty';
 
 export function getStaticPaths() {
@@ -36,18 +36,18 @@ const live = meta.status === 'live';
     <div class="aoty-cols">
       <section class="aoty-main" aria-label="The Consensus 200">
         <div class="legend">
-          <span>{showPrev && <><span class="dot">●</span> Moved up 3 or more places since the last update · </>}<strong>Sleeper</strong> also in the Sleepers top 10 · click an album to see every list it made</span>
+          <span>{showPrev && <><span class="dot">●</span> Moved up 3 or more places since the last update · </>}{year.sleepers.length > 0 && <><strong>Sleeper</strong> also in the Sleepers top 10 · </>}Click an album to see every list it made</span>
           <span style="font-style:italic">Score: average position across all {year.pubs.length} lists, {MISS} for each list missed. Lower is better.</span>
         </div>
-        <div class="chart" role="table" aria-label={`The Consensus 200, ${meta.year}`} data-chart data-page={PAGE}>
+        <div class:list={['chart', { noprev: !showPrev }]} role="table" aria-label={`The Consensus 200, ${meta.year}`} data-chart data-page={PAGE}>
           <ChartHead showPrev={showPrev} />
           {chart.map((a) => <ChartRow album={a} year={year} showPrev={showPrev} />)}
         </div>
       </section>
       <aside class="aoty-side" aria-label="More from this year">
         <PickOne year={year} />
+        <Publications year={year} />
         <Sleepers year={year} />
-        <Outliers year={year} />
       </aside>
     </div>
 

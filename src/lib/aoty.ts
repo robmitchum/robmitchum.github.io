@@ -15,6 +15,8 @@ export const SLEEPER_MIN = 3;
 export const SLEEPER_MAX = 8;
 export const SLEEPERS_SHOWN = 25;
 export const SLEEPER_TAGGED = 10;
+// Sleepers stay empty ("coming soon") until this many lists are in.
+export const SLEEPER_LISTS = 10;
 
 const YearMeta = z.object({
   year: z.number(),
@@ -80,9 +82,9 @@ export interface Publication {
   url?: string;
   idx: number;
   size: number; // albums on the list
-  avgPos: number; // average Consensus position of its albums (higher = more unique)
+  avgScore: number; // average Consensus Score of its albums (higher = more unique)
   solo: number;
-  outlier: number; // Outliers position
+  outlier: number; // position in the Publications ranking (1 = most unique)
   top: { rank: number; album: Album }[];
 }
 export interface Year {
@@ -183,7 +185,7 @@ export function loadYear(year: number): Year {
     .filter((a) => a.prev !== null && a.prev <= CHART_SIZE && a.prev - a.pos > 0)
     .sort((a, b) => (b.prev! - b.pos) - (a.prev! - a.pos) || a.pos - b.pos)[0] ?? null;
 
-  const sleepers = albums
+  const sleepers = n < SLEEPER_LISTS ? [] : albums
     .filter((a) => a.lists >= SLEEPER_MIN && a.lists <= SLEEPER_MAX)
     .sort((a, b) => a.avg - b.avg || b.lists - a.lists || a.pos - b.pos)
     .slice(0, SLEEPERS_SHOWN);
@@ -196,13 +198,13 @@ export function loadYear(year: number): Year {
     return {
       abbr: p.abbr, name: p.short ?? p.name, url: p.url, idx,
       size: on.length,
-      avgPos: on.reduce((s, a) => s + a.pos, 0) / on.length,
+      avgScore: on.reduce((s, a) => s + a.score, 0) / on.length,
       solo: on.filter((a) => a.solo).length,
       outlier: 0,
       top: top.slice(0, 10),
     };
   });
-  const outliers = [...pubs].sort((a, b) => b.avgPos - a.avgPos);
+  const outliers = [...pubs].sort((a, b) => b.avgScore - a.avgScore || b.solo - a.solo || a.name.localeCompare(b.name));
   outliers.forEach((p, i) => { p.outlier = i + 1; });
 
   const y: Year = { meta, pubs, albums, sleepers, outliers, gainer, prevLabel };
