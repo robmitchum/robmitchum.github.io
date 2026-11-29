@@ -63,7 +63,12 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .nb-in { position: relative; padding: 80px 48px 40px; }
 
 /* Index card (red header rule) */
-.card { background-color: var(--pc-sheet); background-image: linear-gradient(to bottom, transparent 0 71px, var(--pc-card-red) 71px 73px, transparent 73px), repeating-linear-gradient(to bottom, transparent 0 31px, var(--pc-rule) 31px 32px, transparent 32px 40px); box-shadow: 0 1px 0 rgba(27,27,25,0.08), 0 8px 20px rgba(27,27,25,0.10); padding: 22px 24px 24px; }
+/* 73px header band above the red rule, then blue rules every 30px; card text uses a
+   30px line-height so it sits on the rules. */
+.card { background-color: var(--pc-sheet); background-image: linear-gradient(to bottom, transparent 0 71px, var(--pc-card-red) 71px 73px, transparent 73px), repeating-linear-gradient(to bottom, transparent 0 29px, var(--pc-rule) 29px 30px); background-position: 0 0, 0 73px; box-shadow: 0 1px 0 rgba(27,27,25,0.08), 0 8px 20px rgba(27,27,25,0.10); padding: 0 24px 15px; }
+.card-head { height: 73px; display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; padding-bottom: 10px; }
+.card-head h2 { font-size: 28px; line-height: 1; white-space: nowrap; }
+.card-date { font-size: 20px; line-height: 1; white-space: nowrap; }
 
 /* Boxed set labels (Set 1 / Set 2 / Encore) */
 .setmark { display: inline-block; margin-top: 4px; min-width: 22px; line-height: 30px; padding: 0 8px 0 2px; border-bottom: 2.5px solid var(--pc-ink); border-right: 2.5px solid var(--pc-ink); font-family: var(--pc-hand); font-variant-caps: small-caps; font-size: 20px; }
