@@ -1,0 +1,327 @@
+#!/usr/bin/env node
+// PhishCrit migration, step 1: Substack export → Markdown posts.
+//
+//   node scripts/phishcrit/convert.mjs --export "<export folder>" [--only slug,slug] [--out src/content/phishcrit]
+//
+// <export folder> is the unzipped Substack export (posts.csv + posts/*.html). It stays
+// OUTSIDE the repo: the export also holds the subscriber list and per-post open/click
+// files with email addresses, and the repo is public. Only posts.csv and posts/*.html
+// are read.
+//
+// For each published post this writes <slug>.md with frontmatter the templates use:
+// show line + date (from the Substack subtitle), the setlist lines exactly as Rob
+// wrote them, listen links, and the essay as Markdown. Images stay on Substack's
+// servers for now; step 2 (enrich.mjs, run by the GitHub Action) copies them into
+// public/phishcrit/images/ and adds tour names from phish.net.
+// A report of anything odd goes to scripts/phishcrit/convert-report.md.
+
+import fs from 'node:fs';
+import path from 'node:path';
+import { parseHTML } from 'linkedom';
+import TurndownService from 'turndown';
+
+// ---------- args ----------
+const args = Object.fromEntries(process.argv.slice(2).reduce((acc, a, i, all) => {
+  if (a.startsWith('--')) acc.push([a.slice(2), all[i + 1]?.startsWith('--') || all[i + 1] === undefined ? true : all[i + 1]]);
+  return acc;
+}, []));
+const EXPORT = args.export;
+if (!EXPORT) { console.error('Usage: convert.mjs --export <folder> [--only a,b] [--out dir]'); process.exit(1); }
+const OUT = args.out ?? 'src/content/phishcrit';
+const ONLY = args.only ? new Set(String(args.only).split(',').map((s) => s.trim())) : null;
+const SITE_BASE = '/phishcrit/';
+
+// ---------- posts.csv ----------
+function parseCSV(text) {
+  const rows = []; let row = [], f = '', q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) { if (c === '"' && text[i + 1] === '"') { f += '"'; i++; } else if (c === '"') q = false; else f += c; }
+    else if (c === '"') q = true;
+    else if (c === ',') { row.push(f); f = ''; }
+    else if (c === '\n' || c === '\r') { if (c === '\r' && text[i + 1] === '\n') i++; row.push(f); rows.push(row); row = []; f = ''; }
+    else f += c;
+  }
+  if (f || row.length) { row.push(f); rows.push(row); }
+  const [head, ...rest] = rows;
+  return rest.filter((r) => r.length > 1).map((r) => Object.fromEntries(head.map((h, i) => [h, r[i] ?? ''])));
+}
+const posts = parseCSV(fs.readFileSync(path.join(EXPORT, 'posts.csv'), 'utf8'))
+  .filter((r) => r.is_published === 'true')
+  .map((r) => ({ ...r, slug: r.post_id.replace(/^\d+\./, '') }))
+  .filter((r) => !ONLY || ONLY.has(r.slug) || ONLY.has(r.post_id));
+
+// ---------- subtitle → show fields ----------
+const STATE = /^([A-Z]{2}|[A-Z]{3}|D\.C\.|Japan|Mexico|Canada|Netherlands|Germany|France|Italy|Spain|England|Scotland|Denmark|Sweden|Switzerland|Austria|Czech Republic|Belgium)$/;
+const fullYear = (y) => { const n = Number(y); return n < 100 ? (n >= 80 ? 1900 + n : 2000 + n) : n; };
+function parseSubtitle(sub) {
+  const out = { raw: sub };
+  if (!sub) return out;
+  const parts = sub.split(/,\s*/);
+  const di = parts.findIndex((p) => /\d{1,2}\/\d{1,2}/.test(p));
+  if (di < 0) return out;
+  const dm = parts[di].match(/(\d{1,2})\/(\d{1,2})(?:[^/]*?\/(\d{2,4}))?/) ;
+  // "10/17-18/98", "4/1 & 4/2/96", "5/15 - 5/19/00": first date, year from the end of the token.
+  const year = parts[di].match(/\/(\d{2,4})\s*$/)?.[1] ?? dm[3];
+  if (year) out.showDate = `${fullYear(year)}-${dm[1].padStart(2, '0')}-${dm[2].padStart(2, '0')}`;
+  out.dateText = parts[di].trim();
+  out.multi = /[-–&]/.test(parts[di]);
+  if (di > 0) out.artist = parts.slice(0, di).join(', ');
+  const rest = parts.slice(di + 1);
+  const si = rest.findIndex((p, i) => i > 0 && STATE.test(p.trim()));
+  if (si > 0) {
+    out.city = `${rest[si - 1].trim()}, ${rest[si].trim()}`;
+    out.venue = [...rest.slice(0, si - 1), ...rest.slice(si + 1)].join(', ').trim() || undefined;
+  } else if (rest.length) {
+    out.place = rest.join(', ');
+  }
+  return out;
+}
+function formatShowLine(s) {
+  if (!s.dateText) return s.raw || undefined;
+  const bits = [s.dateText, s.city ?? s.place, s.venue].filter(Boolean);
+  return (s.artist ? `${s.artist}: ` : '') + bits.join(' – ');
+}
+
+// ---------- HTML helpers ----------
+const text = (el) => (el?.textContent ?? '').replace(/ /g, ' ').replace(/\s+/g, ' ').trim();
+const attrs = (el) => { try { return JSON.parse(el.getAttribute('data-attrs') || '{}'); } catch { return {}; } };
+const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+const SET_RE = /^(SET\s*\d+|SET\s*[IV]+|ENCORE\s*\d*|E\d?|SOUNDCHECK|\d{1,2}\/\d{1,2}(?:\/\d{2,4})?)\s*:\s*(.+)$/i;
+const LISTEN_RE = /^(listen|watch)\b/i;
+const NOTE_RE = /^(\*+)\s*[-–—:]?\s+/;
+
+function rewriteHref(href) {
+  if (!href) return href;
+  const m = href.match(/^https?:\/\/phishcrit\.substack\.com\/p\/([^/?#]+)/);
+  if (m) return `${SITE_BASE}${m[1]}/`;
+  if (/^https?:\/\/phishcrit\.substack\.com\/subscribe/.test(href)) return `${SITE_BASE}#subscribe`;
+  return href;
+}
+
+function convertPost(row) {
+  const warn = [];
+  const file = path.join(EXPORT, 'posts', `${row.post_id}.html`);
+  if (!fs.existsSync(file)) return { warn: ['no HTML file in export'] };
+  const { document } = parseHTML(`<!doctype html><html><body><main>${fs.readFileSync(file, 'utf8')}</main></body></html>`);
+  const main = document.querySelector('main');
+
+  // Substack furniture
+  main.querySelectorAll('p.button-wrapper, .subscription-widget-wrap-editor, .subscription-widget-wrap, .preamble').forEach((n) => n.remove());
+
+  // ---- header: lead image(s), setlist lines, listen line (only near the top) ----
+  const setlist = [];
+  const listen = [];
+  let phishin = null;
+  const blocks = [...main.children];
+  for (const el of blocks.slice(0, 12)) {
+    const t = text(el);
+    if (el.tagName === 'P' && SET_RE.test(t)) {
+      const [, label, body] = t.match(SET_RE);
+      setlist.push({ set: label.replace(/\s+/g, ' ').trim(), text: body.trim() });
+      el.remove();
+    } else if (el.tagName === 'P' && LISTEN_RE.test(t) && t.length < 140 && el.querySelector('a')) {
+      for (const a of el.querySelectorAll('a')) {
+        const href = a.getAttribute('href');
+        if (/phish\.in\//.test(href)) { phishin ??= href; listen.push({ label: text(a) || 'phish.in', url: href }); }
+        else listen.push({ label: /spotify/.test(href) ? 'Spotify' : /youtu/.test(href) ? 'YouTube' : text(a), url: href });
+      }
+      el.remove();
+      break;
+    } else if (el.tagName === 'P' && !t && !el.querySelector('img,iframe')) {
+      el.remove();
+    } else if (setlist.length && el.tagName === 'P' && t.length > 140) {
+      break; // essay started
+    }
+  }
+  if (!setlist.length && row.subtitle && /\d\/\d/.test(row.subtitle)) warn.push('no setlist lines found at the top');
+
+  // ---- footnotes: "* - note" paragraphs at the end, markers in the text ----
+  const notes = new Map();
+  for (const p of [...main.querySelectorAll(':scope > p')].reverse()) {
+    const t = text(p);
+    const m = t.match(NOTE_RE);
+    if (!m) { if (notes.size) break; else continue; }
+    const html = p.innerHTML.replace(/^\s*(<[^>]+>)*\s*\*+\s*[-–—:]?\s+/, (all, tag) => tag ?? '');
+    notes.set(m[1].length, html);
+    p.remove();
+  }
+  let noteCount = 0;
+  if (notes.size) {
+    const walker = document.createTreeWalker(main, 4 /* NodeFilter.SHOW_TEXT */);
+    const textNodes = []; while (walker.nextNode()) textNodes.push(walker.currentNode);
+    const used = new Set();
+    const nextFree = () => [...notes.keys()].sort((a, b) => a - b).find((k) => !used.has(k));
+    for (const tn of textNodes) {
+      if (tn.parentNode?.closest?.('figcaption, a[href]')) continue;
+      // A marker can follow a word or punctuation in the same text node, or sit at the
+      // start of a node right after a link / italics ("</em>**").
+      const re = tn.previousSibling ? /(^|\S)(\*{1,6})(?=[\s.,;:!?)”’"'…–—\u00a0]|$)/g : /(\S)(\*{1,6})(?=[\s.,;:!?)”’"'…–—\u00a0]|$)/g;
+      tn.textContent = tn.textContent.replace(re, (all, prev, stars) => {
+        let n = stars.length;
+        if (!notes.has(n)) return all;
+        if (used.has(n)) {
+          // Same marker used twice: assume a typo and give it the next unused note.
+          const k = nextFree();
+          if (k === undefined) return all;
+          warn.push(`marker ${'*'.repeat(n)} appears twice; matched the second one to note ${'*'.repeat(k)}, please check`);
+          n = k;
+        }
+        used.add(n); noteCount++;
+        return `${prev}FNREF${n}FNEND`;
+      });
+    }
+    for (const n of notes.keys()) if (!used.has(n)) warn.push(`footnote ${'*'.repeat(n)} has no marker in the text (left at the end)`);
+  }
+
+  // ---- section heads: a paragraph that is only bold text becomes ## ----
+  for (const p of [...main.querySelectorAll(':scope > p')]) {
+    const only = [...p.childNodes].filter((c) => !(c.nodeType === 3 && !c.textContent.trim()));
+    if (only.length === 1 && /^(STRONG|B)$/.test(only[0].nodeName) && text(p).length < 90 && !/[.:]$/.test(text(p))) {
+      const h = document.createElement('h2'); h.innerHTML = only[0].innerHTML; p.replaceWith(h);
+    }
+  }
+
+  // ---- images ----
+  // Newer posts wrap images in .captioned-image-container > figure; older ones are a bare
+  // <a class="image-link">. Take every image and replace its outermost Substack wrapper.
+  for (const im of [...main.querySelectorAll('img')]) {
+    if (!im.isConnected || im.closest('[data-keep]')) continue;
+    const box = im.closest('.captioned-image-container') || im.closest('figure') || im.closest('a.image-link') || im;
+    const img = im;
+    const a = attrs(img);
+    const src = a.src || img.getAttribute('src');
+    const cap = box.querySelector('figcaption');
+    const linkEl = box.matches?.('a[href]:not(.image-link)') ? box : box.querySelector?.('a[href]:not(.image-link)');
+    const link = linkEl?.getAttribute('href');
+    const alt = a.alt || img.getAttribute('alt') || '';
+    const w = a.width, h = a.height;
+    const fig = document.createElement('div');
+    fig.setAttribute('data-keep', '');
+    fig.innerHTML = `<figure>${link ? `<a href="${esc(rewriteHref(link))}">` : ''}<img src="${esc(src)}" alt="${esc(alt)}"${w && h ? ` width="${w}" height="${h}"` : ''} loading="lazy" />${link ? '</a>' : ''}${cap && text(cap) ? `<figcaption>${cap.innerHTML}</figcaption>` : ''}</figure>`;
+    box.replaceWith(fig);
+  }
+
+  // ---- embeds ----
+  const keep = (html) => { const d = document.createElement('div'); d.setAttribute('data-keep', ''); d.innerHTML = html; return d; };
+  for (const el of [...main.querySelectorAll('.youtube-wrap')]) {
+    const id = attrs(el).videoId || el.querySelector('iframe')?.getAttribute('src')?.match(/embed\/([\w-]+)/)?.[1];
+    const start = attrs(el).startTime;
+    if (!id) { warn.push('YouTube embed without an id'); el.remove(); continue; }
+    el.replaceWith(keep(`<div class="embed embed--video"><iframe src="https://www.youtube-nocookie.com/embed/${id}${start ? `?start=${start}` : ''}" title="YouTube video" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`));
+  }
+  for (const el of [...main.querySelectorAll('.soundcloud-wrap, .bandcamp-wrap, .vimeo-wrap, .spotify-wrap')]) {
+    const a = attrs(el);
+    const src = el.querySelector('iframe')?.getAttribute('src') || a.embed_url;
+    const kind = el.className.split(/\s+/)[0].replace('-wrap', '');
+    if (!src) { warn.push(`${kind} embed without a player URL; kept as a link`); el.replaceWith(keep(`<p><a href="${esc(a.url)}">${esc(a.title || a.url)}</a></p>`)); continue; }
+    const h = kind === 'spotify' ? 352 : kind === 'bandcamp' ? 160 : kind === 'vimeo' ? null : 166;
+    el.replaceWith(keep(h
+      ? `<div class="embed embed--audio"><iframe src="${esc(src)}" title="${esc(a.title || kind)}" height="${h}" loading="lazy" allow="autoplay; encrypted-media"></iframe></div>`
+      : `<div class="embed embed--video"><iframe src="${esc(src)}" title="${esc(a.title || kind)}" loading="lazy" allowfullscreen></iframe></div>`));
+  }
+  for (const el of [...main.querySelectorAll('.twitter-embed')]) {
+    const a = attrs(el);
+    const body = (a.full_text || '').replace(/<span class="tweet-fake-link">([^<]*)<\/span>/g, '$1');
+    const photos = (a.photos || []).map((p) => `<img src="${esc(p.img_url)}" alt="" loading="lazy" />`).join('');
+    const when = a.date ? new Date(a.date).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' }) : '';
+    el.replaceWith(keep(`<blockquote class="tweet"><p>${body}</p>${photos ? `<div class="tweet-photos">${photos}</div>` : ''}<p class="tweet-by">— ${esc(a.name || '')} (@${esc(a.username || '')}) · <a href="${esc(a.url)}">${esc(when)}</a></p></blockquote>`));
+  }
+  for (const el of [...main.querySelectorAll('.native-audio-embed')]) {
+    const a = attrs(el);
+    warn.push('Substack-hosted audio clip: check it plays (or replace with another source)');
+    el.replaceWith(keep(`<audio controls preload="none" src="https://phishcrit.substack.com/api/v1/audio/upload/${a.mediaUploadId}/src"${a.label ? ` title="${esc(a.label)}"` : ''}></audio>`));
+  }
+  main.querySelectorAll('.embedded-post-wrap, .digest-post-embed, .poll-embed, .instagram, .tiktok-wrap').forEach((el) => {
+    warn.push(`unhandled embed: ${el.className}`);
+  });
+
+  // ---- links ----
+  const internal = [];
+  for (const a of main.querySelectorAll('a[href]')) {
+    const href = a.getAttribute('href');
+    const next = rewriteHref(href);
+    if (next !== href) { a.setAttribute('href', next); if (next.startsWith(SITE_BASE) && next !== `${SITE_BASE}#subscribe`) internal.push(next); }
+  }
+
+  // ---- HTML → Markdown ----
+  const td = new TurndownService({ headingStyle: 'atx', emDelimiter: '*', bulletListMarker: '-', hr: '---' });
+  td.keep((n) => n.nodeName === 'DIV' && n.hasAttribute?.('data-keep'));
+  td.addRule('keep-unwrap', {
+    filter: (n) => n.nodeName === 'DIV' && n.hasAttribute('data-keep'),
+    replacement: (_c, n) => `\n\n${n.innerHTML}\n\n`,
+  });
+  td.addRule('sup', { filter: 'sup', replacement: (c) => `<sup>${c}</sup>` });
+  td.addRule('strike', { filter: ['s', 'del', 'strike'], replacement: (c) => `~~${c}~~` });
+  let md = td.turndown(main.innerHTML);
+  // footnotes back in
+  md = md.replace(/FNREF(\d+)FNEND/g, (_m, n) => `[^${n}]`);
+  if (notes.size) {
+    md += '\n\n' + [...notes.entries()].sort((a, b) => a[0] - b[0])
+      .map(([n, html]) => `[^${n}]: ${td.turndown(html).replace(/\n+/g, ' ')}`).join('\n');
+  }
+  md = md.replace(/\n{3,}/g, '\n\n').trim() + '\n';
+  return { md, setlist, listen, phishin, warn, noteCount, internal };
+}
+
+// ---------- frontmatter ----------
+const y = (v) => (v === undefined || v === null ? undefined : JSON.stringify(v)); // JSON strings are valid YAML
+function frontmatter(o) {
+  const lines = ['---'];
+  for (const [k, v] of Object.entries(o)) {
+    if (v === undefined || v === null || (Array.isArray(v) && !v.length)) continue;
+    if (Array.isArray(v)) {
+      lines.push(`${k}:`);
+      for (const item of v) {
+        const ent = Object.entries(item).filter(([, x]) => x !== undefined);
+        lines.push(`  - ${ent[0][0]}: ${y(ent[0][1])}`);
+        for (const [kk, vv] of ent.slice(1)) lines.push(`    ${kk}: ${y(vv)}`);
+      }
+    } else lines.push(`${k}: ${typeof v === 'string' ? y(v) : v}`);
+  }
+  lines.push('---', '');
+  return lines.join('\n');
+}
+
+// ---------- run ----------
+fs.mkdirSync(OUT, { recursive: true });
+const report = [];
+let n = 0;
+for (const row of posts) {
+  const show = parseSubtitle(row.subtitle);
+  const res = convertPost(row);
+  if (!res.md) { report.push({ slug: row.slug, warn: res.warn }); continue; }
+  const fm = {
+    title: row.title,
+    subtitle: row.subtitle || undefined, // Substack's original, kept for reference
+    published: row.post_date.slice(0, 10),
+    showDate: show.showDate,
+    showLine: formatShowLine(show),
+    artist: show.artist,
+    city: show.city,
+    venue: show.venue,
+    tour: undefined, // filled by enrich.mjs (phish.net)
+    setlist: res.setlist,
+    listen: res.listen,
+    relisten: show.showDate ? undefined : undefined,
+    substackUrl: `https://phishcrit.substack.com/p/${row.slug}`,
+  };
+  if (row.subtitle && !show.showDate) res.warn.push(`couldn't read a show date from the subtitle "${row.subtitle}"`);
+  if (show.dateText && !show.city && !show.place) res.warn.push(`couldn't split city/venue from "${row.subtitle}"`);
+  if (show.multi) res.warn.push(`multi-night post (${show.dateText}); player uses the first night`);
+  fs.writeFileSync(path.join(OUT, `${row.slug}.md`), frontmatter(fm) + res.md);
+  report.push({ slug: row.slug, warn: res.warn, notes: res.noteCount, internal: res.internal });
+  n++;
+}
+const lines = [`# Convert report (${new Date().toISOString().slice(0, 10)})`, '', `${n} posts written to ${OUT}.`, ''];
+for (const r of report) {
+  const extra = [];
+  if (r.notes) extra.push(`${r.notes} footnote(s)`);
+  if (r.internal?.length) extra.push(`${r.internal.length} link(s) to other PhishCrit posts`);
+  if (!r.warn.length && !extra.length) continue;
+  lines.push(`- **${r.slug}**${extra.length ? ` (${extra.join(', ')})` : ''}${r.warn.map((w) => `\n  - ${w}`).join('')}`);
+}
+fs.mkdirSync('scripts/phishcrit', { recursive: true });
+fs.writeFileSync('scripts/phishcrit/convert-report.md', lines.join('\n') + '\n');
+console.log(`${n} posts converted. Report: scripts/phishcrit/convert-report.md`);

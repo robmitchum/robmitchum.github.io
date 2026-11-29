@@ -34,14 +34,14 @@ const relisten = relistenUrl(p);
           <div class="spacer"></div>
           {p.setlist.map((s) => <>
             <div class="gut gut-set"><span class="setmark">{setLabel(s.set)}</span></div>
-            <p class="hw songs">{songLine(s.songs)}</p>
+            <p class="hw songs">{songLine(s)}</p>
           </>)}
         </>}
         {!(p.setlist && p.setlist.length > 0) && <div class="spacer"></div>}
       </div>
     </header>
 
-    {p.showDate && relisten && <Cassette showDate={p.showDate} setlist={p.setlist} relisten={relisten} />}
+    {p.showDate && relisten && !p.artist && <Cassette showDate={p.showDate} setlist={p.setlist} relisten={relisten} links={(p.listen ?? []).filter((l) => !/phish\.in|relisten/.test(l.url))} />}
 
     <div class="essay">{html ? <Fragment set:html={html} /> : <Content />}</div>
   </article>
@@ -78,7 +78,18 @@ const relisten = relistenUrl(p);
   .essay :global(figcaption) { font-size: 15px; font-weight: 700; padding-top: 8px; }
   .essay :global(hr) { border: 0; border-top: 1.5px solid var(--pc-rule); margin: 2.4em 0; }
   .essay :global(blockquote:not(.pullquote)) { margin: 1.6em 0; padding-left: 1.2em; border-left: 2.5px solid var(--pc-ink); }
-  .essay :global(iframe) { max-width: 100%; }
+  .essay :global(figure a) { display: block; }
+  .essay :global(.embed) { margin: 2em 0; }
+  .essay :global(.embed iframe) { display: block; width: 100%; border: 0; }
+  .essay :global(.embed--video iframe) { aspect-ratio: 16 / 9; height: auto; }
+  .essay :global(audio) { display: block; width: 100%; margin: 1.5em 0; }
+  .essay :global(ul), .essay :global(ol) { padding-left: 1.4em; margin: 0 0 1.2em; }
+  .essay :global(li p) { margin: 0 0 0.5em; }
+  .essay :global(blockquote.tweet) { margin: 2em 0; padding: 20px 24px; border: 1.5px solid var(--pc-rule); background: var(--pc-sheet); font-size: 18px; line-height: 1.55; }
+  .essay :global(.tweet p) { margin: 0 0 0.8em; }
+  .essay :global(.tweet-photos) { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 6px; margin-bottom: 0.8em; }
+  .essay :global(.tweet-photos img) { margin: 0; width: 100%; height: 160px; object-fit: cover; }
+  .essay :global(.tweet-by) { font-size: 15px; margin: 0; }
 
   /* Footnotes: purple marker, note handwritten at the end of its paragraph */
   .essay :global(sup.fn) { line-height: 0; }

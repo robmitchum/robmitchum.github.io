@@ -28,5 +28,9 @@
     "@fontsource/schibsted-grotesk": "^5.3.0",
     "@fontsource/unifrakturmaguntia": "^5.3.0",
     "astro": "^7.4.12"
+  },
+  "devDependencies": {
+    "linkedom": "^0.18.15",
+    "turndown": "^7.2.5"
   }
 }

@@ -25,7 +25,7 @@ export const shortDate = (d: Date) =>
 
 /** "10/31/98 – Las Vegas, NV – Thomas & Mack Center" (as on Substack) */
 export const showLine = (p: Post['data']) =>
-  [p.showDate && shortDate(p.showDate), p.city, p.venue].filter(Boolean).join(' – ');
+  p.showLine ?? [p.showDate && shortDate(p.showDate), p.city, p.venue].filter(Boolean).join(' – ');
 
 export const longDate = (d: Date) =>
   d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
@@ -52,13 +52,26 @@ export const setRoman = (label: string) => {
   const n = label.match(/^Set (\d)$/)?.[1];
   return n ? `Set ${['', 'I', 'II', 'III', 'IV'][Number(n)]}` : label;
 };
-/** Songs joined for the handwritten setlist; a song ending in ">" segues into the next. */
-export const songLine = (songs: string[]) =>
-  songs.map((s, i) => {
-    const seg = /\s*>\s*$/.test(s);
-    const name = s.replace(/\s*>\s*$/, '');
-    return i === songs.length - 1 ? name : name + (seg ? ' > ' : ', ');
+type SetEntry = { set: string; text?: string; songs?: string[] };
+const SEG = /\s*(->|>)\s*$/;
+/** The handwritten setlist line: Rob's own text, or songs joined (", " / " > " / " -> "). */
+export const songLine = (s: SetEntry) =>
+  s.text ?? (s.songs ?? []).map((x, i, all) => {
+    const seg = x.match(SEG)?.[1];
+    const name = x.replace(SEG, '');
+    return i === all.length - 1 ? name : name + (seg ? ` ${seg} ` : ', ');
   }).join('');
+
+// Titles with commas in them, so a written setlist line can be split into songs.
+const COMMA_SONGS = ['My Friend, My Friend', "I'm Blue, I'm Lonesome", 'Hello, Hello', 'Yeah, Yeah, Yeah', 'Rock and Roll, Part Two'];
+/** Song titles from a set (search, player fallback). Segue marks dropped. */
+export function setSongs(s: SetEntry): string[] {
+  if (s.songs) return s.songs.map((x) => x.replace(SEG, ''));
+  let t = s.text ?? '';
+  COMMA_SONGS.forEach((c, i) => (t = t.split(c).join(`\u0000${i}\u0000`)));
+  return t.split(/\s*(?:,|->|>)\s*/).filter(Boolean)
+    .map((x) => x.replace(/\u0000(\d+)\u0000/g, (_m, i) => COMMA_SONGS[Number(i)]).trim());
+}
 
 /** Flat data the client-side archive search, On this date, etc. need. */
 export const postSummary = (p: Post) => ({
@@ -69,7 +82,7 @@ export const postSummary = (p: Post) => ({
   tour: p.data.tour ?? null,
   tag: p.data.tour ? tourTag(p.data.tour) : null,
   tourHref: p.data.tour ? tourHref(p.data.tour) : null,
-  songs: (p.data.setlist ?? []).flatMap((s) => s.songs.map((x) => x.replace(/\s*>\s*$/, ''))).join(' | '),
+  songs: (p.data.setlist ?? []).flatMap(setSongs).join(' | '),
 });
 
 /** Tours grouped by year, in show order, for the archive boxes. */
