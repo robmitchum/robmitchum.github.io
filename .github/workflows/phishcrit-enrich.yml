@@ -1,0 +1,46 @@
+# PhishCrit migration, step 2. Runs scripts/phishcrit/enrich.mjs on a migration
+# branch: tour names from phish.net + copies of Substack images, committed back
+# to the same branch. Triggered by pushes to phishcrit-migration* branches that
+# touch posts or the migration scripts, or by hand (Actions → Run workflow).
+# Needs the PHISHNET_API_KEY repository secret for tour names.
+name: PhishCrit migration (enrich)
+
+on:
+  push:
+    branches: ['phishcrit-migration*']
+    paths: ['src/content/phishcrit/**', 'scripts/phishcrit/**', 'src/lib/song-match.js', '.github/workflows/phishcrit-enrich.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: phishcrit-enrich-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  enrich:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Tours + images
+        env:
+          PHISHNET_API_KEY: ${{ secrets.PHISHNET_API_KEY }}
+        run: node scripts/phishcrit/enrich.mjs
+      - name: Setlist → Relisten match report
+        run: node scripts/phishcrit/match-report.mjs
+        continue-on-error: true
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/content/phishcrit public/phishcrit scripts/phishcrit/enrich-report.md scripts/phishcrit/match-report.md
+          if git diff --cached --quiet; then echo "Nothing to commit"; exit 0; fi
+          git commit -m "PhishCrit migration: enrich + Relisten match reports"
+          git push

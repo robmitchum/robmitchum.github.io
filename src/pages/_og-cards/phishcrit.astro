@@ -1,0 +1,30 @@
+---
+// Source for public/og-phishcrit.png (1200×630), the share card for every PhishCrit page.
+// Re-render the same way as site.astro (/og-cards/phishcrit/).
+import '../../styles/phishcrit.css';
+import Monogram from '../../components/Monogram.astro';
+---
+<html lang="en"><head><meta charset="utf-8" /><meta name="robots" content="noindex" /></head>
+<body style="margin:0">
+<div class="ogp">
+  <div class="strip"><Monogram width={46} letters="#FFFFFF" track="#E2231A" label="robmitchum.com" /><span>robmitchum.com</span></div>
+  <div class="mast"><span class="rule"></span><span class="name">PhishCrit</span><span class="rule"></span></div>
+  <div class="nb-sheet sheet">
+    <div class="nb-perf"></div>
+    <p class="hw l1"><span class="uline">Essays on Phish, show by show<svg viewBox="0 0 1000 8" preserveAspectRatio="none" aria-hidden="true"><path d="M2 5 C 180 2, 420 6.5, 620 3.5 S 900 4.5, 998 2.5" fill="none" stroke="#1B1B19" stroke-width="2.2" stroke-linecap="round" vector-effect="non-scaling-stroke" /></svg></span></p>
+    <p class="l2"><span class="setmark">Since 2019</span><span class="hw">Summer ’94 – Fall ’00 · nearly 500 essays</span></p>
+  </div>
+</div>
+</body></html>
+<style is:global>
+  .ogp { width: 1200px; height: 630px; box-sizing: border-box; background: var(--pc-paper); overflow: hidden; display: flex; flex-direction: column; }
+  .ogp .strip { background: var(--pc-purple); color: #fff; display: flex; align-items: center; gap: 14px; padding: 14px 56px; font-family: var(--pc-sans); font-weight: 800; font-size: 24px; }
+  .ogp .mast { display: grid; grid-template-columns: 1fr auto 1fr; align-items: end; gap: 24px; padding: 26px 56px 0; }
+  .ogp .rule { height: 3px; background: var(--pc-purple); margin-bottom: 34px; }
+  .ogp .name { font-family: var(--pc-black); font-size: 168px; line-height: 0.9; color: var(--pc-purple); }
+  .ogp .sheet { margin: 30px 92px 0; padding: 36px 52px 0; height: 420px; flex: none; transform: rotate(-0.8deg); }
+  .ogp .l1 { position: relative; margin: 0; font-size: 50px; line-height: 80px; }
+  .ogp .l2 { position: relative; margin: 0; display: flex; align-items: baseline; gap: 26px; line-height: 80px; }
+  .ogp .l2 .setmark { font-size: 30px; line-height: 36px; }
+  .ogp .l2 .hw { font-size: 36px; }
+</style>

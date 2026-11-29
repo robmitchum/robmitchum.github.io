@@ -2,8 +2,8 @@
 import '../styles/phishcrit.css';
 import Monogram from '../components/Monogram.astro';
 
-interface Props { title?: string; description?: string; dateline?: string }
-const { title, description = 'Essays on Phish, show by show.', dateline = 'Since 2019' } = Astro.props;
+interface Props { title?: string; description?: string; dateline?: string; image?: string; imageAlt?: string }
+const { title, description = 'Essays on Phish, show by show.', dateline = 'Since 2019', image = '/og-phishcrit.png', imageAlt = 'PhishCrit: essays on Phish, show by show, on robmitchum.com' } = Astro.props;
 const fullTitle = title ? `${title} · PhishCrit` : 'PhishCrit';
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const isFront = Astro.url.pathname.replace(/\/$/, '') === '/phishcrit';
@@ -21,6 +21,16 @@ const isFront = Astro.url.pathname.replace(/\/$/, '') === '/phishcrit';
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="PhishCrit" />
+    <meta property="og:image" content={new URL(image, Astro.site).href} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={imageAlt} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={new URL(image, Astro.site).href} />
   </head>
   <body>
     <div class="strip">
@@ -28,7 +38,6 @@ const isFront = Astro.url.pathname.replace(/\/$/, '') === '/phishcrit';
         <a href="/" class="home"><Monogram width={35} letters="#FFFFFF" track="#E2231A" label="robmitchum.com" /><span>robmitchum.com</span></a>
         <span class="strip-links">
           <a href="/phishcrit/archive/">Archive</a>
-          <a href="/phishcrit/#about">About PhishCrit</a>
           <a href="#subscribe" class="sub">Subscribe</a>
         </span>
       </div>

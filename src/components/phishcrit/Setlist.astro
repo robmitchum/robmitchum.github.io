@@ -1,14 +1,14 @@
 ---
 // Full setlist, one handwritten paragraph per set, boxed margin labels.
 import { setLabel, songLine } from '../../lib/phishcrit';
-interface Props { setlist: { set: string; songs: string[] }[]; size?: number }
+interface Props { setlist: { set: string; text?: string; songs?: string[] }[]; size?: number }
 const { setlist, size = 20 } = Astro.props;
 ---
 <div class="setlist">
   {setlist.map((s) => (
     <div class="fs-row">
       <span><span class="setmark" style={`font-size: ${size}px`}>{setLabel(s.set)}</span></span>
-      <p class="hw" style={`font-size: ${size}px`}>{songLine(s.songs)}</p>
+      <p class="hw" style={`font-size: ${size}px`}>{songLine(s)}</p>
     </div>
   ))}
 </div>

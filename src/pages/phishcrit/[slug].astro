@@ -1,0 +1,112 @@
+---
+// Post: notebook-sheet header (title, show line, full setlist), cassette player,
+// centered 680px essay with inline handwritten footnotes, signup box. No comments.
+// Design: notes/phishcrit-design.md, "CURRENT · PhishCrit post: Formerly The Warlocks".
+import PhishCritLayout from '../../layouts/PhishCritLayout.astro';
+import ShowLine from '../../components/phishcrit/ShowLine.astro';
+import Cassette from '../../components/phishcrit/Cassette.astro';
+import Subscribe from '../../components/phishcrit/Subscribe.astro';
+import { render } from 'astro:content';
+import { inlineFootnotes } from '../../lib/footnotes';
+import { phishcritPosts } from '../../lib/content';
+import { showInfo, tourTag, tourHref, relistenUrl, longDate, setLabel, setTokens } from '../../lib/phishcrit';
+export async function getStaticPaths() {
+  return (await phishcritPosts()).map((post) => ({ params: { slug: post.id }, props: { post } }));
+}
+const { post } = Astro.props;
+const { Content } = await render(post);
+// Footnotes move inline (see lib/footnotes.ts). Falls back to the plain render if
+// the loader didn't keep the HTML (e.g. a post with imported local images).
+const html = post.rendered?.html && !post.rendered.metadata?.imagePaths?.length ? inlineFootnotes(post.rendered.html) : null;
+const p = post.data;
+const { artist, line } = showInfo(p);
+const relisten = relistenUrl(p);
+// The margin is at least 150px and widens for long tour tags ("Summer Europe '97",
+// "New Year's Run '98"), which also get slightly smaller handwriting; a fixed gap keeps
+// them off the headline.
+const tagSize = (t: string) => (t.length > 14 ? 20 : t.length > 10 ? 22 : 24);
+---
+<PhishCritLayout title={p.title} description={p.summary ?? p.subtitle ?? line} dateline={longDate(p.published)} image={`/phishcrit/og/${post.id}.png`} imageAlt={`PhishCrit: ${p.title}${line ? ` (${[artist, line].filter(Boolean).join(': ')})` : ''}`}>
+  <article>
+    <header id="setlist" class="nb-sheet sheet">
+      <div class="nb-top"></div><div class="nb-perf"></div><div class="nb-hole"></div>
+      <div class="rows">
+        <div class="gut gut-tour">{p.tour && <a class="tourtag head-tag" href={tourHref(p.tour)} title={`All posts from ${tourTag(p.tour)}`} style={`font-size: ${tagSize(tourTag(p.tour))}px`}>{tourTag(p.tour)}</a>}</div>
+        <h1>{p.title}</h1>
+        {artist && <><div class="gut"></div><p class="hw artist">{artist}</p></>}
+        {line && <><div class="gut"></div><ShowLine text={line} size="clamp(20px, 2.4vw, 28px)" /></>}
+        {p.setlist && p.setlist.length > 0 && <>
+          <div class="spacer"></div>
+          {p.setlist.map((s) => <>
+            <div class="gut gut-set"><span class="setmark">{setLabel(s.set)}</span></div>
+            <p class="hw songs" data-set-songs>{setTokens(s).map((t) => <><span class="song">{t.song}</span>{t.sep}</>)}</p>
+          </>)}
+        </>}
+        {!(p.setlist && p.setlist.length > 0) && <div class="spacer"></div>}
+      </div>
+    </header>
+
+    {p.showDate && relisten && !p.artist && <Cassette showDate={p.showDate} setlist={p.setlist} relisten={relisten} links={(p.listen ?? []).filter((l) => !/phish\.in|relisten/.test(l.url))} />}
+
+    <div class="essay">{html ? <Fragment set:html={html} /> : <Content />}</div>
+  </article>
+  <div class="after"><Subscribe layout="wide" /></div>
+</PhishCritLayout>
+
+<style>
+  .sheet { max-width: 980px; margin: 8px auto 0; transform: rotate(-0.4deg); }
+  .rows { position: relative; display: grid; grid-template-columns: minmax(150px, max-content) minmax(0, 1fr); column-gap: 28px; padding: 80px 56px 0; }
+  .gut-tour { align-self: baseline; }
+  .head-tag { padding: 12px 10px 0 2px; line-height: 30px; font-size: 24px; white-space: nowrap; }
+  h1 { margin: 0; align-self: baseline; font-family: var(--pc-hand); font-weight: 400; font-variant-caps: small-caps; font-size: clamp(40px, 5vw, 64px); line-height: 80px; letter-spacing: 0.01em; }
+  .artist { margin: 0; line-height: 40px; font-size: clamp(20px, 2.4vw, 28px); }
+  .spacer { grid-column: 1 / -1; height: 40px; }
+  .setmark { font-size: 24px; height: 30px; }
+  .songs { margin: 0 0 40px; line-height: 40px; font-size: 24px; letter-spacing: 0.02em; }
+  @media (max-width: 760px) {
+    .rows { grid-template-columns: minmax(0, 1fr); padding: 80px 24px 0; }
+    .gut { display: none; }
+    .gut-tour, .gut-set { display: block; }
+    .gut-tour { margin-bottom: 8px; }
+    .gut-tour:empty { display: none; }
+  }
+  .after { max-width: 980px; margin: 72px auto 0; }
+
+  /* Essay column */
+  .essay { max-width: 680px; margin: 0 auto; font-size: 20px; line-height: 1.7; }
+  .essay :global(p) { margin: 0 0 1.2em; }
+  .essay :global(h2), .essay :global(h3) { margin: 2em 0 0.6em; font-family: var(--pc-hand); font-variant-caps: small-caps; font-weight: 700; -webkit-text-stroke: 0.5px var(--pc-ink); line-height: 1.2; letter-spacing: 0.03em; color: var(--pc-ink); }
+  .essay :global(h2) { font-size: 36px; }
+  .essay :global(h3) { font-size: 28px; }
+  .essay :global(figure) { margin: 2em 0; }
+  .essay :global(img) { display: block; max-width: 100%; height: auto; margin: 2em auto; }
+  .essay :global(figure img) { margin: 0 auto; }
+  .essay :global(figcaption) { font-size: 15px; font-weight: 700; padding-top: 8px; }
+  /* Section breaks (Substack dividers and Rob's "===") : a short hand-drawn ink squiggle. */
+  .essay :global(hr) { border: 0; height: 14px; width: 140px; margin: 2.2em auto; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 140 14'%3E%3Cpath d='M3 8 C 18 2, 30 12, 46 7 S 72 2, 88 7 S 116 12, 137 6' fill='none' stroke='%231B1B19' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat; }
+  .essay :global(blockquote:not(.pullquote)) { margin: 1.6em 0; padding-left: 1.2em; border-left: 2.5px solid var(--pc-ink); }
+  .essay :global(figure a) { display: block; }
+  .essay :global(.embed) { margin: 2em 0; }
+  .essay :global(.embed iframe) { display: block; width: 100%; border: 0; }
+  .essay :global(.embed--video iframe) { aspect-ratio: 16 / 9; height: auto; }
+  .essay :global(audio) { display: block; width: 100%; margin: 1.5em 0; }
+  .essay :global(ul), .essay :global(ol) { padding-left: 1.4em; margin: 0 0 1.2em; }
+  .essay :global(li p) { margin: 0 0 0.5em; }
+  .essay :global(blockquote.tweet) { margin: 2em 0; padding: 20px 24px; border: 1.5px solid var(--pc-rule); background: var(--pc-sheet); font-size: 18px; line-height: 1.55; }
+  .essay :global(.tweet p) { margin: 0 0 0.8em; }
+  .essay :global(.tweet-photos) { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 6px; margin-bottom: 0.8em; }
+  .essay :global(.tweet-photos img) { margin: 0; width: 100%; height: 160px; object-fit: cover; }
+  .essay :global(.tweet-by) { font-size: 15px; margin: 0; }
+
+  /* Footnotes: purple marker, note handwritten at the end of its paragraph */
+  .essay :global(sup.fn) { line-height: 0; }
+  .essay :global(.fn-ref) { color: var(--pc-purple); font-weight: 700; text-decoration: none; }
+  .essay :global(.sn) { display: block; margin: 0.5em 0 0 1.2em; font-family: var(--pc-note); font-weight: 500; font-size: 27px; line-height: 1.25; color: var(--pc-ink); }
+  .essay :global(.sn-mark) { font-weight: 700; color: var(--pc-purple); }
+  .essay :global(.sn:target) { background: rgba(75,35,103,0.08); }
+
+  /* Pull quote = notebook scrap. Migration marks Substack pull quotes as <blockquote class="pullquote">. */
+  .essay :global(.pullquote) { position: relative; margin: 2.4em 0; padding: 40px 36px 24px; transform: rotate(0.6deg); background-color: var(--pc-sheet); background-image: repeating-linear-gradient(to bottom, transparent 0 31px, var(--pc-rule) 31px 32px, transparent 32px 40px); box-shadow: 0 1px 0 rgba(27,27,25,0.08), 0 12px 28px rgba(27,27,25,0.12); }
+  .essay :global(.pullquote)::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 14px; background: radial-gradient(circle at 15px 0, var(--pc-paper) 8px, transparent 8.5px) 0 0/30px 14px repeat-x; }
+  .essay :global(.pullquote p) { position: relative; margin: 0; font-family: var(--pc-hand); font-variant-caps: small-caps; font-size: 25px; line-height: 40px; letter-spacing: 0.02em; }
+</style>

@@ -2,6 +2,7 @@
 // Formats follow notes/phishcrit-design.md (locked 2026-11-29).
 import type { CollectionEntry } from 'astro:content';
 import { slugify } from './content';
+import { tokenizeSet } from './song-match.js';
 
 type Post = CollectionEntry<'phishcrit'>;
 
@@ -25,7 +26,17 @@ export const shortDate = (d: Date) =>
 
 /** "10/31/98 – Las Vegas, NV – Thomas & Mack Center" (as on Substack) */
 export const showLine = (p: Post['data']) =>
-  [p.showDate && shortDate(p.showDate), p.city, p.venue].filter(Boolean).join(' – ');
+  p.showLine ?? [p.showDate && shortDate(p.showDate), p.city, p.venue].filter(Boolean).join(' – ');
+
+/** Side projects: the project name and the show info, for separate lines.
+ *  { artist: "Oysterhead", line: "5/4/00 – New Orleans, LA – Saenger Theatre" } */
+export const showInfo = (p: Post['data']) => {
+  const line = showLine(p);
+  const artist = p.artist;
+  return artist && line.startsWith(`${artist}: `) ? { artist, line: line.slice(artist.length + 2) } : { artist: undefined, line };
+};
+/** Non-Phish "tours" that sit outside the run of Phish tours. */
+export const NON_TOURS = ['Side Projects', 'Essays'];
 
 export const longDate = (d: Date) =>
   d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
@@ -52,24 +63,38 @@ export const setRoman = (label: string) => {
   const n = label.match(/^Set (\d)$/)?.[1];
   return n ? `Set ${['', 'I', 'II', 'III', 'IV'][Number(n)]}` : label;
 };
-/** Songs joined for the handwritten setlist; a song ending in ">" segues into the next. */
-export const songLine = (songs: string[]) =>
-  songs.map((s, i) => {
-    const seg = /\s*>\s*$/.test(s);
-    const name = s.replace(/\s*>\s*$/, '');
-    return i === songs.length - 1 ? name : name + (seg ? ' > ' : ', ');
+type SetEntry = { set: string; text?: string; songs?: string[] };
+const SEG = /\s*(->|>)\s*$/;
+/** The handwritten setlist line: Rob's own text, or songs joined (", " / " > " / " -> "). */
+export const songLine = (s: SetEntry) =>
+  s.text ?? (s.songs ?? []).map((x, i, all) => {
+    const seg = x.match(SEG)?.[1];
+    const name = x.replace(SEG, '');
+    return i === all.length - 1 ? name : name + (seg ? ` ${seg} ` : ', ');
   }).join('');
+
+/** A set as [{ song, sep }] with separators as written (header markup, search, player). */
+export function setTokens(s: SetEntry): { song: string; sep: string }[] {
+  if (s.text !== undefined) return tokenizeSet(s.text);
+  return (s.songs ?? []).map((x, i, all) => {
+    const seg = x.match(SEG)?.[1];
+    return { song: x.replace(SEG, ''), sep: i === all.length - 1 ? '' : seg ? ` ${seg} ` : ', ' };
+  });
+}
+/** Song titles from a set (search, player fallback). Segue marks dropped. */
+export const setSongs = (s: SetEntry): string[] => setTokens(s).map((t) => t.song);
 
 /** Flat data the client-side archive search, On this date, etc. need. */
 export const postSummary = (p: Post) => ({
   href: `/phishcrit/${p.id}/`,
   title: p.data.title,
-  line: showLine(p.data),
+  line: showInfo(p.data).line,
+  artist: showInfo(p.data).artist ?? null,
   date: p.data.showDate ? isoDay(p.data.showDate) : null,
   tour: p.data.tour ?? null,
   tag: p.data.tour ? tourTag(p.data.tour) : null,
   tourHref: p.data.tour ? tourHref(p.data.tour) : null,
-  songs: (p.data.setlist ?? []).flatMap((s) => s.songs.map((x) => x.replace(/\s*>\s*$/, ''))).join(' | '),
+  songs: (p.data.setlist ?? []).flatMap(setSongs).join(' | '),
 });
 
 /** Tours grouped by year, in show order, for the archive boxes. */
@@ -90,3 +115,5 @@ export function toursByYear(posts: Post[]) {
 
 /** Ordered list of all tours (show order), for prev/next on tour pages. */
 export const tourOrder = (posts: Post[]) => [...new Set(posts.map((p) => p.data.tour).filter(Boolean))] as string[];
+/** Phish tours only, in show order — for prev/next links between tour pages. */
+export const phishTourOrder = (posts: Post[]) => tourOrder(posts).filter((t) => !NON_TOURS.includes(t));
