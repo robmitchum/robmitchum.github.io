@@ -1,6 +1,5 @@
-# Enrich report (2026-11-29 17:43 UTC)
+# Enrich report (2026-11-29 17:44 UTC)
 
-> PHISHNET_API_KEY is not set, so tour names were skipped. Add it under Settings → Secrets and variables → Actions.
 
 ## Setlists from phish.net
 
