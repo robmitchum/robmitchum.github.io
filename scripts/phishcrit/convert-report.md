@@ -1,9 +1,9 @@
 # Convert report (2026-11-29)
 
 496 posts written to src/content/phishcrit; 3 skipped by overrides.json (coming-soon, please-stand-by, fall-94-essays-direct-links).
-181 footnotes placed inline; 944 links between posts pointed at the new URLs.
+182 footnotes placed inline; 944 links between posts pointed at the new URLs.
 
-## Needs a look (16)
+## Needs a look (15)
 
 Lines starting CHECK are for Rob to decide; the rest are notes on what the converter did.
 
@@ -25,8 +25,6 @@ Lines starting CHECK are for Rob to decide; the rest are notes on what the conve
   - CHECK: marker * had no note of its own; matched it to note **, please check
 - **stool-test**
   - multi-night post (10/17-18/98); player uses the first night
-- **early-birds**
-  - CHECK: footnote * has no marker in the text (left at the end)
 - **hors-doeuvres**
   - multi-night post (7/17-7/19/96); player uses the first night
 - **there-are-other-worlds**

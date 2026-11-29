@@ -194,8 +194,8 @@ function convertPost(row) {
     // Two passes: first the marker whose star count matches a note (its first occurrence),
     // then any leftover markers get the notes still unused, in order (flagged as a guess).
     // A leftover with no note to take is a stray asterisk and is dropped (flagged).
-    const MARK = /(\S)(\*{1,6})(?=[\s.,;:!?)”’"'…–—\u00a0]|$)/g;
-    const MARK_START = /(^|\S)(\*{1,6})(?=[\s.,;:!?)”’"'…–—\u00a0]|$)/g;
+    const MARK = /(\S)(\*{1,6})(?=[\s.,;:!?)”’"'…–—\u00a0-]|$)/g; // "-" too: "threeish*-song"
+    const MARK_START = /(^|\S)(\*{1,6})(?=[\s.,;:!?)”’"'…–—\u00a0-]|$)/g; // "-" too: "threeish*-song"
     const hits = []; // { tn, index, len, n }
     for (const tn of textNodes) {
       if (tn.parentNode?.closest?.('figcaption, a[href]')) continue;
