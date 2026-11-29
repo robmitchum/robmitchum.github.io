@@ -18,7 +18,7 @@ listen:
     url: "https://phish.in/1998-11-18"
 substackUrl: "https://phishcrit.substack.com/p/hi-lo-intensity"
 ---
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/4dada094-c047-4ada-91eb-1faa0616d967_640x360.jpeg" alt="" width="640" height="360" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/hi-lo-intensity/0586d7fb4a.jpg" alt="" loading="lazy" width="640" height="360" /></figure>
 
 A slight shift in the essay project this fall is a new setting where I do some of my research: the gym. The bulk of my listening time for shows used to take place on a very long commute, but in part due to the job change [mentioned here](/phishcrit/moments-in-a-box/), that time spent in Chicago traffic has happily shrunk. Recently, I decided to use some of those bonus minutes on doing something about my doughy mid-40s body, rolling up to the rec center for a little bit of strength training and cardio three times a week. 
 
@@ -32,7 +32,7 @@ But there are other features of Fall 98 that share the blame for Phish’s un-gy
 
 Then there’s the ‘98 jamming style, which isn’t super present in this show, but still tends to lower the overall heart rate. The Bowie is long but measured, burbling along at a low-intensity steady state without mixing in many sprints. Slave delivers a classic Phish slow build – great for a simulated climb on the stationary bike – but its weird placement in the set makes it less of an exclamation point than usual. The exception is Wolfman’s, which ducks the typical collapsing arc of the season and instead sounds about twenty years ahead of its time, riding a gooey rail before flipping into a happy-go-lucky climax over an uplifting chord progression.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/1cd20526-40fc-4abd-9dfa-6a933d433821_469x268.jpeg" alt="" width="469" height="268" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/hi-lo-intensity/a1b037cd01.jpg" alt="" loading="lazy" width="469" height="268" /></figure>
 
 On the second gym visit listening to this show, that’s where I jumped to first; it’s an energy-drink jam no matter if it’s the default mode for nowadays Phish. But for all that I adore about Fall 98, I don’t think the tour’s highlights will make the workout playlist much when this month’s research is complete. It’s possible those same qualities affected people’s enjoyment in real time; I’m not saying that going to a Phish show is like going to the gym, but I’m certainly sore in similar ways after each experience. As Phish’s target started to drift from the body up to head, they lost some of the immediate, visceral effects people came to expect. You can still feel the burn, but more often than not, it’s the slow kind.
 

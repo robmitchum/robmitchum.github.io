@@ -20,7 +20,7 @@ listen:
     url: "https://www.youtube.com/watch?v=y7tnWmU5C3M"
 substackUrl: "https://phishcrit.substack.com/p/moments-in-a-box"
 ---
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/330761b9-3bfb-43d8-ab05-d653b90141f1_512x384.jpeg" alt="" width="512" height="384" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/moments-in-a-box/a3b932156b.jpg" alt="" loading="lazy" width="512" height="384" /></figure>
 
 Since [we last visited the UIC Pavilion](/phishcrit/setlist-storytelling/) back in the earliest days of the Substack era of this project, it has become almost literally my home venue. Earlier this year, I took a job at University of Illinois Chicago, and while I’m warming up lunch in my office kitchen, I can look down on the arena just two blocks away. I won’t say that I took the job because I’d seen my favorite band five times on the school’s basketball court, but it definitely played a subtle influence – I realized shortly after my first Zoom job interview that I had [a framed poster](https://i0.wp.com/www.phanart.net/wp-content/uploads/2011/11/UIC-Train.jpg?ssl=1) from the 2011 UIC run hanging above and behind my head. 
 
@@ -30,7 +30,7 @@ Yeah, that’s a bit of gerrymandering to eliminate Rosemont Horizon/Allstate Ar
 
 The UIC Pavilion is in the sweet spot of Phish venues. A minor league hockey team doesn’t play there (one point for Rosemont), but an obscure college basketball program is the next best host for Phish to AirBnB from. There’s a CTA stop one block away, a reasonably sized lot for convening without feeling like you’re in a sea of cars, and plenty of good Italian nearby if you’re more of a sit-down pre-show dinner type. Inside, it densely packs in 9,500 under a low ceiling, sounds good, and stayed general admission longer than most large Chicago venues. It’s essentially a Midwestern Worcester Centrum or Hartford Coliseum, a thoroughly unremarkable and fairly rundown room given a dose of magic by way of Phish history.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/417632b8-7b94-4ea8-b124-046be20c4dbc_3096x2407.jpeg" alt="" width="1456" height="1132" loading="lazy"><figcaption>I was right then and I’m right now — that’s a distinct “Jam” after Disease.</figcaption></figure>
+<figure><img src="/phishcrit/images/moments-in-a-box/fb6b4b690d.jpg" alt="" loading="lazy" width="1456" height="1132" /><figcaption>I was right then and I’m right now — that’s a distinct “Jam” after Disease.</figcaption></figure>
 
 When I belatedly arrived there on night 2 of the 1998 run, I immediately loved it. After my unexpected absence the previous night, I was determined to get the most out of this show, and the band gave me plenty to chew on even if there was no jam segment as notable as the [AC/DC Bag > Ghost](/phishcrit/the-one-that-got-away/). That positive attitude has stuck to this show for me over the quarter century since – even though it’s clearly the weak point of this three-night run, it’s a comfort listen that I’ve thrown on way more often than its objective qualities probably deserve.
 
@@ -38,7 +38,7 @@ I mean, look at that first set, that’s just fun stuff. A Taste opener, the fir
 
 I’m aware that if it wasn’t for the homerism, I’d probably be moaning about the lack of flow or deep exploration. But even if you’re skeptical, I will direct your attention to one stretch of the second set, the last four minutes of Down with Disease. The song has already come to its standard conclusion with the riff and chorus vocals returning, but Trey’s final chord rings on and on until the big windmill finish melts into a looped sustain. Eventually, Page and Mike stop waiting for Trey to call the next number and layer in synth and a lovely little high-note bass figure, and at barely audible levels it slowly becomes the intro to Piper.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/254e0a51-6baa-460f-aa11-2e6437940cd9_4032x1976.jpeg" alt="" width="1456" height="714" loading="lazy"><figcaption>That’s good scrapbooking, college Rob.</figcaption></figure>
+<figure><img src="/phishcrit/images/moments-in-a-box/8657b25e9c.jpg" alt="" loading="lazy" width="1456" height="714" /><figcaption>That’s good scrapbooking, college Rob.</figcaption></figure>
 
 The crowd gets restless as that last Disease chord fails to resolve, but mostly stays hushed and attentive through this segment. It’s an intimacy that still takes my breath away, probably because I was a part of it, but it still sounds like a much cozier room than a basketball arena. And after Piper crests, the band seemingly tries to recapture that tranquility with Velvet Sea; Trey’s solo is particularly delicate, the crowd – aside from a few hooters – is mostly enrapt.
 

@@ -18,7 +18,7 @@ listen:
     url: "https://phish.in/2000-09-11"
 substackUrl: "https://phishcrit.substack.com/p/in-the-year-2000"
 ---
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/6b0b3359-3ce5-48d3-a16e-f9ecbaf1fcb1_2048x1247.webp" alt="" width="1456" height="887" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/in-the-year-2000/d49a32dbc3.webp" alt="" loading="lazy" width="1456" height="887" /></figure>
 
 It’s a common observation that cultural decades don’t always line up perfectly with the actual calendar. How people generally imagine the Sixties is really just 1966-1970, and you can make a case that the 80s got a head start during the dying days of disco. And it turns out the same claim can be made for the much longer time scale of millenia as well. The 20th century and the 2nd millennium may have officially ended when the year’s odometer rolled from 1999 to 2000, but it seems apparent now that the 21st and 3rd installments didn’t really get substantially rolling until September 11th, 2001.
 
@@ -44,4 +44,4 @@ In that pre-WTU stretch, there’s a moment where the crowd breaks into a sponta
 
 Improvisational music, at least the good stuff, is always going to be sensitive to the environment in which it’s played. And Phish in both 1999 and 2000 reflected the uneasiness of the times, equal parts anxious and debauched. But in ‘99, with a clear target in sight, all that mania can build towards a New Year’s resolution. If it still lingers afterwards, the uncertainty can start to feel sickly, like a neverending hangover. That’s not a bad way to describe 2000, whether we’re talking about Phish or the greater zeitgeist.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/28ac5818-a451-4e78-a20f-d1d43a91783a_448x151.gif" alt="" width="448" height="151" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/in-the-year-2000/f432ce68ea.gif" alt="" loading="lazy" width="448" height="151" /></figure>

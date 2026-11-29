@@ -18,7 +18,7 @@ listen:
     url: "https://phish.in/1998-11-29"
 substackUrl: "https://phishcrit.substack.com/p/future-nostalgia"
 ---
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/d111f283-99c8-4b08-b448-7d3e3086f94b_1602x954.png" alt="" width="1456" height="867" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/future-nostalgia/490e5aef23.png" alt="" loading="lazy" width="1456" height="867" /></figure>
 
 Fall 98 started with Phish on stage alongside Neil Young, Willie Nelson, Sarah McLachlan, and David Byrne. It ended with a *long* sit-in by some dude named Seth Yacovone, after recent shows invited obscure (to normal people) names such as Tom Marshall, Carl Gerhard, Heloise Williams, and The Dude of Life for guest appearances. Two months after getting a crossover opportunity as the headliner of Farm Aid for a national cable audience, they spend multiple songs of their tour finale doing inside jokes about their soundman getting arrested for [failing to vacate the hotel bar](https://phish.net/song/makisupa-policeman/history) and play a medley of two of their strangest “songs,” Catapult and Kung, over intensely weird music. In conclusion, Phish is a land of contrasts.
 
@@ -30,13 +30,13 @@ In the interim, they can also remember all them times by inviting some of their 
 
 None of these appearances really derail a show – though using up 20 minutes of bandwidth in a tour closer is a *bit* much – but the frequency with which these throwbacks appeared in the back half of Fall 98 is a little worrisome. Phish is always at their best when they’re moving forward and trying new things, and too much nostalgia can be an aerodynamic drag on that process. To my ears, the final two weeks of the tour are much more conservative than the first half...maybe a coincidence, maybe not. 
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/b54fa03d-121d-479a-b758-c4c5c8858e38_519x301.gif" alt="" width="519" height="301" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/future-nostalgia/a01b5fd216.gif" alt="" loading="lazy" width="519" height="301" /></figure>
 
 But on 11/29, with the blooze-rock cameo over before setbreak, Phish are left with one last set to muster up a proper send-off to a mostly excellent and progressive tour. And they follow through. Simple is a monster, starting out like it’s going to be yet another Trey-dominated jam before taking a breather halfway through. Seizing the moment, Page goes heavy on the synth and the jam rebuilds around it with a much stranger atmosphere, eventually giving way to oceanic roars over demonic jazz rhythms. It’s the best jam since [Grand Rapids](/phishcrit/the-comets-path/), and in the same family of Loud But Still Ambient Phish.
 
 The Gin is equally heavy, but much sweeter and more traditional, with Trey inventing an infinite series of melodic riffs that don’t hog the ball. It’s Phish in full majestic flight, brimming with the confidence that has powered the entire year; akin to The Went Gin, but now they can just pull that out of their hat whenever they want. And it still leaves room for 7 minutes of patient texturizing that finally brings back those early-tour *Siket Disc* vibes, a teaser trailer for the good stuff to come in 1999 instead of the excesses.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/f970664f-782a-4073-bae1-279b6de080d2_1263x425.jpeg" alt="" width="1263" height="425" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/future-nostalgia/f4eeb552cc.jpg" alt="" loading="lazy" width="1263" height="425" /></figure>
 
 In and around those anchors, there’s some more Paul-teasing in Makisupa, a Possum with a fun “Wipe Out” callback and a clear-cut DEG tease, and a peppy YEM that admirably performs its ceremonial end-of-tour victory lap, complete with some ludicrous robot-funk pre-vocal jam. Together, it’s a fitting abstract for the sounds that Phish has been working on all year, laced with plenty of the goofball humor they honed backed when they were playing to the size of crowds Seth Yacavone normally pulls. Without any recurring characters from the past or struggling musicians that remind them of earlier steps along their own long road, Phish manages to find the right mix of looking backward and forward. And it was all right.
 

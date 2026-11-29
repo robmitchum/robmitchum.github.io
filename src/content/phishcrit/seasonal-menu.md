@@ -18,7 +18,7 @@ listen:
     url: "https://phish.in/1998-11-19"
 substackUrl: "https://phishcrit.substack.com/p/seasonal-menu"
 ---
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/f160233e-78da-4df4-9cae-ded304d8abc6_640x699.webp" alt="" width="640" height="699" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/seasonal-menu/1424cd682d.webp" alt="" loading="lazy" width="640" height="699" /></figure>
 
 After all my setlist whining, Phish tried to make it up to me with a night almost fully programmed to my specific taste. It gets off to a shaky start, with me salivating over Cities and getting real amped up for what the Curtain drop is going to be before getting…Sample’d. Illegal, go straight to jail. But it starts regaining its footing with excellent versions of Maze and Ghost late in the first half, teeing up a second set that feels extremely well-suited to the best of the 1998 sound.
 
@@ -28,13 +28,13 @@ First, you’re leading off with 2001, which has been oddly rare in this tour wh
 
 It drops into Rock & Roll, now crowned as the *Loaded* song that will stick in heavy rotation. Taste is nearing the end of its 97/98 hot streak, but still incandescent on the brink of decline. Gumbo and Frankie Says have both turned in unexpected year highlights, you never know when Chalk Dust is going to crack open, and Frankenstein and Been Caught Stealing provide two of the band’s most innervating covers, one old and one fresh. 
 
-<figure><a href="https://www.reddit.com/r/phish/comments/17dh8up/call_tour_98/"><img src="https://substack-post-media.s3.amazonaws.com/public/images/c171642e-2f01-4d93-b901-fa2b6c869b24_1025x1096.webp" alt="" width="1025" height="1096" loading="lazy"></a><figcaption>from <a href="https://www.reddit.com/r/phish/comments/17dh8up/call_tour_98/">r/phish</a></figcaption></figure>
+<figure><a href="https://www.reddit.com/r/phish/comments/17dh8up/call_tour_98/"><img src="/phishcrit/images/seasonal-menu/cf5768b30c.webp" alt="" loading="lazy" width="1025" height="1096" /></a><figcaption>from <a href="https://www.reddit.com/r/phish/comments/17dh8up/call_tour_98/">r/phish</a></figcaption></figure>
 
 And it sort of delivers, but it’s right on the verge of something special without ever grabbing the ring. It feels of a piece with the lovably flawed [11/8/98](/phishcrit/moments-in-a-box/), as shows I enjoy listening to for the songs without ever really feeling bowled over by the improvisations. With almost any other band, that criticism would be psychotic; but Phish, I think we can all agree, isn’t any other band.
 
 Once again, the playing feels *consistent*, tone slightly derogatory. 2001 is always an open book about how many ideas the band have for each performance – when it’s going great, it’s an absolute marvel that four musicians can hang so many variations on such a simple skeleton. Tonight’s has one good idea before the first peak, but it’s a slight rerun of [Cleveland’s Trey Twins](/phishcrit/mud-love-buddy/), this time with the guitarist cloning a three-chord funk loop so that he can flirt with Crosseyed & Painless[^1]. But the merely two-minute mid-peak jam is a sure sign that they’re rapidly running dry; Trey tries the loop trick again, tries to build a new chord base over a perky Fish switch-up, but gives up quickly and starts the pre-peak drone. It beats Denver, but it’s no Gorge/MSG.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/e5196943-eb7f-4d8b-925b-7daefb37d3ae_642x223.jpeg" alt="" width="642" height="223" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/seasonal-menu/fd8faab163.jpg" alt="" loading="lazy" width="642" height="223" /></figure>
 
 Rock & Roll still isn’t eclipsing its debut performance on Halloween, but it tries hard here, with a hushed post-solo section that flirts with a new theme and ambient decay but doesn’t really spark. Taste feels a bit rushed, hinting at clumsy versions to come, and while I had high hopes for Frankie Says in a second set after Denver’s eerie gem, it doesn’t spread its wings again. The Gumbo comes closest to living up to the set’s promise by, what else, reviving [my favorite riff](/phishcrit/dream-weavers/), which I now belatedly realize is the [“My Name is Slick”](https://open.spotify.com/track/1PpBwuaLZsf8mC2iO6ciW3?si=ad38237dc4534941) lick from *The Siket Disc*[^2]. Maybe it only sunk in here because this deployment is particularly sparse and slinky, dissolving into weird static at the end and promising a very dark turn. 
 
