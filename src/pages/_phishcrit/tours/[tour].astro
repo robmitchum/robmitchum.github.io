@@ -1,24 +1,63 @@
 ---
+// Tour page (/phishcrit/tours/<slug>/). Design: "CURRENT · PhishCrit tour page: Fall ’98".
+// Prev/next tour tags, notebook sheet (tour name, date range + essay count,
+// optional intro, one row per show), signup bar.
+// Optional intro: src/data/phishcrit/tours/<slug>.md (Markdown).
 import PhishCritLayout from '../../../layouts/PhishCritLayout.astro';
-import { phishcritPosts, showDate, slugify } from '../../../lib/content';
+import ShowLine from '../../../components/phishcrit/ShowLine.astro';
+import Subscribe from '../../../components/phishcrit/Subscribe.astro';
+import { phishcritPosts, slugify } from '../../../lib/content';
+import { showLine, tourTag, tourHref, tourOrder, shortDate } from '../../../lib/phishcrit';
+
 export async function getStaticPaths() {
   const posts = await phishcritPosts();
-  const tours = [...new Set(posts.map((p) => p.data.tour).filter(Boolean))] as string[];
-  return tours.map((tour) => ({
+  const order = tourOrder(posts);
+  return order.map((tour, i) => ({
     params: { tour: slugify(tour) },
-    props: { tour, posts: posts.filter((p) => p.data.tour === tour) },
+    props: { tour, prev: order[i - 1] ?? null, next: order[i + 1] ?? null, posts: posts.filter((p) => p.data.tour === tour) },
   }));
 }
-const { tour, posts } = Astro.props;
+const { tour, prev, next, posts } = Astro.props;
+const intros = import.meta.glob<{ compiledContent: () => string }>('../../../data/phishcrit/tours/*.md', { eager: true });
+const intro = intros[`../../../data/phishcrit/tours/${slugify(tour)}.md`]?.compiledContent();
+const dates = posts.map((p) => p.data.showDate).filter(Boolean) as Date[];
+const range = dates.length ? (dates.length > 1 ? `${shortDate(dates[0])} – ${shortDate(dates.at(-1)!)}` : shortDate(dates[0])) : '';
+const meta = [range, `${posts.length} ${posts.length === 1 ? 'essay' : 'essays'}`].filter(Boolean).join(' · ');
+const name = tourTag(tour);
 ---
-<PhishCritLayout title={tour}>
-  <h1 class="pc-display pc-title">{tour}</h1>
-  <ul class="list">{posts.map((p) => (
-    <li><a href={`/phishcrit/${p.id}/`}><span class="pc-kicker">{p.data.showDate && showDate(p.data.showDate)} · {p.data.city}</span><br />{p.data.title}</a></li>
-  ))}</ul>
+<PhishCritLayout title={name} description={`PhishCrit essays from ${tour}.`}>
+  <nav aria-label="Other tours" class="tour-nav">
+    {prev ? <a class="tourtag" href={tourHref(prev)}>← {tourTag(prev)}</a> : <span></span>}
+    <a href="/phishcrit/archive/" class="hw all">All tours</a>
+    {next ? <a class="tourtag" href={tourHref(next)}>{tourTag(next)} →</a> : <span></span>}
+  </nav>
+  <article class="nb-sheet sheet">
+    <div class="nb-top"></div><div class="nb-perf"></div><div class="nb-hole"></div>
+    <div class="nb-in">
+      <h1>{name}</h1>
+      <ShowLine text={meta} />
+      {intro && <div class="intro" set:html={intro} />}
+      <ol class="tour-list">
+        {posts.map((p) => (
+          <li><span class="hw">{showLine(p.data)}</span><a href={`/phishcrit/${p.id}/`} class="ttl">{p.data.title} →</a></li>
+        ))}
+      </ol>
+    </div>
+  </article>
+  <div class="sub-wrap"><Subscribe layout="bar" /></div>
 </PhishCritLayout>
 <style>
-  h1 { font-size: clamp(40px, 6vw, 72px); margin: 0 0 24px; }
-  .list { list-style: none; padding: 0; }
-  .list li { padding: 16px 0; border-top: 2px solid var(--pc-ink); }
+  .tour-nav { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; max-width: 980px; margin: 0 auto 40px; }
+  .all { font-size: 19px; align-self: center; }
+  .sheet { max-width: 980px; margin: 0 auto; transform: rotate(-0.3deg); }
+  h1 { margin: 0; font-family: var(--pc-hand); font-weight: 400; font-variant-caps: small-caps; font-size: clamp(48px, 6vw, 72px); line-height: 80px; letter-spacing: 0.01em; }
+  .intro { margin-top: 40px; font-size: 19px; line-height: 40px; }
+  .intro :global(p) { margin: 0; }
+  .tour-list { margin: 40px 0 0; padding: 0; list-style: none; }
+  .tour-list li { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 0 32px; align-items: baseline; }
+  .tour-list .hw, .tour-list .ttl { font-size: 20px; line-height: 40px; }
+  .tour-list .ttl { text-decoration: none; }
+  .tour-list .ttl:hover { color: var(--pc-purple); }
+  .sub-wrap { max-width: 980px; margin: 40px auto 0; }
+  @media (max-width: 760px) { .tour-list li { grid-template-columns: minmax(0, 1fr); } .tour-list li + li { margin-top: 8px; } }
 </style>

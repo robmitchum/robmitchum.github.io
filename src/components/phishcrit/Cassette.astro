@@ -1,0 +1,245 @@
+---
+// "Listen while you read": 90s high-bias cassette (locked 11/29) + sticky mini player.
+// In the browser it asks Relisten's API for the show's tracks and plays them with an
+// <audio> element. If that fails, the deck still shows the post's setlist and the
+// "Open this show on Relisten" link, with the transport keys disabled.
+import { setLabel, setRoman, isoDay } from '../../lib/phishcrit';
+interface Props { showDate: Date; setlist?: { set: string; songs: string[] }[]; relisten: string }
+const { showDate, setlist = [], relisten } = Astro.props;
+const d = showDate;
+const label = `${d.getUTCMonth() + 1}.${d.getUTCDate()}.${String(d.getUTCFullYear()).slice(2)}`;
+const short = `${d.getUTCMonth() + 1}/${d.getUTCDate()}/${String(d.getUTCFullYear()).slice(2)}`;
+const fallback = setlist.flatMap((s) => s.songs.map((song) => ({ title: song.replace(/\s*>\s*$/, ''), set: setLabel(s.set) })));
+const first = fallback[0] ?? { title: 'Phish', set: 'Set 1' };
+const spokes = [0, 60, 120, 180, 240, 300];
+---
+<section class="deck" aria-label="Listen while you read" data-cassette data-date={isoDay(d)} data-label={label} data-short={short} data-fallback={JSON.stringify(fallback)}>
+  <svg class="shell" viewBox="0 0 460 292" role="img" aria-label={`Cassette tape: Phish ${short}`}>
+    <defs><clipPath id="cas-win"><rect x="122" y="88" width="216" height="100" rx="7" /></clipPath></defs>
+    <rect x="2" y="2" width="456" height="288" rx="16" fill="#4B4D50" />
+    <rect x="10" y="10" width="440" height="272" rx="11" fill="none" stroke="#3F4144" stroke-width="2" />
+    {[[22, 22], [438, 22], [22, 270], [438, 270], [230, 262]].map(([x, y]) => (
+      <g><circle cx={x} cy={y} r="7" fill="#2A2B2D" /><path d={`M${x - 4} ${y}h8M${x} ${y - 4}v8`} stroke="#77797D" stroke-width="1.6" /></g>
+    ))}
+    <rect x="40" y="24" width="380" height="50" rx="3" fill="#F4F1E8" />
+    <text x="56" y="61" class="cas-label" fill="#24407A" data-label-text>{`Phish  ${label}  ${setRoman(first.set)}`}</text>
+    <text x="330" y="38" class="cas-print" fill="#A9A69C">N.R. ▢ YES ▢ NO</text>
+    <text x="44" y="128" class="cas-side" fill="#CFCBC0">A</text>
+    <text x="44" y="196" class="cas-90" fill="#BDB9AE">90</text>
+    <text x="45" y="212" class="cas-hp" fill="#BDB9AE">HIGH POSITION</text>
+    <rect x="120" y="86" width="220" height="104" rx="8" fill="#1C1D1F" />
+    <g clip-path="url(#cas-win)">
+      <circle cx="178" cy="138" r="46" fill="#3B2B22" data-tape-l />
+      <circle cx="282" cy="138" r="20" fill="#3B2B22" data-tape-r />
+    </g>
+    {[178, 282].map((cx) => (
+      <g class="reel" style={`transform-origin: ${cx}px 138px`}>
+        <circle cx={cx} cy="138" r="17" fill="#ECEAE4" />
+        <circle cx={cx} cy="138" r="10" fill="#1C1D1F" />
+        {spokes.map((a) => <rect x={cx - 1.6} y="128" width="3.2" height="4" fill="#ECEAE4" transform={`rotate(${a} ${cx} 138)`} />)}
+      </g>
+    ))}
+    <rect x="122" y="88" width="216" height="30" rx="7" fill="#FFFFFF" fill-opacity="0.05" />
+    <path d="M96 290 L120 222 H340 L364 290 Z" fill="#56585C" />
+    {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => <path d={`M${127.43 + i * 2.4} ${232 + i * 7}H${332.57 - i * 2.4}`} stroke="#4A4C4F" stroke-width="1.5" />)}
+    <circle cx="188" cy="252" r="6" fill="#1C1D1F" /><circle cx="272" cy="252" r="6" fill="#1C1D1F" />
+    <rect x="150" y="268" width="12" height="9" rx="2" fill="#1C1D1F" /><rect x="298" y="268" width="12" height="9" rx="2" fill="#1C1D1F" />
+  </svg>
+
+  <div class="controls">
+    <span class="hw kicker">Listen while you read</span>
+    <span class="now">
+      <span class="track" data-track>{first.title}</span>
+      <span class="hw where" data-where>{short} · {first.set}</span>
+    </span>
+    <div class="keys-row">
+      <span class="keys" role="group" aria-label="Transport">
+        <button type="button" class="key" data-prev aria-label="Previous song" disabled><svg width="22" height="18" viewBox="0 0 26 20" aria-hidden="true"><path d="M12 2L2 10l10 8zM24 2L14 10l10 8z" fill="#ECEAE4" /></svg></button>
+        <button type="button" class="key play" data-play aria-label="Play" disabled>
+          <svg class="i-play" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l14 8-14 8z" fill="#1B1B19" /></svg>
+          <svg class="i-pause" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="4" height="16" fill="#1B1B19" /><rect x="14" y="4" width="4" height="16" fill="#1B1B19" /></svg>
+        </button>
+        <button type="button" class="key" data-next aria-label="Next song" disabled><svg width="22" height="18" viewBox="0 0 26 20" aria-hidden="true"><path d="M2 2l10 8-10 8zM14 2l10 8-10 8z" fill="#ECEAE4" /></svg></button>
+      </span>
+      <span class="counter" data-counter aria-label="Tape counter 000"><span aria-hidden="true">0</span><span aria-hidden="true">0</span><span aria-hidden="true">0</span></span>
+    </div>
+    <div class="progress"><span data-elapsed>0:00</span><div class="bar" data-bar aria-hidden="true"><div class="fill" data-fill></div></div><span data-length>–:––</span></div>
+    <a class="open" href={relisten} target="_blank" rel="noopener">Open this show on Relisten ↗</a>
+    <span class="status" data-status role="status"></span>
+  </div>
+  <audio data-audio preload="none"></audio>
+</section>
+
+<div class="mini" data-mini hidden>
+  <svg width="46" height="24" viewBox="0 0 46 24" aria-hidden="true"><rect x="0.5" y="0.5" width="45" height="23" rx="4" fill="#1C1D1F" />
+    {[13, 33].map((cx) => <g class="reel" style={`transform-origin: ${cx}px 12px`}><circle cx={cx} cy="12" r="7" fill="#ECEAE4" /><circle cx={cx} cy="12" r="3.5" fill="#1C1D1F" /><rect x={cx - 0.8} y="7.5" width="1.6" height="2" fill="#ECEAE4" /></g>)}
+  </svg>
+  <button type="button" class="key play" data-play aria-label="Play">
+    <svg class="i-play" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l14 8-14 8z" fill="#1B1B19" /></svg>
+    <svg class="i-pause" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="4" height="16" fill="#1B1B19" /><rect x="14" y="4" width="4" height="16" fill="#1B1B19" /></svg>
+  </button>
+  <span class="mini-txt"><span class="mini-track" data-track>{first.title}</span><span class="mini-src">{short} · via Relisten</span></span>
+  <a href="#setlist" class="mini-set">Setlist ↑</a>
+</div>
+
+<style>
+  .deck { max-width: 980px; margin: 36px auto 60px; display: flex; flex-wrap: wrap; gap: 28px 44px; align-items: center; }
+  .shell { flex: 1 1 360px; max-width: 470px; width: 100%; height: auto; filter: drop-shadow(0 10px 18px rgba(27,27,25,0.22)); }
+  .cas-label { font-family: var(--pc-note); font-weight: 500; font-size: 31px; white-space: pre; }
+  .cas-print { font-family: var(--pc-sans); font-size: 8.5px; letter-spacing: 0.04em; }
+  .cas-side { font-family: var(--pc-body); font-weight: 700; font-size: 38px; }
+  .cas-90 { font-family: var(--pc-sans); font-weight: 800; font-size: 36px; }
+  .cas-hp { font-family: var(--pc-sans); font-weight: 800; font-size: 8.5px; letter-spacing: 0.08em; }
+  .controls { flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 14px; }
+  .kicker { font-size: 19px; }
+  .now { display: flex; flex-direction: column; gap: 2px; }
+  .track { font-family: var(--pc-body); font-weight: 700; font-size: 26px; line-height: 1.2; }
+  .where { font-size: 17px; }
+  .keys-row { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+  .keys { display: inline-flex; gap: 10px; }
+  .counter { display: inline-flex; gap: 2px; padding: 4px; background: #1C1D1F; border-radius: 4px; }
+  .counter span { width: 20px; height: 30px; display: flex; align-items: center; justify-content: center; background: #2E2F31; color: var(--pc-cream); font-family: var(--pc-counter); font-weight: 700; font-size: 19px; border-radius: 2px; }
+  .progress { display: flex; align-items: center; gap: 12px; font-size: 13px; font-variant-numeric: tabular-nums; }
+  .bar { flex: 1; height: 4px; background: #D9D3C4; cursor: pointer; position: relative; }
+  .bar::before { content: ''; position: absolute; inset: -10px 0; }
+  .fill { width: 0; height: 4px; background: var(--pc-ink); }
+  .open { font-size: 15px; min-height: 44px; display: inline-flex; align-items: center; align-self: flex-start; }
+  .status { font-size: 14px; }
+  .status:empty { display: none; }
+
+  .key { width: 56px; height: 48px; border: none; border-radius: 6px; background: var(--pc-key); box-shadow: 0 3px 0 #1C1D1F; cursor: pointer; display: flex; align-items: center; justify-content: center; padding: 0; }
+  .key.play { background: var(--pc-cream); box-shadow: 0 3px 0 #8F8A7C; }
+  .key:active:not(:disabled) { transform: translateY(2px); box-shadow: 0 1px 0 #1C1D1F; }
+  .key:disabled { opacity: 0.45; cursor: default; }
+  .i-pause { display: none; }
+  :global([data-playing]) .i-pause { display: block; }
+  :global([data-playing]) .i-play { display: none; }
+
+  @keyframes reel { to { transform: rotate(360deg); } }
+  :global([data-playing]) .reel { animation: reel 2.6s linear infinite; }
+  @media (prefers-reduced-motion: reduce) { :global([data-playing]) .reel { animation: none; } }
+
+  .mini { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); z-index: 5; background: var(--pc-tape); color: var(--pc-cream); border-radius: 14px; padding: 8px 8px 8px 12px; display: flex; align-items: center; gap: 12px; box-shadow: 0 6px 18px rgba(27,27,25,0.25); max-width: calc(100vw - 24px); }
+  .mini[hidden] { display: none; }
+  .mini .key { width: 48px; height: 44px; flex: none; }
+  .mini-txt { display: flex; flex-direction: column; line-height: 1.2; padding-right: 6px; min-width: 0; }
+  .mini-track { font-weight: 700; font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .mini-src { font-size: 12px; }
+  .mini-set { font-size: 14px; font-weight: 700; min-height: 44px; padding: 0 16px; border-radius: 8px; background: var(--pc-cream); color: var(--pc-ink); text-decoration: none; display: inline-flex; align-items: center; flex: none; }
+  .mini svg { flex: none; }
+</style>
+
+<script>
+  type Track = { title: string; set: string; url?: string; dur?: number };
+  const ROMAN = ['', 'I', 'II', 'III', 'IV'];
+  const fmt = (s: number) => (isFinite(s) && s >= 0 ? `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}` : '–:––');
+  const setName = (raw: string, i: number) => {
+    const s = (raw || '').trim().replace(/^set\s*/i, '');
+    const enc = s.match(/^e(?:ncore)?\s*(\d+)?$/i);
+    if (enc) return enc[1] ? `Encore ${enc[1]}` : 'Encore';
+    if (/^\d+$/.test(s)) return `Set ${s}`;
+    return raw || `Set ${i + 1}`;
+  };
+  const roman = (label: string) => { const n = label.match(/^Set (\d)$/)?.[1]; return n ? `Set ${ROMAN[+n]}` : label; };
+
+  // Relisten's API: one show → sources → sets → tracks with mp3_url + duration (seconds).
+  async function loadTracks(date: string): Promise<Track[]> {
+    const res = await fetch(`https://api.relisten.net/api/v2/artists/phish/shows/${date}`);
+    if (!res.ok) throw new Error(`Relisten ${res.status}`);
+    const show = await res.json();
+    const sources = (show.sources ?? []) as any[];
+    if (!sources.length) throw new Error('no sources');
+    const src = [...sources].sort((a, b) => (b.is_soundboard ? 1 : 0) - (a.is_soundboard ? 1 : 0) || (b.avg_rating ?? 0) - (a.avg_rating ?? 0))[0];
+    const out: Track[] = [];
+    (src.sets ?? []).forEach((set: any, i: number) => {
+      for (const t of set.tracks ?? []) if (t.mp3_url) out.push({ title: t.title, set: setName(set.name, i), url: t.mp3_url, dur: t.duration });
+    });
+    if (!out.length) throw new Error('no tracks');
+    return out;
+  }
+
+  for (const root of document.querySelectorAll<HTMLElement>('[data-cassette]')) {
+    const mini = root.nextElementSibling as HTMLElement;
+    const audio = root.querySelector<HTMLAudioElement>('[data-audio]')!;
+    const q = (sel: string) => [...root.querySelectorAll<HTMLElement>(sel), ...mini.querySelectorAll<HTMLElement>(sel)];
+    const one = (sel: string) => root.querySelector<HTMLElement>(sel)!;
+    const short = root.dataset.short!;
+    const label = root.dataset.label!;
+    let tracks: Track[] = JSON.parse(root.dataset.fallback || '[]');
+    let idx = 0;
+    let started = false;
+    let deckVisible = true;
+
+    const total = () => tracks.reduce((a, t) => a + (t.dur ?? 0), 0);
+    const before = (i: number) => tracks.slice(0, i).reduce((a, t) => a + (t.dur ?? 0), 0);
+
+    function paintTape() {
+      const T = total();
+      const pos = T ? Math.min(1, (before(idx) + (audio.currentTime || 0)) / T) : tracks.length ? idx / tracks.length : 0;
+      one('[data-tape-l]').setAttribute('r', String(Math.round(46 - 26 * pos)));
+      one('[data-tape-r]').setAttribute('r', String(Math.round(20 + 26 * pos)));
+      const c = String(Math.round(pos * 999)).padStart(3, '0');
+      const counter = one('[data-counter]');
+      counter.setAttribute('aria-label', `Tape counter ${c}`);
+      [...counter.children].forEach((el, i) => (el.textContent = c[i]));
+      const dur = audio.duration || tracks[idx]?.dur || 0;
+      one('[data-fill]').style.width = dur ? `${Math.min(100, (audio.currentTime / dur) * 100)}%` : '0';
+      one('[data-elapsed]').textContent = fmt(audio.currentTime || 0);
+      one('[data-length]').textContent = fmt(dur || NaN);
+    }
+    function paintTrack() {
+      const t = tracks[idx];
+      if (!t) return;
+      q('[data-track]').forEach((el) => (el.textContent = t.title));
+      one('[data-where]').textContent = `${short} · ${t.set}`;
+      root.querySelector('[data-label-text]')!.textContent = `Phish  ${label}  ${roman(t.set)}`;
+      (one('[data-prev]') as HTMLButtonElement).disabled = !tracks[0]?.url || idx === 0;
+      (one('[data-next]') as HTMLButtonElement).disabled = !tracks[0]?.url || idx >= tracks.length - 1;
+      paintTape();
+    }
+    function setPlaying(on: boolean) {
+      [root, mini].forEach((el) => el.toggleAttribute('data-playing', on));
+      q('[data-play]').forEach((b) => b.setAttribute('aria-label', on ? 'Pause' : 'Play'));
+      mini.hidden = !started || deckVisible;
+    }
+    function go(i: number, play = !audio.paused) {
+      idx = Math.max(0, Math.min(tracks.length - 1, i));
+      const t = tracks[idx];
+      if (!t?.url) return;
+      audio.src = t.url;
+      paintTrack();
+      if (play) audio.play().catch(() => {});
+    }
+
+    q('[data-play]').forEach((b) => b.addEventListener('click', () => {
+      if (!tracks[idx]?.url) return;
+      if (!audio.src) go(idx, false);
+      started = true;
+      audio.paused ? audio.play().catch(() => {}) : audio.pause();
+    }));
+    one('[data-prev]').addEventListener('click', () => go(audio.currentTime > 5 ? idx : idx - 1));
+    one('[data-next]').addEventListener('click', () => go(idx + 1));
+    one('[data-bar]').addEventListener('click', (e) => {
+      const r = (e.currentTarget as HTMLElement).getBoundingClientRect();
+      if (audio.duration) audio.currentTime = ((e.clientX - r.left) / r.width) * audio.duration;
+    });
+    audio.addEventListener('play', () => setPlaying(true));
+    audio.addEventListener('pause', () => setPlaying(false));
+    audio.addEventListener('timeupdate', paintTape);
+    audio.addEventListener('loadedmetadata', paintTape);
+    audio.addEventListener('ended', () => { if (idx < tracks.length - 1) go(idx + 1, true); else setPlaying(false); });
+
+    new IntersectionObserver(([e]) => { deckVisible = e.isIntersecting; mini.hidden = !started || deckVisible; }).observe(root);
+
+    paintTrack();
+    loadTracks(root.dataset.date!)
+      .then((t) => {
+        tracks = t;
+        q('[data-play]').forEach((b) => ((b as HTMLButtonElement).disabled = false));
+        paintTrack();
+      })
+      .catch(() => {
+        one('[data-status]').textContent = 'The player couldn’t reach Relisten. Use the link above to listen there.';
+      });
+  }
+</script>

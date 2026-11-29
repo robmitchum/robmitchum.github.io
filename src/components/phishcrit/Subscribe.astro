@@ -1,0 +1,39 @@
+---
+// Signup box: handwritten heading + email + cream Subscribe. Nothing else (11/29).
+import { SUBSCRIBE_ACTION, SUBSTACK_SUBSCRIBE } from '../../lib/phishcrit';
+interface Props { id?: string; layout?: 'stack' | 'bar' | 'wide' }
+const { id = 'subscribe', layout = 'stack' } = Astro.props;
+const fieldId = `${id}-email`;
+---
+<section id={id} class={`subscribe subscribe--${layout}`} aria-labelledby={`${id}-h`}>
+  <h2 id={`${id}-h`} class="hw-h">Get PhishCrit by email</h2>
+  {SUBSCRIBE_ACTION ? (
+    <form class="sub-form" method="post" action={SUBSCRIBE_ACTION}>
+      <label for={fieldId} class="sr-only">Email address</label>
+      <input id={fieldId} name="email" type="email" required autocomplete="email" placeholder="you@example.com" />
+      <button type="submit" class="pill pill--cream">Subscribe</button>
+    </form>
+  ) : (
+    <form class="sub-form" method="get" action={SUBSTACK_SUBSCRIBE}>
+      <label for={fieldId} class="sr-only">Email address</label>
+      <input id={fieldId} type="email" autocomplete="email" placeholder="you@example.com" />
+      <button type="submit" class="pill pill--cream">Subscribe</button>
+    </form>
+  )}
+</section>
+<style>
+  .subscribe { background: var(--pc-purple); color: #fff; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 14px; }
+  .subscribe h2 { font-size: 30px; line-height: 1.15; color: #fff; }
+  .sub-form { display: flex; flex-direction: column; gap: 10px; }
+  input { min-height: 48px; padding: 0 16px; font-size: 17px; border: 2px solid #fff; border-radius: 14px; background: #fff; color: var(--pc-ink); font-family: inherit; }
+  .pill { font-size: 17px; }
+  .subscribe--bar { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 16px 32px; padding: 28px 32px; }
+  .subscribe--bar h2 { flex: 1 1 280px; }
+  .subscribe--bar .sub-form { flex: 1 1 380px; }
+  .subscribe--bar .sub-form, .subscribe--wide .sub-form { flex-direction: row; flex-wrap: wrap; }
+  .subscribe--bar input, .subscribe--wide input { flex: 1 1 220px; }
+  .subscribe--wide { border-radius: 28px; padding: 32px; }
+  .subscribe--wide h2 { font-size: 32px; }
+  .subscribe--wide input { border-radius: 0; flex-basis: 260px; }
+  .subscribe--wide .pill { padding: 0 26px; }
+</style>

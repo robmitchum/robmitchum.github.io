@@ -1,20 +1,143 @@
 ---
+// Archive (notebook). Design: "CURRENT · PhishCrit archive (notebook)".
+// Every essay is in the page; the browser filters by search, date and tour.
+// Reads ?month=&day=&year= (from the front page's date picker) and ?tour=.
 import PhishCritLayout from '../../../layouts/PhishCritLayout.astro';
-import { phishcritPosts, showDate, slugify } from '../../../lib/content';
+import TourBoxes from '../../../components/phishcrit/TourBoxes.astro';
+import DatePicker from '../../../components/phishcrit/DatePicker.astro';
+import { phishcritPosts } from '../../../lib/content';
+import { toursByYear, postSummary } from '../../../lib/phishcrit';
 const posts = await phishcritPosts();
+const groups = toursByYear(posts);
+const years = groups.map((g) => g.year).filter((y) => y !== 'Misc.');
+const rows = posts.map(postSummary);
+const dated = posts.filter((p) => p.data.showDate);
+const first = dated[0]?.data.tour, last = dated.at(-1)?.data.tour;
+const span = first && last ? `Every show essay, ${first} through ${last}.` : 'Every show essay.';
 ---
-<PhishCritLayout title="Archive">
-  <h1 class="pc-display pc-title">Archive</h1>
-  <p class="pc-stub">Phase 6: search by title and song, Month / Day / Year pickers, tour pills under each year, results in show order.</p>
-  {posts.length > 0 && (
-    <ul class="list">{posts.map((p) => (
-      <li><a href={`/phishcrit/${p.id}/`}><span class="pc-kicker">{p.data.showDate && showDate(p.data.showDate)}</span> {p.data.title}</a>
-      {p.data.tour && <a class="tour-pill" href={`/phishcrit/tours/${slugify(p.data.tour)}/`}>{p.data.tour}</a>}</li>
-    ))}</ul>
-  )}
+<PhishCritLayout title="Archive" description="Every PhishCrit essay, searchable by song, date and tour.">
+  <section aria-labelledby="arch-h" class="nb-sheet">
+    <div class="nb-top"></div><div class="nb-perf"></div><div class="nb-hole"></div>
+    <div class="nb-in arch-in">
+      <div class="arch-top">
+        <span class="arch-title"><h1 id="arch-h" class="hw-h arch-h">The archive</h1><span class="arch-sub">{span}</span></span>
+        <span class="search"><label for="arch-q" class="hw">Search titles and songs</label><input id="arch-q" class="ruled-input" type="search" placeholder="Tweezer, Island Tour, Halloween…" autocomplete="off" /></span>
+      </div>
+      <DatePicker years={years} action="" />
+      <TourBoxes groups={groups} mode="filter" />
+    </div>
+  </section>
+
+  <section class="results" aria-labelledby="res-h">
+    <div class="res-head">
+      <span class="res-title"><h2 id="res-h" class="hw-h" aria-live="polite">All essays</h2><a href="#" class="hw tour-link" data-tour-link hidden>Open the tour page →</a></span>
+      <span class="res-meta"><span class="hw" data-count aria-live="polite">{rows.length} {rows.length === 1 ? 'essay' : 'essays'}</span><button type="button" class="hw show-all" data-clear>Show all</button></span>
+    </div>
+    <p class="empty" data-empty hidden>No essays match.</p>
+    {rows.map((r) => (
+      <div class="entry" data-row data-date={r.date ?? ''} data-tour={r.tour ?? ''} data-q={`${r.title} | ${r.tour ?? ''} | ${r.line} | ${r.songs}`.toLowerCase()}>
+        <a href={r.href}><span class="hw">{r.line}</span><span class="ttl">{r.title}</span></a>
+        {r.tour && <span><button type="button" class="tourtag tourtag--sm" data-tour={r.tour}>{r.tag}</button></span>}
+      </div>
+    ))}
+  </section>
 </PhishCritLayout>
+
+<script>
+  const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  const slug = (s: string) => s.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+  const tag = (t: string) => { const m = t.match(/^(.*) (\d{4})$/); return m ? `${m[1]} ’${m[2].slice(2)}` : t; };
+  const rows = [...document.querySelectorAll<HTMLElement>('[data-row]')];
+  const q = document.querySelector<HTMLInputElement>('#arch-q')!;
+  const form = document.querySelector<HTMLFormElement>('[data-datepick]')!;
+  const heading = document.querySelector('#res-h')!;
+  const count = document.querySelector('[data-count]')!;
+  const empty = document.querySelector<HTMLElement>('[data-empty]')!;
+  const tourLink = document.querySelector<HTMLAnchorElement>('[data-tour-link]')!;
+  const boxTags = [...document.querySelectorAll<HTMLButtonElement>('.tour-boxes [data-tour]')];
+  type State = { tour: string | null; date: { m: string; d: string; y: string } | null; text: string };
+  const st: State = { tour: null, date: null, text: '' };
+
+  function apply(push = true) {
+    const words = st.text.toLowerCase().split(/\s+/).filter(Boolean);
+    let n = 0;
+    for (const r of rows) {
+      const [y, m, d] = (r.dataset.date || '--').split('-');
+      let ok = true;
+      if (st.tour) ok = r.dataset.tour === st.tour;
+      else if (st.date) ok = (!st.date.y || y === st.date.y) && (!st.date.m || Number(m) === Number(st.date.m)) && (!st.date.d || Number(d) === Number(st.date.d));
+      if (ok && words.length) ok = words.every((w) => r.dataset.q!.includes(w));
+      r.hidden = !ok;
+      if (ok) n++;
+    }
+    let h = 'All essays';
+    if (st.tour) h = tag(st.tour);
+    else if (st.date) {
+      const parts = [st.date.m && MONTHS[Number(st.date.m) - 1], st.date.d, st.date.y].filter(Boolean) as string[];
+      if (parts.length) h = parts.join(' ').replace(/ (\d{4})$/, ', $1');
+    }
+    if (st.text && h === 'All essays') h = `“${st.text}”`;
+    heading.textContent = h;
+    count.textContent = `${n} ${n === 1 ? 'essay' : 'essays'}`;
+    empty.hidden = n > 0;
+    tourLink.hidden = !st.tour;
+    if (st.tour) tourLink.href = `/phishcrit/tours/${slug(st.tour)}/`;
+    boxTags.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.tour === st.tour)));
+    if (push) {
+      const p = new URLSearchParams();
+      if (st.tour) p.set('tour', st.tour);
+      else if (st.date) { if (st.date.m) p.set('month', st.date.m); if (st.date.d) p.set('day', st.date.d); if (st.date.y) p.set('year', st.date.y); }
+      if (st.text) p.set('q', st.text);
+      history.replaceState(null, '', p.toString() ? `?${p}` : location.pathname);
+    }
+  }
+
+  document.addEventListener('click', (e) => {
+    const b = (e.target as HTMLElement).closest<HTMLButtonElement>('button[data-tour]');
+    if (!b) return;
+    st.tour = st.tour === b.dataset.tour ? null : b.dataset.tour!;
+    st.date = null;
+    apply();
+    if (b.closest('[data-row]')) document.querySelector('.results')!.scrollIntoView({ behavior: 'smooth' });
+  });
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const f = new FormData(form);
+    st.tour = null;
+    st.date = { m: String(f.get('month') || ''), d: String(f.get('day') || ''), y: String(f.get('year') || '') };
+    apply();
+  });
+  q.addEventListener('input', () => { st.text = q.value.trim(); apply(); });
+  document.querySelector('[data-clear]')!.addEventListener('click', () => {
+    st.tour = null; st.date = null; st.text = ''; q.value = ''; form.reset(); apply();
+  });
+
+  // Start from the URL (front-page date picker, shared links).
+  const p = new URLSearchParams(location.search);
+  if (p.get('tour')) st.tour = p.get('tour');
+  else if (p.get('month') || p.get('day') || p.get('year')) {
+    st.date = { m: p.get('month') || '', d: p.get('day') || '', y: p.get('year') || '' };
+    (['month', 'day', 'year'] as const).forEach((k) => { const el = form.elements.namedItem(k) as HTMLSelectElement; if (el) el.value = p.get(k) || ''; });
+  }
+  if (p.get('q')) { st.text = p.get('q')!; q.value = st.text; }
+  apply(false);
+</script>
+
 <style>
-  h1 { font-size: clamp(40px, 6vw, 72px); margin: 0 0 24px; }
-  .list { list-style: none; padding: 0; }
-  .list li { padding: 12px 0; border-top: 2px solid var(--pc-ink); display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+  .arch-in { display: flex; flex-direction: column; gap: 32px; }
+  .arch-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; }
+  .arch-title { display: flex; flex-direction: column; }
+  .arch-h { font-size: clamp(40px, 5vw, 56px); line-height: 80px; }
+  .arch-sub { font-size: 18px; line-height: 40px; }
+  .search { display: flex; flex-direction: column; gap: 4px; flex: 0 1 380px; }
+  .search label { font-size: 18px; }
+  .results { margin-top: 48px; }
+  .res-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px; padding-bottom: 10px; border-bottom: 2px solid var(--pc-ink); }
+  .res-title { display: flex; flex-direction: column; gap: 4px; }
+  .res-title h2 { font-size: 36px; line-height: 1.2; }
+  .tour-link { font-size: 17px; color: var(--pc-purple); }
+  .res-meta { display: flex; gap: 18px; align-items: baseline; font-size: 18px; }
+  .show-all { font-size: 18px; background: none; border: none; text-decoration: underline; cursor: pointer; color: var(--pc-ink); min-height: 44px; }
+  .empty { margin: 0; padding: 28px 0; font-size: 18px; }
+  .entry[hidden] { display: none; }
 </style>

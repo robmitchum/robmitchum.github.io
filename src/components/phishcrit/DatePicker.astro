@@ -1,0 +1,22 @@
+---
+// Month / Day / Year as underlined blanks + Go. Without JS-driven filtering
+// (front page) it submits to the archive, which reads ?month=&day=&year=.
+interface Props { years: string[]; action?: string }
+const { years, action = '/phishcrit/archive/' } = Astro.props;
+const months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const chev = '<svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14"><path d="M2 5l5 5 5-5" fill="none" stroke="#1B1B19" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+---
+<form class="datepick" action={action} method="get" data-datepick>
+  <span class="hw lbl">By date</span>
+  <span class="fields">
+    <span class="sel"><select name="month" aria-label="Month"><option value="">All months</option>{months.map((m, i) => <option value={i + 1}>{m}</option>)}</select><Fragment set:html={chev} /></span>
+    <span class="sel"><select name="day" aria-label="Day"><option value="">All days</option>{Array.from({ length: 31 }, (_, i) => <option value={i + 1}>{i + 1}</option>)}</select><Fragment set:html={chev} /></span>
+    <span class="sel"><select name="year" aria-label="Year"><option value="">All years</option>{years.map((y) => <option value={y}>{y}</option>)}</select><Fragment set:html={chev} /></span>
+    <button type="submit" class="pill pill--purple">Go</button>
+  </span>
+</form>
+<style>
+  .datepick { display: flex; flex-direction: column; gap: 4px; }
+  .lbl { font-size: 18px; }
+  .fields { display: flex; gap: 14px; flex-wrap: wrap; align-items: flex-end; }
+</style>

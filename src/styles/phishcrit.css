@@ -1,27 +1,37 @@
-/* PhishCrit look, after the '95–'97 Doniac Schvice issues ("Color panels").
-   Decisions log, 2026-11-14. */
+/* PhishCrit look: "notebook + tape-trading" (locked 2026-11-29).
+   Source of truth: project doc notes/phishcrit-design.md and the "CURRENT · …"
+   artboards on the design canvas's PhishCrit page.
+   Type: UnifrakturMaguntia masthead, Architects Daughter handwriting, Caveat
+   footnotes + cassette label, Source Serif 4 body, Schibsted Grotesk strip,
+   Courier Prime tape counter. No Fraunces, no yellow/red/mint/salmon/teal. */
 @import '@fontsource/unifrakturmaguntia/400.css';
-@import '@fontsource-variable/fraunces/full.css';
+@import '@fontsource/architects-daughter/400.css';
+@import '@fontsource/caveat/500.css';
+@import '@fontsource/caveat/700.css';
 @import '@fontsource-variable/source-serif-4/index.css';
 @import '@fontsource-variable/source-serif-4/wght-italic.css';
-@import '@fontsource/courier-prime/400.css';
 @import '@fontsource/courier-prime/700.css';
 @import '@fontsource/schibsted-grotesk/400.css';
 @import '@fontsource/schibsted-grotesk/800.css';
 
 :root {
   --pc-paper: #FBF6E8;
+  --pc-sheet: #FFFDF5;
+  --pc-rule: #B7CCE3;
   --pc-ink: #1B1B19;
   --pc-purple: #4B2367;
-  --pc-yellow: #F6D54A;
-  --pc-mint: #CFE7D3;
-  --pc-salmon: #F3B38A;
-  --pc-teal: #1F7F99;
-  --pc-red: #C8242B;
+  --pc-cream: #F4F1E8;
+  --pc-tape: #4B4D50;
+  --pc-key: #3A3C3F;
+  --pc-card-red: #E08A86;
+  --pc-pen: #24407A;
+  --pc-placeholder: #E6DFCE;
 
-  --pc-display: 'Fraunces Variable', 'Fraunces', Georgia, serif;
+  --pc-hand: 'Architects Daughter', cursive;
+  --pc-note: 'Caveat', cursive;
   --pc-body: 'Source Serif 4 Variable', 'Source Serif 4', Georgia, serif;
-  --pc-type: 'Courier Prime', 'Courier New', monospace;
+  --pc-sans: 'Schibsted Grotesk', system-ui, sans-serif;
+  --pc-counter: 'Courier Prime', 'Courier New', monospace;
   --pc-black: 'UnifrakturMaguntia', serif;
   --pc-wrap: 1180px;
   --pc-gutter: clamp(20px, 4vw, 32px);
@@ -30,27 +40,60 @@
 *, *::before, *::after { box-sizing: border-box; }
 body { margin: 0; background: var(--pc-paper); color: var(--pc-ink); font-family: var(--pc-body); font-size: 20px; line-height: 1.6; }
 a { color: inherit; }
-a:focus-visible, button:focus-visible { outline: 3px solid var(--pc-purple); outline-offset: 3px; border-radius: 4px; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid var(--pc-purple); outline-offset: 3px; border-radius: 4px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 
 .pc-wrap { max-width: var(--pc-wrap); margin: 0 auto; padding: 0 var(--pc-gutter); }
 
-/* Soft heavy serif headlines (Cooper Black feel) */
-.pc-display { font-family: var(--pc-display); font-weight: 900; font-variation-settings: 'SOFT' 100, 'WONK' 1; line-height: 1.05; }
-.pc-title { color: var(--pc-red); }
-.pc-section-head { color: var(--pc-teal); font-family: var(--pc-display); font-weight: 900; font-variation-settings: 'SOFT' 100; font-size: 38px; margin: 0 0 8px; }
-.pc-kicker { font-family: var(--pc-type); font-size: 15px; }
+/* ---------- Handwriting ---------- */
+.hw { font-family: var(--pc-hand); font-variant-caps: small-caps; letter-spacing: 0.03em; }
+/* Bold handwriting = faux-bold + 0.5px stroke */
+.hw-h { font-family: var(--pc-hand); font-variant-caps: small-caps; font-weight: 700; -webkit-text-stroke: 0.5px currentColor; letter-spacing: 0.03em; margin: 0; }
+.ttl { font-family: var(--pc-body); font-weight: 700; color: var(--pc-ink); }
 
-/* Rounded pastel panels */
-.panel { border-radius: 28px; padding: clamp(24px, 4vw, 40px); }
-.panel--yellow { background: var(--pc-yellow); }
-.panel--mint { background: var(--pc-mint); }
-.panel--salmon { background: var(--pc-salmon); }
-.panel--teal { background: var(--pc-teal); color: #fff; }
-.panel--purple { background: var(--pc-purple); color: #fff; }
+/* Ink underline under show lines */
+.uline { position: relative; display: inline-block; padding-bottom: 6px; }
+.uline svg { position: absolute; left: -6px; bottom: 0; width: calc(100% + 12px); height: 7px; }
 
-.pill { display: inline-block; border-radius: 999px; padding: 10px 20px; font-family: var(--pc-display); font-weight: 900; font-variation-settings: 'SOFT' 100; font-size: 17px; text-decoration: none; border: 0; cursor: pointer; }
-.pill--yellow { background: var(--pc-yellow); color: var(--pc-ink); }
+/* ---------- Ruled notebook sheet ---------- */
+.nb-sheet { position: relative; background-color: var(--pc-sheet); background-image: repeating-linear-gradient(to bottom, transparent 0 31px, var(--pc-rule) 31px 32px, transparent 32px 40px); box-shadow: 0 1px 0 rgba(27,27,25,0.08), 0 12px 28px rgba(27,27,25,0.12); }
+.nb-top { position: absolute; left: 0; right: 0; top: 0; height: 72px; background: var(--pc-sheet); }
+.nb-perf { position: absolute; left: 0; right: 0; top: 0; height: 14px; background: radial-gradient(circle at 15px 0, var(--pc-paper) 8px, transparent 8.5px) 0 0/30px 14px repeat-x; }
+.nb-hole { position: absolute; top: 22px; left: 50%; width: 40px; height: 40px; margin-left: -20px; border-radius: 50%; background: var(--pc-paper); box-shadow: inset 0 2px 3px rgba(27,27,25,0.22); }
+.nb-in { position: relative; padding: 80px 48px 40px; }
+
+/* Index card (red header rule) */
+.card { background-color: var(--pc-sheet); background-image: linear-gradient(to bottom, transparent 0 71px, var(--pc-card-red) 71px 73px, transparent 73px), repeating-linear-gradient(to bottom, transparent 0 31px, var(--pc-rule) 31px 32px, transparent 32px 40px); box-shadow: 0 1px 0 rgba(27,27,25,0.08), 0 8px 20px rgba(27,27,25,0.10); padding: 22px 24px 24px; }
+
+/* Boxed set labels (Set 1 / Set 2 / Encore) */
+.setmark { display: inline-block; margin-top: 4px; min-width: 22px; line-height: 30px; padding: 0 8px 0 2px; border-bottom: 2.5px solid var(--pc-ink); border-right: 2.5px solid var(--pc-ink); font-family: var(--pc-hand); font-variant-caps: small-caps; font-size: 20px; }
+.fs-row { display: grid; grid-template-columns: 110px minmax(0, 1fr); column-gap: 12px; }
+.fs-row p { margin: 0 0 40px; line-height: 40px; font-size: 20px; }
+
+/* Boxed tour tag */
+.tourtag { display: inline-block; padding: 4px 10px 0 2px; line-height: 28px; border: 0; border-bottom: 2.5px solid var(--pc-ink); border-right: 2.5px solid var(--pc-ink); font-family: var(--pc-hand); font-variant-caps: small-caps; font-size: 19px; color: var(--pc-ink); text-decoration: none; background: none; cursor: pointer; }
+.tourtag:hover, .tourtag:focus-visible { color: var(--pc-purple); border-color: var(--pc-purple); background: rgba(75,35,103,0.08); }
+.tourtag.on, .tourtag[aria-pressed="true"] { background: var(--pc-purple); color: #fff; border-color: var(--pc-ink); }
+.tourtag--sm { font-size: 17px; line-height: 24px; }
+
+/* List rows (Recent essays, archive results) */
+.entry { display: flex; flex-direction: column; gap: 6px; padding: 20px 0; border-top: 1.5px solid var(--pc-rule); }
+.entry > a { text-decoration: none; display: flex; flex-direction: column; gap: 6px; }
+.entry .hw { font-size: 19px; }
+.entry .ttl { font-size: 25px; line-height: 1.2; }
+.entry:hover .ttl { color: var(--pc-purple); }
+.list-head { font-size: 36px; line-height: 1.2; padding-bottom: 10px; border-bottom: 2px solid var(--pc-ink); }
+
+/* Buttons and fields */
+.pill { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 22px; border-radius: 999px; text-decoration: none; font-weight: 700; font-size: 16px; border: none; cursor: pointer; font-family: inherit; }
 .pill--purple { background: var(--pc-purple); color: #fff; }
-.tour-pill { display: inline-block; background: var(--pc-mint); border-radius: 999px; padding: 3px 12px; font-size: 13px; font-weight: 700; text-decoration: none; }
+.pill--cream { background: var(--pc-cream); color: var(--pc-ink); }
+.sel { position: relative; display: inline-flex; }
+.sel select { appearance: none; -webkit-appearance: none; min-height: 48px; padding: 0 44px 0 14px; font-size: 17px; font-family: var(--pc-hand); border: none; border-bottom: 2.5px solid var(--pc-ink); border-radius: 0; background: transparent; color: var(--pc-ink); }
+.sel svg { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); pointer-events: none; }
+.ruled-input { min-height: 48px; padding: 0 4px; font-size: 20px; font-family: var(--pc-hand); border: none; border-bottom: 2.5px solid var(--pc-ink); border-radius: 0; background: transparent; color: var(--pc-ink); width: 100%; }
 
-.pc-stub { border: 2px dashed var(--pc-purple); border-radius: 28px; padding: 32px; font-size: 17px; }
+@media (max-width: 760px) {
+  .nb-in { padding: 80px 22px 32px; }
+  .fs-row { grid-template-columns: minmax(0, 1fr); }
+}
