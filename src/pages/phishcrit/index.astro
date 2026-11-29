@@ -81,11 +81,6 @@ const cityVenue = (p: (typeof posts)[number]) => [p.data.city, p.data.venue].fil
       <TourBoxes groups={groups} />
     </div>
   </section>
-
-  <section id="about" aria-labelledby="about-h" class="about">
-    <h2 id="about-h" class="hw-h list-head">About PhishCrit</h2>
-    <p>[About PhishCrit: Rob writes this.]</p>
-  </section>
 </PhishCritLayout>
 
 <script>
@@ -152,6 +147,4 @@ const cityVenue = (p: (typeof posts)[number]) => [p.data.city, p.data.venue].fil
   .arch-h { font-size: 40px; line-height: 80px; }
   .arch-sub { font-size: 18px; line-height: 40px; }
 
-  .about { margin-top: 64px; max-width: 680px; }
-  .about p { margin: 20px 0 0; }
 </style>
