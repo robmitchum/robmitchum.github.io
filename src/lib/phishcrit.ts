@@ -2,6 +2,7 @@
 // Formats follow notes/phishcrit-design.md (locked 2026-11-29).
 import type { CollectionEntry } from 'astro:content';
 import { slugify } from './content';
+import { tokenizeSet } from './song-match.js';
 
 type Post = CollectionEntry<'phishcrit'>;
 
@@ -72,16 +73,16 @@ export const songLine = (s: SetEntry) =>
     return i === all.length - 1 ? name : name + (seg ? ` ${seg} ` : ', ');
   }).join('');
 
-// Titles with commas in them, so a written setlist line can be split into songs.
-const COMMA_SONGS = ['My Friend, My Friend', "I'm Blue, I'm Lonesome", 'Hello, Hello', 'Yeah, Yeah, Yeah', 'Rock and Roll, Part Two'];
-/** Song titles from a set (search, player fallback). Segue marks dropped. */
-export function setSongs(s: SetEntry): string[] {
-  if (s.songs) return s.songs.map((x) => x.replace(SEG, ''));
-  let t = s.text ?? '';
-  COMMA_SONGS.forEach((c, i) => (t = t.split(c).join(`\u0000${i}\u0000`)));
-  return t.split(/\s*(?:,|->|>)\s*/).filter(Boolean)
-    .map((x) => x.replace(/\u0000(\d+)\u0000/g, (_m, i) => COMMA_SONGS[Number(i)]).trim());
+/** A set as [{ song, sep }] with separators as written (header markup, search, player). */
+export function setTokens(s: SetEntry): { song: string; sep: string }[] {
+  if (s.text !== undefined) return tokenizeSet(s.text);
+  return (s.songs ?? []).map((x, i, all) => {
+    const seg = x.match(SEG)?.[1];
+    return { song: x.replace(SEG, ''), sep: i === all.length - 1 ? '' : seg ? ` ${seg} ` : ', ' };
+  });
 }
+/** Song titles from a set (search, player fallback). Segue marks dropped. */
+export const setSongs = (s: SetEntry): string[] => setTokens(s).map((t) => t.song);
 
 /** Flat data the client-side archive search, On this date, etc. need. */
 export const postSummary = (p: Post) => ({

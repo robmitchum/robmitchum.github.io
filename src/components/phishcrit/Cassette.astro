@@ -6,6 +6,9 @@
 import { setLabel, setRoman, isoDay, setSongs } from '../../lib/phishcrit';
 interface Props { showDate: Date; setlist?: { set: string; text?: string; songs?: string[] }[]; relisten: string; links?: { label: string; url: string }[] }
 const { showDate, setlist = [], relisten, links = [] } = Astro.props;
+// Relisten files some shows under another date (Big Cypress's midnight set → 12/31/99), so ask
+// its API for the date in the Relisten link.
+const apiDate = relisten.match(/\/phish\/(\d{4})\/(\d{2})\/(\d{2})/)?.slice(1).join('-') ?? isoDay(showDate);
 const d = showDate;
 const label = `${d.getUTCMonth() + 1}.${d.getUTCDate()}.${String(d.getUTCFullYear()).slice(2)}`;
 const short = `${d.getUTCMonth() + 1}/${d.getUTCDate()}/${String(d.getUTCFullYear()).slice(2)}`;
@@ -13,7 +16,7 @@ const fallback = setlist.flatMap((s) => setSongs(s).map((title) => ({ title, set
 const first = fallback[0] ?? { title: 'Phish', set: 'Set 1' };
 const spokes = [0, 60, 120, 180, 240, 300];
 ---
-<section class="deck" aria-label="Listen while you read" data-cassette data-date={isoDay(d)} data-label={label} data-short={short} data-fallback={JSON.stringify(fallback)}>
+<section class="deck" aria-label="Listen while you read" data-cassette data-date={apiDate} data-label={label} data-short={short} data-fallback={JSON.stringify(fallback)}>
   <svg class="shell" viewBox="0 0 460 292" role="img" aria-label={`Cassette tape: Phish ${short}`}>
     <defs><clipPath id="cas-win"><rect x="122" y="88" width="216" height="100" rx="7" /></clipPath></defs>
     <rect x="2" y="2" width="456" height="288" rx="16" fill="#4B4D50" />
@@ -132,7 +135,8 @@ const spokes = [0, 60, 120, 180, 240, 300];
 </style>
 
 <script>
-  type Track = { title: string; set: string; url?: string; dur?: number };
+  import { matchSongs } from '../../lib/song-match.js';
+  type Track = { title: string; set: string; setIndex?: number; url?: string; dur?: number };
   const ROMAN = ['', 'I', 'II', 'III', 'IV'];
   const fmt = (s: number) => (isFinite(s) && s >= 0 ? `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}` : '–:––');
   const setName = (raw: string, i: number) => {
@@ -154,7 +158,7 @@ const spokes = [0, 60, 120, 180, 240, 300];
     const src = [...sources].sort((a, b) => (b.is_soundboard ? 1 : 0) - (a.is_soundboard ? 1 : 0) || (b.avg_rating ?? 0) - (a.avg_rating ?? 0))[0];
     const out: Track[] = [];
     (src.sets ?? []).forEach((set: any, i: number) => {
-      for (const t of set.tracks ?? []) if (t.mp3_url) out.push({ title: t.title, set: setName(set.name, i), url: t.mp3_url, dur: t.duration });
+      for (const t of set.tracks ?? []) if (t.mp3_url) out.push({ title: t.title, set: setName(set.name, i), setIndex: i, url: t.mp3_url, dur: t.duration });
     });
     if (!out.length) throw new Error('no tracks');
     return out;
@@ -197,6 +201,8 @@ const spokes = [0, 60, 120, 180, 240, 300];
       root.querySelector('[data-label-text]')!.textContent = `Phish  ${label}  ${roman(t.set)}`;
       (one('[data-prev]') as HTMLButtonElement).disabled = !tracks[0]?.url || idx === 0;
       (one('[data-next]') as HTMLButtonElement).disabled = !tracks[0]?.url || idx >= tracks.length - 1;
+      // the setlist in the header shows which song is playing
+      setlistSongs.forEach((el) => el.classList.toggle('song--now', started && el.dataset.track === String(idx)));
       paintTape();
     }
     function setPlaying(on: boolean) {
@@ -233,11 +239,33 @@ const spokes = [0, 60, 120, 180, 240, 300];
 
     new IntersectionObserver(([e]) => { deckVisible = e.isIntersecting; mini.hidden = !started || deckVisible; }).observe(root);
 
+    // Songs in the header's handwritten setlist become play buttons once Relisten's tracks are in.
+    const setlistSongs: HTMLElement[] = [];
+    function linkSetlist() {
+      const sets = [...document.querySelectorAll<HTMLElement>('#setlist [data-set-songs]')]
+        .map((p) => [...p.querySelectorAll<HTMLElement>('.song')]);
+      const matched = matchSongs(sets.map((s) => s.map((el) => el.textContent ?? '')), tracks.map((t) => ({ title: t.title, setIndex: t.setIndex ?? 0 })));
+      sets.forEach((els, si) => els.forEach((el, k) => {
+        const ti = matched[si][k];
+        if (ti < 0) return;
+        el.dataset.track = String(ti);
+        el.classList.add('song--live');
+        el.setAttribute('role', 'button');
+        el.tabIndex = 0;
+        el.setAttribute('aria-label', `Play ${el.textContent}`);
+        const playIt = () => { started = true; go(ti, true); mini.hidden = deckVisible; };
+        el.addEventListener('click', playIt);
+        el.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); playIt(); } });
+        setlistSongs.push(el);
+      }));
+    }
+
     paintTrack();
     loadTracks(root.dataset.date!)
       .then((t) => {
         tracks = t;
         q('[data-play]').forEach((b) => ((b as HTMLButtonElement).disabled = false));
+        linkSetlist();
         paintTrack();
       })
       .catch(() => {

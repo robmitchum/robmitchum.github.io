@@ -102,3 +102,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   .nb-in { padding: 80px 22px 32px; }
   .fs-row { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Header setlist: songs that matched a Relisten track play it on click (Cassette.astro). */
+.song--live { cursor: pointer; border-radius: 3px; transition: color 0.12s; }
+.song--live:hover, .song--live:focus-visible { color: var(--pc-purple); text-decoration: underline dotted 1.5px; text-underline-offset: 5px; }
+.song--now { color: var(--pc-purple); text-decoration: underline 2px; text-underline-offset: 5px; }

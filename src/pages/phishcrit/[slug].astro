@@ -9,7 +9,7 @@ import Subscribe from '../../components/phishcrit/Subscribe.astro';
 import { render } from 'astro:content';
 import { inlineFootnotes } from '../../lib/footnotes';
 import { phishcritPosts } from '../../lib/content';
-import { showInfo, tourTag, tourHref, relistenUrl, longDate, setLabel, songLine } from '../../lib/phishcrit';
+import { showInfo, tourTag, tourHref, relistenUrl, longDate, setLabel, setTokens } from '../../lib/phishcrit';
 export async function getStaticPaths() {
   return (await phishcritPosts()).map((post) => ({ params: { slug: post.id }, props: { post } }));
 }
@@ -39,7 +39,7 @@ const tagSize = (t: string) => (t.length > 14 ? 20 : t.length > 10 ? 22 : 24);
           <div class="spacer"></div>
           {p.setlist.map((s) => <>
             <div class="gut gut-set"><span class="setmark">{setLabel(s.set)}</span></div>
-            <p class="hw songs">{songLine(s)}</p>
+            <p class="hw songs" data-set-songs>{setTokens(s).map((t) => <><span class="song">{t.song}</span>{t.sep}</>)}</p>
           </>)}
         </>}
         {!(p.setlist && p.setlist.length > 0) && <div class="spacer"></div>}

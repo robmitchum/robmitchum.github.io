@@ -33,11 +33,14 @@ jobs:
         env:
           PHISHNET_API_KEY: ${{ secrets.PHISHNET_API_KEY }}
         run: node scripts/phishcrit/enrich.mjs
+      - name: Setlist → Relisten match report
+        run: node scripts/phishcrit/match-report.mjs
+        continue-on-error: true
       - name: Commit results
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/content/phishcrit public/phishcrit scripts/phishcrit/enrich-report.md
+          git add src/content/phishcrit public/phishcrit scripts/phishcrit/enrich-report.md scripts/phishcrit/match-report.md
           if git diff --cached --quiet; then echo "Nothing to commit"; exit 0; fi
-          git commit -m "PhishCrit migration: tour names and local images (enrich.mjs)"
+          git commit -m "PhishCrit migration: enrich + Relisten match reports"
           git push
