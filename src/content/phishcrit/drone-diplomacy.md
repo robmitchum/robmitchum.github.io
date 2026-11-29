@@ -19,13 +19,13 @@ listen:
     url: "https://phish.in/1999-12-16"
 substackUrl: "https://phishcrit.substack.com/p/drone-diplomacy"
 ---
-<figure><img src="/phishcrit/images/drone-diplomacy/0ef7b9d19f.webp" alt="" loading="lazy" width="800" height="510" /></figure>
-
 As someone who has been arguing for Phish’s indie rock bonafides for decades, I was delighted to find them included on the recent *[Cardinals at the Window](https://cardinalsatthewindow.bandcamp.com/album/cardinals-at-the-window-2)* [compilation](https://cardinalsatthewindow.bandcamp.com/album/cardinals-at-the-window-2). Assembled as a benefit for the western North Carolina communities damaged by this summer’s Hurricane Helene, the digital album is an exhaustive who’s who of the modern indie scene, with youngsters like MJ Lenderman and King Gizzard, Peak Pitchfork faves like Real Estate and Les Savy Fav, and old heads like REM and Jeff Tweedy. And there, tucked at the very end of the 136-track playlist like they were trying not to scare off any potential donors, is Phish.
 
 And not just any Phish track, but the Raleigh Sand, a 22-minute epic that is absolutely dripping with the advanced-level 1999 sound. It’s pretty obvious why Phish Inc. selected it – in addition to its regional significance, it’s also from a previously released show, so no mixing or mastering necessary[^1]. But there’s still something hilariously bold about submitting a 22-minute track to a multi-band compilation, even if it wasn’t fighting for limited physical media space. They could’ve sent in something more broadly palatable like Roggae or Limb – both excellent tonight – or, god forbid, Heavy Things, but instead they went with the evening’s heaviest slab of music.
 
 It’s a perverse choice, and I love it. It’s also sort of smart in terms of building a potential bridge to the breed of indie rock fans attracted to the roster on *Cardinals at the Window*, which favors a particular domain of the genre that is more Phish-adjacent than it likely realizes. It’s a world of artists that traces back to a scene that itself emerged in the mid-to-late 90’s, several rungs down the venue ladder from Phish destroying America.
+
+<figure><img src="/phishcrit/images/drone-diplomacy/0ef7b9d19f.webp" alt="" loading="lazy" width="800" height="510" /></figure>
 
 That scene was post-rock, a kind of clunky and very vague genre name that nevertheless stuck. Best known through bands such as Tortoise, Slint, Godspeed You Black Emperor or Sigur Ros, the sound described artists using mostly rock instrumentation but fluid with sounds from jazz, electronic music, modern classical, and the potpourri category of “experimental.” As a 90’s Chicago kid, post-rock was the local sound I graduated to after the grunge/alt boom faded. And as I mentioned in my essay for [the Gold Soundz show](/phishcrit/you-can-never-quarantine-the-past/), Phish never felt that far away from Tortoise to me, despite the cultural distance.
 

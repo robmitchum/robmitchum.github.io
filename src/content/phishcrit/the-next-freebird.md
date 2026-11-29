@@ -19,11 +19,11 @@ listen:
     url: "http://phish.in/1995-12-11"
 substackUrl: "https://phishcrit.substack.com/p/the-next-freebird"
 ---
-<figure><img src="/phishcrit/images/the-next-freebird/a3a29ff95e.webp" alt="" loading="lazy" width="638" height="450" /></figure>
-
 It’s not always a given that the Big Moments we look back on in Phish history felt that way immediately at the time. But the Albany YEM must have felt pretty momentous even to the band, because tonight at the Four C’s has all the pressure release of the day after the big game or the final exam. You know you’re in for some hijinks when the streaming site lists three different “Banter” tracks in the first set. 
 
 Tonight is, of course, the famous “Dog Log” show, when Trey announces that the band has secretly been recording an album on the road, consisting entirely of different arrangements of their early song about getting poop on their shoes. It’s hard to tell if he’s joking; the *White Tape* original hadn’t appeared in front of an audience for over 200 shows, but it frequently turns up in soundchecks, and the concept is not out of bounds for a joke Phish would take far enough to actually release someday. Tonight’s two gags even foreshadow the Big Cypress “cheesecake (say it like you’re pissed)” prank, though it’s pulled off far more effectively in Maine. 
+
+<figure><img src="/phishcrit/images/the-next-freebird/a3a29ff95e.webp" alt="" loading="lazy" width="638" height="450" /></figure>
 
 The Dog Log goofing is the band allowing themselves to be silly and self-indulgent after a big achievement, and so I’m going to take the license to do the same. Ladies and gentlemen, I give you the Bowie Intro Megamix, 41 minutes of lo-fi hi-hat and Trey noise to study to, taken from all 17 Bowies between 9/27/95 and 12/30/95.
 

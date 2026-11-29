@@ -19,11 +19,11 @@ listen:
     url: "http://phish.in/1995-10-17"
 substackUrl: "https://phishcrit.substack.com/p/tourist-trap"
 ---
-<figure><img src="/phishcrit/images/tourist-trap/e5f9bf6c57.webp" alt="" loading="lazy" width="1000" height="669" /></figure>
-
 Phish visits to New Orleans always strike me as a little awkward, a little stiff. After the band outgrew Tipitina’s — their early 90s home in NOLA — up through the present day, the performances have fallen into one of two categories: festival appearances or guest-heavy sets. In 1994, New Orleans got one of the horn section shows on 5/4 and a thoroughly unremarkable stop at Tulane on 10/14 (a show so boring it [stalled my essay project for a year](/phishcrit/the-essay-proof-show-25bf56a2785/)). In 1996, they’ll make their Jazzfest debut, a milestone that’s pretty mediocre musically (ditto their 2014 return). Beyond that, despite [many, many appearances](https://phish.net/setlists/city/New_Orleans/LA/USA#) by individual band members, Phish has largely avoided New Orleans as they criss-cross the country.
 
 That’s an odd aversion, given that New Orleans is a city where improvised music is practically written into the municipal code. But visiting jambands have always played uneasily in The Big Easy, which you could perhaps trace back to The Dead’s bust there in early 1970. While Phish loves to tinker with the jazz, funk, and gospel sounds that originated or evolved in New Orleans, they seem to get intimidated when they find themselves faced with the real thing. Suddenly, Vermont feels a million miles away from Louisiana.
+
+<figure><img src="/phishcrit/images/tourist-trap/e5f9bf6c57.webp" alt="" loading="lazy" width="1000" height="669" /></figure>
 
 That imposter syndrome is thrown into sharp relief at the end of this show’s first set, where the band yields the stage after their barbershop rendition of Amazing Grace to “Nathan,” an otherwise unidentified vocalist who sings the hymn a second time. “We’re gonna now give you the *real* version of that song,” Trey admits, and as soon as Nathan starts singing (after asking a fan with an Etch-a-Sketch(?) to say grace), the band’s well-practiced, technically-competent a capella skills sound pretty hokey. Quickly, the ringer quiets the chompers and, by the end, has them organized into a theatre-sized choir worthy of the tune. I’m not sure I buy that “Nathan” was just a random audience member, but his semi-anonymity reinforces the legend that you can’t throw a beignet in New Orleans without hitting someone with tremendous musical talent.
 

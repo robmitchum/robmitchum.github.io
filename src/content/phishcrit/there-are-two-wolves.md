@@ -19,11 +19,11 @@ listen:
     url: "https://phish.in/1998-11-24"
 substackUrl: "https://phishcrit.substack.com/p/there-are-two-wolves"
 ---
-<figure><img src="/phishcrit/images/there-are-two-wolves/a0ef4afd46.webp" alt="" loading="lazy" width="1360" height="809" /></figure>
-
 We need to talk about Trey. In a year when the band’s trajectory is pointed towards minimalism, there’s the beginnings of a backlash from their guitarist and leader. Trey, of course, is one of the main drivers of the shift towards texture and space, with his increasing embrace of effects, loops and rhythm guitar. But like any great artist, he contains multitudes, and in late 1998 we can start to see the minimalist angel and the maximalist devil perched and squabbling on Big Red’s shoulders. 
 
 In this show, the devil wins. From the Disease opener to the Zero at the end of set two, Trey expresses that he came to New Haven to rip guitar solos and chew bubblegum, and supply chain issues have created a gum famine in Connecticut. Perhaps it was the lingering afterglow of the [New Haven Tweezer](/phishcrit/devil-horns/) three years earlier, one of Phish’s most metal moments. But where that jam fits as the blow-off top to a tour of rock star heroics, tonight’s geyser of notes feels out of sync with where the band has evolved to over those intervening years.
+
+<figure><img src="/phishcrit/images/there-are-two-wolves/a0ef4afd46.webp" alt="" loading="lazy" width="1360" height="809" /></figure>
 
 I brushed over how much I disliked the previous Disease in [Cleveland](/phishcrit/mud-love-buddy/), but this one inspires the same frustrations. The once-overplayed single matured into a reliable and interesting jam vehicle from 1995 through 1997, and started this year strong with [a spooky version in Denmark](/phishcrit/freezer-thermometer/). But it has regressed back to a high-speed fireworks show, only now at twice the length of its early versions – this time featuring 14 minutes of furious scribbling.
 

@@ -19,11 +19,11 @@ listen:
     url: "https://phish.in/1998-11-11"
 substackUrl: "https://phishcrit.substack.com/p/the-comets-path"
 ---
-<figure><img src="/phishcrit/images/the-comets-path/8111ee7054.webp" alt="" loading="lazy" width="1360" height="998" /></figure>
-
 A Wednesday night in Grand Rapids has a similar energy to a Monday night in Salt Lake City, just swapping in Midwestern culture for Mormon. Ticket sales were better though; as the only fall show in Michigan, all us college kids were happy to skip out on afternoon classes and drive to the west side of the mitten. I recall the downtown minor league hockey arena being full but still comfortable, with my buddy and I easily establishing camp a few people back from the stage (Page side, of course…that’s my photo up there).
 
 So Phish didn’t have to reward us for showing up with a full album cover, just a truly excellent top-to-bottom show. For years, 11/11/98 was the sleeper pick on my Favorite Shows Attended list, until its obscurity was happily spoiled by Shapiro selecting it for Live Phish induction in 2019. It’s a sneaky one that doesn’t look like anything too spectacular on paper, but the setlist structure, the jamming, and the general atmosphere combine to make the ideal Fall 98 show. 
+
+<figure><img src="/phishcrit/images/the-comets-path/8111ee7054.webp" alt="" loading="lazy" width="1360" height="998" /></figure>
 
 It’s interesting to think about just how different a top-tier show in Fall 98 feels from one just a year ago. The great Fall 97 shows are relentless and waste no time: the Denver Ghost is the fourth song of a night that opened with a Tweezer, Hampton opens with an 18-minute version of a brand new cover, Dayton is jamming and segueing hard five minutes into the show. And they’re intensely concise, with four- or five-song, under-an-hour sets becoming the norm and enabling a seamless, focused flow that felt like an album being built right before your eyes. 
 

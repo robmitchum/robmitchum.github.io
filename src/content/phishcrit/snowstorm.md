@@ -21,11 +21,11 @@ listen:
     url: "https://open.spotify.com/album/2inHBASImCGb9SpQcFk2T1?si=yTqyquk4SWGWPEl7vDfVSQ"
 substackUrl: "https://phishcrit.substack.com/p/snowstorm"
 ---
-<figure><img src="/phishcrit/images/snowstorm/8e1e22f1ed.webp" alt="" loading="lazy" width="480" height="270" /></figure>
-
 Look, I don’t like to speculate about Phish’s drug intake beyond the general facts that are public record: it changed, it increased, it became a problem, and thankfully, they conquered it. But if I’m ever going to make an exception, it would be for this particular show. The clues are not subtle: “Mirror in the Bathroom” is not about proper hand hygiene, the entire second set is played at approximately 200 beats per minute, and it’s the show where Trey was caught on camera [mouthing lewd remarks](https://www.youtube.com/watch?v=NAsUPSG7OcI#t=1m15s) at the front row[^1] without even breaking stride. I don’t think I need to spell it out.
 
 Disclaimer: I believe I’ve established multiple times on this project that I’m not a big drug guy; I wouldn’t even drink an alcoholic beverage at a Phish show until 3.0! And I want to stress that drugs should be used in moderation and in a safe environment. With that out of the way…goddamn does this sound like fun. It’s like a PSA *for* drugs. Stimulants of one sort or another might be dangerous substances, but there’s no denying they have produced some great live albums: *Before the Flood*, *The Last Waltz*, *The Beach Boys In Concert*, *Rock N’ Roll Animal*. With its release as *Live Phish Volume 6*, 11/27/98 gave Phish a place in this storied, cautionary lineage.
+
+<figure><img src="/phishcrit/images/snowstorm/8e1e22f1ed.webp" alt="" loading="lazy" width="480" height="270" /></figure>
 
 But they weren’t in that, er, heightened mood all night. On phish.in, we have access to the full soundcheck, where the vibe is more “late tour/post-turkey slap happiness” than Masters of the Universe hypermania. It’s a treat to hear the “Wipe Out” joke emerge in real time, amidst a fun set of blues and early rock and roll covers (and the “Barney Miller Theme,” which goes hard?). The first set is mostly pretty ‘98 standard and, if anything, chill, with pretty versions of Ya Mar and Reba that each get stuck in locked-groove repetitions, *Story of the Ghost* rejects Dog Stole Things and Vultures, and a BOAF that finally sounds like it’s shaking off its lead single shackles. 
 

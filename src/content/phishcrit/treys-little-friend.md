@@ -19,11 +19,11 @@ listen:
     url: "https://phish.in/1999-12-04"
 substackUrl: "https://phishcrit.substack.com/p/treys-little-friend"
 ---
-<figure><img src="/phishcrit/images/treys-little-friend/f9bd69c40f.webp" alt="" loading="lazy" width="1200" height="1121" /><figcaption>My very tiny photo from Sec. 206.</figcaption></figure>
-
 We’ve danced around it enough – It’s time to talk about Trey’s keyboard. For TAB tour back in May, Trey added a Yamaha AN1x synthesizer to his rig, occasionally featuring it on some silly, self-indulgent keyboard solos. But like a lot of TAB novelties, the keyboard transferred over to the Phish setup for the rest of the year, playing an increasingly prominent role in several landmark jams. I’ve lauded the Yamaha’s role in [Columbus](/phishcrit/chairman-of-the-boards/) and [Memphis](/phishcrit/event-horizon/), expressed annoyance with it in other shows, and declared the [Auburn Hills 2001](/phishcrit/destination-bound/) its definitive performance. But tonight’s Melt might be the most *prominent* usage of Trey synth in a month that represents its peak usage.
 
 By the late 90’s, synthesizers were often used by rock bands for their vintage aesthetic. But the AN1x was fairly current technology in 1999, manufactured by Yamaha from 1997-98. Most of its [Wikipedia entry](https://en.wikipedia.org/wiki/Yamaha_AN1x) is a foreign language to me, but I gather that it’s an interesting object, falling somewhere between the analog and digital eras and running on a library of 128 preset patches.
+
+<figure><img src="/phishcrit/images/treys-little-friend/f9bd69c40f.webp" alt="" loading="lazy" width="1200" height="1121" /><figcaption>My very tiny photo from Sec. 206.</figcaption></figure>
 
 Thanks to the insane dude [devoted to recreating Trey’s 1999 guitar rig](https://phish.net/blog/1666212121/recreating-treys-iconic-1999-rig.html), you can [hear some of those familiar samples](https://www.instagram.com/reel/CokVWgmpC4F/?igshid=YmMyMTA2M2Y%3D) and how Trey manipulated them. They all seem to have actual names in the AN1x, but here’s how I’d describe the most commonly used:
 

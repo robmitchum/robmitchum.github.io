@@ -21,11 +21,11 @@ listen:
     url: "https://www.youtube.com/watch?v=upO8zHx2Cq4"
 substackUrl: "https://phishcrit.substack.com/p/turkey-coma"
 ---
-<figure><img src="/phishcrit/images/turkey-coma/89a461121a.webp" alt="" loading="lazy" width="1360" height="821" /></figure>
-
 The middle show of Worcester ‘98 is the runt of the litter, a show that barely seems to exist. 11/28/98? Sounds like a fake date to me. Tonight lacks the headline-making sequences of the show before and after it, has a couple weird setlist decisions, and favors languid improvisation that drifts away instead of explodes. And after last night’s debauched revelry, it’s understandable that they might want to play a show that’s the equivalent of sacking out on the couch. 
 
 It’s all there in the opening Gumbo, a song that’s even named for a popular hangover remedy. The tempo feels even more swampy than the typical late-90s standard, and Trey perks up for a blues solo but quickly recedes to crunchy chords and crisp funk licks, yielding the melodic floor to Mike. At 7:20, they all sync to the two-note pattern that usually signals a bliss jam approacheth, but it quickly sinks back into the cushions. At 8:30, Trey unfurls a bweeoooo, suggesting a space jam as an alternative, but it deflates peacefully. They try again with Tube, but the pattern repeats itself, scratching for a couple minutes without finding the itch.
+
+<figure><img src="/phishcrit/images/turkey-coma/89a461121a.webp" alt="" loading="lazy" width="1360" height="821" /></figure>
 
 I know that description sounds negative, but I don’t mind it; it’s a breath of fresh air amidst the hysteria of Fall 98’s final week. Listening through the whole tour made me realize that it was structured like a series of tentpole events, kicking off with Vegas Halloween, stopping for destination runs in Chicago and Hampton, and finishing up with the Thanksgiving finale in Worcester. There’s room for “normal” shows in between – and inevitably, those produced some of the most memorable performances – but the overall structure set up continuous holiday-level expectations that I’m sure the band tried its best to meet. 
 

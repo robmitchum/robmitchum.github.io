@@ -19,11 +19,11 @@ listen:
     url: "https://phish.in/1998-11-13"
 substackUrl: "https://phishcrit.substack.com/p/mud-love-buddy"
 ---
-<figure><img src="/phishcrit/images/mud-love-buddy/25c1f4731c.webp" alt="" loading="lazy" width="800" height="450" /></figure>
-
 If some sicko was doing an exhaustive 25th-anniversary jamband project back in 1998 – presumably by fax machine or Usenet newsgroup – they would also be in the middle of a propitious run: the Dead’s fall tour of 1973. And a main character of that coverage would almost certainly be one of the [great Dead mysteries](http://deadessays.blogspot.com/2009/08/mind-left-body-jam.html), the Mind Left Body Jam. Everything about this descending melody is so argued over that it’s hard to even pin down how many times the Dead actually played it, but [Deadstats](http://www.deadstats.com/songs/mind-left-body-jam) calculates at least seven full appearances, with five of them coming within six weeks of 1973 that almost exactly track Phish’s fall itinerary a quarter century later.
 
 Look, I hesitate to make the rookie move of comparing Phish to the Dead, or to make too many presumptions about the former band paying tribute to the latter, and I got most of it out of my system back in [August](/phishcrit/inspiration-flow/). But if the phish.net scribes and streaming services are to be believed, that’s a real, genuine MLB right in the middle of this show’s early Wolfman’s. It definitely went over my head in Section 123 that night, but on tape it does sound intentional. So let’s stipulate that it’s real, and explore what that means.
+
+<figure><img src="/phishcrit/images/mud-love-buddy/25c1f4731c.webp" alt="" loading="lazy" width="800" height="450" /></figure>
 
 When Phish covered “Terrapin Station,” I said it was the “absolute best choice” to break their Dead fast, with its proggy build-up and emotional jam release. But in a funny way, Mind Left Body Jam is an even more appropriate nod, which might explain why it’s far and away the Dead song[^1] they’ve [played the most](https://phish.net/song/mind-left-body-jam). The fog surrounding the theme – to the point where thousands of hippie arguments have raged over whether it appeared or not in a given show – is similar in its slippery nature to Phish’s own Dave’s Energy Guide. It’s the exact kind of trivia tidbit that Phish packed their catalog with to give the veterans something to lord over the outsiders. Bro, you didn’t hear that tease? Crack a 6/18/94 Bowie once in a while, why don’t you?
 

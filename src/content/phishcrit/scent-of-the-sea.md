@@ -19,11 +19,11 @@ listen:
     url: "https://phish.in/1998-11-15"
 substackUrl: "https://phishcrit.substack.com/p/scent-of-the-sea"
 ---
-<figure><img src="/phishcrit/images/scent-of-the-sea/500eab29b7.webp" alt="" loading="lazy" width="1360" height="1020" /></figure>
-
 After two Ohio shows full of questionable setlist decisions, Phish brings out the big guns in this beautiful venue known as “The Glass House.” Just look at that murderer’s row in the second set – with the exception of the near-obligatory ballad spot, that’s a powder keg of improvisational opportunity. Perhaps the semi-rare second-set appearances of Jim and Stash, segued together no less, will provide the fireworks? Or maybe a smartly-packed Mike’s Groove, one that revives the ol’ Mike’s > Simple transition, will be the highlight. The possibilities are endless.
 
 No really, they truly are, because all of those songs are pretty routine tonight, and the most interesting parts of this show instead come from…Mule and Velvet Sea. I know I said just [yesterday](/phishcrit/five-way/) that My Soul and Funky Bitch are my anti-dream pairing, but here are two more songs that have spent quality time near the top of my shitlist. On different trajectories, though – Mule used to charm me but has worn me out over the last four years of show-by-show listening, while Velvet Sea struck me in the 90s as absolute treacle unbefitting of the Phish songbook (I’m kind of warming up to it now, in my sappy old age).
+
+<figure><img src="/phishcrit/images/scent-of-the-sea/500eab29b7.webp" alt="" loading="lazy" width="1360" height="1020" /></figure>
 
 Set your expectations accordingly – these are miniature moments of exploration. Mule gets its number called presumably because 30 miles SE of Nashville is the most appropriate stop on the entire tour for a hootenanny[^1], and plays out as normal even into the first few moves of the Duel. But Trey immediately takes his cross-examination into new territory with, of course, a loop. A very gentle one, at first barely audible beneath the crowd’s hootin’ and hollerin’, but soon building in intensity and inviting the rest of the band in. Fish chooses a “White Rabbit” drumroll, and suddenly they’re off into a couple minutes of Reich-ian trance that is a million miles from the slamgrass of the source material. It’s the season’s entropy approach to jamming, but applied to a song where the “jam section” is already minimally structured. 
 

@@ -19,11 +19,11 @@ listen:
     url: "https://phish.in/1998-11-19"
 substackUrl: "https://phishcrit.substack.com/p/seasonal-menu"
 ---
-<figure><img src="/phishcrit/images/seasonal-menu/1424cd682d.webp" alt="" loading="lazy" width="640" height="699" /></figure>
-
 After all my setlist whining, Phish tried to make it up to me with a night almost fully programmed to my specific taste. It gets off to a shaky start, with me salivating over Cities and getting real amped up for what the Curtain drop is going to be before getting…Sample’d. Illegal, go straight to jail. But it starts regaining its footing with excellent versions of Maze and Ghost late in the first half, teeing up a second set that feels extremely well-suited to the best of the 1998 sound.
 
 It’s of a different flavor than [four nights ago in Tennessee](/phishcrit/scent-of-the-sea/), when they filled the second set with songs that excel across most eras of Phish. Tonight’s second half is full of songs that have proved themselves somewhere in this particular calendar year, sometimes in surprising ways. Where the heavy hitters still struggle to shake off the jam trends of years past, tonight’s selections are mostly happy to slide headfirst into atmosphere and minimalism, if that’s where the band’s inclinations lie. 
+
+<figure><img src="/phishcrit/images/seasonal-menu/1424cd682d.webp" alt="" loading="lazy" width="640" height="699" /></figure>
 
 First, you’re leading off with 2001, which has been oddly rare in this tour where it feels like a perfect fit. In fact, this is only the second Strauss-Deodato collab of the fall, with the first being a fairly forgettable late-show afterthought in Denver. Tonight it’s in its ideal location, with an interstellar intro that flips all the right switches to Go.
 

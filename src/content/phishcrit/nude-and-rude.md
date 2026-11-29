@@ -19,11 +19,11 @@ listen:
     url: "https://phish.in/1998-11-06"
 substackUrl: "https://phishcrit.substack.com/p/nude-and-rude"
 ---
-<figure><img src="/phishcrit/images/nude-and-rude/6779277b8d.webp" alt="" loading="lazy" width="1360" height="1072" /></figure>
-
 Call me an old fuddy-dud if you will, but I’ve never felt the urge to crash Phish’s stage, never mind *in the raw*. I’m more of the quiet observer type, and if I find myself within sight of the band, I’m going to do everything I can to not distract them from their work. Just being part of the invisible energy transfer back and forth between audience and band is enough for me. But especially now that all the shows are webcast, there’s a whole subset of fans who want to make themselves part of the show – I spent too much time at the United Center this fall distracted by this type hamming it up on the rail.
 
 You can possibly trace this obnoxious behavior back to 1998, when there was a sudden rash of stage-crashing incidents. There’s a notable one near the start of the year, in the middle of [Phish’s statement set](/phishcrit/destiny/); there’s [another in Europe](/phishcrit/travel-burnout/), when Pete Carini suffered bonkus of the konkus; and then there’s this one, so famous it was immediately and permanently enshrined in Mr. Carini’s namesake song. If you want to see it, it’s [here](https://youtu.be/xrXY_o5iYw0?si=pTYBJxWMLjFgbgp-&t=1780) – tastefully framed by the bootlegger to be safe for work.
+
+<figure><img src="/phishcrit/images/nude-and-rude/6779277b8d.webp" alt="" loading="lazy" width="1360" height="1072" /></figure>
 
 It’s kinda funny that a dude was inspired to go streaking in the middle of a Caspian, as well as by this overall show, which is fairly mid. It has the loose, disconnected energy of a bustout show, without any bustouts – even Bike was played a mere 19 shows prior at Deer Creek. There’s some really good stuff here, including one of the dancier Melts you’ll ever hear and a Simple that harnesses the Fall 98 entropy to explode into a cloud of glitter. But it doesn’t have the kind of momentum or sustained intensity that makes it *somewhat* understandable that someone was so swept away they got their dick out. 
 

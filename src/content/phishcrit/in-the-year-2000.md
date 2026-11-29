@@ -19,11 +19,11 @@ listen:
     url: "https://phish.in/2000-09-11"
 substackUrl: "https://phishcrit.substack.com/p/in-the-year-2000"
 ---
-<figure><img src="/phishcrit/images/in-the-year-2000/d49a32dbc3.webp" alt="" loading="lazy" width="1360" height="828" /></figure>
-
 It’s a common observation that cultural decades don’t always line up perfectly with the actual calendar. How people generally imagine the Sixties is really just 1966-1970, and you can make a case that the 80s got a head start during the dying days of disco. And it turns out the same claim can be made for the much longer time scale of millenia as well. The 20th century and the 2nd millennium may have officially ended when the year’s odometer rolled from 1999 to 2000, but it seems apparent now that the 21st and 3rd installments didn’t really get substantially rolling until September 11th, 2001.
 
 This show – the last where its particular dateline would just be a random day in the liminal space between summer and fall – feels very apt for that 21-month holding pattern. The obvious theme of the year for Phish has been “what next?” after the triumph of Big Cypress, but there were a lot of people asking that same question at the same time. For decades leading up to it, the year 2000 seemed like it had to be a milestone, the end of the old world (literally or metaphorically) and/or the dawn of a new one. Then people woke up on January 1st, 2000 and realized neither the Y2K bug nor the other myriad prophecies had come to bear – it was just another day, the only difference being the numbers you wrote on your checks.
+
+<figure><img src="/phishcrit/images/in-the-year-2000/d49a32dbc3.webp" alt="" loading="lazy" width="1360" height="828" /></figure>
 
 It’s fair to say that left people feeling weird and unsettled. If you weren’t in a swamp all night with your favorite jamband, there wasn’t a cathartic release of all the energy that had been building up in anticipation, no clear chapter break to signify that the future had begun. When I try to remember notable events from the year 2000, I mostly just think of the Bush-Gore election; an event that, in retrospect, put us on the dark timeline we’re in today, but one that at the time just felt like the same old political squabbles.
 

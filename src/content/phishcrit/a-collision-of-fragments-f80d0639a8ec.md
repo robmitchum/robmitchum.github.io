@@ -9,13 +9,13 @@ venue: "Summer Stage at Sugarbush"
 tour: "Summer 1994"
 substackUrl: "https://phishcrit.substack.com/p/a-collision-of-fragments-f80d0639a8ec"
 ---
-<figure><img src="/phishcrit/images/a-collision-of-fragments-f80d0639a8ec/fc5dd920c4.webp" alt="" loading="lazy" width="481" height="414" /></figure>
-
-## **They look up in the sky…**
+## They look up in the sky…
 
 When Comet Shoemaker-Levy 9 slammed into Jupiter, it was not a surprise. After first spotting the unusual, fragmented comet in orbit around the fifth planet a year prior, astronomers successfully calculated that it would make impact sometime in July of 1994. As a result, everyone was watching, not just through telescopes on the surface of Earth, but in outer space as well, where the Galileo, Ulysses, and Voyager 2 spacecraft each aimed their cameras at Jupiter to catch this never-before-seen cosmic event.
 
 The first strike occurred at 5:13 eastern U.S. time on July 16th. For observers on the ground, the impact was experienced indirectly, as the first fragment of the comet crashed to the surface out of view on the dark side of Jupiter. Only later, when the planet had revolved to face the Earth, was the evidence of the event revealed through enormous spots of damage — as wide across as the Earth’s radius and more visible than Jupiter’s famous Great Red Spot.
+
+<figure><img src="/phishcrit/images/a-collision-of-fragments-f80d0639a8ec/fc5dd920c4.webp" alt="" loading="lazy" width="481" height="414" /></figure>
 
 The Shoemaker-Levy 9 impact continued for a full week, with 21 fragments striking Jupiter over that time. The largest impact was estimated to produce an explosion equivalent to 6 million megatons of TNT, and the massive craters were visible for several months following the event, dark blemishes on the marbled surface of the gas giant.
 
@@ -23,7 +23,7 @@ It was the first time that scientists were able to watch and study the live coll
 
 ---
 
-## **They don’t know what is going on, but something is out of line**
+## They don’t know what is going on, but something is out of line
 
 On March 24, 1993, the night that the Shoemakers and Levy first spotted the ninth, and most famous, comet that would bear their name, Phish was playing the Luther Burbank Center for the Arts in Santa Rosa, California, a 1600-seat theater in Sonoma County. It’s hard to imagine a more stock setlist for the early 90s: A songy first set, a trio of tried-and-true jam vehicles in the second, a Big Ball Jam and a Fish segment, a Zeppelin encore. The two unique aspects are both pretty minute: it’s the rare show with two non-consecutive a capella numbers, and it’s apparently the point where even Fishman decided “The Prison Joke” was too tasteless to tell in public.
 
@@ -43,7 +43,7 @@ Suffice to say, this is not your typical hippie-dippie, tie-dye, flower-power go
 
 ---
 
-## **AND IT’S HAPPENING RIGHT NOW**
+## AND IT’S HAPPENING RIGHT NOW
 
 Roughly two hours after the first Shoemaker-Levy 9 fragment struck Jupiter, Phish walked onstage for the last show of their 3–½ month spring/summer tour. Playing at the base of a mountain at the Sugarbush Ski Resort, the band brought their trek full circle, starting, as they did on 4/4/94 in Burlington, with the one-line a capella stinger of “Back in My Hometown.” Despite a ho-hum first set, they went on to play a show that was a staple of 90s tape collections, one considered monumental enough by the band to be issued as Volume 2 in their LivePhish CD series.
 

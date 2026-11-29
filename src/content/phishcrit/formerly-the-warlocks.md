@@ -23,11 +23,11 @@ listen:
     url: "https://open.spotify.com/album/69H9X2W50K5Sy0MyhHbw3m?si=WHcBjKyOQy-vhtNylLDUFA"
 substackUrl: "https://phishcrit.substack.com/p/formerly-the-warlocks"
 ---
-<figure><img src="/phishcrit/images/formerly-the-warlocks/ad7b765d54.webp" alt="" loading="lazy" width="1360" height="2164" /></figure>
-
 Thanks to the chat with David Byrne we covered just 11 days ago, it’s customary to view the 90s Halloween costumes through the lens of how they impacted Phish.  The Beatles focused Phish on song craft, The Who taught them how to play to big rooms, the Talking Heads got them into groove and texture — this is known. But the framing starts to gray when you reach 1998 and The Velvet Underground’s *Loaded*, their most left-field choice and a record that didn’t seem to alter their musical trajectory one bit. In fact, it may be the one Halloween selection that changed the perception of the source material more than the original document changed Phish.
 
 Let’s back up by rewinding to 1965 and my all-time favorite rock factoid. Nearly simultaneously on the east and west coast, two groups of musicians decided to call their new band by the same name: The Warlocks. They’d soon both upgrade to much better brands, maybe two of the best rock band names ever: The Grateful Dead and The Velvet Underground. By the time they shared the same bill a couple times in 1969, their paths were already well diverged – by most accounts, the VU [hated the Dead](http://deadessays.blogspot.com/2010/09/velvets-and-dead.html); the Dead made no comment, except to allegedly play an extra long set one night to spite their pretentious New York co-headliners.
+
+<figure><img src="/phishcrit/images/formerly-the-warlocks/ad7b765d54.webp" alt="" loading="lazy" width="1360" height="2164" /></figure>
 
 But as the two bands moved in opposing directions, they each seeded the musical family trees that would come to dominate rock in the late 20th century. The VU, despite existing in full Lou Reed form for only about five years, could claim ancestry over most of the punk and indie rock that followed. The Dead, of course, were founding fathers of the jamband ecosystem, with a strong hand in siring Americana and the rituals of electronic music as well. And while all these genre boundaries seem pretty compatible and fluid today, they were still mostly walled-off from each other in the 90s.
 

@@ -21,11 +21,11 @@ listen:
     url: "https://open.spotify.com/album/1YmOsXsyMeT6ooPkkdHfSV?si=qAI_UH9dQoSbwuCQU5O52A"
 substackUrl: "https://phishcrit.substack.com/p/into-the-groove"
 ---
-<figure><img src="/phishcrit/images/into-the-groove/4c431e7be6.webp" alt="" loading="lazy" width="1360" height="765" /></figure>
-
 I said [yesterday](/phishcrit/missing-puzzle-pieces/) that all six discs of *Hampton Comes Alive* have their charms, but if you forced me to pick one to keep in my visor CD sleeve, I’m going with Disc 6. It manages to fit all of the second set and encore into a single portion, bookended by two bonkers covers and containing what is easily the run’s best jam. And its structure is immensely satisfying, built as it is around Phish’s oldest and most flexible architecture. 
 
 Mike’s Groove has expanded and contracted multiple times over Phish’s history. From 1988 to 1993, you could almost always count on it unfolding in the standard fashion, basically one long suite chaining Mike’s Song, I Am Hydrogen, and Weekapaug Groove. But then they started testing the elasticity of the structure, first auditioning alternatives to Hydrogen as the filling, then seeing how many songs they could pack inside its crawlspace, and finally introducing Simple as a fourth member of the family in 1994. Then they extracted Simple, shrunk it all the way down to [a direct Mike’s > Weekapaug pairing](/phishcrit/norm-breakers/), and even put [a set break in the middle](/phishcrit/confetti-drop/). 
+
+<figure><img src="/phishcrit/images/into-the-groove/4c431e7be6.webp" alt="" loading="lazy" width="1360" height="765" /></figure>
 
 Hydrogen appeared to be one of the victims of the 1997 songbook bloodbath, going 83 shows absent at one point. But it returned as Mike’s Groove restandardized in late 1997, only to disappear again when the calendar rolled to 1998. It’s been gone all year – we’ll hear its triumphant return at the end of this week – and in its stead Phish speedran the Mike’s Groove evolution a second time, trying out different middle thirds, [null stuffing](/phishcrit/power-trio/), and then reinflating their signature suite to nearly set length.
 

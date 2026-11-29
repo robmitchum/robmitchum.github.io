@@ -21,11 +21,11 @@ listen:
     url: "https://open.spotify.com/album/1YmOsXsyMeT6ooPkkdHfSV?si=qAI_UH9dQoSbwuCQU5O52A"
 substackUrl: "https://phishcrit.substack.com/p/missing-puzzle-pieces"
 ---
-<figure><img src="/phishcrit/images/missing-puzzle-pieces/d9f193b8c7.webp" alt="" loading="lazy" width="1187" height="1200" /></figure>
-
 If you only knew Phish in 1998 based on their live albums – kinda weird, but possible – you might have been under the impression that they didn’t have that many songs. Between *A Live One* and *Slip Stitch and Pass*, Phish had officially released over 200 minutes of live performance that featured only 21 tracks, and that includes Montana and Hello My Baby. It’s a total that would be tripled by their third live release, the two-show, Grammy-nominated[^1] box set *Hampton Comes Alive*.
 
 Phish could have picked any number of excellent shows from Fall 98 to release, so it’s notable that they chose just about the songiest, goofiest two-night run of shows they could as their first full-show live album. *Forty* of the songs on the set made their live debuts in the official discography, 20 of them had never appeared on a Phish record at all before this point. At last, if you wanted your noob friends to hear rarities like Tube or BBFCFM or Ha Ha Ha, it was just a matter of punching in the right slot on the six-disc changer.
+
+<figure><img src="/phishcrit/images/missing-puzzle-pieces/d9f193b8c7.webp" alt="" loading="lazy" width="1187" height="1200" /></figure>
 
 The impact was deeper than just the math. When these two shows in Hampton were released a year after they were played, it was still the early days of burning Phish shows to CD, and most of those .wav files were not SBD mixes. If you only had a CD player in your car, your options for mobile listening to pristine recordings were limited, especially when it came to the late 90s. While no reasonable person could ever get tired of listening to the *ALO* Hood, the live discs available only captured a fraction of the Phish songbook, never mind the full experience.
 

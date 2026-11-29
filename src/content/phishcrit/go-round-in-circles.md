@@ -21,11 +21,11 @@ listen:
     url: "https://www.youtube.com/watch?v=xiywR6ls_2I"
 substackUrl: "https://phishcrit.substack.com/p/go-round-in-circles"
 ---
-<figure><img src="/phishcrit/images/go-round-in-circles/df900ede24.webp" alt="" loading="lazy" width="1360" height="1004" /></figure>
-
 As [Phish was telling David Byrne](/phishcrit/we-spent-a-year-in-your-head/) about how covering *Remain in Light* affected them, one point stood out. Fishman talks about how it raised his confidence as a singer, which is pretty interesting, and Page tells him it inspired their recent funk phase, natch. But the second part of his answer resonated with me: 
 
 “It may have had, in some ways, the biggest effect on us because I think we really learned the grooves. We really tried to get inside the grooves that were on the album. I know for me, personally, I took so much away from that. That sort of groove-oriented playing that we've done in the last few years. You know: *repetition*, pulling things out, putting it back, all that sort of thing, a lot of it was from learning that.”
+
+<figure><img src="/phishcrit/images/go-round-in-circles/df900ede24.webp" alt="" loading="lazy" width="1360" height="1004" /></figure>
 
 I’ve been beating the drum about the role of repetition in Phish’s late-90s transformation for three years now, from [Albany](/phishcrit/more-with-less/) to [Los Angeles](/phishcrit/devil-horns-pt-2-the-hornening/) to [Worcester](/phishcrit/you-paid-us/) to [The Gorge](/phishcrit/power-trio/) to [Deer Creek](/phishcrit/dream-weavers/). Phish is, at their core, an extremely busy band, one that likes to play a lot of notes and progress through a bunch of different themes in a single song or jam. Reining in those instincts and doing more with less was the foremost challenge they gave themselves for the back half of the decade, and it paid off in generating an entirely new approach to improvisation that breathed new life into their career. 
 

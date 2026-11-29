@@ -19,11 +19,11 @@ listen:
     url: "https://phish.in/1998-11-14"
 substackUrl: "https://phishcrit.substack.com/p/five-way"
 ---
-<figure><img src="/phishcrit/images/five-way/92dc43d4d4.webp" alt="" loading="lazy" width="1360" height="922" /><figcaption>That’s The Crown way down there.</figcaption></figure>
-
 Even with my attendance bias, it’s apparent that the Ohio weekend at the precise middle of Fall ‘98 is a bit of a lull. There’s still some craziness to come in this tour, particularly in Hampton and Worcester, but Cleveland and Cincinnati are the first shows to throw up bricks after a really hot start. Beyond the Wolfman Left Body Jam and the extra thick serving of Meat, CSU contained some worrying signs: a 20-minute Disease with just an exhausting amount of notes, and versions of Antelope and Hood that can best be described as “meandering.” 
 
 Phish’s first show at the rebranded Riverfront Coliseum – best known for the deadly stampede at a 1979 Who concert – starts inauspiciously as well. Funky Bitch > My Soul is just about the worst opening to a show I can imagine – there’s nothing I want to hear less than Phish being in a “blues mood” for the night to come. But to be fair, they mostly get it out of their system and move on to playing a setlist that is…entirely baffling, like someone was plucking Bingo balls with Phish songs on them sidestage and yelling them over to Trey. 
+
+<figure><img src="/phishcrit/images/five-way/92dc43d4d4.webp" alt="" loading="lazy" width="1360" height="922" /><figcaption>That’s The Crown way down there.</figcaption></figure>
 
 To describe it, I will use a very locally relevant metaphor and something I encountered for the first time on this trip: Cincinnati chili. The famous or infamous, depending on your perspective, dish is a real everything-in-the-cabinets approach to cuisine, combining ground beef, beans, onions, cheddar cheese (so far so good) plus spaghetti (?) and chocolate (?!?). I was very into it at first taste in 1998 – it’s kind of a perfect cheap and high-calorie tour meal – but even more tickled by one local chili chain’s advertising campaign at the time, which I still have no explanation for:
 

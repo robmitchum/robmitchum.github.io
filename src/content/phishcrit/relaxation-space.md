@@ -19,11 +19,11 @@ listen:
     url: "https://phish.in/1998-11-04"
 substackUrl: "https://phishcrit.substack.com/p/relaxation-space"
 ---
-<figure><img src="/phishcrit/images/relaxation-space/637abfb162.webp" alt="" loading="lazy" width="1000" height="1636" /></figure>
-
 Compounding the misery of the theoretical fan who skipped Salt Lake City to go straight from Vegas to Denver, the latter show turned out to be “just” a normal 1998 Phish show. Trey promised as much [the day before](https://phish.in/1998-11-03) on the radio, when the DJ asked if they had any surprises in store for Colorado: “The surprise is that we’re not going to cover an entire album by a different band, at this point that’s a surprise…we’ll probably play a lot of stuff off our new album.” He sounds like he’s joking – the session is laden with sarcastic “*The Story of the Ghost* in record stores now!” type comments – but true to prophecy they do 5 of its tracks tonight as well as ‘98 regulars such as Gin, Piper, and Zero. 
 
 But that Platonic ‘98 setlist puts the emphasis on an emergent property of the fall tour: the mid-first-set chillout zone. With the exception of the high-octane weekend in Vegas, Phish has called timeout three or four songs into the show and turned down the volume, usually with Trey switching to acoustic guitar. It’s a little taste of the [Bridge School concerts](/phishcrit/stool-test/) for the regulars, placed tastefully in the least offensive part of the show and brief enough to avoid delivering irrecoverable damage to the crowd energy. For fans with a full bladder, it might even be an appreciated hall pass.
+
+<figure><img src="/phishcrit/images/relaxation-space/637abfb162.webp" alt="" loading="lazy" width="1000" height="1636" /></figure>
 
 In Denver, the band keeps up the new practice but doesn’t make the switch to partially acoustic. Instead, they play the new album’s two quietest tracks, and in some respects, the most interesting: Brian and Robert and Frankie Says. In [the Greek essay](/phishcrit/deprogramming/), I mentioned the *SotG*/*Siket Disc* dichotomy, but these two songs better than any other[^1] straddle both worlds, capturing the late-night atmosphere of the *Siket* instrumentals but processed into more traditional song format. Both pre-date the Bearsville sessions – B&R getting a *[Trampled by Lambs](https://open.spotify.com/track/2CnT4Qz25pxmpBzlVIiXhp?si=6b9ff7e233434a34)* [demo](https://open.spotify.com/track/2CnT4Qz25pxmpBzlVIiXhp?si=6b9ff7e233434a34) and Frankie originating in [a Timber](https://phish.in/1997-11-16) jam played almost exactly one year earlier in this same room – but both still represent the quiet, texture-first playing that sprouted from the seeds of cowfunk. 
 

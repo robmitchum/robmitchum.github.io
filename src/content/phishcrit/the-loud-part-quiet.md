@@ -19,11 +19,11 @@ listen:
     url: "http://phish.in/1995-10-07"
 substackUrl: "https://phishcrit.substack.com/p/the-loud-part-quiet"
 ---
-<figure><img src="/phishcrit/images/the-loud-part-quiet/0d9ce88fa5.webp" alt="" loading="lazy" width="1360" height="765" /></figure>
-
 At 8:50 of this show’s Run Like an Antelope, I said out loud (to nobody; nobody here cares) “Aha! Here is where Fall 95 finally starts.” It’s that magic trick in a great Antelope jam where the band appears to have reached the highest of peaks, where they are certain to drop off into the song’s closing sequence. But they don’t, finding a further incline beyond the peak, and running up it like a maniac. That final push beyond where a normal band might stop, a leap into absolute ecstatic delirium, is the magic ingredient of Fall 95, and it’s been all too absent thus far in the first two weeks of the tour.
 
 It’s Phish’s second consecutive night in an intimate, highbrow venue — this time the Spokane Opera House — and once again they are honing their arena rock chops despite playing for a tenth of an arena crowd. It starts with a confidently bloozy Julius, a Gumbo that gets a couple extra cycles, a Fog That Surrounds that sets a new high water mark for the still-unsettled song’s jam, and a Possum with a unique intro and a wave at Dave’s Energy Guide. But it’s the set-closing Antelope that sets off the fire alarms, putting the structural integrity of the Expo 74 architecture to the test.
+
+<figure><img src="/phishcrit/images/the-loud-part-quiet/0d9ce88fa5.webp" alt="" loading="lazy" width="1360" height="765" /></figure>
 
 Still, that big roar in a small room isn’t what I want to talk about for this show, but rather the opposite. There are the usual small-venue tricks in the form of an Acoustic Army and a seemingly microphone-less Sweet Adeline, but also a handful of atypical moments of extreme quiet mixed in with the balcony-shaking peaks. The second set opens with Makisupa Policeman, never a rager, but extra mellow in this appearance, with Trey calmly droning through a leisurely, dub-soaked middle just “15 minutes” after shredding in that Antelope. Later, there’s an unusual, elongated It’s Ice breakdown with the October spookies, an autumnal variant of the summer’s full-blast nightmares.
 

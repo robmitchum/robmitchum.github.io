@@ -19,11 +19,11 @@ listen:
     url: "https://phish.in/2000-05-21"
 substackUrl: "https://phishcrit.substack.com/p/radio-static"
 ---
-<figure><a href="https://www.reddit.com/r/phish/comments/13p7eaj/radio_city_2000/"><img src="/phishcrit/images/radio-static/e4000c3fe9.webp" alt="" loading="lazy" width="320" height="426" /></a><figcaption>Photo by edogg01 on <a href="https://www.reddit.com/r/phish/comments/13p7eaj/radio_city_2000/">Reddit</a></figcaption></figure>
-
 It’s easy to forget that this week’s mini-tour of unusual NYC venues was part 2 of the Farmhouse promotional cycle, albeit one closer to October 1998’s more organic buzz campaign. The Roseland Ballroom stop on 5/23 is the obvious “special small show” date, but these Radio City appearances are also intimate by the high standards of Phish at this stage. Though it was the world’s largest auditorium when it opened in 1932, the Rockefeller Center venue holds less than a third of Phish’s usual NYC residence, and tickets were impossibly scarce, adding to the stakes of the first “normal” post-Cypress show.
 
 Those lofty expectations were destined to crash against the reality of album promo – six *Farmhouse* songs appear tonight, four tomorrow – and the rust of five months off the road. If it wasn’t for a particular jam on night 2, this mini NYC run might be a forgotten footnote between Big Cypress and the cult favorite Japan tour. It’s nice to hear Page and Trey talk about how special it is to play the famous room, but it would have been a more significant date five or six years ago on Phish’s way up…like it was a few years back for [a certain other jamband](https://www.youtube.com/watch?v=nHR_guYzB20).
+
+<figure><a href="https://www.reddit.com/r/phish/comments/13p7eaj/radio_city_2000/"><img src="/phishcrit/images/radio-static/e4000c3fe9.webp" alt="" loading="lazy" width="320" height="426" /></a><figcaption>Photo by edogg01 on <a href="https://www.reddit.com/r/phish/comments/13p7eaj/radio_city_2000/">Reddit</a></figcaption></figure>
 
 What’s most underwhelming about opening night at Radio City is that it terminates an important tradition of Phish’s mercurial 90s: the new year statement show. These performances – sometimes private, sometimes public – kicked off each year from 1995-1999 with a fresh slate of songs and/or jamming styles, enticing rough drafts that Phish would iterate on all year. There’s the [Voters for Choice benefit](/phishcrit/you-cant-hide-from-yourself/), [The Third Ball](/phishcrit/dropped-ball/), [Bradstock](/phishcrit/at-the-barbecue/)[^1], and the entire Island Tour, and while 1999 doesn’t have an obvious *Phish* candidate, Trey’s TAB tour ended up playing the same agenda-setting role.
 

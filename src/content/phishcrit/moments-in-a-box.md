@@ -21,11 +21,11 @@ listen:
     url: "https://www.youtube.com/watch?v=y7tnWmU5C3M"
 substackUrl: "https://phishcrit.substack.com/p/moments-in-a-box"
 ---
-<figure><img src="/phishcrit/images/moments-in-a-box/a3b932156b.webp" alt="" loading="lazy" width="512" height="384" /></figure>
-
 Since [we last visited the UIC Pavilion](/phishcrit/setlist-storytelling/) back in the earliest days of the Substack era of this project, it has become almost literally my home venue. Earlier this year, I took a job at University of Illinois Chicago, and while I’m warming up lunch in my office kitchen, I can look down on the arena just two blocks away. I won’t say that I took the job because I’d seen my favorite band five times on the school’s basketball court, but it definitely played a subtle influence – I realized shortly after my first Zoom job interview that I had [a framed poster](https://i0.wp.com/www.phanart.net/wp-content/uploads/2011/11/UIC-Train.jpg?ssl=1) from the 2011 UIC run hanging above and behind my head. 
 
 When Phish scheduled their inaugural run at the United Center this fall, I was a little bummed that they weren’t coming back to what is now the Some-Kinda-Bank Arena. It made sense; if Phish is only going to play three shows in the Midwest in an entire dang calendar year, they go with the 23,500-capacity NBA arena instead of the Missouri Valley Conference stop less than half its size. But I’d argue that UIC Pavilion is one of the under-the-radar classic Phish venues, and certainly the one best suited for the band within the Chicago city limits.
+
+<figure><img src="/phishcrit/images/moments-in-a-box/a3b932156b.webp" alt="" loading="lazy" width="512" height="384" /></figure>
 
 Yeah, that’s a bit of gerrymandering to eliminate Rosemont Horizon/Allstate Arena, but the neighborhood campus atmosphere on Chicago’s Near West Side is so much better than the scummy airport-and-casino suburb. 3.0 Phish made a habit out of playing Northerly Island, a nice enough lakeside amphitheater if it doesn’t [suddenly hurricane](https://phish.net/setlists/phish-july-19-2013-firstmerit-bank-pavilion-at-northerly-island-chicago-il-usa.html) and leave an evacuated sold-out crowd a mile from shelter, but outdoor versus indoor isn’t a fair fight. The United Center this fall was better than expected, particularly in the acoustics department, but it’s still cavernous and ringed by a concourse with the exact same feel as an airport terminal.
 

@@ -19,6 +19,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { parseHTML } from 'linkedom';
 import TurndownService from 'turndown';
+import { moveLeadImages } from './lead-images.mjs';
 
 // ---------- args ----------
 const args = Object.fromEntries(process.argv.slice(2).reduce((acc, a, i, all) => {
@@ -265,7 +266,13 @@ function convertPost(row) {
     md += '\n\n' + [...notes.entries()].sort((a, b) => a[0] - b[0])
       .map(([n, html]) => `[^${n}]: ${td.turndown(html).replace(/\n+/g, ' ')}`).join('\n');
   }
+  md = md.replace(/^#{1,6} \*\*(.+?)\*\*\s*$/gm, '## $1') // bold-wrapped headings; essay headings are h2
+    .replace(/^# /gm, '## ');
   md = md.replace(/\n{3,}/g, '\n\n').trim() + '\n';
+  // Lead image(s) move from the top to after the 2nd plain paragraph (see lead-images.mjs).
+  const lead = moveLeadImages(md);
+  md = lead.md;
+  if (lead.stuck) warn.push('lead image left at the top: no break between two plain paragraphs');
   return { md, setlist, listen, phishin, warn, noteCount, internal };
 }
 

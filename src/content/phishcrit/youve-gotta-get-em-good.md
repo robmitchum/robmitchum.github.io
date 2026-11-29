@@ -19,13 +19,13 @@ listen:
     url: "https://phish.in/1998-11-02"
 substackUrl: "https://phishcrit.substack.com/p/youve-gotta-get-em-good"
 ---
-<figure><img src="/phishcrit/images/youve-gotta-get-em-good/e946183f66.webp" alt="" loading="lazy" width="1200" height="672" /></figure>
-
 As October repeatedly showed, Phish was always a little awkward and ineffective when it came to convincing people to buy their albums. But when it came to selling concert tickets, nobody did it better. When [this year got started](/phishcrit/island-time/), I ran down all the reasons why 1998 is special, but I forgot to include a vague allusion to this show, which I’d argue is the greatest Phish prank ever – and the most lucrative. After 11/2/98, no proper Phish fan would ever make the mistake of skipping a show, even – especially – on a Monday night in Utah. 
 
 According to Parke Puterbaugh’s biography, the band had only filled about a quarter of Salt Lake City’s E Centre, as most touring fans nursed their Halloween hangovers or drove straight to Denver on the 4th. Crew member[^1] Eric Larson recalled: “Brad \[Sands\] and I immediately ran to Trey and said, ‘There’s only 3,200 people here! You’ve gotta hurt ’em! You’ve gotta get ’em good! And he said, ‘Well, what can I do?’ And Brad and I looked at each other and said, “I think it’s time for *Dark Side Of The Moon*!’ And Trey said, ‘Okay, we’ll do *Dark Side*. Get the band.” 
 
 With ninety minutes to spare before show time, Phish rehearsed Pink Floyd’s classic LP, then ran through it again at setbreak. I love to think about the logistics – did Paul Languedoc need to scrounge up a CD to play the sound effects from “Speak to Me” and “Time” over the PA? Did Kuroda scramble some special lights routines or just wing it…surely he figured out something for “Any Colour You Like” at least? After four years of escalating Halloween expectations and preparations, was it a relief to revert back to an impromptu, guerilla version of the musical costume gag?
+
+<figure><img src="/phishcrit/images/youve-gotta-get-em-good/e946183f66.webp" alt="" loading="lazy" width="1200" height="672" /></figure>
 
 It’s pretty sloppy, of course, but the fact they could pull it off at all is absurd. They’re pretty much playing it from muscle memory, *Dark Side* being an album that any teenager born in the 60s or 70s could recite by heart. We’ve talked a lot about Phish carrying on (and subverting) the traditions of classic rock, and there’s maybe no album deeper in that genre’s DNA than *Dark Side of the Moon*. But it’s more than just remembering the words and the chords, as Phish still manages to capture the smallest of details – everything from David Gilmour’s iconic guitar tone to Fishman doing one of the sound bites in accent before “Great Gig in the Sky” to the correctly timed (on the second attempt) “woah-oh-oh-oh” backing vocal in “Brain Damage.” 
 

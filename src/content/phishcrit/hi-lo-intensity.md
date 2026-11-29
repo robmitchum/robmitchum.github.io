@@ -19,13 +19,13 @@ listen:
     url: "https://phish.in/1998-11-18"
 substackUrl: "https://phishcrit.substack.com/p/hi-lo-intensity"
 ---
-<figure><img src="/phishcrit/images/hi-lo-intensity/0586d7fb4a.webp" alt="" loading="lazy" width="640" height="360" /></figure>
-
 A slight shift in the essay project this fall is a new setting where I do some of my research: the gym. The bulk of my listening time for shows used to take place on a very long commute, but in part due to the job change [mentioned here](/phishcrit/moments-in-a-box/), that time spent in Chicago traffic has happily shrunk. Recently, I decided to use some of those bonus minutes on doing something about my doughy mid-40s body, rolling up to the rec center for a little bit of strength training and cardio three times a week. 
 
 Since I’m not interested in whatever Skip Bayless or Pat McAfee are blathering about on the gym TVs, I’ve had these fall shows in my earbuds…with mixed results. Occasionally I’ll luck out with something high-energy like the [10/30 second set](/phishcrit/holiday-residency/) or the [Van Andel Halley’s](/phishcrit/the-comets-path/) to help me power through my reps. But other times I’ll queue up a show sight unseen and get tonight’s first set, where I find myself looking for some audio motivation while holding a plank and I receive Lawn Boy and Love Me back-to-back. At least I wasn’t doing deadlifts[^1] during the encore.
 
 There are eras of Phish that would be very effective workout supplements. You could go with any lightning-fast early-90s show – where the band itself was often doing heavy cardio as they played – or a Fall 95 show full of sprinting-through-a-brick-wall jams. Fall 97 is somehow equally well suited for mind and body, with the groove-based improv providing a steady metronome for a long elliptical sesh. But Fall 98 is often laughably bad for gym listening, even when I’m usually loving the sounds back at home. 
+
+<figure><img src="/phishcrit/images/hi-lo-intensity/0586d7fb4a.webp" alt="" loading="lazy" width="640" height="360" /></figure>
 
 That’s sort of related to the set flow issues I’ve been a broken record about these last few shows, and Greenville isn’t a comeback on that front. That Moma > Albuquerque in the middle of the second set is a real speedbump, a late-show Fluffhead is always tough to work around, and the Zero closer is a hat on a hat. They’re jumping around to whatever equipment is unoccupied, instead of a disciplined focus on a particular muscle area.
 

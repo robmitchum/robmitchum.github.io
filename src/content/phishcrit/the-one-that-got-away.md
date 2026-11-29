@@ -21,11 +21,11 @@ listen:
     url: "https://www.youtube.com/watch?v=ioH9mIB_vDE"
 substackUrl: "https://phishcrit.substack.com/p/the-one-that-got-away"
 ---
-<figure><img src="/phishcrit/images/the-one-that-got-away/aa8008f428.webp" alt="" loading="lazy" width="1360" height="1016" /></figure>
-
 After the trauma of missing out on [Dayton ‘97](/phishcrit/so-stupendous/), I made a rule for myself: If Phish came anywhere within a five-hour drive, I would go. In Fall ‘98, the band called my bluff and scheduled 6 shows in 8 nights within that radius around Ann Arbor, and I dutifully sent in a large postal money order for my most ambitious tour yet. It laid out all too perfectly – I could start at home in Chicago, get back to campus for a few classes before a quick trip over to Grand Rapids and back, then do a reasonable circuit around Ohio for the second weekend. 
 
 It was too good to be true; you may have noticed yesterday that I very carefully worded my participation in this week of shows. The day that the UIC run started, my girlfriend’s grandfather died, and even to my dumb 19-year-old self it was clear that I should skip the show and comfort her. It was one thing to ditch a few college classes, but insisting to my partner that I couldn’t miss one of the *six* shows I was scheduled to see that week seemed like a real bad idea. Reader, it was the right call, as she’s now my beloved wife. But oh, what a price to pay!
+
+<figure><img src="/phishcrit/images/the-one-that-got-away/aa8008f428.webp" alt="" loading="lazy" width="1360" height="1016" /></figure>
 
 The next morning, I vividly remember the emotional roller coaster of checking the setlist between the cracks of my fingers. My Soul opener? Phew, I guess the boys were sympathetic to my absence. Mike’s Song in the two-slot? Not fair, but the Mike’s Groove filling is a run of ‘98 regulars (including a [chillout zone](/phishcrit/relaxation-space/)) that I was very likely to catch in the days to come. Now let’s take a big sip of coffee and scroll down to the second set…uh-oh. No. Noooooooo.
 

@@ -19,11 +19,11 @@ listen:
     url: "https://phish.in/1998-10-30"
 substackUrl: "https://phishcrit.substack.com/p/holiday-residency"
 ---
-<figure><img src="/phishcrit/images/holiday-residency/eabd522fa4.webp" alt="" loading="lazy" width="1080" height="1493" /></figure>
-
 1998 reflected a major shift in the Halloween tradition. The last three times Phish did their musical costume show on the holiday, it was just a date in the middle of the broader tour, with the location dictated by what part of the country they found themselves in as October ended. Glens Falls, Rosemont, Atlanta – none of these were particularly special cities or venues before they became the site of a legendary holiday show, they were just not too far away from the date before and the date after. 
 
 But placing the ‘98 Halloween stop amid two nights in Vegas was clearly meant to heighten the occasion. Phish pulled out all the stops in their [1996 tour closer](/phishcrit/what-doesnt-stay/) on the Strip, and while the [1997 Vegas stop](/phishcrit/tainted-treats/) came too early in the tour to share in the full fireworks of that fateful fall, it auditioned the near-Strip Thomas & Mack Center as a suitable venue for the traveling Phish circus. Dionysian Productions doubled-down there the next year, marking the first time that Phish wouldn’t have a night off to prepare for their Halloween hijinks. From this point on, whether it was part of a festival or in Las Vegas or its East Coast equivalent, Halloween would be a multi-night affair. 
+
+<figure><img src="/phishcrit/images/holiday-residency/eabd522fa4.webp" alt="" loading="lazy" width="1080" height="1493" /></figure>
 
 I wrote [four years ago](/phishcrit/bag-of-nerves/) (sheesh!) about the highly variable pre-holiday jitters of the show preceding Halloween; sometimes, as in 1994, it produces slap-happy magic, sometimes it’s [a warm-up session](/phishcrit/the-human-clue/) with a guest performer, sometimes it’s [somewhere in-between](/phishcrit/anticipation/)[^1]. But those shows all took place on October 29th, and it wasn’t clear what scratching the off-day would do to Phish’s Halloween preparations. Add in that the fall tour practically starts with the Halloween run, if you don’t count the unorthodox appearances sprinkled around October, and it only deepens the uncertainty.
 

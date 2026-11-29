@@ -19,13 +19,13 @@ listen:
     url: "https://phish.in/1997-11-19"
 substackUrl: "https://phishcrit.substack.com/p/break-it-down-break-it-down"
 ---
-<figure><img src="/phishcrit/images/break-it-down-break-it-down/0ead656687.webp" alt="" loading="lazy" width="720" height="423" /></figure>
-
 If ever there was a show to provide evidence to [yesterday’s theory](/phishcrit/evolution-by-jerks/) that “less travel” helped unlock the magic of Fall 97, it’d be this one. Since the last show, the band (and likely more than a few depraved fans) drove 935 miles from Denver to Champaign, and to make it to the next stop in Hampton they’ll burn 823 miles more of gasoline. The University of Illinois campus was an unlikely Central Time Zone pit stop, skipping the Windy City entirely for the second straight tour. It almost seems incidental, like they just had to play a show *somewhere* to give the drivers a brief respite.
 
 So you’d forgive them a phoned-in Wednesday night, but instead: this show rules[^1]. It’s really the perfect follow-up to what happened in Denver, not replicating the moves of that pivotal show but fanning the flames of inspiration in surprising new directions. The first set looks like a reversion to the grab-bag openers pre-11/17, but the funk virus has started to infect unlikely victims – here, the last three minutes of Gin and Trey’s solo in Funky Bitch. Limb By Limb and Theme both get slightly unorthodox readings, before Fee provides the night’s most surprising Type II moment, a few extra minutes of delicate harmonics with Fishman sneak-previewing the Meatstick. 
 
 But it’s the second half that is the most significant post-Denver development. After a few bold but spotty attempts at crafting dense, short, narrative-packed sets of 60-ish minutes and 4-or-5 songs early in the tour, Phish cracks the formula tonight with a quartet that is both aesthetically satisfying on paper and perfectly paced in practice. 2001 > Wolfman’s > Makisupa > Taste. What more do you need?
+
+<figure><img src="/phishcrit/images/break-it-down-break-it-down/0ead656687.webp" alt="" loading="lazy" width="720" height="423" /></figure>
 
 The key to why these 66 minutes hold together where earlier sets of song scarcity didn’t comes down to Phish sacrificing one of their most cherished qualities: multiplicity. In their admiration for chameleonic artists such as Zappa and Ween and their oft-confessed obsession with freeform college radio in their teenage years, Phish has always put a premium on eclectic taste and skill. From their earliest days to the mid-90s, their shows often felt partially like proud demonstrations of just how many genres they had mastered, moving effortlessly through rock, bluegrass, reggae, blues, barbershop, prog, and many other sections of the record store.
 

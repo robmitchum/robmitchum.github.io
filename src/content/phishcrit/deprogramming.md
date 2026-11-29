@@ -19,11 +19,11 @@ listen:
     url: "https://phish.in/1998-10-29"
 substackUrl: "https://phishcrit.substack.com/p/deprogramming"
 ---
-<figure><img src="/phishcrit/images/deprogramming/68a50d3c3d.webp" alt="" loading="lazy" width="1300" height="620" /></figure>
-
 After a month of new-album campaigning and unusual show formats, Phish finally made it back to more comfortable turf. But this is a weird in-betweener of a tour opener: the only outdoor show on an otherwise indoor tour, at a smaller-than-demand venue (around 6,000 capacity at the time), and scheduled in front of the hotly-anticipated Vegas Halloween run. If it wasn’t for the historic and intimate setting, it might have been an older twin to the famously under-attended show in Salt Lake City on the other side of the Sin City stop.
 
 Even in front of a “normal” crowd for the first time in 2.5 months, it takes Phish a while to shake off record promo mode. In the opening set, they play four songs from *Story of the Ghost* and two of the Bridge School acoustic debuts, as though it were a reshoot for *Sessions on West 54th*. What’s more, all of them are played well within the box – don’t be fooled by the double figures on Limb By Limb, it’s only that long because Fishman skimps on his solo outro and Trey asks him to do it again while he fetches his acoustic. 
+
+<figure><img src="/phishcrit/images/deprogramming/68a50d3c3d.webp" alt="" loading="lazy" width="1300" height="620" /></figure>
 
 All that playing to TV and multi-band festival crowds has painfully condensed most of the *Story of the Ghost* songs, and it turns out that economy is hard to unlearn. Birds of a Feather is the poster child for this phenomenon, making a startling decline since its Island Tour debut, the inverse of the usual Phish song settling-in. The first two versions in Nassau and Providence were expansive and challenging right out of the box, playing a central role in defining what appeared to be the band’s next direction.
 
