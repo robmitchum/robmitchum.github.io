@@ -8,7 +8,7 @@ name: PhishCrit migration (enrich)
 on:
   push:
     branches: ['phishcrit-migration*']
-    paths: ['src/content/phishcrit/**', 'scripts/phishcrit/**', '.github/workflows/phishcrit-enrich.yml']
+    paths: ['src/content/phishcrit/**', 'scripts/phishcrit/**', 'src/lib/song-match.js', '.github/workflows/phishcrit-enrich.yml']
   workflow_dispatch:
 
 permissions:
