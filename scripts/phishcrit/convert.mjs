@@ -171,39 +171,64 @@ function convertPost(row) {
 
   // ---- footnotes: "* - note" paragraphs at the end, markers in the text ----
   const notes = new Map();
+  const found = [];
   for (const p of [...main.querySelectorAll(':scope > p')].reverse()) {
     const t = text(p);
     const m = t.match(NOTE_RE);
-    if (!m) { if (notes.size) break; else continue; }
+    if (!m) { if (found.length) break; else continue; }
     p.querySelectorAll('a[href]').forEach((a) => a.setAttribute('href', rewriteHref(a.getAttribute('href'))));
     const html = p.innerHTML.replace(/^\s*(<[^>]+>)*\s*\*+\s*[-–—:]?\s+/, (all, tag) => tag ?? '');
-    notes.set(m[1].length, html);
+    found.unshift({ n: m[1].length, html });
     p.remove();
   }
+  // Labels should run *, **, ***…; if they don't (e.g. two notes both "*"), number them in order.
+  if (found.some((f, i) => f.n !== i + 1)) {
+    warn.push(`CHECK: footnote labels were ${found.map((f) => '*'.repeat(f.n)).join(' ')}; numbered them in order`);
+    found.forEach((f, i) => (f.n = i + 1));
+  }
+  for (const f of found) notes.set(f.n, f.html);
   let noteCount = 0;
   if (notes.size) {
     const walker = document.createTreeWalker(main, 4 /* NodeFilter.SHOW_TEXT */);
     const textNodes = []; while (walker.nextNode()) textNodes.push(walker.currentNode);
-    const used = new Set();
-    const nextFree = () => [...notes.keys()].sort((a, b) => a - b).find((k) => !used.has(k));
+    // Two passes: first the marker whose star count matches a note (its first occurrence),
+    // then any leftover markers get the notes still unused, in order (flagged as a guess).
+    // A leftover with no note to take is a stray asterisk and is dropped (flagged).
+    const MARK = /(\S)(\*{1,6})(?=[\s.,;:!?)”’"'…–—\u00a0]|$)/g;
+    const MARK_START = /(^|\S)(\*{1,6})(?=[\s.,;:!?)”’"'…–—\u00a0]|$)/g;
+    const hits = []; // { tn, index, len, n }
     for (const tn of textNodes) {
       if (tn.parentNode?.closest?.('figcaption, a[href]')) continue;
-      // A marker can follow a word or punctuation in the same text node, or sit at the
-      // start of a node right after a link / italics ("</em>**").
-      const re = tn.previousSibling ? /(^|\S)(\*{1,6})(?=[\s.,;:!?)”’"'…–—\u00a0]|$)/g : /(\S)(\*{1,6})(?=[\s.,;:!?)”’"'…–—\u00a0]|$)/g;
-      tn.textContent = tn.textContent.replace(re, (all, prev, stars) => {
-        let n = stars.length;
-        if (!notes.has(n)) return all;
-        if (used.has(n)) {
-          // Same marker used twice: assume a typo and give it the next unused note.
-          const k = nextFree();
-          if (k === undefined) return all;
-          warn.push(`CHECK: marker ${'*'.repeat(n)} appears twice; matched the second one to note ${'*'.repeat(k)}, please check`);
-          n = k;
-        }
-        used.add(n); noteCount++;
-        return `${prev}FNREF${n}FNEND`;
-      });
+      const re = new RegExp((tn.previousSibling ? MARK_START : MARK).source, 'g');
+      const txt = tn.textContent;
+      for (const m of txt.matchAll(re)) {
+        const at = m.index + m[1].length;
+        // Literal emphasis like "*special*" or "**that show**": an opening run of the same
+        // length at a word start earlier in this text, with no other asterisk in between.
+        const before = txt.slice(0, at);
+        const open = before.lastIndexOf(m[2]);
+        if (open >= 0 && (open === 0 || /[\s(“"'‘—–-]/.test(before[open - 1])) && /\S/.test(before[open + m[2].length] ?? '') && !before.slice(open + m[2].length).includes('*')) continue;
+        hits.push({ tn, at, len: m[2].length, n: m[2].length });
+      }
+    }
+    const used = new Set();
+    const assign = new Map(); // hit → note number (or 0 = stray)
+    for (const h of hits) if (notes.has(h.n) && !used.has(h.n)) { assign.set(h, h.n); used.add(h.n); }
+    for (const h of hits) {
+      if (assign.has(h)) continue;
+      const k = [...notes.keys()].sort((a, b) => a - b).find((x) => !used.has(x));
+      if (k !== undefined) { assign.set(h, k); used.add(k); warn.push(`CHECK: marker ${'*'.repeat(h.n)} had no note of its own; matched it to note ${'*'.repeat(k)}, please check`); }
+      else { assign.set(h, 0); warn.push(`CHECK: stray marker ${'*'.repeat(h.n)} with no note left; removed`); }
+    }
+    // Apply right-to-left per text node so offsets stay valid.
+    for (const tn of new Set(hits.map((h) => h.tn))) {
+      let t = tn.textContent;
+      for (const h of hits.filter((x) => x.tn === tn).sort((a, b) => b.at - a.at)) {
+        const n = assign.get(h);
+        t = t.slice(0, h.at) + (n ? `FNREF${n}FNEND` : '') + t.slice(h.at + h.len);
+        if (n) noteCount++;
+      }
+      tn.textContent = t;
     }
     for (const n of notes.keys()) if (!used.has(n)) warn.push(`CHECK: footnote ${'*'.repeat(n)} has no marker in the text (left at the end)`);
   }

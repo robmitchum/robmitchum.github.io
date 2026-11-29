@@ -48,11 +48,11 @@ Yes, it appears this fateful Wednesday night on the campus of Appalachian State 
 > In retrospect, Robertson notes that, although there was chaos and at times the potential for someone to get hurt, the Phish crowd was never violent, just very eager to see the show.
 
 ---
-<figure><img src="/phishcrit/images/were-coming-to-your-town/4428d4c3e1.webp" alt="" loading="lazy" width="1280" height="960" /></figure>
-
 Canonically, the first really tough Phish ticket was six days later, for the aforementioned Halloween show at the Glens Falls Civic Center. But even for this midweek stop in northwestern North Carolina, it sounds like demand was well above supply. The last time Phish had played in the state, just 4 months earlier, they had booked the Walnut Creek Amphitheater in Raleigh, which holds over 20,000 people. Even if that night was [severely undersold](/phishcrit/tickets-available-at-the-box-office-d32468da4956/), the jump down to a 3,500-cap college gym with students taking tickets at the door seems ill-advised. 
 
 A recurring theme of my essays this past week has been the quantum state of the band between big-league and bush-league in late 1994 — [10/21](/phishcrit/caged-ungulate/) demonstrated how the music had outgrown the size of the typical venue the band was still playing outside of their home region, and [10/23](/phishcrit/bluff-in-a-band-shell/) talked about the aspirational arena-rock image they’d project on *A Live One*. The tales of this night at Appalachian State completes the trilogy by demonstrating how the logistics of Phish hadn’t kept up with the band’s sudden burst of popularity. 
+
+<figure><img src="/phishcrit/images/were-coming-to-your-town/4428d4c3e1.webp" alt="" loading="lazy" width="1280" height="960" /></figure>
 
 We’re still nine months away from the Grateful Dead’s final show, the moment, according to the old heads, when things really started getting nuts on Phish tour. But we’re already entering the era where the tape alone can’t tell the full story of a night on tour — it doesn’t give us the mood of the scene outside the venue, and how that influenced the music that unfolded inside the doors or gates. Case in point, a pretty good, if unremarkable, Antelope takes on an added tinge of darkness knowing that it happened shortly after a bunch of wooks bum-rushed the doors. 
 
