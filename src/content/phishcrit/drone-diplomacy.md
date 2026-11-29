@@ -6,6 +6,7 @@ showDate: "1999-12-16"
 showLine: "12/16/99 – Raleigh, NC – Reynolds Coliseum"
 city: "Raleigh, NC"
 venue: "Reynolds Coliseum"
+tour: "Winter 1999"
 setlist:
   - set: "SET 1"
     text: "Wilson > Chalk Dust Torture, Lawn Boy, Limb By Limb, Horn, Back on the Train, Roggae, Heavy Things, Camel Walk, Possum"
@@ -18,7 +19,7 @@ listen:
     url: "https://phish.in/1999-12-16"
 substackUrl: "https://phishcrit.substack.com/p/drone-diplomacy"
 ---
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/9d44ba3d-8224-40b4-a313-406dd72a05d6_800x510.jpeg" alt="" width="800" height="510" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/drone-diplomacy/0ef7b9d19f.webp" alt="" loading="lazy" width="800" height="510" /></figure>
 
 As someone who has been arguing for Phish’s indie rock bonafides for decades, I was delighted to find them included on the recent *[Cardinals at the Window](https://cardinalsatthewindow.bandcamp.com/album/cardinals-at-the-window-2)* [compilation](https://cardinalsatthewindow.bandcamp.com/album/cardinals-at-the-window-2). Assembled as a benefit for the western North Carolina communities damaged by this summer’s Hurricane Helene, the digital album is an exhaustive who’s who of the modern indie scene, with youngsters like MJ Lenderman and King Gizzard, Peak Pitchfork faves like Real Estate and Les Savy Fav, and old heads like REM and Jeff Tweedy. And there, tucked at the very end of the 136-track playlist like they were trying not to scare off any potential donors, is Phish.
 
@@ -38,7 +39,7 @@ If you want to find the Phish improvisation closest to how those groups sound, y
 
 It’s certainly a better crossover candidate than Raleigh’s *other* big jam. Don’t get me wrong, it’s a great Tweezer, and it’s nice to hear our special boy back in form after a mostly disappointing 1999 campaign. But straight talk: Tweezer has very stupid lyrics, and even the Phish-skeptical who somehow make it past the first five minutes would likely be reaching for the skip track button with all the bass-poppin’ in the initial jam – post-rock can be a lot of things, but rarely is it this funky. And even if they stick around, my imagined snobs might not appreciate the expert build of the jam’s second half, from quiet microfunk up to triumphant rafter-rattling climax, as it’s music designed for venues much bigger than indie bands typically frequent.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/e4a96376-e7f7-48e1-a143-647e1c06326a_831x301.jpeg" alt="" width="831" height="301" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/drone-diplomacy/a10552054f.webp" alt="" loading="lazy" width="831" height="301" /></figure>
 
 I used to be the internet’s biggest advocate for indiejam, but I’ve mostly grown tired of the campaign – appreciation for the Dead is now completely established, but the jamband reappraisal mostly stopped short of critically rehabilitating Phish[^3]. Then again, there are still people to convert. Like Grayson Haver Currin, a fellow Pitchfork alum I knew mostly as an appreciator of experimental music, who just wrote [the best mainstream Phish profile in years](https://www.gq.com/story/four-days-with-phish), maybe ever. Currin, one of the curators of *Cardinals at the Window*, was surely responsible for Phish’s invite to this cool-kid party. But once there, the Raleigh Sand is the track that has to break the ice, and I’m hopeful it will for at least a couple open minds who make it to track 136.
 

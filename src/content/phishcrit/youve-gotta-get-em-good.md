@@ -6,6 +6,7 @@ showDate: "1998-11-02"
 showLine: "11/2/98 – West Valley City, UT – E Centre"
 city: "West Valley City, UT"
 venue: "E Centre"
+tour: "Fall 1998"
 setlist:
   - set: "SET 1"
     text: "Tube -> Drowned -> Jesus Just Left Chicago, Driver, Bittersweet Motel, Limb By Limb, Wading in the Velvet Sea > Sample in a Jar"
@@ -18,7 +19,7 @@ listen:
     url: "https://phish.in/1998-11-02"
 substackUrl: "https://phishcrit.substack.com/p/youve-gotta-get-em-good"
 ---
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/8f45a264-63a9-4744-9762-cc999e9a2352_1200x672.png" alt="" width="1200" height="672" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/youve-gotta-get-em-good/e946183f66.webp" alt="" loading="lazy" width="1200" height="672" /></figure>
 
 As October repeatedly showed, Phish was always a little awkward and ineffective when it came to convincing people to buy their albums. But when it came to selling concert tickets, nobody did it better. When [this year got started](/phishcrit/island-time/), I ran down all the reasons why 1998 is special, but I forgot to include a vague allusion to this show, which I’d argue is the greatest Phish prank ever – and the most lucrative. After 11/2/98, no proper Phish fan would ever make the mistake of skipping a show, even – especially – on a Monday night in Utah. 
 
@@ -38,7 +39,7 @@ The following Drowned is superb, making for the best opening half hour to a show
 
 The only thing not to like about 11/2/98 is the theory, quickly circulated online, that covering *Dark Side* was a “makeup” for choosing the comparatively obscure *Loaded* for Halloween. It’s assuredly bullshit – anyone with ears can tell that the band’s enthusiasm for the Velvet Underground record left no room for regret, and playing an obvious choice on Halloween (and there was no more obvious fan-favorite choice than *Dark Side of the Moon*) is antithetical to Phish’s usual decision-making. Instead of a mistake and an apology, the back-to-back album covers are a superb example of Phish inverting the classic rock canon – giving a flawed album the arena-rock treatment it aspired to but never achieved, and making the meticulously assembled and endlessly over-analyzed masterpiece a loose, impromptu gag.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/e128897b-4b74-4518-be5e-3cc15aca2561_452x253.jpeg" alt="" width="452" height="253" loading="lazy"><figcaption>So few people made it to SLC, I can’t even find the PTBM ticket.</figcaption></figure>
+<figure><img src="/phishcrit/images/youve-gotta-get-em-good/3d8edccd4b.webp" alt="" loading="lazy" width="452" height="253" /><figcaption>So few people made it to SLC, I can’t even find the PTBM ticket.</figcaption></figure>
 
 “Greatest prank in Phish history” is a category with a lot of competition, and the Halloween season brings out the best of their mischief; Kasvot Växt, with its pre-planted [WFMU](https://blog.wfmu.org/freeform/2005/01/i-rokk-by-kasvot-vaxt.html) and [All Music Guide](https://www.allmusic.com/artist/kasvot-v%C3%A4xt-mn0003785115#biography) hoax posts, is a close second. But pulling *Dark Side* out of their pocket is a trick that no other band could pull off, both for technical reasons and for the sheer gall of even imagining it. Fifteen years into their career, Phish proved once and for all that you can’t take them for granted, and our bank accounts have suffered ever since.
 

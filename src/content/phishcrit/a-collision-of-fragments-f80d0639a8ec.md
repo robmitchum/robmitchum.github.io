@@ -6,9 +6,10 @@ showDate: "1994-07-16"
 showLine: "7/16/94 – North Fayston, VT – Summer Stage at Sugarbush"
 city: "North Fayston, VT"
 venue: "Summer Stage at Sugarbush"
+tour: "Summer 1994"
 substackUrl: "https://phishcrit.substack.com/p/a-collision-of-fragments-f80d0639a8ec"
 ---
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/927e3016-55d7-4067-8aa3-f6a939729ceb_481x414.jpeg" alt="" width="481" height="414" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/a-collision-of-fragments-f80d0639a8ec/fc5dd920c4.webp" alt="" loading="lazy" width="481" height="414" /></figure>
 
 ## **They look up in the sky…**
 

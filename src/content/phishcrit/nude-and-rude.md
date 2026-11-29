@@ -6,6 +6,7 @@ showDate: "1998-11-06"
 showLine: "11/6/98 – Madison, WI – Kohl Center"
 city: "Madison, WI"
 venue: "Kohl Center"
+tour: "Fall 1998"
 setlist:
   - set: "SET 1"
     text: "Possum, Wilson > Roggae, Maze, Meat > Sparkle > Split Open and Melt"
@@ -18,7 +19,7 @@ listen:
     url: "https://phish.in/1998-11-06"
 substackUrl: "https://phishcrit.substack.com/p/nude-and-rude"
 ---
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/68dd3180-2f73-46fd-9f4b-89ad025ebd3e_1556x1226.png" alt="" width="1456" height="1147" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/nude-and-rude/6779277b8d.webp" alt="" loading="lazy" width="1360" height="1072" /></figure>
 
 Call me an old fuddy-dud if you will, but I’ve never felt the urge to crash Phish’s stage, never mind *in the raw*. I’m more of the quiet observer type, and if I find myself within sight of the band, I’m going to do everything I can to not distract them from their work. Just being part of the invisible energy transfer back and forth between audience and band is enough for me. But especially now that all the shows are webcast, there’s a whole subset of fans who want to make themselves part of the show – I spent too much time at the United Center this fall distracted by this type hamming it up on the rail.
 
@@ -32,7 +33,7 @@ One can only speculate about the band’s role in this shift, though there are a
 
 It was “the party right next to the band room,” Trey explained – the original concept being a way to thwart the isolation and loneliness of an arena tour and give the band a place to hang out with their inner circle – but it quickly turned into something darker. “It used to be friends, family, and music geeks standing around and chatting about music or whatever,” Tom Marshall told the biographer. “Then it became rich kids with drugs who were disappearing with the band members into the bathroom to turn them on.”
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/255a1cc6-a7a0-49e3-a531-adb48a3a92d9_520x286.jpeg" alt="" width="520" height="286" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/nude-and-rude/fb6b92f58f.webp" alt="" loading="lazy" width="520" height="286" /></figure>
 
 But there’s a classic chicken-and-egg blame game here. Phish doesn’t sound the least bit addled in this Madison show; the playing is sharp and honestly *too* focused for my taste. It’s the scene surrounding them that’s showing signs of going one toke over the line – not just in the nude stage-crashing, but in whatever inspired the Makisupa with the “university rent-a-cop” keyword and the noxious sound of glowsticks clunking against the band’s instruments in Hood. By 1998, Phish had officially won the battle to be the Dead’s successor, and part of their reward was attracting the negative elements that had plagued Dead tour in the early part of the decade, now with the added influence of club drugs leaking over from the thriving rave world. 
 

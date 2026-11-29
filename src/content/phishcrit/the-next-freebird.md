@@ -6,6 +6,7 @@ showDate: "1995-12-11"
 showLine: "12/11/95 – Portland, ME – Cumberland County Civic Center"
 city: "Portland, ME"
 venue: "Cumberland County Civic Center"
+tour: "Fall 1995"
 setlist:
   - set: "SET 1"
     text: "My Friend, My Friend > Ha Ha Ha, Stash, Prince Caspian, Reba, Dog Log, Llama, Dog Log, Tube, McGrupp and the Watchful Hosemasters, Julius > Cavern"
@@ -18,7 +19,7 @@ listen:
     url: "http://phish.in/1995-12-11"
 substackUrl: "https://phishcrit.substack.com/p/the-next-freebird"
 ---
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/60af80a7-a50e-4345-a454-92e8e0ebb022_638x450.jpeg" alt="" width="638" height="450" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-next-freebird/a3a29ff95e.webp" alt="" loading="lazy" width="638" height="450" /></figure>
 
 It’s not always a given that the Big Moments we look back on in Phish history felt that way immediately at the time. But the Albany YEM must have felt pretty momentous even to the band, because tonight at the Four C’s has all the pressure release of the day after the big game or the final exam. You know you’re in for some hijinks when the streaming site lists three different “Banter” tracks in the first set. 
 
@@ -32,9 +33,9 @@ I didn’t just make that track because I’m bored and out of ideas at the end 
 
 I’ve been so into the Bowie intros of this tour that I thought for sure they must be getting longer. But the data doesn’t back me up — that’s right, you’re getting both a poorly-crossfaded mix and graphs in this one. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3165403d-363b-4da7-be8a-8b28d7110110_649x575.png" alt="" width="649" height="575" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-next-freebird/744a761d8b.webp" alt="" loading="lazy" width="649" height="575" /></figure>
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4d177e83-d8ef-4666-88ab-d0c843864e6b_649x575.png" alt="" width="649" height="575" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-next-freebird/35490471e1.webp" alt="" loading="lazy" width="649" height="575" /></figure>
 
 Neither the length of the intro nor the percentage of the song spent in the intro have shown any upward trend between September and December, though the two longest intros (tonight and 11/21 in Winston-Salem) appear pretty late in the year. For every stretched-out, tantric Bowie intro, there’s a prematurely ended counterpart, like the very early first set Hampton version, or the previous performance at UMass. But the lengthier prologues do tend to line up with more notable Bowies overall — the 11/21 is the “Take Me To The River” sandwich, and the Fox and Austin versions, which both pass 3 minutes in the intro, are heaters.
 
@@ -44,7 +45,7 @@ A good experimental intro also exerts a positive influence on the Bowie jam prop
 
 This one splits the difference nicely, ramping in classic Bowie fashion, but reintroducing strange squelches of digital noise from the intro at 12:25 keeps it on its toes. They’re a periodic intrusion, until Trey harnesses some of that metallic, post-punky tone into an odd, Latin-tinged jam in the 14th minute, the rhythm echoing the percussion freakout of the beginning. It’s testimony to how texture is another knob they can turn to deepen a jam, another alternative route to the diminishing returns of Loud and Fast or Unrelenting Tension.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f3a9be21-7603-4c49-80dd-13e30235ef7a_1071x603.jpeg" alt="" width="1071" height="603" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-next-freebird/61c65dafd9.webp" alt="" loading="lazy" width="1071" height="603" /></figure>
 
 I’m not going to run all the numbers, but I suspect Bowie intros are only going to get longer; I may have personally witnessed the longest one of all at Deer Creek in 1997. But it’s less important how this approach developed within this particular song as it is how textural jamming infected many other parts of the catalog, offering the next turn out of cowfunk just as funk jams offered an exit from Golden God arena-rockin’. As 1995 comes to its triumphant final chapters, there are time laboratories to be found almost everywhere
 

@@ -6,6 +6,7 @@ showDate: "1995-10-17"
 showLine: "10/17/95 – New Orleans, LA – State Palace Theatre"
 city: "New Orleans, LA"
 venue: "State Palace Theatre"
+tour: "Fall 1995"
 setlist:
   - set: "SET 1"
     text: "Sample in a Jar, Stash, Uncle Pen, AC/DC Bag > Maze, Glide, Sparkle > Free, Strange Design, Amazing Grace"
@@ -18,7 +19,7 @@ listen:
     url: "http://phish.in/1995-10-17"
 substackUrl: "https://phishcrit.substack.com/p/tourist-trap"
 ---
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d12321ad-4740-4d74-8242-ca036ba5f848_1000x669.jpeg" alt="" width="1000" height="669" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/tourist-trap/e5f9bf6c57.webp" alt="" loading="lazy" width="1000" height="669" /></figure>
 
 Phish visits to New Orleans always strike me as a little awkward, a little stiff. After the band outgrew Tipitina’s — their early 90s home in NOLA — up through the present day, the performances have fallen into one of two categories: festival appearances or guest-heavy sets. In 1994, New Orleans got one of the horn section shows on 5/4 and a thoroughly unremarkable stop at Tulane on 10/14 (a show so boring it [stalled my essay project for a year](/phishcrit/the-essay-proof-show-25bf56a2785/)). In 1996, they’ll make their Jazzfest debut, a milestone that’s pretty mediocre musically (ditto their 2014 return). Beyond that, despite [many, many appearances](https://phish.net/setlists/city/New_Orleans/LA/USA#) by individual band members, Phish has largely avoided New Orleans as they criss-cross the country.
 
@@ -30,7 +31,7 @@ For most of the night, Phish plays like they’re cowed by these high local stan
 
 Unfortunately, the second appearance of the Phish/MMW super-septet doesn’t go quite as well as [the first](/phishcrit/style-transfer/). Keyboard Army provides the cover for MMW to get set up and the two bands don’t even bother with a song, launching right into 36 minutes of pure improvisation that occupies more than half the second set. It starts, oddly enough, with a Montana-like groove, then ebbs back and forth from free playing to more structured segments, moving through passages vaguely reminiscent of Ghost, “Foxy Lady,” and “Gypsy Queen.” 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/dfeb9316-c867-4053-8352-54e33125d408_1015x597.jpeg" alt="" width="1015" height="597" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/tourist-trap/4f5f1879c3.webp" alt="" loading="lazy" width="1015" height="597" /></figure>
 
 It’s fine, though it definitely overstays its welcome, and by the end offers a strong rebuttal to the old “what if they just came out and JAMMED, brah?” fantasy. It’s seven insanely talented people occasionally locking in but mostly playing tentatively, waiting for someone to take the lead, which never really happens. Structurally, it’s more similar to Trey, Fish, and Medeski’s Surrender to the Air, albeit a much tamer version, with musicians who are less experienced with free playing. It’s a swing at Trey’s perennial Sun Ra aspirations, but with an ensemble that hadn’t been relentlessly rehearsed into an effortless hivemind like an Arkestra, and without a strong, glitter-robed leader conducting.
 

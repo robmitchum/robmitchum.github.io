@@ -6,6 +6,7 @@ showDate: "1998-11-04"
 showLine: "11/4/98 – Denver, CO – McNichols Arena"
 city: "Denver, CO"
 venue: "McNichols Arena"
+tour: "Fall 1998"
 setlist:
   - set: "SET 1"
     text: "Buried Alive > Character Zero, Guyute > Bathtub Gin > Ya Mar, Birds of a Feather, Brian and Robert, Frankie Says -> David Bowie"
@@ -18,7 +19,7 @@ listen:
     url: "https://phish.in/1998-11-04"
 substackUrl: "https://phishcrit.substack.com/p/relaxation-space"
 ---
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/15fac580-d078-4457-8709-dae4c28b7261_1000x1636.webp" alt="" width="1000" height="1636" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/relaxation-space/637abfb162.webp" alt="" loading="lazy" width="1000" height="1636" /></figure>
 
 Compounding the misery of the theoretical fan who skipped Salt Lake City to go straight from Vegas to Denver, the latter show turned out to be “just” a normal 1998 Phish show. Trey promised as much [the day before](https://phish.in/1998-11-03) on the radio, when the DJ asked if they had any surprises in store for Colorado: “The surprise is that we’re not going to cover an entire album by a different band, at this point that’s a surprise…we’ll probably play a lot of stuff off our new album.” He sounds like he’s joking – the session is laden with sarcastic “*The Story of the Ghost* in record stores now!” type comments – but true to prophecy they do 5 of its tracks tonight as well as ‘98 regulars such as Gin, Piper, and Zero. 
 
@@ -30,7 +31,7 @@ Given those qualities, they were always going to be a challenge to translate to 
 
 It establishes an uneasy mood that feels genuinely fresh and interesting for Phish, and happily this version spends a lot more time in it than usual. Perhaps in celebration of its impromptu and unofficial birth in Denver, the band takes Frankie out to twice its normal length, with a mesmerizing jam that revisits the elusive free-floating sensation of [Lemonwheel late-night](/phishcrit/the-ring-of-fire/). Instead of getting restless waiting for a Denver Ghost sequel, you can hear the crowd ooh and ahh, a sure-fire sign that Kuroda was also inspired by this unorthodox soundscape. It’s that Fall 98 entropy emerging from within a song instead of intruding upon the usual course of a jam, and it feels wholly organic instead of disruptive.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/e7afa085-a2ae-4296-803a-e1d3f21103e4_550x196.jpeg" alt="" width="550" height="196" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/relaxation-space/efb5aead34.webp" alt="" loading="lazy" width="550" height="196" /></figure>
 
 But you can only keep that feeling afloat for so long in a rock and roll arena show, and after resolving to Bowie, the rest of the night abandons those eerily calm waters. The night’s other centerpiece jam – a lengthy second set Piper – is the inverse of the Frankie, the type of sound wall that sounds great in the room but gets tired fast on a washed-out AUD recording. It flies out of the slow build and rages for several minutes before finally taking a deep breath and finding some productive space, but basically just as a lead-in to a short (for the era) 2001 and a closing run of crowd-pleasers.
 

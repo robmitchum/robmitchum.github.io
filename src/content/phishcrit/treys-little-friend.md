@@ -6,6 +6,7 @@ showDate: "1999-12-04"
 showLine: "12/4/99 – Cincinnati, OH – Firstar Center"
 city: "Cincinnati, OH"
 venue: "Firstar Center"
+tour: "Winter 1999"
 setlist:
   - set: "SET 1"
     text: "Heavy Things, Simple > Ya Mar, Guyute, Tweezer > Dirt, Loving Cup"
@@ -18,7 +19,7 @@ listen:
     url: "https://phish.in/1999-12-04"
 substackUrl: "https://phishcrit.substack.com/p/treys-little-friend"
 ---
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/5e3a9909-0cf8-47be-a574-c8378f4359a9_1200x1121.png" alt="" width="1200" height="1121" loading="lazy"><figcaption>My very tiny photo from Sec. 206.</figcaption></figure>
+<figure><img src="/phishcrit/images/treys-little-friend/f9bd69c40f.webp" alt="" loading="lazy" width="1200" height="1121" /><figcaption>My very tiny photo from Sec. 206.</figcaption></figure>
 
 We’ve danced around it enough – It’s time to talk about Trey’s keyboard. For TAB tour back in May, Trey added a Yamaha AN1x synthesizer to his rig, occasionally featuring it on some silly, self-indulgent keyboard solos. But like a lot of TAB novelties, the keyboard transferred over to the Phish setup for the rest of the year, playing an increasingly prominent role in several landmark jams. I’ve lauded the Yamaha’s role in [Columbus](/phishcrit/chairman-of-the-boards/) and [Memphis](/phishcrit/event-horizon/), expressed annoyance with it in other shows, and declared the [Auburn Hills 2001](/phishcrit/destination-bound/) its definitive performance. But tonight’s Melt might be the most *prominent* usage of Trey synth in a month that represents its peak usage.
 
@@ -37,7 +38,7 @@ Thanks to the insane dude [devoted to recreating Trey’s 1999 guitar rig](https
 
 What all these settings share is that they’re not using a synthesizer in the classical sense of “let’s make a keyboard sound like other instruments” or even the secondhand nostalgia sense of using the poor imitations of early synths as a distinctive sonic palette itself. Trey’s more interested in the textural possibilities of the keyboard, and plays it more like a rhythm instrument than a melodic one. Just as he loves to set up bweeoooos and other guitar loops that are intentionally out of sync and look for those spontaneous accidents when they fall into phase, he often deploys his synth sounds as additional rhythms that antagonise the song as much as they complement it.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/edc22ddf-66cc-43a1-a4a6-d01d30c69c4d_1200x562.png" alt="" width="1200" height="562" loading="lazy"><figcaption>The thrilling conclusion to Ricky Martin vs. Phish. “A shared Hispanic heritage” always gets me.</figcaption></figure>
+<figure><img src="/phishcrit/images/treys-little-friend/1d704ce557.webp" alt="" loading="lazy" width="1200" height="562" /><figcaption>The thrilling conclusion to Ricky Martin vs. Phish. “A shared Hispanic heritage” always gets me.</figcaption></figure>
 
 There are practical reasons for this choice; it keeps him out of Page’s turf, for one. It also marks Trey’s keyboard as a clear successor of the mini percussion kit he used in 1995 and 1996, as it helps satisfy Trey’s drummer side without displacing Fishman[^1]. But the mini-kit was also actively intended to get Trey out of the driver’s seat and let the other three steer jams, an experiment that didn’t exactly work out – it took the stylistic shift of 1997 to push Phish towards true improv democracy – but one with its heart in the right place.
 
@@ -49,7 +50,7 @@ Tonight’s Melt is a worthy member of that club as well. The highlight of an ot
 
 Early on, it’s a testament to how far Mike, Fish and Page have come since 95-96 in terms of playing when Trey abandons his guitar. Page moves right into the foreground, multi-boarding on piano and droney organ, while Mike and Fish sharpen the Melt rhythm into a shiv. Then Trey’s patches grab the spotlight back – first The Slot Machine, then The Squeaky Toy, then a sci-fi pitch-shifted tone that echoes Mike’s bassline, then The Space Invader. They’re all layered on top of each other, which threatens the jam’s structural integrity a couple times, but it hangs on for dear life and sets up a triumphant return to guitar and the usual Melt jam structure.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/7138ed43-1c70-4526-bd0c-d69e73c23d66_1200x719.png" alt="" width="1200" height="719" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/treys-little-friend/2be7ef10e1.webp" alt="" loading="lazy" width="1200" height="719" /></figure>
 
 It’s a jam that highlights all the best and worst parts of Trey’s keyboard era, creating a sound that is unique to 1999 while also dancing along the edge of the bandleader’s worst ball hog tendencies. It’s also strangely prescient about Phish’s future – from the perspective of 2024, Trey’s use of the Yamaha AN1x sounds most like how Page uses his Nord Stage 2 in the modern era, triggering samples from the *Chilling, Thrilling Sounds of the Haunted House* set. Both are elements of Phish’s sound that I generally love, adding a strain of Plunderphonics pranksterism to their sonic mix. But it’s best used in moderation, which was not exactly Phish or Trey’s strong suit in 1999, making one of the defining sounds of the year also one of its most controversial.
 

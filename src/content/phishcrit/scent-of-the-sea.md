@@ -6,6 +6,7 @@ showDate: "1998-11-15"
 showLine: "11/15/98 – Murfreesboro, TN – Murphy Center"
 city: "Murfreesboro, TN"
 venue: "Murphy Center"
+tour: "Fall 1998"
 setlist:
   - set: "SET 1"
     text: "My Friend, My Friend, Ghost > Driver, Scent of a Mule, Cavern > Limb By Limb, Roggae > La Grange"
@@ -18,7 +19,7 @@ listen:
     url: "https://phish.in/1998-11-15"
 substackUrl: "https://phishcrit.substack.com/p/scent-of-the-sea"
 ---
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/d37d9c1e-e72f-4bf4-bd7a-46952a4e2eb9_1920x1440.jpeg" alt="" width="1456" height="1092" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/scent-of-the-sea/500eab29b7.webp" alt="" loading="lazy" width="1360" height="1020" /></figure>
 
 After two Ohio shows full of questionable setlist decisions, Phish brings out the big guns in this beautiful venue known as “The Glass House.” Just look at that murderer’s row in the second set – with the exception of the near-obligatory ballad spot, that’s a powder keg of improvisational opportunity. Perhaps the semi-rare second-set appearances of Jim and Stash, segued together no less, will provide the fireworks? Or maybe a smartly-packed Mike’s Groove, one that revives the ol’ Mike’s > Simple transition, will be the highlight. The possibilities are endless.
 
@@ -28,7 +29,7 @@ Set your expectations accordingly – these are miniature moments of exploration
 
 Velvet Sea saves its surprises for the very end. After a more robust Trey solo than the [lullabye in Chicago](/phishcrit/moments-in-a-box/) and the customary final return to the chorus, the band refuses to let the song go. Fishman chitters on his cymbal as Mike and Trey conduct a gentle dialogue, and what feels like an extended fadeout unexpectedly blossoms into a novel theme. Trey plays a lilting riff, Page shushes with his synth, and the band falls into the Siket Zone for a tantalizing two minutes. Fishman even teases the My Left Toe beat two times around at the very end, before Page thunders in with those Nicky Hopkins chords and they’re back to regularly scheduled programming.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/cd32664b-296d-4ed7-a61e-39d2e496055d_434x267.jpeg" alt="" width="434" height="267" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/scent-of-the-sea/ffceb1677c.webp" alt="" loading="lazy" width="434" height="267" /></figure>
 
 These passages might not even make for the best performances of the night – I want to give a little love to a predictably structured but excellent Ghost that spends its last four minutes in an exquisite cowfunk glide and a Stash that gets proper gnarly with the tension for a few minutes in the middle. As with the previous night in Cincinnati, none of the heavy hitters flop, exactly, they just kind of do what one expects them to do. Which is fine for somebody seeing their one Phish show on this tour, and less ideal for sickos like me. 
 
