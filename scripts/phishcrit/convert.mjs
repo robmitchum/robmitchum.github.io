@@ -62,7 +62,10 @@ const fullYear = (y) => { const n = Number(y); return n < 100 ? (n >= 80 ? 1900 
 function parseSubtitle(sub) {
   const out = { raw: sub };
   if (!sub) return out;
-  const parts = sub.split(/,\s*/);
+  // "6/17/94 — Milwaukee, WI" (dash after the date) and "Noblesville IN" (no comma before the state)
+  const norm = sub.replace(/^([^,]*?\d{1,2}\/\d{1,2}\/\d{2,4})\s+[—–-]\s+/, '$1, ')
+    .replace(/(^|,\s*)([A-Z][A-Za-z. ]+?) ([A-Z]{2})(?=,|$)/g, '$1$2, $3');
+  const parts = norm.split(/,\s*/);
   const di = parts.findIndex((p) => /\d{1,2}\/\d{1,2}/.test(p));
   if (di < 0) return out;
   const dm = parts[di].match(/(\d{1,2})\/(\d{1,2})(?:[^/]*?\/(\d{2,4}))?/) ;
