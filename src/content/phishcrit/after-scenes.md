@@ -51,8 +51,7 @@ If it wasn’t for that CDTprise, this show would only be known for its contribu
 
 More importantly, it’s a changing of the guard for the kind of Phish songwriting that would dominate the rest of the decade. Simple is much closer to Tweezer than Divided Sky (or Guyute), a sketch of an idea fleshed out into a song and jam propellent. Some of the *Hoist* songs aimed at this kind of simplicity (sorry) as well, but their attachment to genre experiments and the band’s desire to craft a radio crossover put a leash on the translation of those songs to a live format. Simple, rejected from *Hoist*, turned out to be much more fruitful ground, and each subsequent batch of new Phish material would move closer to its streamlined logic: still Phishy at heart, but without the ornate packaging. 
 
-\====
-
+---
 *\[Chalk Dust Torture Reprise music fades in\]*
 
 *And with that anti-climax, Phish’s 1994 Fall Tour is over. I have a bonus post planned for between now and the NYE Run, but I’ll give your inboxes a rest for a while. If you fell behind or decided to listen to the 2019 Fall Tour instead (something I will finally do now), you can catch up at the [Archive](/phishcrit/archive/). If you know anyone who would be interested in reading these posts, please [send them my way](/phishcrit/). If you’re going to be in New York City for MSG shows or [indie-jam post-shows](https://www.cegpresents.com/event/tw-eventinfo/A+Phish+After-Party+with+Electric+in+the+Village%3A+Ryley+Walker%2C+Chris+Forsyth%2C+and+Garcia+Peoples/9932395/) or [other conveniently-timed holiday runs](http://yolatengo.com/schedule/), say hey! Thanks for reading...I’m Rob, I write essays!*

@@ -41,8 +41,7 @@ That level of experimentation brings to mind another milestone of four years pri
 
 <figure><img src="/phishcrit/images/big-shots/996ac50f84.webp" alt="" loading="lazy" width="779" height="297" /></figure>
 
-\====
-
+---
 *Like a lot of you, I’m disgusted by [Substack’s pitiful response](https://substack.com/@hamish/note/c-45811343) to the no-brainer question of “should we host and profit from white supremacists?” I’m 100% okay with anyone who unsubscribed or feels like they should, and appreciate everyone who contacted me and explained why you dropped off the mailing list. I’m still going to post this run’s essays here, but if there aren’t significant walkbacks and policy changes from Substack soon, I’ll be moving shop somewhere else for the 1999 posts. Stay tuned.*
 
 [^1]: Perhaps because, from what we can see on the very static fancam of this show, it looks awfully derivative of the aquarium stage set of 1993.

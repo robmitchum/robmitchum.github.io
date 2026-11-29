@@ -297,6 +297,8 @@ function convertPost(row) {
     md += '\n\n' + [...notes.entries()].sort((a, b) => a[0] - b[0])
       .map(([n, html]) => `[^${n}]: ${td.turndown(html).replace(/\n+/g, ' ')}`).join('\n');
   }
+  // Rob's "===" (or "=====") section breaks → a Markdown divider, styled as an ink squiggle.
+  md = md.replace(/^\\?={3,}\s*$/gm, '---');
   md = md.replace(/^#{1,6} \*\*(.+?)\*\*\s*$/gm, '## $1') // bold-wrapped headings; essay headings are h2
     .replace(/^# /gm, '## ');
   md = md.replace(/\n{3,}/g, '\n\n').trim() + '\n';

@@ -67,6 +67,5 @@ Which leaves 1998 as the high water mark, Hunter S. Thompson’s place where the
 
 <figure><img src="/phishcrit/images/imperial-garden/410f047fbb.webp" alt="" loading="lazy" width="1031" height="510" /></figure>
 
-\=====
-
+---
 *Happy New Year everyone! Thanks for joining me on another trip around the calendar. As mentioned [the other day](/phishcrit/big-shots/), this newsletter may move shop before my next posts in four months or so (I haven’t quite decided yet how I’m going to handle Trey’s tour). If I switch platforms, I’ll make it as easy as possible to transfer subscriptions. In the meantime, enjoy your holiday, whether it’s in MSG or elsewhere, and your early 2024. See you soon, in 1999.*

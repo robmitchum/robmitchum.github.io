@@ -47,8 +47,7 @@ Yes, it appears this fateful Wednesday night on the campus of Appalachian State 
 
 > In retrospect, Robertson notes that, although there was chaos and at times the potential for someone to get hurt, the Phish crowd was never violent, just very eager to see the show.
 
-\===
-
+---
 <figure><img src="/phishcrit/images/were-coming-to-your-town/4428d4c3e1.webp" alt="" loading="lazy" width="1280" height="960" /></figure>
 
 Canonically, the first really tough Phish ticket was six days later, for the aforementioned Halloween show at the Glens Falls Civic Center. But even for this midweek stop in northwestern North Carolina, it sounds like demand was well above supply. The last time Phish had played in the state, just 4 months earlier, they had booked the Walnut Creek Amphitheater in Raleigh, which holds over 20,000 people. Even if that night was [severely undersold](/phishcrit/tickets-available-at-the-box-office-d32468da4956/), the jump down to a 3,500-cap college gym with students taking tickets at the door seems ill-advised. 

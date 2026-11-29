@@ -29,14 +29,12 @@ But that artifice has a lingering effect. Combining the evidence of your ears wi
 
 Take this night’s *ALO* representative. Late in the second set, they play the Harry Hood that made the cut for official release — no small honor given what a tremendous year 1994 was for Hoods. The performance, to do it the minimum of justice, is a triumph. I won’t even hazard my own description here, instead giving the mic to [Wally Holland’s brilliant 33-⅓ on](https://www.bloomsbury.com/us/phishs-a-live-one-9781628929386/) *[A Live One](https://www.bloomsbury.com/us/phishs-a-live-one-9781628929386/)*, a must-read for anyone obsessed enough to subscribe to these essays.
 
-\===
-
+---
 > Ten minutes into the track, they’re soaring: ringing open-string guitar, piano fistfuls, tummy-rumbling bass moans, at least fifteen limbs bashing away at the drums. For sixty seconds the music is at a climax, big and loud. Rawk. We’re basically done—in five improvised minutes they’ve worked a fresh variation on the song structure and ramped up to the final vocals. Plenty of folks would follow a band around the country if what they did every night was the first eleven minutes of this “Hood,” and—
 > 
 > —but they turn back. Sharing a destination but lacking a map, all four players instinctively pull up and halt the jam short of the finish. Drums and bass drop out, the road ends … and then a deranged blues-guitar thing happens, a goblin-drum thing, a bottom-string bass thing, a how-did-he-get-quite-there piano thing. The music, as the saying goes, is playing the band. From this point until the end of the track, anyone’d be proud to have written music so purely joyful and rich. It comes and goes in minutes, departing from the songform in order to fulfill that form. The term “leap of faith” seems appropriate. Maybe your heart speeds up a little here, to hear; maybe theirs did too on that night. That’s a nice thought, isn’t it? Hearts beating in shared time. Music is a technology for synchronizing the movement of animal bodies.
 
-\===
-
+---
 <figure><img src="/phishcrit/images/bluff-in-a-band-shell/b0cc4ee151.webp" alt="" loading="lazy" width="600" height="450" /></figure>
 
 Now given that wonderful, ecstatic description, would you have pictured it happening on the stage above, which looks better suited to a family reunion than a rock concert? Could you imagine it would have happened on a Sunday night, near the end of a free show tacked on to the itinerary too late for the band to even announce it in their official newsletter? That it was played to a smattering of diehards who stuck around to complete the full four-show swing through Florida, a group likely outnumbered by curious onlookers idly checking out the commotion on campus? Does it seem possible that such holy music came immediately after Fishman’s vacuum-sucking piss take on Prince’s “Purple Rain,” and the sped-up Argent cover they use to chase him off the stage? That it was followed by a ditty sung through a megaphone about a weasel’s rivalry with a chimpanzee?

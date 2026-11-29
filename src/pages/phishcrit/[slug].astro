@@ -81,7 +81,8 @@ const tagSize = (t: string) => (t.length > 14 ? 17 : t.length > 10 ? 19 : 24);
   .essay :global(img) { display: block; max-width: 100%; height: auto; margin: 2em auto; }
   .essay :global(figure img) { margin: 0 auto; }
   .essay :global(figcaption) { font-size: 15px; font-weight: 700; padding-top: 8px; }
-  .essay :global(hr) { border: 0; border-top: 1.5px solid var(--pc-rule); margin: 2.4em 0; }
+  /* Section breaks (Substack dividers and Rob's "===") : a short hand-drawn ink squiggle. */
+  .essay :global(hr) { border: 0; height: 14px; width: 140px; margin: 2.2em auto; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 140 14'%3E%3Cpath d='M3 8 C 18 2, 30 12, 46 7 S 72 2, 88 7 S 116 12, 137 6' fill='none' stroke='%231B1B19' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat; }
   .essay :global(blockquote:not(.pullquote)) { margin: 1.6em 0; padding-left: 1.2em; border-left: 2.5px solid var(--pc-ink); }
   .essay :global(figure a) { display: block; }
   .essay :global(.embed) { margin: 2em 0; }
