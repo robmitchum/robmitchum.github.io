@@ -120,27 +120,49 @@ function convertPost(row) {
   const listen = [];
   let phishin = null;
   const blocks = [...main.children];
-  for (const el of blocks.slice(0, 12)) {
+  // The header runs from the top until the first prose paragraph. In it: lead images,
+  // setlist lines (an all-italic paragraph that reads like a list, usually "SET 1: …",
+  // but also "Hanover: …", "Sonic Sessions (5/15): …" or one unlabelled line) and
+  // "Listen on …" lines (some multi-show posts have one per show).
+  const allItalic = (el) => {
     const t = text(el);
-    if (el.tagName === 'P' && SET_RE.test(t)) {
-      const [, label, body] = t.match(SET_RE);
-      setlist.push({ set: label.replace(/\s+/g, ' ').trim(), text: body.trim() });
+    const it = [...el.querySelectorAll('em, i')].filter((e) => !e.parentElement.closest('em, i')).map(text).join(' ').replace(/\s+/g, ' ').trim();
+    return t && it.replace(/\s/g, '') === t.replace(/\s/g, '');
+  };
+  const listy = (t) => (t.match(/,|\s->?\s|\s>\s/g) ?? []).length >= 1;
+  for (const el of blocks.slice(0, 30)) {
+    const t = text(el);
+    if (el.tagName !== 'P') {
+      if (el.querySelector?.('img') || el.matches?.('.captioned-image-container, figure, a.image-link')) continue; // lead image
+      break;
+    }
+    if (!t && !el.querySelector('img,iframe')) { el.remove(); continue; }
+    if (el.querySelector('img') && !t) continue;
+    const m = t.match(SET_RE);
+    const labelled = /^[^:]{1,60}:\s+\S/.test(t);
+    if (m || (allItalic(el) && t.length < 1500 && (listy(t) || (setlist.length && labelled)))) {
+      let label = '', body = t;
+      if (m) { label = m[1]; body = m[2]; }
+      else {
+        const lm = t.match(/^([^:]{1,60}):\s+(.+)$/);
+        if (lm && !/[,>]/.test(lm[1])) { label = lm[1]; body = lm[2]; }
+      }
+      setlist.push({ set: label.replace(/\s+/g, ' ').trim() || 'Set', text: body.trim() });
       el.remove();
-    } else if (el.tagName === 'P' && LISTEN_RE.test(t) && t.length < 140 && el.querySelector('a')) {
+      continue;
+    }
+    if (LISTEN_RE.test(t) && t.length < 140 && el.querySelector('a')) {
       for (const a of el.querySelectorAll('a')) {
         const href = a.getAttribute('href');
         if (/phish\.in\//.test(href)) { phishin ??= href; listen.push({ label: text(a) || 'phish.in', url: href }); }
         else listen.push({ label: /spotify/.test(href) ? 'Spotify' : /youtu/.test(href) ? 'YouTube' : text(a), url: href });
       }
       el.remove();
-      break;
-    } else if (el.tagName === 'P' && !t && !el.querySelector('img,iframe')) {
-      el.remove();
-    } else if (setlist.length && el.tagName === 'P' && t.length > 140) {
-      break; // essay started
+      continue;
     }
+    break; // first prose paragraph: the essay starts here
   }
-  if (!setlist.length && row.subtitle && /\d\/\d/.test(row.subtitle)) warn.push('no setlist lines found at the top');
+  // Posts with no setlist in the text get one from phish.net in enrich.mjs (listed in its report).
 
   // ---- footnotes: "* - note" paragraphs at the end, markers in the text ----
   const notes = new Map();
@@ -170,14 +192,14 @@ function convertPost(row) {
           // Same marker used twice: assume a typo and give it the next unused note.
           const k = nextFree();
           if (k === undefined) return all;
-          warn.push(`marker ${'*'.repeat(n)} appears twice; matched the second one to note ${'*'.repeat(k)}, please check`);
+          warn.push(`CHECK: marker ${'*'.repeat(n)} appears twice; matched the second one to note ${'*'.repeat(k)}, please check`);
           n = k;
         }
         used.add(n); noteCount++;
         return `${prev}FNREF${n}FNEND`;
       });
     }
-    for (const n of notes.keys()) if (!used.has(n)) warn.push(`footnote ${'*'.repeat(n)} has no marker in the text (left at the end)`);
+    for (const n of notes.keys()) if (!used.has(n)) warn.push(`CHECK: footnote ${'*'.repeat(n)} has no marker in the text (left at the end)`);
   }
 
   // ---- section heads: a paragraph that is only bold text becomes ## ----
@@ -233,10 +255,13 @@ function convertPost(row) {
     const when = a.date ? new Date(a.date).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' }) : '';
     el.replaceWith(keep(`<blockquote class="tweet"><p>${body}</p>${photos ? `<div class="tweet-photos">${photos}</div>` : ''}<p class="tweet-by">— ${esc(a.name || '')} (@${esc(a.username || '')}) · <a href="${esc(a.url)}">${esc(when)}</a></p></blockquote>`));
   }
+  // Substack-hosted audio clips can't be played off Substack; Rob decided to drop them
+  // (11/29) and check each one: the report quotes the text around it.
   for (const el of [...main.querySelectorAll('.native-audio-embed')]) {
-    const a = attrs(el);
-    warn.push('Substack-hosted audio clip: check it plays (or replace with another source)');
-    el.replaceWith(keep(`<audio controls preload="none" src="https://phishcrit.substack.com/api/v1/audio/upload/${a.mediaUploadId}/src"${a.label ? ` title="${esc(a.label)}"` : ''}></audio>`));
+    const prev = text(el.previousElementSibling).slice(-120);
+    const next = text(el.nextElementSibling).slice(0, 120);
+    warn.push(`CHECK: Substack audio clip removed. Text before: "…${prev}" / after: "${next}…"`);
+    el.remove();
   }
   main.querySelectorAll('.embedded-post-wrap, .digest-post-embed, .poll-embed, .instagram, .tiktok-wrap').forEach((el) => {
     warn.push(`unhandled embed: ${el.className}`);
@@ -326,14 +351,14 @@ for (const row of posts) {
   report.push({ slug: row.slug, warn: res.warn, notes: res.noteCount, internal: res.internal });
   n++;
 }
-const lines = [`# Convert report (${new Date().toISOString().slice(0, 10)})`, '', `${n} posts written to ${OUT}.`, ''];
-for (const r of report) {
-  const extra = [];
-  if (r.notes) extra.push(`${r.notes} footnote(s)`);
-  if (r.internal?.length) extra.push(`${r.internal.length} link(s) to other PhishCrit posts`);
-  if (!r.warn.length && !extra.length) continue;
-  lines.push(`- **${r.slug}**${extra.length ? ` (${extra.join(', ')})` : ''}${r.warn.map((w) => `\n  - ${w}`).join('')}`);
-}
+const tot = (k) => report.reduce((a, r) => a + (typeof r[k] === 'number' ? r[k] : r[k]?.length ?? 0), 0);
+const flagged = report.filter((r) => r.warn.length);
+const lines = [`# Convert report (${new Date().toISOString().slice(0, 10)})`, '',
+  `${n} posts written to ${OUT}; ${SKIP.size} skipped by overrides.json (${[...SKIP].join(', ')}).`,
+  `${tot('notes')} footnotes placed inline; ${tot('internal')} links between posts pointed at the new URLs.`, '',
+  `## Needs a look (${flagged.length})`, '',
+  flagged.length ? 'Lines starting CHECK are for Rob to decide; the rest are notes on what the converter did.' : 'Nothing flagged.', ''];
+for (const r of flagged) lines.push(`- **${r.slug}**${r.warn.map((w) => `\n  - ${w}`).join('')}`);
 fs.mkdirSync('scripts/phishcrit', { recursive: true });
 fs.writeFileSync('scripts/phishcrit/convert-report.md', lines.join('\n') + '\n');
 console.log(`${n} posts converted. Report: scripts/phishcrit/convert-report.md`);

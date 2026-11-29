@@ -6,25 +6,22 @@ showDate: "1994-07-16"
 showLine: "7/16/94 – North Fayston, VT – Summer Stage at Sugarbush"
 city: "North Fayston, VT"
 venue: "Summer Stage at Sugarbush"
-tour: "Summer 1994"
 substackUrl: "https://phishcrit.substack.com/p/a-collision-of-fragments-f80d0639a8ec"
 ---
 ## They look up in the sky…
-
 When Comet Shoemaker-Levy 9 slammed into Jupiter, it was not a surprise. After first spotting the unusual, fragmented comet in orbit around the fifth planet a year prior, astronomers successfully calculated that it would make impact sometime in July of 1994. As a result, everyone was watching, not just through telescopes on the surface of Earth, but in outer space as well, where the Galileo, Ulysses, and Voyager 2 spacecraft each aimed their cameras at Jupiter to catch this never-before-seen cosmic event.
 
 The first strike occurred at 5:13 eastern U.S. time on July 16th. For observers on the ground, the impact was experienced indirectly, as the first fragment of the comet crashed to the surface out of view on the dark side of Jupiter. Only later, when the planet had revolved to face the Earth, was the evidence of the event revealed through enormous spots of damage — as wide across as the Earth’s radius and more visible than Jupiter’s famous Great Red Spot.
 
-<figure><img src="/phishcrit/images/a-collision-of-fragments-f80d0639a8ec/fc5dd920c4.webp" alt="" loading="lazy" width="481" height="414" /></figure>
-
 The Shoemaker-Levy 9 impact continued for a full week, with 21 fragments striking Jupiter over that time. The largest impact was estimated to produce an explosion equivalent to 6 million megatons of TNT, and the massive craters were visible for several months following the event, dark blemishes on the marbled surface of the gas giant.
+
+<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/927e3016-55d7-4067-8aa3-f6a939729ceb_481x414.jpeg" alt="" width="481" height="414" loading="lazy"></figure>
 
 It was the first time that scientists were able to watch and study the live collision of two solar system objects. The event’s legacy was a better understanding of the protective role Jupiter plays for other planets in the solar system, with its powerful gravity capturing comets, asteroids, and other celestial bodies that might otherwise collide with Earth, producing more frequent extinction-level events. This phenomenon gave Jupiter a new nickname among astronomers: “The Cosmic Vacuum Cleaner.”
 
 ---
 
 ## They don’t know what is going on, but something is out of line
-
 On March 24, 1993, the night that the Shoemakers and Levy first spotted the ninth, and most famous, comet that would bear their name, Phish was playing the Luther Burbank Center for the Arts in Santa Rosa, California, a 1600-seat theater in Sonoma County. It’s hard to imagine a more stock setlist for the early 90s: A songy first set, a trio of tried-and-true jam vehicles in the second, a Big Ball Jam and a Fish segment, a Zeppelin encore. The two unique aspects are both pretty minute: it’s the rare show with two non-consecutive a capella numbers, and it’s apparently the point where even Fishman decided “The Prison Joke” was too tasteless to tell in public.
 
 If you were trying to predict the future trajectory of Phish, you’d have to squint pretty hard at this show. There aren’t any unusual segues, the Melt, Tweezer, and YEM jams are all solidly median for the era, there’s an absurd 15 minutes devoted to Fish’s late-show hijinks — and a trombone solo from him in the first frame as well. Like so many shows far away from their New England nucleus, the setlist provides a Vegas buffet of genres, casting a broad net to try to win over as many new fans as possible.
@@ -44,7 +41,6 @@ Suffice to say, this is not your typical hippie-dippie, tie-dye, flower-power go
 ---
 
 ## AND IT’S HAPPENING RIGHT NOW
-
 Roughly two hours after the first Shoemaker-Levy 9 fragment struck Jupiter, Phish walked onstage for the last show of their 3–½ month spring/summer tour. Playing at the base of a mountain at the Sugarbush Ski Resort, the band brought their trek full circle, starting, as they did on 4/4/94 in Burlington, with the one-line a capella stinger of “Back in My Hometown.” Despite a ho-hum first set, they went on to play a show that was a staple of 90s tape collections, one considered monumental enough by the band to be issued as Volume 2 in their LivePhish CD series.
 
 Funny then, that the middle of the second set’s opening Run Like an Antelope contains one of the most awkward on-stage moments in Phish history. Reciting the arcane incantation of Catapult, Trey chuckles before the line “There ain’t going to be no wedding,” a Freudian accident in the last show before Anastasio’s nuptials. Never one for subtlety, Fish offers up the counterpoint “No wedding? You wish!” and Trey’s reply is aptly described by Scott Bernstein as “If a chord could kill, the one Trey plays after Fish says that could kill.” Quickly, cringingly, Fish apologizes, and the band re-enters Antelope for five savage minutes of Trey’s noisy new ’94 style, not so much playing his guitar as torturing it while the band hits a rabid, deranged sprint.

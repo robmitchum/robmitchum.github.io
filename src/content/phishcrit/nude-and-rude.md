@@ -6,7 +6,6 @@ showDate: "1998-11-06"
 showLine: "11/6/98 – Madison, WI – Kohl Center"
 city: "Madison, WI"
 venue: "Kohl Center"
-tour: "Fall 1998"
 setlist:
   - set: "SET 1"
     text: "Possum, Wilson > Roggae, Maze, Meat > Sparkle > Split Open and Melt"
@@ -23,7 +22,7 @@ Call me an old fuddy-dud if you will, but I’ve never felt the urge to crash Ph
 
 You can possibly trace this obnoxious behavior back to 1998, when there was a sudden rash of stage-crashing incidents. There’s a notable one near the start of the year, in the middle of [Phish’s statement set](/phishcrit/destiny/); there’s [another in Europe](/phishcrit/travel-burnout/), when Pete Carini suffered bonkus of the konkus; and then there’s this one, so famous it was immediately and permanently enshrined in Mr. Carini’s namesake song. If you want to see it, it’s [here](https://youtu.be/xrXY_o5iYw0?si=pTYBJxWMLjFgbgp-&t=1780) – tastefully framed by the bootlegger to be safe for work.
 
-<figure><img src="/phishcrit/images/nude-and-rude/6779277b8d.webp" alt="" loading="lazy" width="1360" height="1072" /></figure>
+<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/68dd3180-2f73-46fd-9f4b-89ad025ebd3e_1556x1226.png" alt="" width="1456" height="1147" loading="lazy"></figure>
 
 It’s kinda funny that a dude was inspired to go streaking in the middle of a Caspian, as well as by this overall show, which is fairly mid. It has the loose, disconnected energy of a bustout show, without any bustouts – even Bike was played a mere 19 shows prior at Deer Creek. There’s some really good stuff here, including one of the dancier Melts you’ll ever hear and a Simple that harnesses the Fall 98 entropy to explode into a cloud of glitter. But it doesn’t have the kind of momentum or sustained intensity that makes it *somewhat* understandable that someone was so swept away they got their dick out. 
 
@@ -33,7 +32,7 @@ One can only speculate about the band’s role in this shift, though there are a
 
 It was “the party right next to the band room,” Trey explained – the original concept being a way to thwart the isolation and loneliness of an arena tour and give the band a place to hang out with their inner circle – but it quickly turned into something darker. “It used to be friends, family, and music geeks standing around and chatting about music or whatever,” Tom Marshall told the biographer. “Then it became rich kids with drugs who were disappearing with the band members into the bathroom to turn them on.”
 
-<figure><img src="/phishcrit/images/nude-and-rude/fb6b92f58f.webp" alt="" loading="lazy" width="520" height="286" /></figure>
+<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/255a1cc6-a7a0-49e3-a531-adb48a3a92d9_520x286.jpeg" alt="" width="520" height="286" loading="lazy"></figure>
 
 But there’s a classic chicken-and-egg blame game here. Phish doesn’t sound the least bit addled in this Madison show; the playing is sharp and honestly *too* focused for my taste. It’s the scene surrounding them that’s showing signs of going one toke over the line – not just in the nude stage-crashing, but in whatever inspired the Makisupa with the “university rent-a-cop” keyword and the noxious sound of glowsticks clunking against the band’s instruments in Hood. By 1998, Phish had officially won the battle to be the Dead’s successor, and part of their reward was attracting the negative elements that had plagued Dead tour in the early part of the decade, now with the added influence of club drugs leaking over from the thriving rave world. 
 

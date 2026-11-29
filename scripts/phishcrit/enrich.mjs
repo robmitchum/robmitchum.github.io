@@ -1,5 +1,7 @@
 #!/usr/bin/env node
 // PhishCrit migration, step 2 (runs in the GitHub Action, which has open internet):
+//   0. Setlists from phish.net for posts whose text has none (mostly 1994–mid-1995);
+//      marked setlistSource: "phish.net" so they're never mistaken for Rob's own lines.
 //   1. Tour names from phish.net for posts that don't have one yet
 //      (needs the PHISHNET_API_KEY repo secret). Side-project posts → "Side Projects".
 //   2. Copies images still on Substack's servers into public/phishcrit/images/<slug>/,
@@ -24,7 +26,7 @@ const AUDIO_DIR = 'public/phishcrit/audio';
 const KEY = process.env.PHISHNET_API_KEY;
 const MAX_W = 1360; // 2× the 680px essay column
 const overrides = fs.existsSync('scripts/phishcrit/tours.json') ? JSON.parse(fs.readFileSync('scripts/phishcrit/tours.json', 'utf8')) : {};
-const report = { tours: new Map(), toursFailed: [], images: 0, imagesFailed: [], audio: [], notes: [] };
+const report = { setlists: [], setlistsFailed: [], tours: new Map(), toursFailed: [], images: 0, imagesFailed: [], audio: [], notes: [] };
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 // ---------- tours ----------
@@ -51,6 +53,37 @@ async function phishnetShow(date) {
     return (j.data || []).find((s) => String(s.artistid) === '1' || /^phish$/i.test(s.artist_name || '')) ?? null;
   }
   throw new Error('rate limited');
+}
+
+async function phishnetGet(pathname) {
+  const url = `https://api.phish.net/v5/${pathname}.json?apikey=${KEY}`;
+  for (let i = 0; i < 3; i++) {
+    const res = await fetch(url);
+    if (res.status === 429) { await sleep(2000 * (i + 1)); continue; }
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const j = await res.json();
+    if (j.error) throw new Error(j.error_message || 'phish.net error');
+    return j.data || [];
+  }
+  throw new Error('rate limited');
+}
+// phish.net rows → [{ set: "SET 1", text: "Song > Song, Song" }], in Rob's header style.
+async function phishnetSetlist(date) {
+  const rows = (await phishnetGet(`setlists/showdate/${date}`))
+    .filter((x) => String(x.artistid) === '1' || /^phish$/i.test(x.artist_name || ''))
+    .sort((a, b) => Number(a.position) - Number(b.position));
+  const sets = [];
+  for (const x of rows) {
+    const key = String(x.set || '').toLowerCase();
+    let cur = sets.at(-1);
+    if (!cur || cur.key !== key) { cur = { key, songs: [] }; sets.push(cur); }
+    cur.songs.push({ song: x.song, mark: (x.trans_mark || ', ').trim() });
+  }
+  const label = (k) => /^e(\d*)$/.test(k) ? `ENCORE${k.slice(1) ? ' ' + k.slice(1) : ''}` : /^\d+$/.test(k) ? `SET ${k}` : k.toUpperCase();
+  return sets.map((st) => ({
+    set: label(st.key),
+    text: st.songs.map((x, i) => i === st.songs.length - 1 ? x.song : x.song + (x.mark === '>' ? ' > ' : x.mark === '->' ? ' -> ' : ', ')).join(''),
+  }));
 }
 
 // ---------- frontmatter (the converter writes one key per line, JSON-quoted values) ----------
@@ -115,6 +148,25 @@ for (const f of files) {
   let src = fs.readFileSync(file, 'utf8');
   const before = src;
 
+  // setlists
+  if (!/^setlist:/m.test(src) && KEY) {
+    const date = fmGet(src, 'showDate')?.replace(/"/g, '');
+    if (date && !fmGet(src, 'artist')) {
+      try {
+        const sets = await phishnetSetlist(date);
+        if (sets.length) {
+          const block = ['setlistSource: "phish.net"', 'setlist:', ...sets.flatMap((x) => [`  - set: ${JSON.stringify(x.set)}`, `    text: ${JSON.stringify(x.text)}`])].join('\n');
+          const end = src.indexOf('\n---', 4);
+          const at = ['listen:', 'substackUrl:'].map((k) => src.indexOf(`\n${k}`)).filter((i) => i > 0 && i < end);
+          const pos = at.length ? Math.min(...at) : end;
+          src = src.slice(0, pos) + '\n' + block + src.slice(pos);
+          report.setlists.push(`${slug} (${date})`);
+        } else report.setlistsFailed.push(`${slug} (${date}): no setlist on phish.net`);
+        await sleep(250);
+      } catch (e) { report.setlistsFailed.push(`${slug} (${date}): ${e.message}`); }
+    }
+  }
+
   // tours
   if (!fmGet(src, 'tour')) {
     const date = fmGet(src, 'showDate')?.replace(/"/g, '');
@@ -155,6 +207,9 @@ for (const f of files) {
 
 const out = [`# Enrich report (${new Date().toISOString().slice(0, 16).replace('T', ' ')} UTC)`, ''];
 out.push(...report.notes.map((n) => `> ${n}`), '');
+out.push(`## Setlists from phish.net`, '', report.setlists.length ? `${report.setlists.length} post(s) had no setlist in the text and got phish.net's (marked setlistSource: "phish.net"):` : 'None this run.', '', ...report.setlists.map((x) => `- ${x}`));
+if (report.setlistsFailed.length) out.push('', 'No setlist found:', ...report.setlistsFailed.map((x) => `- ${x}`));
+out.push('');
 out.push(`## Tours`, '', report.tours.size ? 'phish.net name → name on the site (fix any in scripts/phishcrit/tours.json):' : 'No new tour names this run.', '');
 for (const [raw, t] of [...report.tours].sort()) out.push(`- ${raw} → **${t}**`);
 if (report.toursFailed.length) out.push('', 'Not filled in:', ...report.toursFailed.map((x) => `- ${x}`));

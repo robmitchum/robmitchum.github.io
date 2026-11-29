@@ -6,7 +6,6 @@ showDate: "1998-11-02"
 showLine: "11/2/98 – West Valley City, UT – E Centre"
 city: "West Valley City, UT"
 venue: "E Centre"
-tour: "Fall 1998"
 setlist:
   - set: "SET 1"
     text: "Tube -> Drowned -> Jesus Just Left Chicago, Driver, Bittersweet Motel, Limb By Limb, Wading in the Velvet Sea > Sample in a Jar"
@@ -25,7 +24,7 @@ According to Parke Puterbaugh’s biography, the band had only filled about a qu
 
 With ninety minutes to spare before show time, Phish rehearsed Pink Floyd’s classic LP, then ran through it again at setbreak. I love to think about the logistics – did Paul Languedoc need to scrounge up a CD to play the sound effects from “Speak to Me” and “Time” over the PA? Did Kuroda scramble some special lights routines or just wing it…surely he figured out something for “Any Colour You Like” at least? After four years of escalating Halloween expectations and preparations, was it a relief to revert back to an impromptu, guerilla version of the musical costume gag?
 
-<figure><img src="/phishcrit/images/youve-gotta-get-em-good/e946183f66.webp" alt="" loading="lazy" width="1200" height="672" /></figure>
+<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/8f45a264-63a9-4744-9762-cc999e9a2352_1200x672.png" alt="" width="1200" height="672" loading="lazy"></figure>
 
 It’s pretty sloppy, of course, but the fact they could pull it off at all is absurd. They’re pretty much playing it from muscle memory, *Dark Side* being an album that any teenager born in the 60s or 70s could recite by heart. We’ve talked a lot about Phish carrying on (and subverting) the traditions of classic rock, and there’s maybe no album deeper in that genre’s DNA than *Dark Side of the Moon*. But it’s more than just remembering the words and the chords, as Phish still manages to capture the smallest of details – everything from David Gilmour’s iconic guitar tone to Fishman doing one of the sound bites in accent before “Great Gig in the Sky” to the correctly timed (on the second attempt) “woah-oh-oh-oh” backing vocal in “Brain Damage.” 
 
@@ -39,7 +38,7 @@ The following Drowned is superb, making for the best opening half hour to a show
 
 The only thing not to like about 11/2/98 is the theory, quickly circulated online, that covering *Dark Side* was a “makeup” for choosing the comparatively obscure *Loaded* for Halloween. It’s assuredly bullshit – anyone with ears can tell that the band’s enthusiasm for the Velvet Underground record left no room for regret, and playing an obvious choice on Halloween (and there was no more obvious fan-favorite choice than *Dark Side of the Moon*) is antithetical to Phish’s usual decision-making. Instead of a mistake and an apology, the back-to-back album covers are a superb example of Phish inverting the classic rock canon – giving a flawed album the arena-rock treatment it aspired to but never achieved, and making the meticulously assembled and endlessly over-analyzed masterpiece a loose, impromptu gag.
 
-<figure><img src="/phishcrit/images/youve-gotta-get-em-good/3d8edccd4b.webp" alt="" loading="lazy" width="452" height="253" /><figcaption>So few people made it to SLC, I can’t even find the PTBM ticket.</figcaption></figure>
+<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/e128897b-4b74-4518-be5e-3cc15aca2561_452x253.jpeg" alt="" width="452" height="253" loading="lazy"><figcaption>So few people made it to SLC, I can’t even find the PTBM ticket.</figcaption></figure>
 
 “Greatest prank in Phish history” is a category with a lot of competition, and the Halloween season brings out the best of their mischief; Kasvot Växt, with its pre-planted [WFMU](https://blog.wfmu.org/freeform/2005/01/i-rokk-by-kasvot-vaxt.html) and [All Music Guide](https://www.allmusic.com/artist/kasvot-v%C3%A4xt-mn0003785115#biography) hoax posts, is a close second. But pulling *Dark Side* out of their pocket is a trick that no other band could pull off, both for technical reasons and for the sheer gall of even imagining it. Fifteen years into their career, Phish proved once and for all that you can’t take them for granted, and our bank accounts have suffered ever since.
 

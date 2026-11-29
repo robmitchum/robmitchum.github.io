@@ -6,7 +6,6 @@ showDate: "1998-10-29"
 showLine: "10/29/98 – Los Angeles, CA – Greek Theatre"
 city: "Los Angeles, CA"
 venue: "Greek Theatre"
-tour: "Fall 1998"
 setlist:
   - set: "SET 1"
     text: "Julius, Roggae, Llama, Limb By Limb, Driver, Sleep, Frankie Says, Birds of a Feather, McGrupp and the Watchful Hosemasters > Character Zero"
@@ -23,7 +22,7 @@ After a month of new-album campaigning and unusual show formats, Phish finally m
 
 Even in front of a “normal” crowd for the first time in 2.5 months, it takes Phish a while to shake off record promo mode. In the opening set, they play four songs from *Story of the Ghost* and two of the Bridge School acoustic debuts, as though it were a reshoot for *Sessions on West 54th*. What’s more, all of them are played well within the box – don’t be fooled by the double figures on Limb By Limb, it’s only that long because Fishman skimps on his solo outro and Trey asks him to do it again while he fetches his acoustic. 
 
-<figure><img src="/phishcrit/images/deprogramming/68a50d3c3d.webp" alt="" loading="lazy" width="1300" height="620" /></figure>
+<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/7ff72879-343a-4210-9317-b548e35784f4_1300x620.jpeg" alt="" width="1300" height="620" loading="lazy"></figure>
 
 All that playing to TV and multi-band festival crowds has painfully condensed most of the *Story of the Ghost* songs, and it turns out that economy is hard to unlearn. Birds of a Feather is the poster child for this phenomenon, making a startling decline since its Island Tour debut, the inverse of the usual Phish song settling-in. The first two versions in Nassau and Providence were expansive and challenging right out of the box, playing a central role in defining what appeared to be the band’s next direction.
 
@@ -33,7 +32,7 @@ It’s all starting to feel like we’re a long, long way from the Island Tour i
 
 Those seven formless minutes in Reba represent one of the main themes of the tour to come, and the rest of Phish’s 90s: entropy. If a main contributor to the 1997 transformation was Phish stripping its improvisation down to the atomic level, 1998 pushes that deconstruction one step further, into the quantum realm. It’s dangerous territory, particularly when it isn’t accompanied by the downhill momentum of Fall 1997 to keep the crowd moving and energized. But it’s about to be the driving creative force of Phish’s next two years. 
 
-<figure><img src="/phishcrit/images/deprogramming/aaa569da6b.webp" alt="" loading="lazy" width="633" height="231" /></figure>
+<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/f3ffbd8d-3296-4e81-a52d-32cb33d69a6d_633x231.jpeg" alt="" width="633" height="231" loading="lazy"></figure>
 
 So The Greek, in its indecision, sets up the central conflict of the tour, with dueling impulses of celebrating their new album while also further exploring the experimental processes that created it. To put it another way, the Fall and NYE 98 runs are the only Phish shows between the release of *Story of the Ghost* and *The Siket Disc*, two LPs sourced from the same sessions but with extremely different outcomes. Swinging between those two poles will produce some frustrating shows and some fascinating moments, and The Greek’s abrupt transition from the order of October to the occasional chaos of November puts that tension back in play.
 

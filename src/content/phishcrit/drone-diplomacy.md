@@ -6,7 +6,6 @@ showDate: "1999-12-16"
 showLine: "12/16/99 – Raleigh, NC – Reynolds Coliseum"
 city: "Raleigh, NC"
 venue: "Reynolds Coliseum"
-tour: "Winter 1999"
 setlist:
   - set: "SET 1"
     text: "Wilson > Chalk Dust Torture, Lawn Boy, Limb By Limb, Horn, Back on the Train, Roggae, Heavy Things, Camel Walk, Possum"
@@ -25,7 +24,7 @@ And not just any Phish track, but the Raleigh Sand, a 22-minute epic that is abs
 
 It’s a perverse choice, and I love it. It’s also sort of smart in terms of building a potential bridge to the breed of indie rock fans attracted to the roster on *Cardinals at the Window*, which favors a particular domain of the genre that is more Phish-adjacent than it likely realizes. It’s a world of artists that traces back to a scene that itself emerged in the mid-to-late 90’s, several rungs down the venue ladder from Phish destroying America.
 
-<figure><img src="/phishcrit/images/drone-diplomacy/0ef7b9d19f.webp" alt="" loading="lazy" width="800" height="510" /></figure>
+<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/9d44ba3d-8224-40b4-a313-406dd72a05d6_800x510.jpeg" alt="" width="800" height="510" loading="lazy"></figure>
 
 That scene was post-rock, a kind of clunky and very vague genre name that nevertheless stuck. Best known through bands such as Tortoise, Slint, Godspeed You Black Emperor or Sigur Ros, the sound described artists using mostly rock instrumentation but fluid with sounds from jazz, electronic music, modern classical, and the potpourri category of “experimental.” As a 90’s Chicago kid, post-rock was the local sound I graduated to after the grunge/alt boom faded. And as I mentioned in my essay for [the Gold Soundz show](/phishcrit/you-can-never-quarantine-the-past/), Phish never felt that far away from Tortoise to me, despite the cultural distance.
 
@@ -39,7 +38,7 @@ If you want to find the Phish improvisation closest to how those groups sound, y
 
 It’s certainly a better crossover candidate than Raleigh’s *other* big jam. Don’t get me wrong, it’s a great Tweezer, and it’s nice to hear our special boy back in form after a mostly disappointing 1999 campaign. But straight talk: Tweezer has very stupid lyrics, and even the Phish-skeptical who somehow make it past the first five minutes would likely be reaching for the skip track button with all the bass-poppin’ in the initial jam – post-rock can be a lot of things, but rarely is it this funky. And even if they stick around, my imagined snobs might not appreciate the expert build of the jam’s second half, from quiet microfunk up to triumphant rafter-rattling climax, as it’s music designed for venues much bigger than indie bands typically frequent.
 
-<figure><img src="/phishcrit/images/drone-diplomacy/a10552054f.webp" alt="" loading="lazy" width="831" height="301" /></figure>
+<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/e4a96376-e7f7-48e1-a143-647e1c06326a_831x301.jpeg" alt="" width="831" height="301" loading="lazy"></figure>
 
 I used to be the internet’s biggest advocate for indiejam, but I’ve mostly grown tired of the campaign – appreciation for the Dead is now completely established, but the jamband reappraisal mostly stopped short of critically rehabilitating Phish[^3]. Then again, there are still people to convert. Like Grayson Haver Currin, a fellow Pitchfork alum I knew mostly as an appreciator of experimental music, who just wrote [the best mainstream Phish profile in years](https://www.gq.com/story/four-days-with-phish), maybe ever. Currin, one of the curators of *Cardinals at the Window*, was surely responsible for Phish’s invite to this cool-kid party. But once there, the Raleigh Sand is the track that has to break the ice, and I’m hopeful it will for at least a couple open minds who make it to track 136.
 
