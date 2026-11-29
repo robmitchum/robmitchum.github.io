@@ -6,6 +6,7 @@ showDate: "1995-07-13"
 showLine: "7/13/95 – New York, NY – Ed Sullivan Theater"
 city: "New York, NY"
 venue: "Ed Sullivan Theater"
+tour: "Summer 1995"
 setlistSource: "phish.net"
 setlist:
   - set: "SET 1"

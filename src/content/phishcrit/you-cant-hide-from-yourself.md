@@ -6,6 +6,7 @@ showDate: "1995-05-16"
 showLine: "5/16/95 – Lowell, MA – Lowell Memorial Auditorium"
 city: "Lowell, MA"
 venue: "Lowell Memorial Auditorium"
+tour: "Summer 1995"
 setlistSource: "phish.net"
 setlist:
   - set: "SET 1"

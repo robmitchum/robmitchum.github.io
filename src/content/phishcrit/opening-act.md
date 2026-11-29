@@ -6,6 +6,7 @@ showDate: "1996-04-26"
 showLine: "4/26/96 – New Orleans, LA – New Orleans Fairgrounds"
 city: "New Orleans, LA"
 venue: "New Orleans Fairgrounds"
+tour: "Summer Europe 1996"
 setlist:
   - set: "SET 1"
     text: "Ya Mar, AC/DC Bag > Sparkle > Stash, Cars Trucks Buses, You Enjoy Myself -> Wolfman's Brother > Scent of a Mule > Also Sprach Zarathustra > Harry Hood > Sample in a Jar, A Day in the Life > David Bowie"

@@ -4,6 +4,7 @@ subtitle: "5/15 - 5/19/00, Philadelphia, New York City, Berkeley, Los Angeles"
 published: "2025-05-16"
 showDate: "2000-05-15"
 showLine: "5/15 - 5/19/00 – Philadelphia, New York City, Berkeley, Los Angeles"
+tour: "NYC 2000"
 setlist:
   - set: "Sonic Sessions (5/15)"
     text: "First Tube, Farmhouse, Twist, Heavy Things, Back on the Train, Piper, The Inlaw Josie Wales, Bug, Gotta Jibboo"

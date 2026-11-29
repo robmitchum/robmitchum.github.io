@@ -3,6 +3,7 @@ title: "Roll With The Changes"
 subtitle: "Summer Tour 2014 So Far"
 published: "2014-07-24"
 showLine: "Summer Tour 2014 So Far"
+tour: "Essays"
 substackUrl: "https://phishcrit.substack.com/p/roll-with-the-changes-c6a41c746"
 ---
 A confession: the month before this tour began I made the pessimistic prediction that this would be a transitional year, and a step back from the heights achieved in 2013. With my immersion in 1994, there were just too many similarities to ignore — a new, divisive album ready to squeeze its way into setlists, the inflated expectations coming off of a career year/anniversary milestone, and the sense of something new on the horizon, something indistinct, fuzzy in its boundaries, barely visible to band and fans alike.

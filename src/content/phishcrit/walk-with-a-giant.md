@@ -6,6 +6,7 @@ showDate: "1998-10-03"
 showLine: "10/3/98 – Tinley Park, IL – World Music Theatre"
 city: "Tinley Park, IL"
 venue: "World Music Theatre"
+tour: "Fall 1998"
 setlist:
   - set: "SET 1"
     text: "Birds of a Feather, Farmhouse, The Moma Dance, Runaway Jim -> Arc -> Down By the River, Moonlight in Vermont, Will the Circle Be Unbroken? > Amazing Grace > Uncloudy Day"

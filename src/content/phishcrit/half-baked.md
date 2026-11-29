@@ -6,6 +6,7 @@ showDate: "1997-03-18"
 showLine: "3/18/97 – Burlington, VT – Flynn Theatre"
 city: "Burlington, VT"
 venue: "Flynn Theatre"
+tour: "Winter Europe 1997"
 setlist:
   - set: "SET 1"
     text: "Cinnamon Girl, NICU > Sample in a Jar > Punch You in the Eye > My Soul, Beauty of My Dreams > Harry Hood > Cars Trucks Buses, Suzy Greenberg > Character Zero"

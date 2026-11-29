@@ -3,6 +3,7 @@ title: "For a Grand Total of 73,294 Days"
 subtitle: "Fall Tour 2014, Halloween, and the Future"
 published: "2014-11-18"
 showLine: "Fall Tour 2014, Halloween, and the Future"
+tour: "Essays"
 substackUrl: "https://phishcrit.substack.com/p/for-a-grand-total-of-73-294-days-1deb573dbb4"
 ---
 ## I. Phish is Dying

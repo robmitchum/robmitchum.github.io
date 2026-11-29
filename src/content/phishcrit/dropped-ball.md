@@ -6,6 +6,7 @@ showDate: "1996-06-06"
 showLine: "6/6/96 – Woodstock, NY – Joyous Lake"
 city: "Woodstock, NY"
 venue: "Joyous Lake"
+tour: "Summer Europe 1996"
 setlist:
   - set: "SET 1"
     text: "Split Open and Melt, Poor Heart, Runaway Jim, Funky Bitch, Theme From the Bottom, Big Black Furry Creature from Mars, Scent of a Mule, Highway to Hell"

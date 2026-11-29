@@ -6,6 +6,7 @@ showDate: "1997-11-07"
 showLine: "11/7/97 – New York, NY – NBC Television Studios (Studio 6A)"
 city: "New York, NY"
 venue: "NBC Television Studios (Studio 6A)"
+tour: "Fall 1997"
 setlist:
   - set: "SET 1"
     text: "Farmhouse, Mike's Song Jam"

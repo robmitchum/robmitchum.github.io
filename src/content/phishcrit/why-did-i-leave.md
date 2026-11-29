@@ -6,6 +6,7 @@ showDate: "1994-11-19"
 showLine: "11/19/94 – Bloomington, IN – Indiana University Auditorium"
 city: "Bloomington, IN"
 venue: "Indiana University Auditorium"
+tour: "Fall 1994"
 setlistSource: "phish.net"
 setlist:
   - set: "SET 1"

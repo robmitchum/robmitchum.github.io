@@ -6,6 +6,7 @@ showDate: "1997-02-26"
 showLine: "2/26/97 – Stuttgart, GER – LKA-Longhorn"
 city: "Stuttgart, GER"
 venue: "LKA-Longhorn"
+tour: "Winter Europe 1997"
 setlist:
   - set: "SET 1"
     text: "Camel Walk, Llama, My Friend, My Friend, Harry Hood > My Soul > Tube > Carini, Rock A William, Dog Log, While My Guitar Gently Weeps"

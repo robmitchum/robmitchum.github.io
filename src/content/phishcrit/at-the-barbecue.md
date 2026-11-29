@@ -6,6 +6,7 @@ showDate: "1997-06-06"
 showLine: "6/6/97 – Charlotte, VT – Brad Sands’ and Pete Carini’s House"
 city: "Charlotte, VT"
 venue: "Brad Sands’ and Pete Carini’s House"
+tour: "Summer Europe 1997"
 setlist:
   - set: "SET 1 (unrecorded/uncirculated)"
     text: "Limb By Limb, Dogs Stole Things, Ghost, Water in the Sky, Vultures, Dirt, Twist, Piper, Wading in the Velvet Sea, Olivia's Pool, I Don't Care, Samson Variation, Bye Bye Foot"

@@ -6,6 +6,7 @@ showDate: "1994-06-18"
 showLine: "6/18/94 – Chicago, IL – UIC Pavilion"
 city: "Chicago, IL"
 venue: "UIC Pavilion"
+tour: "Summer 1994"
 setlistSource: "phish.net"
 setlist:
   - set: "SET 1"

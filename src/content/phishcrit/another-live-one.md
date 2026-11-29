@@ -1,6 +1,7 @@
 ---
 title: "Another Live One"
 published: "2019-12-18"
+tour: "Essays"
 substackUrl: "https://phishcrit.substack.com/p/another-live-one"
 ---
 When Phish finished their Fall 1994 tour, they did something unusual: they listened to the tapes. After hauling a multi-track recording studio around with them for two months, it was time to sort through 50 Fall and NYE shows — plus any summer highlights they wanted to tap — and curate what would become *A Live One*, their first official live release. According to Parke Puterbaugh’s biography, the initial list included over 500 tracks, boiled down to 30 after two months of voting by the band, its inner circle, and even a fan poll. When they were finally finished, they had two discs, twelve tracks, and 131 minutes of music that they felt captured the best of Phish on stage in 1994. 

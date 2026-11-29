@@ -6,6 +6,7 @@ showDate: "1998-10-15"
 showLine: "10/15/98 – San Francisco, CA – The Fillmore"
 city: "San Francisco, CA"
 venue: "The Fillmore"
+tour: "Fall 1998"
 setlist:
   - set: "SET 1"
     text: "Ghost -> Water in the Sky, Wolfman's Brother, Gumbo > David Bowie, Brian and Robert, Reba > Character Zero"

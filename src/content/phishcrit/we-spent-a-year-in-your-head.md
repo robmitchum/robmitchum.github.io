@@ -6,6 +6,7 @@ showDate: "1998-10-20"
 showLine: "10/20/98 – New York, NY – Sony Music Studios"
 city: "New York, NY"
 venue: "Sony Music Studios"
+tour: "Fall 1998"
 setlist:
   - set: "SET 1"
     text: "Sleep, Frankie Says > Ghost, Roggae, Guyute, Wading in the Velvet Sea, Driver, Albuquerque, Birds of a Feather, Piper, Taste"

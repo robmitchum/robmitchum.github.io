@@ -3,6 +3,7 @@ title: "Velvet Appalachia"
 subtitle: "A Summer 95 Live Album"
 published: "2020-08-21"
 showLine: "A Summer 95 Live Album"
+tour: "Essays"
 substackUrl: "https://phishcrit.substack.com/p/velvet-appalachia"
 ---
 [Velvet Appalachia - A Summer 95 Live Album](http://phish.in/play/velvet-appalachia)

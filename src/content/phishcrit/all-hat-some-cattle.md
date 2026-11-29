@@ -6,6 +6,7 @@ showDate: "2000-07-17"
 showLine: "7/17/00 – Austin, TX – KLRU Studios"
 city: "Austin, TX"
 venue: "KLRU Studios"
+tour: "Summer U.S. 2000"
 setlist:
   - set: "SET 1"
     text: "First Tube, My Soul*, Limb By Limb*, Horn, Heavy Things, Back on the Train*, Beauty of My Dreams*, Gotta Jibboo, Piper, Down with Disease, The Inlaw Josie Wales*, Driver, When the Circus Comes*, Twist*, Sleep*, Chalk Dust Torture, Wading in the Velvet Sea, Possum*, Character Zero, First Tube*"

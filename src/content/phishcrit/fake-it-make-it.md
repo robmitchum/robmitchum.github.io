@@ -6,6 +6,7 @@ showDate: "1994-12-30"
 showLine: "12/30/94 – New York, NY – Madison Square Garden"
 city: "New York, NY"
 venue: "Madison Square Garden"
+tour: "New Year’s Run 1994"
 setlistSource: "phish.net"
 setlist:
   - set: "SET 1"
