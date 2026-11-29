@@ -67,7 +67,6 @@ const cityVenue = (p: (typeof posts)[number]) => [p.data.city, p.data.venue].fil
       <section class="card tilt-l" aria-labelledby="otd-h" data-otd={JSON.stringify(otd)} hidden>
         <div class="card-head"><h2 id="otd-h" class="hw-h">On this date</h2><span class="hw-h card-date" data-otd-date></span></div>
         <ul class="card-list" data-otd-list></ul>
-        <p class="hw card-foot">Changes daily. Shows with no essay yet are skipped.</p>
       </section>
     </aside>
   </div>
@@ -145,7 +144,6 @@ const cityVenue = (p: (typeof posts)[number]) => [p.data.city, p.data.venue].fil
   .card-list :global(.row a:hover .card-ttl) { color: var(--pc-purple); }
   .card-list :global(.card-ttl) { font-weight: 700; font-size: 17px; line-height: 30px; }
   .card-list :global(.card-sub) { font-size: 15px; line-height: 30px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .card-foot { margin: 0; font-size: 14px; line-height: 30px; }
 
   .archive { margin-top: 64px; }
   .arch-in { display: flex; flex-direction: column; gap: 32px; }
