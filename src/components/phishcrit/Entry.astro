@@ -1,7 +1,7 @@
 ---
-// One row in Recent essays / archive results / tour lists: show line, bold title, tour tag.
+// One row in Recent essays (front page): show line and bold title. No tour tag (Rob, 11/29).
 // No one-line summaries (11/29).
-import { showInfo, tourTag, tourHref } from '../../lib/phishcrit';
+import { showInfo } from '../../lib/phishcrit';
 import type { CollectionEntry } from 'astro:content';
 interface Props { post: CollectionEntry<'phishcrit'> }
 const { post } = Astro.props;
@@ -10,5 +10,4 @@ const { artist, line } = showInfo(p);
 ---
 <div class="entry">
   <a href={`/phishcrit/${post.id}/`}>{artist && <span class="hw">{artist}</span>}<span class="hw">{line}</span><span class="ttl">{p.title}</span></a>
-  {p.tour && <span><a class="tourtag tourtag--sm" href={tourHref(p.tour)}>{tourTag(p.tour)}</a></span>}
 </div>
