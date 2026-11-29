@@ -30,7 +30,9 @@
     "astro": "^7.4.12"
   },
   "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
     "linkedom": "^0.18.15",
+    "satori": "^0.63.2",
     "turndown": "^7.2.5"
   }
 }

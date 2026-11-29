@@ -26,7 +26,7 @@ const relisten = relistenUrl(p);
 // them off the headline.
 const tagSize = (t: string) => (t.length > 14 ? 20 : t.length > 10 ? 22 : 24);
 ---
-<PhishCritLayout title={p.title} description={p.summary ?? p.subtitle ?? line} dateline={longDate(p.published)}>
+<PhishCritLayout title={p.title} description={p.summary ?? p.subtitle ?? line} dateline={longDate(p.published)} image={`/phishcrit/og/${post.id}.png`} imageAlt={`PhishCrit: ${p.title}${line ? ` (${[artist, line].filter(Boolean).join(': ')})` : ''}`}>
   <article>
     <header id="setlist" class="nb-sheet sheet">
       <div class="nb-top"></div><div class="nb-perf"></div><div class="nb-hole"></div>
