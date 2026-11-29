@@ -6,6 +6,7 @@ showDate: "1998-10-17"
 showLine: "10/17-18/98 – Mountain View, CA – Shoreline Amphitheatre"
 city: "Mountain View, CA"
 venue: "Shoreline Amphitheatre"
+tour: "Fall 1998"
 setlist:
   - set: "10/17"
     text: "Carolina, Sleep, Never, Possum, I'm Blue, I'm Lonesome, Free Bird, Driver, Wading in the Velvet Sea, Harry Hood > Helpless"

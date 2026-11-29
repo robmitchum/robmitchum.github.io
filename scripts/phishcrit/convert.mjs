@@ -30,6 +30,9 @@ if (!EXPORT) { console.error('Usage: convert.mjs --export <folder> [--only a,b] 
 const OUT = args.out ?? 'src/content/phishcrit';
 const ONLY = args.only ? new Set(String(args.only).split(',').map((s) => s.trim())) : null;
 const SITE_BASE = '/phishcrit/';
+const OVR = fs.existsSync('scripts/phishcrit/overrides.json') ? JSON.parse(fs.readFileSync('scripts/phishcrit/overrides.json', 'utf8')) : {};
+const SKIP = new Set(OVR.skip ?? []);
+const SIDE = new RegExp(`\\b(${(OVR.sideProjects ?? []).map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})\\b`, 'i');
 
 // ---------- posts.csv ----------
 function parseCSV(text) {
@@ -49,6 +52,7 @@ function parseCSV(text) {
 const posts = parseCSV(fs.readFileSync(path.join(EXPORT, 'posts.csv'), 'utf8'))
   .filter((r) => r.is_published === 'true')
   .map((r) => ({ ...r, slug: r.post_id.replace(/^\d+\./, '') }))
+  .filter((r) => !SKIP.has(r.slug))
   .filter((r) => !ONLY || ONLY.has(r.slug) || ONLY.has(r.post_id));
 
 // ---------- subtitle → show fields ----------
@@ -301,12 +305,13 @@ for (const row of posts) {
     artist: show.artist,
     city: show.city,
     venue: show.venue,
-    tour: undefined, // filled by enrich.mjs (phish.net)
+    tour: (OVR.sideProjects?.length && SIDE.test(row.subtitle)) ? 'Side Projects' : undefined, // else filled by enrich.mjs (phish.net)
     setlist: res.setlist,
     listen: res.listen,
     relisten: show.showDate ? undefined : undefined,
     substackUrl: `https://phishcrit.substack.com/p/${row.slug}`,
   };
+  Object.assign(fm, OVR.posts?.[row.slug] ?? {});
   if (row.subtitle && !show.showDate) res.warn.push(`couldn't read a show date from the subtitle "${row.subtitle}"`);
   if (show.dateText && !show.city && !show.place) res.warn.push(`couldn't split city/venue from "${row.subtitle}"`);
   if (show.multi) res.warn.push(`multi-night post (${show.dateText}); player uses the first night`);

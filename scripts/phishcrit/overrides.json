@@ -1,0 +1,8 @@
+{
+  "_about": "Hand-made decisions for the PhishCrit migration, applied by convert.mjs. skip: Substack slugs not migrated (announcements). posts: frontmatter values that win over what the converter or phish.net would set. sideProjects: subtitle words that mark a side-project post (tour = Side Projects).",
+  "skip": ["coming-soon", "please-stand-by", "fall-94-essays-direct-links"],
+  "posts": {
+    "stool-test": { "tour": "Fall 1998" }
+  },
+  "sideProjects": ["Trey Anastasio", "Oysterhead", "Surrender to the Air", "8 Foot Fluorescent Tubes", "Vida Blue", "Pork Tornado", "Jazz Mandolin Project", "Mike Gordon", "Page McConnell", "Fishman", "Phil Lesh"]
+}

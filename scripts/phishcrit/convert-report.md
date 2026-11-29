@@ -1,6 +1,6 @@
 # Convert report (2026-11-29)
 
-34 posts written to src/content/phishcrit.
+33 posts written to /tmp/conv.
 
 - **in-the-year-2000**
   - Substack-hosted audio clip: check it plays (or replace with another source)
