@@ -80,7 +80,7 @@ for (const f of fs.readdirSync(DIR).filter((x) => x.endsWith('.md')).sort()) {
   const misses = sets.flatMap((s, i) => s.filter((_x, k) => m[i][k] < 0));
   hit += n - misses.length;
   if (!misses.length) perfect.push(slug);
-  else partial.push(`${slug} (${date}): ${n - misses.length}/${n} — not matched: ${misses.join(' · ')}`);
+  else partial.push(`${slug} (${date}): ${n - misses.length}/${n} — not matched: ${misses.join(' · ')}\n  - tracks: ${tracks.map((t) => t.title).join(' | ')}`);
 }
 
 const pct = total ? ((hit / total) * 100).toFixed(1) : '0';
