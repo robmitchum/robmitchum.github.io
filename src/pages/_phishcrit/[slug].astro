@@ -1,45 +1,94 @@
 ---
-// Post template. The full approved layout (side column with Relisten player,
-// setlist, sidenotes, sticky mini player) is built in Phase 6.
+// Post: notebook-sheet header (title, show line, full setlist), cassette player,
+// centered 680px essay with inline handwritten footnotes, signup box. No comments.
+// Design: notes/phishcrit-design.md, "CURRENT · PhishCrit post: Formerly The Warlocks".
 import PhishCritLayout from '../../layouts/PhishCritLayout.astro';
+import ShowLine from '../../components/phishcrit/ShowLine.astro';
+import Cassette from '../../components/phishcrit/Cassette.astro';
+import Subscribe from '../../components/phishcrit/Subscribe.astro';
 import { render } from 'astro:content';
-import { phishcritPosts, showDate, fmtDate } from '../../lib/content';
+import { inlineFootnotes } from '../../lib/footnotes';
+import { phishcritPosts } from '../../lib/content';
+import { showLine, tourTag, tourHref, relistenUrl, longDate, setLabel, songLine } from '../../lib/phishcrit';
 export async function getStaticPaths() {
   return (await phishcritPosts()).map((post) => ({ params: { slug: post.id }, props: { post } }));
 }
 const { post } = Astro.props;
 const { Content } = await render(post);
-const d = post.data.showDate;
-const relisten = d ? `https://relisten.net/phish/${d.getUTCFullYear()}/${String(d.getUTCMonth() + 1).padStart(2, '0')}/${String(d.getUTCDate()).padStart(2, '0')}` : null;
+// Footnotes move inline (see lib/footnotes.ts). Falls back to the plain render if
+// the loader didn't keep the HTML (e.g. a post with imported local images).
+const html = post.rendered?.html && !post.rendered.metadata?.imagePaths?.length ? inlineFootnotes(post.rendered.html) : null;
+const p = post.data;
+const line = showLine(p);
+const relisten = relistenUrl(p);
 ---
-<PhishCritLayout title={post.data.title} description={post.data.summary ?? post.data.subtitle}>
+<PhishCritLayout title={p.title} description={p.summary ?? p.subtitle ?? line} dateline={longDate(p.published)}>
   <article>
-    <header class="panel panel--yellow">
-      {d && <p class="pc-kicker">{showDate(d)}{post.data.venue && ` · ${post.data.venue}`}{post.data.city && `, ${post.data.city}`}</p>}
-      <h1 class="pc-display pc-title">{post.data.title}</h1>
-      {post.data.subtitle && <p class="sub">{post.data.subtitle}</p>}
-      <p class="pc-kicker">Rob Mitchum · {fmtDate(post.data.published)}</p>
+    <header id="setlist" class="nb-sheet sheet">
+      <div class="nb-top"></div><div class="nb-perf"></div><div class="nb-hole"></div>
+      <div class="rows">
+        <div class="gut gut-tour">{p.tour && <a class="tourtag head-tag" href={tourHref(p.tour)} title={`All posts from ${tourTag(p.tour)}`}>{tourTag(p.tour)}</a>}</div>
+        <h1>{p.title}</h1>
+        {line && <><div class="gut"></div><ShowLine text={line} size="clamp(20px, 2.4vw, 28px)" /></>}
+        {p.setlist && p.setlist.length > 0 && <>
+          <div class="spacer"></div>
+          {p.setlist.map((s) => <>
+            <div class="gut gut-set"><span class="setmark">{setLabel(s.set)}</span></div>
+            <p class="hw songs">{songLine(s.songs)}</p>
+          </>)}
+        </>}
+        {!(p.setlist && p.setlist.length > 0) && <div class="spacer"></div>}
+      </div>
     </header>
-    <div class="cols">
-      <div class="essay"><Content /></div>
-      <aside class="side">
-        {relisten && <a class="panel panel--purple listen" href={relisten}>Open this show on Relisten</a>}
-        {post.data.setlist && (
-          <div class="panel panel--mint">
-            {post.data.setlist.map((s) => <p><strong>{s.set}:</strong> {s.songs.join(', ')}</p>)}
-          </div>
-        )}
-      </aside>
-    </div>
+
+    {p.showDate && relisten && <Cassette showDate={p.showDate} setlist={p.setlist} relisten={relisten} />}
+
+    <div class="essay">{html ? <Fragment set:html={html} /> : <Content />}</div>
   </article>
+  <div class="after"><Subscribe layout="wide" /></div>
 </PhishCritLayout>
+
 <style>
-  h1 { font-size: clamp(40px, 6vw, 68px); margin: 8px 0; }
-  .sub { font-size: 22px; margin: 0 0 12px; }
-  .cols { display: grid; grid-template-columns: minmax(0, 680px) 320px; gap: 40px; margin-top: 40px; align-items: start; }
-  .side { display: flex; flex-direction: column; gap: 20px; }
-  /* On phones the side column stacks above the essay */
-  @media (max-width: 900px) { .cols { grid-template-columns: minmax(0, 1fr); } .side { order: -1; } }
-  .listen { display: block; font-weight: 700; text-decoration: none; }
-  .side p { font-size: 16px; }
+  .sheet { max-width: 980px; margin: 8px auto 0; transform: rotate(-0.4deg); }
+  .rows { position: relative; display: grid; grid-template-columns: 150px minmax(0, 1fr); padding: 80px 56px 0; }
+  .gut-tour { align-self: baseline; }
+  .head-tag { padding: 12px 10px 0 2px; line-height: 30px; font-size: 24px; }
+  h1 { margin: 0; align-self: baseline; font-family: var(--pc-hand); font-weight: 400; font-variant-caps: small-caps; font-size: clamp(40px, 5vw, 64px); line-height: 80px; letter-spacing: 0.01em; }
+  .spacer { grid-column: 1 / -1; height: 40px; }
+  .setmark { font-size: 24px; height: 30px; }
+  .songs { margin: 0 0 40px; line-height: 40px; font-size: 24px; letter-spacing: 0.02em; }
+  @media (max-width: 760px) {
+    .rows { grid-template-columns: minmax(0, 1fr); padding: 80px 24px 0; }
+    .gut { display: none; }
+    .gut-tour, .gut-set { display: block; }
+    .gut-tour { margin-bottom: 8px; }
+    .gut-tour:empty { display: none; }
+  }
+  .after { max-width: 980px; margin: 72px auto 0; }
+
+  /* Essay column */
+  .essay { max-width: 680px; margin: 0 auto; font-size: 20px; line-height: 1.7; }
+  .essay :global(p) { margin: 0 0 1.2em; }
+  .essay :global(h2), .essay :global(h3) { margin: 2em 0 0.6em; font-family: var(--pc-hand); font-variant-caps: small-caps; font-weight: 700; -webkit-text-stroke: 0.5px var(--pc-ink); line-height: 1.2; letter-spacing: 0.03em; color: var(--pc-ink); }
+  .essay :global(h2) { font-size: 36px; }
+  .essay :global(h3) { font-size: 28px; }
+  .essay :global(figure) { margin: 2em 0; }
+  .essay :global(img) { display: block; max-width: 100%; height: auto; margin: 2em auto; }
+  .essay :global(figure img) { margin: 0 auto; }
+  .essay :global(figcaption) { font-size: 15px; font-weight: 700; padding-top: 8px; }
+  .essay :global(hr) { border: 0; border-top: 1.5px solid var(--pc-rule); margin: 2.4em 0; }
+  .essay :global(blockquote:not(.pullquote)) { margin: 1.6em 0; padding-left: 1.2em; border-left: 2.5px solid var(--pc-ink); }
+  .essay :global(iframe) { max-width: 100%; }
+
+  /* Footnotes: purple marker, note handwritten at the end of its paragraph */
+  .essay :global(sup.fn) { line-height: 0; }
+  .essay :global(.fn-ref) { color: var(--pc-purple); font-weight: 700; text-decoration: none; }
+  .essay :global(.sn) { display: block; margin: 0.5em 0 0 1.2em; font-family: var(--pc-note); font-weight: 500; font-size: 27px; line-height: 1.25; color: var(--pc-ink); }
+  .essay :global(.sn-mark) { font-weight: 700; color: var(--pc-purple); }
+  .essay :global(.sn:target) { background: rgba(75,35,103,0.08); }
+
+  /* Pull quote = notebook scrap. Migration marks Substack pull quotes as <blockquote class="pullquote">. */
+  .essay :global(.pullquote) { position: relative; margin: 2.4em 0; padding: 40px 36px 24px; transform: rotate(0.6deg); background-color: var(--pc-sheet); background-image: repeating-linear-gradient(to bottom, transparent 0 31px, var(--pc-rule) 31px 32px, transparent 32px 40px); box-shadow: 0 1px 0 rgba(27,27,25,0.08), 0 12px 28px rgba(27,27,25,0.12); }
+  .essay :global(.pullquote)::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 14px; background: radial-gradient(circle at 15px 0, var(--pc-paper) 8px, transparent 8.5px) 0 0/30px 14px repeat-x; }
+  .essay :global(.pullquote p) { position: relative; margin: 0; font-family: var(--pc-hand); font-variant-caps: small-caps; font-size: 25px; line-height: 40px; letter-spacing: 0.02em; }
 </style>

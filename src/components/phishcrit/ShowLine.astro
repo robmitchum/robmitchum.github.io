@@ -1,0 +1,9 @@
+---
+// Handwritten "date – city – venue" with the wobbly ink underline.
+interface Props { text: string; size?: string; tag?: 'p' | 'span' }
+const { text, size = 'clamp(19px, 2.2vw, 24px)', tag: Tag = 'p' } = Astro.props;
+---
+<Tag class="hw show-line" style={`font-size: ${size}`}><span class="uline">{text}<svg viewBox="0 0 1000 8" preserveAspectRatio="none" aria-hidden="true"><path d="M2 5 C 180 2, 420 6.5, 620 3.5 S 900 4.5, 998 2.5" fill="none" stroke="#1B1B19" stroke-width="2.2" stroke-linecap="round" vector-effect="non-scaling-stroke" /></svg></span></Tag>
+<style>
+  .show-line { margin: 0; line-height: 40px; }
+</style>

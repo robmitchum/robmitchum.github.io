@@ -15,7 +15,9 @@ const phishcrit = defineCollection({
     city: z.string().optional(),
     tour: z.string().optional(), // e.g. "Fall 1998", "Island Tour", "Side Projects"
     summary: z.string().optional(),
+    // One entry per set, in order. A song ending in " >" segues into the next.
     setlist: z.array(z.object({ set: z.string(), songs: z.array(z.string()) })).optional(),
+    relisten: z.string().url().optional(), // defaults to relisten.net/phish/YYYY/MM/DD
     image: z.string().optional(),
     substackUrl: z.string().url().optional(),
     draft: z.boolean().default(false),

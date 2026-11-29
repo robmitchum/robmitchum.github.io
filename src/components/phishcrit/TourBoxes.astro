@@ -1,0 +1,22 @@
+---
+// Handwritten years with boxed tour tags under each (front-page archive box, archive page).
+// mode "link": tags go to tour pages. mode "filter": tags are toggle buttons for the archive.
+import { tourTag, tourHref } from '../../lib/phishcrit';
+interface Props { groups: { year: string; tours: string[] }[]; mode?: 'link' | 'filter' }
+const { groups, mode = 'link' } = Astro.props;
+---
+<div class="tour-boxes">
+  {groups.map((g) => (
+    <div class="yr">
+      <span class="hw-h yr-h">{g.year}</span>
+      {g.tours.map((t) => mode === 'link'
+        ? <a class="tourtag" href={tourHref(t)}>{tourTag(t)}</a>
+        : <button type="button" class="tourtag" data-tour={t} aria-pressed="false">{tourTag(t)}</button>)}
+    </div>
+  ))}
+</div>
+<style>
+  .tour-boxes { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 28px 24px; }
+  .yr { display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
+  .yr-h { font-size: 30px; line-height: 40px; }
+</style>
