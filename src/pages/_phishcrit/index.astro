@@ -56,16 +56,16 @@ const cityVenue = (p: (typeof posts)[number]) => [p.data.city, p.data.venue].fil
       <Subscribe />
       {mostRead.length > 0 && (
         <section class="card tilt-r" aria-labelledby="most-h">
-          <h2 id="most-h" class="hw-h card-h">Most read</h2>
+          <div class="card-head"><h2 id="most-h" class="hw-h">Most read</h2></div>
           <ol class="card-list">
             {mostRead.map((p, i) => (
-              <li class="mr"><span class="hw-h mr-n">{i + 1}</span><a href={`/phishcrit/${p.id}/`}><span class="card-ttl">{p.data.title}</span><span class="hw card-sub">{[p.data.showDate && shortDate(p.data.showDate), p.data.city].filter(Boolean).join(' – ')}</span></a></li>
+              <li class="row"><span class="hw-h row-n">{i + 1}</span><a href={`/phishcrit/${p.id}/`}><span class="card-ttl">{p.data.title}</span><span class="hw card-sub">{[p.data.showDate && shortDate(p.data.showDate), p.data.city].filter(Boolean).join(' – ')}</span></a></li>
             ))}
           </ol>
         </section>
       )}
       <section class="card tilt-l" aria-labelledby="otd-h" data-otd={JSON.stringify(otd)} hidden>
-        <h2 id="otd-h" class="hw-h card-h">On this date</h2>
+        <div class="card-head"><h2 id="otd-h" class="hw-h">On this date</h2><span class="hw card-date" data-otd-date></span></div>
         <ul class="card-list" data-otd-list></ul>
         <p class="hw card-foot">Changes daily. Shows with no essay yet are skipped.</p>
       </section>
@@ -98,17 +98,18 @@ const cityVenue = (p: (typeof posts)[number]) => [p.data.city, p.data.venue].fil
     const hits = (JSON.parse(box.dataset.otd || '[]') as { href: string; title: string; date: string; line: string }[]).filter((p) => p.date.endsWith(md));
     if (hits.length) {
       const AP = ['Jan.', 'Feb.', 'March', 'April', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.'];
-      box.querySelector('#otd-h')!.textContent = `On this date: ${AP[now.getMonth()]} ${now.getDate()}`;
+      box.querySelector('[data-otd-date]')!.textContent = `${AP[now.getMonth()]} ${now.getDate()}`;
       const list = box.querySelector('[data-otd-list]')!;
       for (const p of hits) {
         const li = document.createElement('li');
         const a = document.createElement('a');
-        a.href = p.href; a.className = 'otd';
-        const yr = document.createElement('span'); yr.className = 'hw-h otd-y'; yr.textContent = `’${p.date.slice(2, 4)}`;
-        const body = document.createElement('span'); body.className = 'otd-body';
+        li.className = 'row';
+        a.href = p.href;
+        const yr = document.createElement('span'); yr.className = 'hw-h row-n'; yr.textContent = `’${p.date.slice(2, 4)}`;
+        const body = a;
         const t = document.createElement('span'); t.className = 'card-ttl'; t.textContent = p.title;
-        const l = document.createElement('span'); l.className = 'hw card-sub'; l.textContent = p.line.split(' – ').slice(1).reverse().join(', ');
-        body.append(t, l); a.append(yr, body); li.append(a); list.append(li);
+        const l = document.createElement('span'); l.className = 'hw card-sub'; l.textContent = p.line.split(' – ')[1] ?? '';
+        body.append(t, l); li.append(yr, a); list.append(li);
       }
       box.hidden = false;
     }
@@ -134,19 +135,17 @@ const cityVenue = (p: (typeof posts)[number]) => [p.data.city, p.data.venue].fil
 
   .more { display: inline-block; margin-top: 12px; font-size: 20px; }
 
-  .card-h { font-size: 30px; line-height: 48px; margin-bottom: 18px; }
   .tilt-r { transform: rotate(0.5deg); }
   .tilt-l { transform: rotate(-0.6deg); }
   .card-list { margin: 0; padding: 0; list-style: none; }
-  .mr { display: grid; grid-template-columns: 36px minmax(0, 1fr); gap: 8px; align-items: baseline; min-height: 80px; }
-  .mr-n { font-size: 30px; line-height: 40px; }
-  .mr a, .card-list :global(.otd-body) { text-decoration: none; display: flex; flex-direction: column; }
-  .mr a { text-decoration: none; }
-  .card-list :global(.otd) { text-decoration: none; display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: 8px; align-items: baseline; }
-  .card-list :global(.otd-y) { font-size: 24px; line-height: 40px; }
-  .card-list :global(.card-ttl), .card-ttl { font-weight: 700; font-size: 18px; line-height: 40px; }
-  .card-list :global(.card-sub), .card-sub { font-size: 16px; line-height: 40px; }
-  .card-foot { margin: 0; font-size: 15px; line-height: 40px; }
+  /* One entry = two ruled lines: bold title, then date/city in handwriting. */
+  .card-list :global(.row) { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 6px; align-items: start; }
+  .card-list :global(.row-n) { font-size: 22px; line-height: 30px; }
+  .card-list :global(.row a) { display: flex; flex-direction: column; text-decoration: none; min-width: 0; }
+  .card-list :global(.row a:hover .card-ttl) { color: var(--pc-purple); }
+  .card-list :global(.card-ttl) { font-weight: 700; font-size: 17px; line-height: 30px; }
+  .card-list :global(.card-sub) { font-size: 15px; line-height: 30px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .card-foot { margin: 0; font-size: 14px; line-height: 30px; }
 
   .archive { margin-top: 64px; }
   .arch-in { display: flex; flex-direction: column; gap: 32px; }
