@@ -22,6 +22,9 @@ export function tokenizeSet(text) {
   return out.map((x) => ({ song: restore(x.song).trim(), sep: x.sep })).filter((x) => x.song);
 }
 
+// Abbreviations phish.in uses in combined track titles ("HYHU > Bike > HYHU").
+const ABBR = { hyhu: 'hold your head up', tmwsiy: 'man who stepped into yesterday', yem: 'you enjoy myself', dwd: 'down with disease', asz: 'also sprach zarathustra', 'mike s': "mike s song", bbfcfm: 'big black furry creature from mars', bbfcm: 'big black furry creature from mars', soam: 'split open and melt', ctb: 'cars trucks buses', fyf: 'fuck your face', ' 2001': 'also sprach zarathustra' };
+
 /** Loose title key: case, punctuation, "&"/"and", "thru"/"through", a leading "The" and
  *  bracketed notes don't matter. */
 export function songKey(s) {
@@ -35,7 +38,8 @@ export function songKey(s) {
     .replace(/[^a-z0-9 ]+/g, ' ')
     .replace(/^\s*the\s+/, '')
     .replace(/\s+/g, ' ')
-    .trim();
+    .trim()
+    .replace(/^(.+)$/, (k) => ABBR[k] ?? k);
 }
 
 const same = (a, b) => {
@@ -54,6 +58,9 @@ const same = (a, b) => {
  *  Songs are matched within their own set first, moving forward only, so repeats
  *  (Mike's … Weekapaug, Tweezer … Tweezer Reprise) land on the right track. */
 export function matchSongs(sets, tracks) {
+  // A track titled "HYHU > Bike > HYHU" stands for three songs: expand it into one entry
+  // per part, each pointing at the same track.
+  tracks = tracks.flatMap((t, i) => String(t.title).split(/\s*-?>\s*/).filter(Boolean).map((title) => ({ title, setIndex: t.setIndex, real: i })));
   const bySet = new Map();
   tracks.forEach((t, i) => { if (!bySet.has(t.setIndex)) bySet.set(t.setIndex, []); bySet.get(t.setIndex).push(i); });
   const setIdx = [...bySet.keys()].sort((a, b) => a - b);
@@ -81,5 +88,6 @@ export function matchSongs(sets, tracks) {
       if (p >= 0 && n < row.length && row[n] - row[p] <= 1 && row[n] >= row[p]) row[k] = row[p];
     });
   }
-  return result;
+  // back from expanded entries to real track indexes
+  return result.map((row) => row.map((i) => (i >= 0 ? tracks[i].real : -1)));
 }
