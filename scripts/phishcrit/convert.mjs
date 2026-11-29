@@ -327,6 +327,11 @@ function convertPost(row) {
   md = md.replace(/^#{1,6} \*\*(.+?)\*\*\s*$/gm, '## $1') // bold-wrapped headings; essay headings are h2
     .replace(/^# /gm, '## ');
   md = md.replace(/\n{3,}/g, '\n\n').trim() + '\n';
+  // Hand fixes from overrides.json ("edits": { slug: [[find, replace], …] }).
+  for (const [find, repl] of OVR.edits?.[row.slug] ?? []) {
+    if (md.includes(find)) md = md.replace(find, repl);
+    else warn.push(`override edit not applied (text not found): ${find}`);
+  }
   // Lead image(s) move from the top to after the 2nd plain paragraph (see lead-images.mjs).
   const lead = moveLeadImages(md);
   md = lead.md;

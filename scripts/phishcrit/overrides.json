@@ -1,5 +1,5 @@
 {
-  "_about": "Hand-made decisions for the PhishCrit migration, applied by convert.mjs. skip: Substack slugs not migrated (announcements). posts: frontmatter values that win over what the converter or phish.net would set. sideProjects: subtitle words that mark a side-project post (tour = Side Projects).",
+  "_about": "Hand-made decisions for the PhishCrit migration, applied by convert.mjs. skip: Substack slugs not migrated (announcements). posts: frontmatter values that win over what the converter or phish.net would set. sideProjects: subtitle words that mark a side-project post (tour = Side Projects). edits: per-post find/replace pairs applied to the converted Markdown (e.g. Rob placing a footnote marker by hand).",
   "skip": [
     "coming-soon",
     "please-stand-by",
@@ -107,5 +107,17 @@
     "Page McConnell",
     "Fishman",
     "Phil Lesh"
-  ]
+  ],
+  "edits": {
+    "blame-it-on-your-brother": [
+      [
+        "the last five years[^1].",
+        "the last five years."
+      ],
+      [
+        "[Steven Hyden](https://stevenhyden.substack.com/) has",
+        "[Steven Hyden](https://stevenhyden.substack.com/)[^1] has"
+      ]
+    ]
+  }
 }
