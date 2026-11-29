@@ -41,4 +41,4 @@ Phish tried another oblique strategy to follow up that Gin in the second set, th
 
 It’s good but, man, I’m still thinking about that Gin. If anything, the rest of this show makes a strong argument for when a bustout show might work best – after an early triumph, when you’re playing with house money, just dust off some deep cuts and maybe take a scripted song out for a long atypical stroll. By 1998, Phish is mature enough to know when it’s touched heaven, and isn’t afraid to take a bow and try a different game instead of going for a second, hubristic bite.
 
-[^1]: I should go back and add this claim to my [litany of reasons why 1998 is the dang best](https://phishcrit.substack.com/p/island-time).
+[^1]: I should go back and add this claim to my [litany of reasons why 1998 is the dang best](/phishcrit/island-time/).

@@ -43,6 +43,6 @@ It’s certainly a better crossover candidate than Raleigh’s *other* big jam. 
 
 I used to be the internet’s biggest advocate for indiejam, but I’ve mostly grown tired of the campaign – appreciation for the Dead is now completely established, but the jamband reappraisal mostly stopped short of critically rehabilitating Phish[^3]. Then again, there are still people to convert. Like Grayson Haver Currin, a fellow Pitchfork alum I knew mostly as an appreciator of experimental music, who just wrote [the best mainstream Phish profile in years](https://www.gq.com/story/four-days-with-phish), maybe ever. Currin, one of the curators of *Cardinals at the Window*, was surely responsible for Phish’s invite to this cool-kid party. But once there, the Raleigh Sand is the track that has to break the ice, and I’m hopeful it will for at least a couple open minds who make it to track 136.
 
-[^1]: They’d save those resources for the charity release of [10/26/94](https://phishcrit.substack.com/p/were-coming-to-your-town), a show I mostly remember for the fan chaos.
+[^1]: They’d save those resources for the charity release of [10/26/94](/phishcrit/were-coming-to-your-town/), a show I mostly remember for the fan chaos.
 [^2]: I do think Mary Lattimore sounds like if mid-90s DDL Jam Trey played harp instead of guitar.
 [^3]: The exception being Vampire Weekend, who is still out there fighting the good fight by “[bringing it back to 1998](https://www.youtube.com/watch?v=xIBIVgBSDV4).”

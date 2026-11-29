@@ -105,6 +105,8 @@ function rewriteHref(href) {
   const m = href.match(/^https?:\/\/phishcrit\.substack\.com\/p\/([^/?#]+)/);
   if (m) return `${SITE_BASE}${m[1]}/`;
   if (/^https?:\/\/phishcrit\.substack\.com\/subscribe/.test(href)) return `${SITE_BASE}#subscribe`;
+  if (/^https?:\/\/phishcrit\.substack\.com\/archive/.test(href)) return `${SITE_BASE}archive/`;
+  if (/^https?:\/\/phishcrit\.substack\.com\/?(\?.*)?$/.test(href)) return SITE_BASE;
   return href;
 }
 
@@ -173,6 +175,7 @@ function convertPost(row) {
     const t = text(p);
     const m = t.match(NOTE_RE);
     if (!m) { if (notes.size) break; else continue; }
+    p.querySelectorAll('a[href]').forEach((a) => a.setAttribute('href', rewriteHref(a.getAttribute('href'))));
     const html = p.innerHTML.replace(/^\s*(<[^>]+>)*\s*\*+\s*[-–—:]?\s+/, (all, tag) => tag ?? '');
     notes.set(m[1].length, html);
     p.remove();

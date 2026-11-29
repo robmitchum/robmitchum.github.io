@@ -43,4 +43,4 @@ It’s all good though. When I say that 1998 is my personal “Best Year of Phis
 
 Contrast that with 1994 and 1996, the last two even-year transition periods, which mostly tried too hard to reject the past  – 94 eschewed seguefests in favor of marathon jams, 96 tried to go quiet after arena-rock bombast. 98 is pure Goldilocks zone, and it raises the bar; here, a second set that would have had me hootin’ and hollerin’ in 1996 or even Spring/Summer 97 now feels ever so slightly flat. The frustration created by 4/5/98 is one last, powerful piece of evidence for just how singularly transformative the Island Tour was – music that would have felt revolutionary a year ago, or even *four days ago*, now feels almost like a cliche.
 
-[^1]: Suffice to say, I did *not* make it to the Island Tour, despite many of my new traders@umich buddies making the trip. My [Dayton footnote](https://phishcrit.substack.com/p/so-stupendous) was not yet internalized, alas.
+[^1]: Suffice to say, I did *not* make it to the Island Tour, despite many of my new traders@umich buddies making the trip. My [Dayton footnote](/phishcrit/so-stupendous/) was not yet internalized, alas.

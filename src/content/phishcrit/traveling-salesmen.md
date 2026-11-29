@@ -48,4 +48,4 @@ Trey brushes it off and changes the subject, saying that what really matters to 
 
 In the end, it’s hard to imagine any newbies getting hooked by this skim-milk version of Phish, and it feels like a lot of wasted time and air travel carbon. Phish had already done the hard work of building a fanbase on their own terms, venue-by-venue and tape-by-tape, for 17 years, and as their jokey answer to the dumb stadium question emphasized, they were as big as they wanted to be. They didn’t really need to win over morning shock jocks or NPR listeners, unless they were just looking for a new challenge and out of other ideas. At a time where Phish seemed to be at peak strength, it’s a strategy that betrayed hidden vulnerabilities.
 
-[^1]: Most famously in [their TV network debut](https://phishcrit.substack.com/p/fake-it-make-it), in which they played (by Dave’s request) a song from two albums ago.
+[^1]: Most famously in [their TV network debut](/phishcrit/fake-it-make-it/), in which they played (by Dave’s request) a song from two albums ago.

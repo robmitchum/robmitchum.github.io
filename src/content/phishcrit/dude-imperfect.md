@@ -41,4 +41,4 @@ By the time they get to Weekapaug, on the other side of Llama and When The Circu
 
 That second set stretch is more than enough to make up for whatever dissatisfaction Trey was feeling about the first half, and they almost have to vaudeville-hook the band off the stage at the end of Coil to let Page send the fans home with his solo. Okay, it would’ve been nice for them to pitch a perfect show to cap off the tour, but really, imperfections and comeback victories are all part of the Fall 97 magic. Plus, they only have two weeks off before they get another chance to give this pivotal year the sendoff it deserves, finally bringing the New Phish back to where the old version was crowned two years earlier.
 
-[^1]: It’s gotta be the first one, right? He better not be dissing my beloved [Makisupa sonic tsunami](https://phishcrit.substack.com/p/break-it-down-break-it-down).
+[^1]: It’s gotta be the first one, right? He better not be dissing my beloved [Makisupa sonic tsunami](/phishcrit/break-it-down-break-it-down/).

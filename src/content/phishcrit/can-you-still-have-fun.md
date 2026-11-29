@@ -41,5 +41,5 @@ But the set’s indelible moment is another that is singularly Phish – Fishman
 
 “Thank you, you are too…kind,” Fishman concludes in the night’s dozenth drug reference, but the sentiment holds multiple meanings. 7/25/99 is the kind of show where the band is doing whatever the fuck it wants, and the crowd is all too happy to enable them, the energy reflecting back and forth until self-indulgence becomes the sublime. No matter what fissures were starting to form beneath the surface, Phish could still always fall back on being uniquely, utterly themselves.
 
-[^1]: Because [my first show](https://phishcrit.substack.com/p/face-in-the-crowd) featured the final version of that arrangement, this felt like an especially meaningful bookend in my early showgoing career.
+[^1]: Because [my first show](/phishcrit/face-in-the-crowd/) featured the final version of that arrangement, this felt like an especially meaningful bookend in my early showgoing career.
 [^2]: Reader Eric Tannenbaum reminded me after publication that the band’s Green Crew picked out the songs for the first set, which only deepens this feeling of eavesdropping on the inner circle.

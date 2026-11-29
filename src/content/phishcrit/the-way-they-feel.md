@@ -43,4 +43,4 @@ Given all that, the most declarative statement from this show might just be the 
 
 Perhaps fine-tuning last year’s advances is not the most exciting rallying cry, and I totally get why the majority of fans prefer the breakthrough delirium of 1997 to the victory lap of 1998. But it’s equally fertile ground, and more multifaceted than last year’s singular focus. That potential might not be fully visible yet on night 1 of the summer tour proper – the real mission statement gets broadcast two shows later – but it won’t take long to come into view.
 
-[^1]: It’s one of three lengthy conversation breaks in the opening frame; perhaps Trey wasn’t joking in [Copenhagen](https://phishcrit.substack.com/p/exile-in-bearsville) about working towards all-banter shows.
+[^1]: It’s one of three lengthy conversation breaks in the opening frame; perhaps Trey wasn’t joking in [Copenhagen](/phishcrit/exile-in-bearsville/) about working towards all-banter shows.
