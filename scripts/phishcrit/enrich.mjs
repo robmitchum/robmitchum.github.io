@@ -207,10 +207,20 @@ for (const f of files) {
 
 const out = [`# Enrich report (${new Date().toISOString().slice(0, 16).replace('T', ' ')} UTC)`, ''];
 out.push(...report.notes.map((n) => `> ${n}`), '');
-out.push(`## Setlists from phish.net`, '', report.setlists.length ? `${report.setlists.length} post(s) had no setlist in the text and got phish.net's (marked setlistSource: "phish.net"):` : 'None this run.', '', ...report.setlists.map((x) => `- ${x}`));
-if (report.setlistsFailed.length) out.push('', 'No setlist found:', ...report.setlistsFailed.map((x) => `- ${x}`));
+// Setlists and tours are summarised from the posts themselves, so the report stays
+// complete however many times this runs; images/audio list only this run's work.
+const all = files.map((f) => ({ slug: f.replace(/\.md$/, ''), src: fs.readFileSync(path.join(DIR, f), 'utf8') }));
+const fromNet = all.filter((p) => /^setlistSource: "phish\.net"/m.test(p.src));
+const noSet = all.filter((p) => !/^setlist:/m.test(p.src));
+out.push(`## Setlists from phish.net`, '', `${fromNet.length} post(s) had no setlist in the text and use phish.net's (setlistSource: "phish.net"):`, '',
+  ...fromNet.map((p) => `- ${p.slug} (${(fmGet(p.src, 'showDate') ?? '').replace(/"/g, '')})`));
+if (noSet.length) out.push('', `No setlist at all (${noSet.length}):`, ...noSet.map((p) => `- ${p.slug}`));
+if (report.setlistsFailed.length) out.push('', 'phish.net lookups that failed this run:', ...report.setlistsFailed.map((x) => `- ${x}`));
 out.push('');
-out.push(`## Tours`, '', report.tours.size ? 'phish.net name → name on the site (fix any in scripts/phishcrit/tours.json):' : 'No new tour names this run.', '');
+const tourCount = new Map();
+for (const p of all) { const t = (fmGet(p.src, 'tour') ?? '(none)').replace(/"/g, ''); tourCount.set(t, (tourCount.get(t) ?? 0) + 1); }
+out.push(`## Tours on the site`, '', ...[...tourCount].sort().map(([t, n]) => `- ${t}: ${n}`), '');
+out.push(`## Tour names looked up this run`, '', report.tours.size ? 'phish.net name → name on the site (renames go in scripts/phishcrit/tours.json; one-offs in overrides.json):' : 'None.', '');
 for (const [raw, t] of [...report.tours].sort()) out.push(`- ${raw} → **${t}**`);
 if (report.toursFailed.length) out.push('', 'Not filled in:', ...report.toursFailed.map((x) => `- ${x}`));
 out.push('', `## Images`, '', `${report.images} image(s) copied into ${IMG_DIR}.`);
