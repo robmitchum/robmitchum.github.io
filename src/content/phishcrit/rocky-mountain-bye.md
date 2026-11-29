@@ -6,6 +6,7 @@ showDate: "2000-09-27"
 showLine: "9/27/00 – Englewood, CO – Fiddler’s Green"
 city: "Englewood, CO"
 venue: "Fiddler’s Green"
+tour: "Fall 2000"
 setlist:
   - set: "SET 1"
     text: "Sample in a Jar, My Friend, My Friend, Beauty of My Dreams > My Soul, Limb By Limb, Dirt, Split Open and Melt, Horn, Taste, Cavern"
@@ -22,13 +23,13 @@ It’s possible that one of the great sins of Phish’s late 90s was neglecting 
 
 Post-breakup, they have more than rectified this neglect, first with lengthy runs at Red Rocks, Telluride, and the short-lived 1st Bank Center, before moving into Dick’s for a Labor Day tradition that ran an astonishing 14 years (minus one interruption on account of global pandemic). As *[Sharing in the Groove](https://mike-ayers.com/sharing-in-the-groove/)* details, Colorado is fertile jamband soil, with the college and ski town scenes, altitude, outdoorsy habits, and recreational drug permissiveness all nurturing bands like Widespread Panic, Leftover Salmon, and String Cheese Incident. Reestablishing the state in the 10s and 20s as Phish’s western US outpost has revived a pleasant tradition, which typically finds the band in a relaxed, playful, and experimental mood.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/39065283-d242-40bd-b2fe-eb8806b9c9b1_2000x1334.jpeg" alt="" width="1456" height="971" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/rocky-mountain-bye/4fd7d49e1f.webp" alt="" loading="lazy" width="1360" height="907" /></figure>
 
 Some time in the restorative mountain air is the precise prescription the band needed at this point in Fall 2000. But the itinerary only left time for a cursory visit to the Rockies, on a Wednesday night in a venue that they never played before and never have since. Fiddler’s Green sounds like a pretty idyllic place, with a name like a UK folk-rock private press record that costs four figures on Discogs. But social media pal and Denver venue expert [QueenCityJamz](https://bsky.app/profile/did:plc:jbihejycv62qbgu3af7cwix7) informs me “It’s a big empty, vibe-less, roofless shed in a corporate business park four blocks off the interstate in a soul-less suburb.” Other issues include an early curfew, lack of shakedown, and a violent slant waging war on fan’s knees, Alpine-style.
 
 Still, it produces a pretty solid show by this tour’s standards. It takes a while to bed down – the first set features a long succession of openers and a decent Melt before Horn, always a good thermometer on the band’s sharpness, gets absolutely massacred. When Set 2 goes straight to Piper, hitting the lyrics before the 2-minute mark, I was resigned to another 2000 slog. But once it gets past the initial sprint, the high altitude starts to work its magic.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/15c9992d-c326-4006-b669-2a6799a66cc5_317x400.jpeg" alt="" width="317" height="400" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/rocky-mountain-bye/a7b37fbf7a.webp" alt="" loading="lazy" width="317" height="400" /></figure>
 
 It ends up being a lot of things that annoy me about 2000 Pipers, reconfigured into working. After setting a few loops in motion, Trey stays on guitar, a small decision that makes Mike’s typically inventive bassline feel supported instead of abandoned. When he shifts back to lead around the ten-minute mark, he’s using that “zoot-zoot” effect that’s been an irritating favorite of late, but here it’s shaped into a neat B-movie melody. It’s interrupted for a couple minutes by the inevitable keyboard fiddling, but for once Trey recognizes that’s not working and hops right back on guitar and back to the theme.
 
@@ -36,6 +37,6 @@ Before the relentless pace grows tiresome, they ease into Gumbo instead. It’s 
 
 After a discussion so long it feels like an encore break, they break out the rare stuff: Brother, one of the few bustouts that pushes them sonically beyond just remembering how the song goes. It’s a bummer that they waited so late in this dense 2000 era to remember it exists, as the jam gives Trey a natural environment to live out his Adrian Belew dreams. They cap off the set with a YEM that’s palpably rushed; perhaps that early curfew, rearing its ugly head.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/f4a9ae62-7993-48e7-810d-3f022f62ac16_500x166.jpeg" alt="" width="500" height="166" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/rocky-mountain-bye/1cad445d41.webp" alt="" loading="lazy" width="500" height="166" /></figure>
 
 All told, it’s not a great set, but it’s a promising one. And it’s easy to daydream about what might have happened if they had stayed in their home-away-from-home a second or third night, letting the second set’s constructiveness compound in the chilly autumn air, recharging their batteries on friendly turf before the final week of shows. Instead, they’re right back on the road, headed for the last place in America that a wobbly band prone to partying distraction should visit, leaving the karmic wound of all-but-skipping Colorado unhealed for now.

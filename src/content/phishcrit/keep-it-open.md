@@ -6,6 +6,7 @@ showDate: "1999-09-12"
 showLine: "9/12/99 – Portland, OR – Portland Meadows"
 city: "Portland, OR"
 venue: "Portland Meadows"
+tour: "Fall 1999"
 setlist:
   - set: "SET 1"
     text: "First Tube, Poor Heart, Mozambique, Bathtub Gin, Back on the Train, My Mind's Got a Mind of its Own, Frankie Says, Birds of a Feather, Lawn Boy, Possum"
@@ -22,7 +23,7 @@ As often happens, I’m worried I’ve been a bit too hard on the band over this
 
 But you also can’t deny that when it worked, it worked. Only four shows into the forced TAB-Phish hybridization, Phish plays a great show in Portland that confirms Trey’s instincts weren’t entirely off. And it makes an argument for the TAB approach without really using any of its songs – there’s only two in this show, and they’re finished with those 15 minutes in. Instead, the most exciting moments tonight come when the aesthetics of Trey’s side project create fresh air in older material; the contamination I was complaining about just three nights ago.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/ab525d19-76d4-4e29-b705-3f0b29a6f115_1602x1230.png" alt="" width="1456" height="1118" loading="lazy"><figcaption>From The Gorge to a truck stop.</figcaption></figure>
+<figure><img src="/phishcrit/images/keep-it-open/b91a97e721.webp" alt="" loading="lazy" width="1360" height="1044" /><figcaption>From The Gorge to a truck stop.</figcaption></figure>
 
 The first comes hot on the heels of the early First Tube and Mozambique appearances. Bathtub Gin, always a song sensitive to the band’s current obsessions, soaks up some of the direct intensity of those two songs. It’s another jam that doesn’t feature much in the way of twists and turns, but the rhythm section locks in to a two-chord groove that is heavy but still strangely uplifting. It provides a racing pulse that unlocks an older version of Trey, playing with melodic inventiveness instead of getting lost in a swirl of effects, summoning echoes of the [Went Gin](/phishcrit/burn-baby-burn/) and [Camden Chalkdust](/phishcrit/highest-efficiency/) against the backdrop of the more deliberative 1999 style. It’s a buried treasure of a jam, one that feels propelled instead of restrained by the new style.
 
@@ -34,6 +35,6 @@ In Portland, Ghost finally taps into that darkness. It’s assisted by a low-end
 
 In an increasingly rare move, Trey wipes away his wall of sound and sits back on funk chords, creating a sparse, *Remain in Light*\-esque environment where Page has the space to unfurl synth ribbons. For the last ten minutes, the jam smolders in a paranoiac attack, clinging by its fingernails to a groove that’s constantly threatening to decay. The lowered volume helps Trey’s sonic experiments complement the whole instead of dominate the conversation; there’s even some mini-keyboard in there that folds into Page’s synth work instead of bogarting it. 
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/d20ea4c4-326d-4aae-a71b-4a673027659d_442x155.jpeg" alt="" width="442" height="155" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/keep-it-open/73fbb52954.webp" alt="" loading="lazy" width="442" height="155" /></figure>
 
 With this lengthy second phase and a false ending/coda, Ghost falls just short of a half-hour and a single second shy of setting a new length record. But more important than those stats is that it finds fresh territory, successfully hybridizing the era of its birth with the more direct and sonically complex innovations that followed. Maybe it could’ve gotten there by itself, but Trey’s new emphasis on heavy groove, repetition, and texture speeds up the process; it sounds like a band rehearsing First Tube and Sand every night then unleashed on a song that was an ancestor to both. And for all my misgivings about the origins and the implications of the TAB-to-Phish crossover, that’s exactly what you want a new Phish trend to do: reinvent the past while pursuing the future.

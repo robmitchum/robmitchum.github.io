@@ -6,13 +6,22 @@ showDate: "1994-10-09"
 showLine: "10/9/94 – Pittsburgh, PA – A.J. Palumbo Center"
 city: "Pittsburgh, PA"
 venue: "A.J. Palumbo Center"
+setlistSource: "phish.net"
+tour: "Fall 1994"
+setlist:
+  - set: "SET 1"
+    text: "Runaway Jim, Foam, Fast Enough for You > The Curtain > Dog Faced Boy > Split Open and Melt, The Squirming Coil"
+  - set: "SET 2"
+    text: "David Bowie, Bouncing Around the Room, Scent of a Mule, You Enjoy Myself, Amazing Grace, Julius > Contact > Possum"
+  - set: "ENCORE"
+    text: "Sleeping Monkey > Poor Heart"
 substackUrl: "https://phishcrit.substack.com/p/alone-again-or-a2d8af5065ad"
 ---
 One of the best tells that a music critic has no idea what they’re talking about with Phish is excessive use of the word “solos.” It’s up there with “noodling,” “patchouli,” and “Grateful Dead” as conclusive evidence of fundamentally misunderstanding the band and a lazy unwillingness to look beyond the critical party line. Most of all, it’s just bad listening; anyone who makes an honest effort can hear that there’s almost always much more going on in a Phish performance than just featured soloist and backing band. To describe every extended musical segment as “soloing,” misses the exact thing that makes Phish so special, the four-way communication and egalitarian idea generation that underlies their improvisation.
 
 This is not to say that the members of Phish never solo. There are cover songs that call for it (Jesus Just Left Chicago, My Soul…basically any time they do “blues”), there are winking joke solos (Lawn Boy, Scent of a Mule), and there are times when Trey decides to play guitar hero. But most interesting of all is when members of Phish perform *real* solos, as in completely unaccompanied, alone, single, solitary.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/88226314-6776-49e9-bf1a-0b3fc8ae64e4_4000x2250.jpeg" alt="" width="1100" height="619" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/alone-again-or-a2d8af5065ad/1fbab973a5.webp" alt="" loading="lazy" width="1360" height="765" /></figure>
 
 10/9/94 contains one of the more famous examples of Phish solo performance in its first-set-closing performance of The Squirming Coil, destined for inclusion at the very end of A Live One. But there is another notable solo moment the show, one which joins the Coil coda to illustrate, ironically, exactly why describing a Phish concert as solo after solo is such a wrongheaded interpretation.
 

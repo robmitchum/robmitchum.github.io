@@ -6,13 +6,22 @@ showDate: "1994-11-12"
 showLine: "11/12/94 – Kent, OH – MAC Center, Kent State University"
 city: "Kent, OH"
 venue: "MAC Center, Kent State University"
+setlistSource: "phish.net"
+tour: "Fall 1994"
+setlist:
+  - set: "SET 1"
+    text: "Runaway Jim, Foam, If I Could, Maze, Guyute, Stash, Esther > Chalk Dust Torture"
+  - set: "SET 2"
+    text: "Julius, Fluffhead > Down with Disease -> Have Mercy -> Down with Disease -> Lifeboy, Rift, The Old Home Place, Nellie Kane, Foreplay/Long Time, Harry Hood, Golgi Apparatus"
+  - set: "ENCORE"
+    text: "Sample in a Jar"
 substackUrl: "https://phishcrit.substack.com/p/arena-concessions"
 ---
 It may feel like ancient history, but we are still in the same calendar year as the release of Phish’s most recent studio album, *Hoist*. As is typical for Phish, any pretenses of promoting that album have fallen by the wayside; shows this fall typically feature 2 or 3 *Hoist* songs, no more representation than its predecessors receive. Some songs are now regular rotators — you can count on hearing Sample, Disease, and Mule every couple shows. Others are nearly forgotten, including Demand and (weirdly) Wolfman’s, both of which haven’t been heard from since June and won’t be again until *next* fall. 
 
 But even for the *Hoist* songs that have integrated smoothly into the Phish catalog, it’s notable how little they’ve evolved over the heavy touring year of 1994. Unusually, *Hoist* was full of songs that hadn’t been workshopped live — only Sample, Lifeboy, and the original-lyrics Axilla debuted before its March 94 street date. So a lot of these songs were expected to grow to maturity after their studio version was locked in, a reversal of the usual Phish song pipeline. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7c3489b1-bace-496c-9502-a859c14e2b60_720x480.jpeg" alt="" width="720" height="480" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/arena-concessions/16a4cfa870.webp" alt="" loading="lazy" width="720" height="480" /></figure>
 
 But perhaps for this very reason, a lot of the *Hoist* material stubbornly refused to stretch out over the course of 1994. We know that Sample and Axilla never really will bloom beyond their original state — jam-filled gimmicks aside — and If I Could, Lifeboy, and Dog Faced Boy, as ballads, were never really expected to. Scent of a Mule would eventually pick up its signature (and divisive) mid-song Trey/Page duel, but for now it’s basically just a piano solo before the klezmer kicks in. After a handful of awkward appearances, Wolfman’s Brother was basically shelved until a future version of the band more comfortable with slowing down could tinker with its groove potential.
 
@@ -24,7 +33,7 @@ From the start, that vibe proved much harder to recreate on stage. The debut of 
 
 The song progresses incrementally in this direction until you arrive at what you have on 11/12 at Kent State University: a full-fledged arena-rocker. Instead of the sort-of stodgy throwback it is on the album, it’s now a high-adrenaline second-set opener, with a good four minutes of Trey soloing and Fishman’s once-supple groove juiced up to bashing the cymbals like a caveman and hooting along. You can probably tell it’s not my favorite kind of Phish, but it certainly suits the environment; perhaps if they had stayed in theaters, Julius could’ve grown in more interesting directions, but in this timeline it’s ideal material for Phish’s new arena-rock phase. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/daafb6a4-4f03-4671-9f61-624e87e26921_666x389.jpeg" alt="" width="666" height="389" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/arena-concessions/1e026355db.webp" alt="" loading="lazy" width="666" height="389" /></figure>
 
 Then there’s Disease, which was literally born into the arena world, its mammoth riff having debuted at the climax of one of Phish’s largest shows to date, NYE 93 in the Worcester Centrum. Disease didn’t need to change at all to effectively fill the big rooms Phish was now playing; it’s got a punchy intro, a catchy chorus, and that triumphant ending. It could have stayed like Sample, with a little more room at the end to stretch out the solo and play variations on the finale riff. And that’s mostly what it did...until this show. 
 

@@ -6,6 +6,7 @@ showDate: "1998-04-03"
 showLine: "4/3/98 – Uniondale, NY – Nassau Coliseum"
 city: "Uniondale, NY"
 venue: "Nassau Coliseum"
+tour: "Island Tour 1998"
 setlist:
   - set: "SET 1"
     text: "Mike's Song -> The Old Home Place > Weekapaug Groove, Train Song > Billy Breathes, Beauty of My Dreams, Dogs Stole Things > Reba, My Soul"
@@ -24,7 +25,7 @@ Whenever this project lapses into [evolutionary biology](/phishcrit/evolution-by
 
 That said, the Island Tour is the ol’ exception that proves the rule. While the sound of Fall 97 spent more than a year slowly taking shape, the sound of Phish in 1998 and 1999 appears as sudden as a lightning bolt in these four shows. I have even [argued before](https://www.osirispod.com/podcasts/36-from-the-vault/36-from-the-vault-the-post-jerry-void-lets-talk-about-phish/) that you can hear the precise transition from 1997 to 1998 in one single jam: tonight’s Roses are Free. If we want to get really nuts about it, I’d pinpoint 14:32 of “Nassau Jam 1” as the exact moment when the Phish calendar flips and a new epoch begins.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/3ea0c401-e4d4-4f8d-873e-a1383317d1f8_412x179.jpeg" alt="" width="412" height="179" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/destiny/8d8cdfd08d.webp" alt="" loading="lazy" width="412" height="179" /></figure>
 
 That’s an oversimplification, of course, and just [yesterday](/phishcrit/island-time/) I was arguing that the first night’s Stash and Twist were important transitional preludes. But the journalism rule is that it takes three to make a trend piece, and Roses Are Free takes those promising developments and delivers simply one of the most treasured Phish jams ever. By the end of its 27 minutes, it really does feel like everything is different, a notion thickly underlined by the rest of the absolutely flawless set that follows. 
 
@@ -40,7 +41,7 @@ The sound of Phish’s future has little flecks of the past, as it should. The f
 
 Piper is the exact right call to double down on this rebirth, and the back half proves that this new sound isn’t a fluke. After 8 minutes of slow build up to a raging inferno, there’s 8 minutes of smoldering menace, a doomer Mike bassline slowly traced over by Trey and Page and protected from collapse by Fishman’s Nick Mason-style drum action. The Loving Cup and Antelope are reassurances that this new Phish was still a tent big enough to hold the big arena-rock windmills and bar-band hijinks of old, mad dashes, stop-starts, stage-crashing jokes and all. For the second time in four shows, a Carini encore notarizes a Hall of Fame show, and pushes the needle so far into the red that preprising Tweezer is the only logical climax.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/678db727-76b5-486c-ab18-2d9784cb1d3c_334x200.jpeg" alt="" width="334" height="200" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/destiny/6edf636494.webp" alt="" loading="lazy" width="334" height="200" /></figure>
 
 Squeezing all of that into a pretty concise package – the second set is only 65 minutes – is part of why I often recommend the Island Tour, and this show in particular, to Phish-curious folks. It’s Maximum Phish, capturing everything that’s great about this band from its sense of humor, diverse repertory[^1], and high-speed chops to its sonic depth, captivating patience, and constant improvisational innovation (and we didn’t even talk about the first set!). It’s closest competition in the Too Good To Be True single-show category are the NYEs of 95 and 99, but those feel more like culminations of the past, without the significant breakthrough to the future that 4/3/98 provides. That a single show (and run) can be both a calling card for everything Phish does best *and* a pivotal moment in their evolution is special stuff, the kind of lightning-in-a-bottle event that my entire critical frame wants to reject. But in this one case, I’m happy for the falsification.
 

@@ -6,6 +6,7 @@ showDate: "1998-07-08"
 showLine: "7/8/98 – Barcelona, ESP – Zeleste"
 city: "Barcelona, ESP"
 venue: "Zeleste"
+tour: "Summer Europe 1998"
 setlist:
   - set: "SET 1"
     text: "The Moma Dance, Bathtub Gin, Punch You in the Eye, Beauty of My Dreams, Frankenstein, Guyute, Run Like an Antelope"
@@ -22,7 +23,7 @@ Phish’s final run in Europe for 1998 – and forever, it appears – was suppo
 
 That change, made late enough that some of the ticket stubs still say “Sala Bikini,” is another reminder of the strangeness of this final European jaunt. When the band first went to Europe in the summer of 1996, it was quite obviously a move to expand their market internationally. When bands reach the top of the venue circuit in the United States, as Phish did by the end of 1995, they’re supposed to try to conquer another continent. 
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/5f3e7202-a3ad-4b85-b05a-e223116cb0e5_800x600.jpeg" alt="" width="800" height="600" loading="lazy"><figcaption>The former Zeleste, by its new name.</figcaption></figure>
+<figure><img src="/phishcrit/images/travel-burnout/3f846c3faf.webp" alt="" loading="lazy" width="800" height="600" /><figcaption>The former Zeleste, by its new name.</figcaption></figure>
 
 And Phish followed the playbook, first going over as predominantly an opening act for Santana, then doing their time down-bill on the big summer festivals, then headlining clubs and theaters on their subsequent visits. It seemed to all be going as planned, a parallel market to grow organically without significant sales or airplay, just as they’d done at home.
 
@@ -30,7 +31,7 @@ But 1998 cut that process off at the knees. The itinerary is, frankly, pretty ba
 
 And I think you can hear that attitude on the tapes as the tour progresses. Copenhagen was a return to the experimental workshopping of 1997’s European shows, but Prague was all party time. Then here, on the first night in Barcelona, they just sound happy to be playing a show on a small scale, even if the room is double the size of what they originally booked. There’s Edgar Winter banter, some back and forth with the audience about the World Cup semifinals, and a dedication of Sleeping Monkey to Beatriz from Chile, who even gets to come up on stage for the song.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/ccd2ac60-2977-4576-8301-54fbc6b85b0d_2558x1826.jpeg" alt="" width="1456" height="1039" loading="lazy"><figcaption>Photo by Andrew Fisher (courtesy Jesse Jarnow).</figcaption></figure>
+<figure><img src="/phishcrit/images/travel-burnout/335162f763.webp" alt="" loading="lazy" width="1360" height="971" /><figcaption>Photo by Andrew Fisher (courtesy Jesse Jarnow).</figcaption></figure>
 
 These are the kinds of interactions Phish won’t be able to have in just one week, when they kick off the U.S. leg in Portland. There won’t be any more [photo hijinks on the beach](https://youtu.be/FG7GOSOq1Dw?t=2315) or [impromptu Q&A scrums](https://www.youtube.com/watch?app=desktop&v=AmDs63gNIHc) outside the venue or no-mics a capella. They won’t be playing on stripped down, half-rented gear or with a minimal Kuroda light show and a built-in disco ball. All those “[chicks in the front row](https://youtu.be/FG7GOSOq1Dw?t=2746)” will morph into a faceless wall of people for the rest of the summer, building up to 70,000+ in Limestone.
 
@@ -38,7 +39,7 @@ Then again, I’m not so sure they’re sad about that. On the first few trips a
 
 So the first night in Barcelona is fun and crowd-friendly, but not particularly daring. Bathtub Gin bobs along for 18 pleasant minutes before slowly unraveling, an improvement on Prague but still nowhere near the masterpiece it will produce only three weeks later. PYITE might be the closest we ever get to my dream version that just never escapes the intro and Wilson packs a delightful succession of escalating metal themes (a jam that is cut out of the song in *Bittersweet Motel*, of course). But BOAF and Piper both get bottled and a promising jam in Ghost swerves too soon into some dunderheaded blues-and-Berry.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/64772470-6b9b-4c6e-a20d-11c1a73801a4_840x1584.jpeg" alt="" width="840" height="1584" loading="lazy"><figcaption>Note the venue name.</figcaption></figure>
+<figure><img src="/phishcrit/images/travel-burnout/4568b994ac.webp" alt="" loading="lazy" width="840" height="1584" /><figcaption>Note the venue name.</figcaption></figure>
 
 Plus it’s yet another quickie, with the second set barely clocking 57 minutes. Chased on the 9th by two sets that barely pass an hour, it sounds like they’d rather get back out and enjoy the Spanish nightlife instead of providing it. Meanwhile, the seams of touring below their status are starting to show. At one point tonight, a fan takes advantage of lax European security and rushes the stage, leading to a Pete Carini injury prophesized by his namesake song. Two nights later, the Zeleste sound system will shit the bed entirely. 
 

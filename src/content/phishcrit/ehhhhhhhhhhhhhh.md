@@ -6,13 +6,22 @@ showDate: "1994-11-13"
 showLine: "11/13/94 – Erie, PA – Warner Theatre"
 city: "Erie, PA"
 venue: "Warner Theatre"
+setlistSource: "phish.net"
+tour: "Fall 1994"
+setlist:
+  - set: "SET 1"
+    text: "Wilson > Sparkle > Simple > Reba, Axilla (Part II) > It's Ice -> The Vibration of Life -> The Horse > Silent in the Morning, Run Like an Antelope"
+  - set: "SET 2"
+    text: "Suzy Greenberg > Divided Sky, The Lizards, Tweezer, The Mango Song > Big Black Furry Creature from Mars, Amazing Grace, The Squirming Coil"
+  - set: "ENCORE"
+    text: "Funky Bitch > Tweezer Reprise"
 substackUrl: "https://phishcrit.substack.com/p/ehhhhhhhhhhhhhh"
 ---
 The concept of a Phish bustout is a real mixed bag. On one hand, it’s fun to stumble into a song — or occasionally, an entire set of songs — that hasn’t been played in a few hundred shows. Like a lot of Phish pleasures, it’s a special reward for obsessive fandom, and a unique experience that you can’t get from bands with shorter histories, shallower catalogs, or lazier setlist practices. But on the other hand, for some bustouts, the scarcity value far outstrips the value of the song itself. In other words, some songs are on the shelf for a reason.
 
 A natural experiment in this phenomenon occurred in the most recent Great Phish Show, as of presstime, on 7/14/19. While this show is primarily known for its mammoth version of Ruby Waves in the second set, the first set was full of bustouts, boasting several show gaps in the triple figures. The most impressive revival was Olivia’s Pool/Oblivious Fool, which hadn’t been played in 692 shows and nearly 22 years. People, naturally, freaked out. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6bebe392-7a1a-4f4b-ae57-faa0728f4c9e_2000x1459.jpeg" alt="" width="1100" height="802" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/ehhhhhhhhhhhhhh/2f49aa53f8.webp" alt="" loading="lazy" width="1360" height="992" /></figure>
 
 But the funny thing is 1) Olivia’s Pool is nothing special as far as Phish songs go, about the laziest blues-rocker they could come dream up, and 2) There’s actually a far more interesting arrangement of the same song: Shafty, which is also a rarity (having only appeared 5 times total), but with a much smaller show gap — “only” 288 shows. Still impressive, but not quite as Twitter-breaking as the big number posted by Olivia’s Pool.
 
@@ -22,7 +31,7 @@ Don’t get me wrong, Funky Bitch is fine, apart from containing a word I’m un
 
 Still, Funky Bitch, that’s what we’re going with, 1994 Phish fans? With all the things Phish can do, even at this relatively early stage, you want to hear them play 12-bar blues? Sure, sometimes you just want to hear Trey or Page rip a blues solo, or Mike hold a note for an extremely long time. But there’s a reason why Funky Bitch is a frequent soundcheck song of Phish throughout their history: it’s an easy warm-up for them, a song they can basically play on auto-pilot, a throwback to their day as a bar band, music for eating gravy fries. It’s a song that has been played 216 times but sports a jam chart of two (2) entries, and yes, I know one of those is coming up next week, but that’s the ol’ exception that proves the rule rule.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/066e8ff4-ab4c-4ad5-80f0-ff51935c87e8_701x392.jpeg" alt="" width="701" height="392" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/ehhhhhhhhhhhhhh/c69287ce14.webp" alt="" loading="lazy" width="701" height="392" /></figure>
 
 So on the occasion of this kinda dull Fall 94 show’s anniversary, I hereby propose The Enlightened Phish Fan Rule For Requesting Bustouts. Don’t make your choices based on numbers alone, ask for rarities that push the band out of their comfort zone. The generic blues-rock of Olivia’s Pool? “No Thanks” Drake. The minimalist, atmospheric, creepy funk of Shafty? “That’s The One” Drake. 
 

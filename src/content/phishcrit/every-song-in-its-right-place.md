@@ -6,6 +6,7 @@ showDate: "1995-10-08"
 showLine: "10/8/95 – Missoula, MT – Adams Fieldhouse, University of Montana"
 city: "Missoula, MT"
 venue: "Adams Fieldhouse, University of Montana"
+tour: "Fall 1995"
 setlist:
   - set: "SET 1"
     text: "AC/DC Bag, Demand, Sparkle > Wolfman's Brother, Reba, I'm Blue, I'm Lonesome, Prince Caspian, Uncle Pen, Free"
@@ -22,7 +23,7 @@ I respect Phish’s commitment to making Montana happen as a reliable tour stop.
 
 This stop between Spokane and, um, Chandler, Arizona (1200 miles south!) demonstrates just how thoroughly the Fall 95 itinerary blanketed the country, large and small markets alike. That winding west-to-east path gave Phish (if not their West Coast fans) the benefit of a couple weeks of preseason before they got into the Midwest and East Coast, the band’s primary geographic bases. And just like the last two shows hinted at the band’s arena rock sonics clicking into place, tonight’s show feels like their setlist construction is warming up.  
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/065505a5-328a-4f96-ad7d-3c1125ed222d_1553x804.jpeg" alt="" width="1456" height="754" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/every-song-in-its-right-place/3a9b31e649.webp" alt="" loading="lazy" width="1360" height="704" /></figure>
 
 One of my [theories](/phishcrit/bottom-of-the-pops/) for the tour’s slow start was the usual awkwardness when a handful of new songs invade. And this year’s fresh crop has gotten even more of a workout than usual: Cars Trucks Buses was played at each of the first 5 shows (and 8 of 10 so far), Keyboard Army at 6 of the first 10, Fog That Surrounds at 6 of 9, and Billy Breathes at 5 of 8. Put those songs alongside the Class of Summer 95 (Theme, Free, and Caspian, most notably), which also haven’t quite found their place in the set, and you can understand some of the awkward flow.
 
@@ -30,7 +31,7 @@ But like [the Lakewood show](/phishcrit/high-tide/) back in June, tonight in Mis
 
 The second set pulls off its highest difficulty setlist feat, improbably finding a role for Keyboard Army, which otherwise assassinates momentum wherever it appears by forcing ¾ of the band to do a choreographed shuffle over to Page’s rig and play ringtones for 4 minutes. Tonight, for the one and only occasion, it serves as a bookend — opening the second set with one time through the Keyboard Army theme, then dispersing until the end, when they regroup after Bowie and reprise. It’s pretty brilliant, and thus confusing why they performed it this way only once in the song’s brief life. And as an added benefit, it gives the already pretty rote Cars Trucks Buses some freshness, as Page has to vamp a little extra in the intro while everyone gets back to their normal mark, forcing a nicely-ragged staggered entry.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f9ccb9b2-c473-4c28-92fd-59b3424379e7_1264x616.jpeg" alt="" width="1264" height="616" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/every-song-in-its-right-place/e46da42f3c.webp" alt="" loading="lazy" width="1264" height="616" /></figure>
 
 There’s even a couple songs from several tour cycles back that find some fresh air tonight. The opening four-song suite brings Demand back for the first time since June 1994, and gives Wolfman’s its third spin since coming out of early retirement. There’s not a lot of improv to that sequence (which also includes AC/DC Bag and Sparkle), but it’s quirky and unexpected, not just another Jim > Foam. Some other songs on the rare side also make welcome appearances, such as Timber bringing some darkness to the third quarter, and Dog Faced Boy providing a deep breath between hefty versions of YEM and Bowie
 

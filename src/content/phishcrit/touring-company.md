@@ -6,13 +6,22 @@ showDate: "1995-06-30"
 showLine: "6/30/95 – Mansfield, MA – Great Woods Center for the Performing Arts"
 city: "Mansfield, MA"
 venue: "Great Woods Center for the Performing Arts"
+setlistSource: "phish.net"
+tour: "Summer 1995"
+setlist:
+  - set: "SET 1"
+    text: "AC/DC Bag > Scent of a Mule, Horn, Taste, The Wedge, The Lizards, Mound, Fee -> Run Like an Antelope"
+  - set: "SET 2"
+    text: "Also Sprach Zarathustra > Possum > Ha Ha Ha > The Man Who Stepped Into Yesterday > Avenu Malkenu > Mike's Song > Contact > Weekapaug Groove, Amazing Grace, The Squirming Coil"
+  - set: "ENCORE"
+    text: "Hold Your Head Up > Cracklin' Rosie > Hold Your Head Up, Golgi Apparatus"
 substackUrl: "https://phishcrit.substack.com/p/touring-company"
 ---
 It’s hard to imagine today (especially right now), but the summer concert season used to be more than destination festivals, nostalgia package tours, and jambands. It might just be my age, but the 1990s feel like the glory days of the outdoor sheds, with multiple touring festivals such as Lollapalooza, HORDE, and Lilith Fair, young bands stepping up to big stages at the crest of their popularity, and, well, jambands, all passing through America’s amphitheaters between Memorial and Labor Days.
 
 So while there is a lot to say about Phish and the Grateful Dead working the same circuit in 1995 (and trust me, I’ll get to it soon), there are plenty of other musical acts in Phish’s newfound peer group. Just take a look at [the packed schedule for Great Woods](https://www.courant.com/news/connecticut/hc-xpm-1995-05-10-9505100031-story.html) in the 1995 season: alternative rock groups briefly on top of the world (White Zombie, The Cranberries, Live, Soul Asylum), classic rock giants before their steepest decline (David Bowie, Elton John, Tom Petty, Black Sabbath), legends of beer-soaked hard rock (Van Halen, Bon Jovi, Skynyrd) and some intriguing oddities (REM playing 3 nights, a BB King blues fest, and...Yanni).
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/dec586ae-6308-4ae9-a08d-d875aac30a74_1400x1132.jpeg" alt="" width="1400" height="1132" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/touring-company/f6f7071453.webp" alt="" loading="lazy" width="1360" height="1100" /></figure>
 
 On the occasion of a fairly nondescript first night in Mansfield, it’s worth thinking about where Phish fit into this musical context. There are some obvious near neighbors on the calendar, such as Wetlands pals The Spin Doctors, Dave Matthews Band, and Blues Traveler (who played Great Woods twice in 95, as part of HORDE tour and a radio station festival), former shed mentor Santana, and tailgate competitors Jimmy Buffett and the Allman Brothers Band. But I’m more interested in how they connected with — or isolated themselves from — the broader music scene of 1995.
 
@@ -32,7 +41,7 @@ If there’s one sound that Phish can’t pull off, it’s 80s college-rock jang
 
 The Crowes set a rootsy blues-rock tone for HORDE ‘95 that went all the way down the bill, which also included G. Love & The Special Sauce, Taj Mahal, Joan Osborne, and Sheryl Crow. And part of what separated Phish from the HORDE crew is that they could pull off that genre, but would never settle for that sound alone. In tonight’s show, its representative is another sterling Summer 95 Possum, which reprises the Dave’s Energy Guide of two nights ago in an insane and far-ranging Trey solo. Self-aware as always, they top it off by seguing into Ha Ha Ha, a goofy lark that the Robinson brothers would never tolerate.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7f442345-8ea5-4bf0-9758-7872b0ed77a6_525x295.jpeg" alt="" width="525" height="295" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/touring-company/bb48213a25.webp" alt="" loading="lazy" width="525" height="295" /></figure>
 
 **Yanni**: Forget the Dead, no other artist in 1995 paralleled Phish like Greek new-age legend Yanni Chryssomallis. Touring America on the back of his very own breakthrough live album, *Yanni Live At The Acropolis*, the mustachioed bandleader conducted his orchestra through basically all the same venues as the Vermont foursome, even playing Deer Creek the night before Phish and Blossom the night after. I’m no expert on the Yanni catalog, but he’s basically to my parents what Phish is to me, and I’ve heard enough to recognize that his music is not *that far* off from the orchestrated versions of Trey’s compositions that would pop up in the 2000s. 
 

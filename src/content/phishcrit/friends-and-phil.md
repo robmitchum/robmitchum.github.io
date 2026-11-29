@@ -6,6 +6,7 @@ showDate: "1999-09-17"
 showLine: "9/17/99 – Mountain View, CA – Shoreline Amphitheatre"
 city: "Mountain View, CA"
 venue: "Shoreline Amphitheatre"
+tour: "Fall 1999"
 setlist:
   - set: "SET 1"
     text: "Mozambique, Guyute, Ghost > Lawn Boy > Peaches en Regalia > The Moma Dance, Water in the Sky, When the Circus Comes, Back on the Train > David Bowie, The Squirming Coil"
@@ -22,7 +23,7 @@ As mentioned yesterday, it felt inevitable that Phil Lesh would show up at Shore
 
 Because of that predestination, I’m slightly more interested in what Phish did on this night *before* Phil came out. Even for a band at their artistic and commercial peak, it’s got to be a nerve-racking experience to play a show knowing that one of your heroes is listening in the wings. And while they had played with a slew of musical luminaries by this point, Phil is in a special tier. When Trey and Page were invited to join the Friends, [they made him a mixtape](https://week4paug.net/index.php?topic=10240.0) like a smitten teenage boy. More than any other artist – and probably more than any other surviving member of the Grateful Dead – Phish wanted to show Phil what they were capable of.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/254e346d-e386-4e32-bd7d-0c5fcec5ee34_450x296.jpeg" alt="" width="450" height="296" loading="lazy"><figcaption>Photo by Jay Blakesberg.</figcaption></figure>
+<figure><img src="/phishcrit/images/friends-and-phil/5efe04345c.webp" alt="" loading="lazy" width="450" height="296" /><figcaption>Photo by Jay Blakesberg.</figcaption></figure>
 
 It takes them a while to dial it in; maybe Phil and his entourage didn’t arrive until setbreak. But they come out roaring for the second set, playing one of the tour’s strongest segments before bringing out their guest. This summer, [I was one of many](https://phish.net/blog/1723128147/grand-rapids2-recap-phish-with-strings-double-dip.html) who observed that a scheduled lengthy sit-in can change the dynamics of the entire show, and not always for the better. But instead of feeling rushed, the pre-Phil second set adds a layer of urgency and focus that 1999 has occasionally lacked.
 
@@ -34,7 +35,7 @@ Piper completes a trio of songs that don’t sound anything like the Grateful De
 
 And then Phil finally arrives in the middle of YEM, a mid-song appearance that deprives us of a historic crowd pop; if anything, the crowd sounds confused at first about who the old guy is on the third trampoline. The ensuing sit-in is…fine? It’s always going to be awkward to have two bass guitars, never mind two of the busiest bassists in the biz. It’s only when Trey, Page, and Fish all withdraw that you can really make out Mike and Phil’s dialogue, the rest just sounds like Phish with an unusually messy low end[^1].
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/fc3bd4df-5932-4aae-bfd3-39a160ce3483_638x225.jpeg" alt="" width="638" height="225" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/friends-and-phil/3ba5b3c0f9.webp" alt="" loading="lazy" width="638" height="225" /></figure>
 
 It’s more notable that half of the songs Phil plays on are Phish compositions – and the two Dead tunes are, technically, covers. The appearance is, of course, a very meaningful return leg of the historic Phish-Dead summit. But both ends of that union weren’t just meant to pay rote tribute to the bassist’s old band, but to use their overlapping musical sensibilities to collaborate on something new. As the most consistently forward-thinking member of the Dead, it makes sense that Phil would be the first to recognize Phish as equals, not disciples. And if this first appearance of a Dead member at a Phish show comes off as almost routine, it’s because it merely reinforces that once-heretical idea’s truth
 

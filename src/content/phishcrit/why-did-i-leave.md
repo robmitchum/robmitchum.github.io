@@ -6,13 +6,21 @@ showDate: "1994-11-19"
 showLine: "11/19/94 – Bloomington, IN – Indiana University Auditorium"
 city: "Bloomington, IN"
 venue: "Indiana University Auditorium"
+setlistSource: "phish.net"
+setlist:
+  - set: "SET 1"
+    text: "Blackberry Blossom, Golgi Apparatus > Down with Disease > Tennessee Waltz, Guyute, The Old Home Place, Dooley, Paul and Silas, Mountain Dew, Axilla (Part II) -> The Man Who Stepped Into Yesterday > John Hardy, Roll in My Sweet Baby's Arms, Avenu Malkenu > My Long Journey Home, Run Like an Antelope, I'm Blue, I'm Lonesome, Little Tiny Butter Biscuits, I'm Blue, I'm Lonesome, Little Tiny Butter Biscuits, Midnight Moonlight, My Long Journey Home, Will the Circle Be Unbroken?"
+  - set: "SET 2"
+    text: "Suzy Greenberg > Sparkle > You Enjoy Myself -> The Vibration of Life -> You Enjoy Myself, Hold Your Head Up > Cracklin' Rosie > Hold Your Head Up, Harry Hood, Amazing Grace, Good Times Bad Times"
+  - set: "ENCORE"
+    text: "The Squirming Coil"
 substackUrl: "https://phishcrit.substack.com/p/why-did-i-leave"
 ---
 There’s no more avoiding it, it’s time to talk about the bluegrass. Fall 1994 is incredibly well-regarded as a landmark in Phish history, but say anything about it online and you’re bound to hear some snark about the bluegrass sets, even, or perhaps especially, from the people who saw the tour firsthand. Even 25 years later, saltiness remains over the band’s acoustic setup intruding upon nearly every night of this 46-show run.
 
 Phish had played bluegrass prior to 1994, of course. Rocky Top dates back to the ‘80s, their covers of Bill Monroe’s Uncle Pen and Josh White’s Paul and Silas debuted way back in 1990, Nellie Kane and Ginseng Sullivan joined the repertoire in 1993, and originals like Poor Heart, My Sweet One, and Scent of a Mule interpreted bluegrass through a Phishy lens. But Fall 1994 brought extra dedication to the genre, complete with a new, acoustic lineup — typically Trey on acoustic guitar, Mike on banjo, Fishman on washboard or mandolin, and Page on bass — and a fresh goofball cover of Boston’s “Foreplay/Long Time.” 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/14b3f91e-cc1e-4107-8e97-0090f12947d9_536x356.jpeg" alt="" width="536" height="356" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/why-did-i-leave/6c426f38f2.webp" alt="" loading="lazy" width="536" height="356" /></figure>
 
 After banjo player Steve Cooley’s guest appearance on 10/10, Phish brought Ginseng, Nellie Kane, and The Old Homeplace into this format, and some combination of those songs plus the Boston gag would appear in a mini-set at pretty much every Fall show thereafter. But when Rev. Jeff Mosier joined up for this mid-November Midwestern swing, the bluegrass fakebook really cracked open. Now, there were sometimes two separate bluegrass mini-sets interrupting sets or occupying the encore; one acoustic and one electric, or one with the good Reverend and one without. 
 
@@ -28,7 +36,7 @@ Perhaps you can make a case, with a liberal amount of hand-waving, that learning
 
 The Dead, and Jerry Garcia most significantly, grew up on folk and bluegrass roots music in the mid-20th century. The members of Phish grew up in the 70s, and hard as they try, they can’t help but come to bluegrass filtered through two or three prior generations. It’s why they’ll always sound more convincing playing Led Zeppelin than Blind Willie Johnson...or Hot Rize instead of The Dillards.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6175ac4f-349b-48ef-b5b8-d226360f712d_480x360.jpeg" alt="" width="480" height="360" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/why-did-i-leave/dddd4f91d2.webp" alt="" loading="lazy" width="480" height="360" /></figure>
 
 The best bluegrass set of the Rev. Jeff Mosier week throws these limitations into sharp relief. It comes on 11/19, but it’s not the Mosier sit-in at the end of the first set, or the solid Fixin’ To Die of the soundcheck. It’s what’s known to Phish fans as the “[Parking Lot Jam,](https://www.youtube.com/watch?v=JJqsTB20xG8)” an impromptu performance outside the band’s tour buses hours after the show proper had ended. The 12-song set includes the songs they’d been performing onstage but also several they had not officially debuted, and probably a few they were learning and playing for the first time on the spot. 
 
@@ -38,7 +46,7 @@ Beyond the music, the entire atmosphere is electric. A parking lot is no place f
 
 In this chaotic hootenanny environment, you feel the spirit that’s been missing from the band’s official bluegrass attempts. “John Hardy” and “Roll In My Sweet Baby’s Arms” reach that locomotive, polyphonic choogle that’s inherent to great, brisk bluegrass, and the late-night versions of “I’m Blue, I’m Lonesome” and “My Long Journey Home” have a more soulful desperation than usual. Instrumentally, it sounds less like the band is just taking turns taking solos, and more like the joyous conversational patter you get from a seasoned string band, jaw harp and all.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/35f249ae-274b-442b-9ad5-178a9b2a4929_500x295.jpeg" alt="" width="500" height="295" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/why-did-i-leave/e2650be680.webp" alt="" loading="lazy" width="500" height="295" /></figure>
 
 That Phish bluegrass works so well in such an unusual and logistically unsustainable format brings to mind a third, bittersweet reason why the band was so dedicated to the genre at this point in their career. Perhaps, subconsciously, the bluegrass set was a last-gasp pushback against losing the intimacy of small venues, an attempt to make the rapidly-swelling Phish experience feel cozy, like the old days, if only for a few songs. I commented [yesterday](/phishcrit/chess-scruggs-and-rock-n-roll/) on how spread out they appear on stage, separated by new gear and stretched out to accommodate bigger venues and crowds. Bluegrass, if nothing else, was an excuse to crowd back together in the middle of the stage around a single mic and make music staring into each other’s eyes.
 

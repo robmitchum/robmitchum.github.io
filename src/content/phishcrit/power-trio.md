@@ -6,6 +6,7 @@ showDate: "1998-07-17"
 showLine: "7/17/98 – George, WA – The Gorge Amphitheatre"
 city: "George, WA"
 venue: "The Gorge Amphitheatre"
+tour: "Summer U.S. 1998"
 setlist:
   - set: "SET 1"
     text: "Makisupa Policeman > Ya Mar, Gumbo, Divided Sky, Waste > My Mind's Got a Mind of its Own, My Soul"
@@ -24,7 +25,7 @@ Knowing that I’d be tackling these shows on the newsletter soon, I held off li
 
 OK, can’t keep that up for more than a paragraph (but it’s true that even the Waste and My Soul solos are shockingly *good* in this show). Nope, we’re here to talk about the 2001 > Mike’s > Weekapaug, an hour of music that can hang with anything from the previous fall or any year, in my personal assessment. It’s everything I want from Phish: magically telepathic, so fun and accessible on the surface but full of texture and depth in headphones, and uncompromising in its patience and determination to see each idea to its completion. 
 
-<figure><a href="https://www.reddit.com/r/phish/comments/10vrh9d/gorge_98_photos_since_everyones_talking/"><img src="https://substack-post-media.s3.amazonaws.com/public/images/2135fcbb-f229-4ec8-9360-32c0c468dac5_1500x856.jpeg" alt="" width="1456" height="831" loading="lazy"></a><figcaption>From keplermikebee on <a href="https://www.reddit.com/r/phish/comments/10vrh9d/gorge_98_photos_since_everyones_talking/">Reddit</a>.</figcaption></figure>
+<figure><a href="https://www.reddit.com/r/phish/comments/10vrh9d/gorge_98_photos_since_everyones_talking/"><img src="/phishcrit/images/power-trio/d0148d5b12.webp" alt="" loading="lazy" width="1360" height="776" /></a><figcaption>From keplermikebee on <a href="https://www.reddit.com/r/phish/comments/10vrh9d/gorge_98_photos_since_everyones_talking/">Reddit</a>.</figcaption></figure>
 
 It’s the performance I referred to the other day when I said that the band’s mission statement didn’t emerge until night 3. Here, in full display, are all the characteristics that define Phish’s highest improvisational peaks in 1998 – ideas that emerged in 1997, were cracked open on the Island Tour, incubated at Bearsville Studios, and unveiled in front of over 25,000 people at The Gorge. The classics to come in the rest of this calendar year all connect back to this moment, or hour of moments. 
 
@@ -50,6 +51,6 @@ SPEED: Phish were always metal kids at heart, and ready to play blazingly fast w
 
 But once there, instead of hitting a typical early-90s climax, they somehow merge that breakneck pace with all their new tricks. It sounds like a 33 rpm fall ‘97 funk jam played at 78, complete with start-stop solo breaks, an astounding technical feat that’s also highly danceable, if you are free from cardiovascular disease, neck and back conditions, and pregnancy. A breakdown turned blues jam slows it back down to a resting heart rate, and Fish tries to bring it back up, only to get overruled by Trey calling for Zero and breaking the spell at last (but gotta be honest, the Zero still kind of rules).
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/0c9ca561-40b6-4741-b20e-ff2d2f15a69e_546x200.jpeg" alt="" width="546" height="200" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/power-trio/52ca13e1b0.webp" alt="" loading="lazy" width="546" height="200" /></figure>
 
 It should be apparent from all the past-essay links I’ve included in this post that none of these tricks were new to 1998. But it’s all about the execution and communication and accumulation, 15 years of maneuvers old and new recombined into a masterclass of technique and creativity. As I keep saying – I’m guilty of my own loops and repetition, I know – 1998 wasn’t really about breaking new ground for Phish, but exploring the wondrous caves beneath at their leisure. And they don’t get much more wondrous than the 2001 > Mike’s > Weekapaug at the core of *The Gorge ‘98*.

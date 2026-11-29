@@ -6,19 +6,28 @@ showDate: "1994-10-22"
 showLine: "10/22/94 – Orlando, FL – The Edge Concert Field"
 city: "Orlando, FL"
 venue: "The Edge Concert Field"
+setlistSource: "phish.net"
+tour: "Fall 1994"
+setlist:
+  - set: "SET 1"
+    text: "Suzy Greenberg, Divided Sky, Gumbo > Axilla (Part II), Rift, Split Open and Melt, Fluffhead, Julius"
+  - set: "SET 2"
+    text: "Peaches en Regalia > David Bowie, The Horse > Silent in the Morning > Dinner and a Movie > Tweezer -> Wilson > Reba, Amazing Grace, AC/DC Bag > Highway to Hell"
+  - set: "ENCORE"
+    text: "Uncle Pen, Tweezer Reprise"
 substackUrl: "https://phishcrit.substack.com/p/two-david-bowies-walk-into-an-orlando"
 ---
 It’s not often in the post-bar-band era of Phish that the group played the same venue twice in one year, and not as part of a multiple-night stand. Even the band’s two 1994 visits to Orlando’s The Edge fudge the phenomenon a bit, as the 4/30 appearance was in the nightclub proper and the 10/22 show was outdoors in the “Concert Field” or, according to the ticket, “The Edge Outback.” But hair-splitting aside, the two trips to theme park land provide a unique opportunity to compare where Phish was near the beginning and end of this marathon touring year.
 
 In broad strokes, spring 1994 was about promoting *Hoist*, inasmuch as Phish ever does “new album promotions,” while fall 1994 can be thought of as a two-month mobile recording session for *A Live One*. As far as the level of musical experimentation goes, 1994 came in like a lamb and went out like a lion that would occasionally drop a terrifying 30-minute jam on an unsuspecting crowd. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5805927f-6aac-40e4-9b2b-5feb06893c7a_1024x723.jpeg" alt="" width="1024" height="723" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/two-david-bowies-walk-into-an-orlando/7a39727feb.webp" alt="" loading="lazy" width="1024" height="723" /></figure>
 
 But comparing these two Orlando shows quickly screws up this easy dichotomy. At setlist face value, the April date is more adventurous than its October follow-up, threaded through with “The Lion Sleeps Tonight” teases (a pre-release *Lion King* reference near Disney World?) and a “Possum” that playfully reprises every song that precedes it in the second set. October is much more by-the-book, and very heavy on long compositions: Divided Sky, Fluffhead, and Reba eat up big chunks of a relatively brief show.
 
 Surprisingly, given the rapid return trip, there are four repeats between the two shows. Peaches en Regalia and Highway to Hell are the same as they ever were — I can only speculate whether The Edge had a big AC/DC fan on staff, but if so, hopefully he or she (but probably he) appreciated the only time Phish ever pulled off the very on-brand corny Phish-joke of AC/DC Bag > Highway to Hell. Wilson is mostly interesting for testing whether the crowd chant has caught on; absolutely zero people do it in April, and in October it takes the Floridians a full minute of duh-duh, duh-duhs to reach audibility.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6cd52695-6ef7-4233-af33-088f055fbb8f_397x238.jpeg" alt="" width="397" height="238" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/two-david-bowies-walk-into-an-orlando/8ba56582dc.webp" alt="" loading="lazy" width="397" height="238" /></figure>
 
 It’s the two versions of David Bowie that provide the most interesting longitudinal data. They’re impressively consistent in length: 13:53 on 4/30, 13:31 on 10/22. They both appear in the same slot, after Peaches and Wilson preludes, respectively. But the two take vastly different paths in their improvisational sections. 
 

@@ -6,6 +6,7 @@ showDate: "1999-12-10"
 showLine: "12/10/99 – Philadelphia, PA – The Spectrum"
 city: "Philadelphia, PA"
 venue: "The Spectrum"
+tour: "Winter 1999"
 setlist:
   - set: "SET 1"
     text: "Tweezer > Bouncing Around the Room, Horn, Heavy Things, Dogs Stole Things, My Mind's Got a Mind of its Own, Roggae, Birds of a Feather, Guyute, Loving Cup"
@@ -22,7 +23,7 @@ Ha, well, I can admit when I’m wrong. 48 hours after I claimed Phish was too f
 
 Let this blooper illustrate my commitment to the process. I do my best to maintain kayfabe when I’m working through a tour and not peek ahead at setlists. And despite accusations that my Phish knowledge is encyclopedic, it’s pretty spotty; there are tours I’m very familiar with and some that I’m not, and pockets of tours that I know better than others. The portion of December ‘99 that I witnessed personally was all in the first weekend – the rest of the run I only know through highlights and vague memories of following setlists at the time.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/795441f1-bb9b-423b-8984-dc6712df0233_593x841.jpeg" alt="" width="593" height="841" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/far-too-kind/e4f6b96ae5.webp" alt="" loading="lazy" width="593" height="841" /></figure>
 
 Staying mostly in the dark about the near future is part of the point, since I’m most interested in examining the slow-motion show-to-show evolution of Phish instead of the montage of big leaps forward. And when I get too far ahead of myself, mistakes happen. Thinking of the December tour as a straight path pointing towards the checkered flag of Big Cypress is an over-simplification; as with every other musical development in Phish history, it’s a jagged line that occasionally doubles back.
 
@@ -32,7 +33,7 @@ Steering it into Bouncin’ tips their hand that it’s going to be lighter fare
 
 That leaves Jibboo as the sneaky jam standout as it turns in its longest version to date. It mostly gets there by getting Page more involved – instead of another TAB song that just assigns him to texture duty while Trey monologues, his piano spends the most of the jam in deep conversation with the guitar. When Trey takes over near the end, he sounds more inspired than usual, not leaning so hard on his familiar Jibboo licks. Occasionally it feels like the delicate interplay of the year’s Roggaes and Limbs merged with the driving rhythm section of the TAB tunes, another successful synthesis of the seemingly incompatible directions Phish concentrated on in the fall.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/0907f42f-efef-4555-9d14-69dfee72707e_635x224.jpeg" alt="" width="635" height="224" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/far-too-kind/bde22601f7.webp" alt="" loading="lazy" width="635" height="224" /></figure>
 
 A 99-ified Bowie – complete with Trey synth intro – seems to be going in the same direction, until the seductive reggae beat sends them down a weirder tangent, never to return. And that’s okay; it’s a relief to hear that they’re still in touch with their goofball side in spite of darker influences and festival pressures. Without a little humor, this tour risked the worst Phish sin of all: predictability. So see, making me look like a fool was a net positive.
 

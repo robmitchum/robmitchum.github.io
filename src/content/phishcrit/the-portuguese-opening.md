@@ -6,6 +6,7 @@ showDate: "1995-09-30"
 showLine: "9/30/95 – Mountain View, CA – Shoreline Amphitheatre"
 city: "Mountain View, CA"
 venue: "Shoreline Amphitheatre"
+tour: "Fall 1995"
 setlist:
   - set: "SET 1"
     text: "My Friend, My Friend, Cars Trucks Buses, White Rabbit Jam > Reba, Uncle Pen, Horn, Run Like an Antelope, I'm Blue, I'm Lonesome, Sample in a Jar"
@@ -22,11 +23,11 @@ The fourth show of the tour brought the most important debut of Fall 95, symboli
 
 It’s unclear why this band/audience battle wasn’t ready for opening night — perhaps the chessboard originally showed up at [18 inches to a side instead of 18 feet](https://www.youtube.com/watch?v=071cXxCNj5A). The official unveiling is also a bit rinky-dink, as Chris Kuroda, in a rare stumble, misses his cue to light up the board. Page and a fan named “Pooh” take three moves each to kick off the proceedings; Page causes a murmur when he moves the bishop in his second turn, apparently invoking the uncommon and daring “[Portuguese Opening](https://en.wikipedia.org/wiki/Portuguese_Opening).” While birthday boy Trey narrates the action, Mike and Fish jam on a local classic with second hand chess references: Jefferson Airplane’s “White Rabbit.”
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/bde02f29-48a9-45bd-803d-7c8b994fe451_500x499.png" alt="" width="500" height="499" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-portuguese-opening/48edb36cc8.webp" alt="" loading="lazy" width="500" height="499" /></figure>
 
 Band/fan interactions have been at the core of the Phish experience since their days in Vermont bars, of course. But the chess match represents a new turn. In the 80s and early 90s, most of this interplay put band and fan on the same team, creating in-jokes and secret languages to reward the faithful and tease the novice. The audience responded by creating rituals of its own, such as the Stash claps or the Wilson chant, which the band eventually made room for. Early Phish could never resist a good prank — setting up a microphone and [hinting at a Neil Young guest spot](https://phish.net/setlists/phish-april-01-1993-roseland-theater-portland-or-usa.html?highlight=478), pump-faking the first Halloween cover set with the *Dark Side of the Moon* heartbeat — but that was just good-natured ribbing between pals.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b5fac2bc-e520-492a-8397-f600c76372d1_431x288.jpeg" alt="" width="431" height="288" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-portuguese-opening/8843183b25.webp" alt="" loading="lazy" width="431" height="288" /></figure>
 
 Conversely, the chess match feels like the first time the band and fans were in direct *competition*. The two groups might be friendly opponents, but they’re still playing a game with a winner and a loser, and by all accounts Phish took their chess habit very seriously. During the next show, in Seattle, Trey will end his chess game explanation with an emphatic “We will CRUSH you.” As the Schvice put it:
 
@@ -40,13 +41,13 @@ The summers of 1993 and 1994 started to challenge that audience more through the
 
 Summer 95 doubled down on this confrontational approach, loading up on dissonance and making the long jam an almost-regular feature of the second set. Fall 95 would pull back from this experimental brink, but find new ways of defying audience expectations, a tactic that would continue for the rest of Phish’s peak decade. Band members will rotate instruments, Trey will take off his guitar for extended jams, they’ll reject the Halloween fan vote and play their own choice, they’ll play songs in the “wrong” places and jams in the “wrong” songs. The competitive spirit will even take hold *within* Phish — Scent of a Mule develops a duel, and the Trey and Fish speed battles build in intensity through the fall.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/04d1a383-d56f-4f07-b59b-070d601d5059_400x142.jpeg" alt="" width="400" height="142" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-portuguese-opening/45f709cdc4.webp" alt="" loading="lazy" width="400" height="142" /></figure>
 
 Tonight in Mountain View, there are a few examples of these face-offs. The chess segment is followed immediately by a Reba played at Ludicrous Speed, a death-defying stunt for a song so complicated. Fish stomps back on the accelerator in the final, post-whistling “bag it, tag it,” and Trey strikes back a song later, playing the intro to Antelope and then, as soon as Fish joins in, hard-shifting into Horn. When the Antelope finally does appear, its corrosive middle jam foreshadows just how effective the Trey/Fish rivalry can be...when applied to the right song.
 
 As for band/fan antagonism, there are a few subversive sparks beyond the board game. It’s an apt tribute, but Trey saying “we’re going to play one of Jerry’s favorite songs” and then playing the Bill Monroe/Hank Williams bluegrass staple “I’m Blue, I’m Lonesome” is surely not what Shoreline fans hoped for. Later, there’s the perversity of the Mule Duel, and a Mike’s Song that’s just inching into some dark territory when it abruptly steers into Keyboard Army (avoiding the traditional Hydrogen, which would only make one appearance the entire tour). And for Fish’s featured piece, he debuts Elvis’ Suspicious Minds, the rare Henrietta cover that features no vacuum, trombone, or cymbals — just an electrified cape.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/42ef8b60-5a50-4633-b6cd-371c73de81eb_500x348.png" alt="" width="500" height="348" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-portuguese-opening/721534b12e.webp" alt="" loading="lazy" width="500" height="348" /></figure>
 
 As audience ultimatums go, it’s no Providence Bowie. But part of Fall 95 is figuring out the right balance of fan service and antagonism, doing enough to keep arenas full of the converted and the curious happy while also pushing the envelope a little farther each night. The tour would add a new wrinkle to the regular cycle of provocative transformation, allowing their fanbase to get comfortable with a particular sound just in time for Phish to jump back out of reach. The game starts tonight, with Page moving bishop to b5.
 

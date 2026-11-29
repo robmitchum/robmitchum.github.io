@@ -6,6 +6,7 @@ showDate: "1995-11-15"
 showLine: "11/15/95 – Tampa, FL – Sun Dome, University of South Florida"
 city: "Tampa, FL"
 venue: "Sun Dome, University of South Florida"
+tour: "Fall 1995"
 setlist:
   - set: "SET 1"
     text: "Poor Heart > AC/DC Bag > Fast Enough for You, Rift > Prince Caspian > Sparkle > Split Open and Melt, Sweet Adeline, The Squirming Coil"
@@ -26,7 +27,7 @@ Mind you, these aren’t necessarily my objections, but rather the few negative 
 
 Scent of a Mule was played 15 times in Fall 95 — equal to *Hoist*\-mate Julius and far behind Sample — but it feels like it so much more. That’s owing to the “Mule Duel,” the middle section which finally replaced a Page solo back in September. In case you’re blissfully unaware of it, the Duel starts with a Page solo, which is picked up by Trey and cross-examined, then handed back to Page for the final word before the klezmer bit brings the song back in. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a3823160-e6c1-4af0-a9db-e0a94abfc2cf_728x400.jpeg" alt="" width="728" height="400" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/complaint-hotline/8bb684c01e.webp" alt="" loading="lazy" width="728" height="400" /></figure>
 
 The Duel will eventually go some interesting places, most notably in 3.0 when Fish seizes it as a showcase for his sorely underused Marimba Lumina, but for now it almost always goes just one place: Trey singing the same notes he is playing on his guitar, one of my least favorite Phish tropes. I’m sympathetic to the Mule Duel as another way to bring Page out of his shell, but other tricks of this tour (see below) are doing that much more organically, and particularly in a show like this one that also contains a Coil solo, it can be redundant. However, the biggest problem with the Mule Duel is just plain real estate: at an average of 13 minutes this tour and almost always appearing in the second set (like this one, which also has woo-ing for added insult), it’s taking up valuable time best spent elsewhere.
 
@@ -42,7 +43,7 @@ One that skipped this show is the now-ubiquitous Strange Design landing ballad, 
 
 The song itself is still, uh, fine, it’s the predictability of its appearances that is starting to wear thin. Phish, at this point, has a lot of great ballads: If I Could, Fast Enough For You, even Lifeboy are all circulating. But for some reason, when the band needs a breather, Trey relentlessly calls for Strange Design, you can almost set your watch by it. Maybe I should just look at it as a trailing indicator of a must-hear jam — if you worked your way through the Strange Design [performance chart](https://phish.net/song/strange-design) and just listened to the song before it, you’d catch the Deer Creek Reba, the Jones Beach Bowie, the Fox YEM, and a whole bunch of other excellent moments. But still, guys, mix it up a little.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/17fae6ca-c42f-485b-8ff1-51640e04ac31_1392x792.jpeg" alt="" width="1392" height="792" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/complaint-hotline/e2058e286d.webp" alt="" loading="lazy" width="1360" height="774" /></figure>
 
 ## The Cover Zone
 

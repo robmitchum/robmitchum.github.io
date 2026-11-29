@@ -6,13 +6,22 @@ showDate: "1994-10-18"
 showLine: "10/18/94 – Nashville, TN – Vanderbilt University Memorial Gym"
 city: "Nashville, TN"
 venue: "Vanderbilt University Memorial Gym"
+setlistSource: "phish.net"
+tour: "Fall 1994"
+setlist:
+  - set: "SET 1"
+    text: "Simple > My Friend, My Friend -> I Didn't Know, Poor Heart, Stash, Tela, It's Ice, Guyute, Divided Sky, Amazing Grace"
+  - set: "SET 2"
+    text: "David Bowie, The Horse > Silent in the Morning > Reba, Scent of a Mule, Lifeboy, The Old Home Place, Beaumont Rag, Nellie Kane, Llama"
+  - set: "ENCORE"
+    text: "My Sweet One"
 substackUrl: "https://phishcrit.substack.com/p/embrace-the-darkness-47048eec660b"
 ---
 We’re still not into the sweet spot of Fall ‘94, but this show brings us two notable jams that revolve around an essential ingredient of that era’s sound. David Bowie and Reba, only separated by a Horse > Silent, make this second set the tour’s most adventurous to date with two improvisations unusual for pre-94 Phish, but increasingly typical for the band going forward. But what’s different?
 
 The basic form of improv for every band that’s ever been tagged the prefix “jam-” is to pick a chord sequence (the simpler the better) and build from a quiet start to a euphoric ending. Phish mastered this method right away — certainly by ’88 — and spent a lot of their early experimental energy on grafting this format onto weirder and weirder compositions. The formula started to change in the summers of ’93 and ’94, but the innovations there were more around finding the spontaneous connections between songs, chaining together giddy suites of segues.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0428399d-b399-4e89-a165-57e52a246ef1_897x357.jpeg" alt="" width="897" height="357" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/embrace-the-darkness-47048eec660b/8aaec77589.webp" alt="" loading="lazy" width="897" height="357" /></figure>
 
 Fall ’94, on the other hand, is known for expanding the potential *within* songs — every track included on *A Live One* was a discrete performance taken from different shows, stitched together artificially. That reflects the band’s focus on expanding their improvisational palette, adding new colors and detours to jams that were previously formulaic in their overall structure. Though this mostly gets short-handed by fans into Type I vs. Type II jamming, there are many individual components of that distinction worth investigating.
 

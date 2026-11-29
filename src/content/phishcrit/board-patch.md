@@ -6,13 +6,22 @@ showDate: "1995-06-20"
 showLine: "6/20/95 – Cuyahoga Falls, OH – Blossom Music Center"
 city: "Cuyahoga Falls, OH"
 venue: "Blossom Music Center"
+setlistSource: "phish.net"
+tour: "Summer 1995"
+setlist:
+  - set: "SET 1"
+    text: "Llama, Spock's Brain, Ginseng Sullivan > Foam, Bathtub Gin, If I Could, Taste, I Didn't Know, Split Open and Melt"
+  - set: "SET 2"
+    text: "Halley's Comet > Chalk Dust Torture, Prince Caspian, Uncle Pen, Mike's Song -> Contact > Weekapaug Groove > Hold Your Head Up > Cracklin' Rosie > Hold Your Head Up, Highway to Hell"
+  - set: "ENCORE"
+    text: "Slave to the Traffic Light, Amazing Grace"
 substackUrl: "https://phishcrit.substack.com/p/board-patch"
 ---
 Yesterday, I focused on how viewing video footage changes the perception of a show. Today’s show offers a similar, if more subtle, fresh angle: the first opportunity to hear a full Summer 95 show in soundboard quality. The band’s first headlining gig at the lovely Blossom Music Center, where they sold “[more than half of the 18,000 tickets](https://plus.livephish.com/#/catalog/recording/773),” was released direct to LivePhish in April 2013, joining 6/26 in Saratoga Springs as the only shows from this tour with official distribution at press time.
 
 But before I indulge in audio straight from the source of Paul Languedoc’s mixing board, I should first note that the AUDs from this tour have been absolutely tremendous. Bigger venues don’t typically play nice with the taper section, but there really hasn’t been a dud in the bunch so far (using the sources on phish.in/ReListen) that had me longing for a SBD. I’m actually kind of curious why that is, as later tapes from these very same venues can be much tougher listens. Was Phish just in the sweet spot of their rising popularity: big enough for the best tapers to turn up, but not so big that they had to elbow aside inferior practitioners?
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f0ce3873-6236-41a8-a6a4-5f760ae725fa_736x447.jpeg" alt="" width="736" height="447" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/board-patch/4c19f021f5.webp" alt="" loading="lazy" width="736" height="447" /></figure>
 
 So no slight intended to the tapers, but there remain elements of the band’s sound that can be heard much more clearly in SBD format. At a time where Phish is gradually increasing their textural depth and democracy, it’s enlightening to hear the elements driving those changes, without the filter of questionable amphitheater acoustics. 
 
@@ -36,7 +45,7 @@ Or at least throwing them off balance in provocative ways. In one example, he tr
 
 I so very much wanted to use this opportunity to talk about the new additions to Page’s rig on this tour — the Hohner E7 clavinet\* and his first synthesizer — that will become very important to the band’s sound over time. Based on the video evidence from 6/19, I thought there would be more usage, but the SBD only reveals that The Chairman is still incredibly stingy with their use, predominantly sticking with piano and organ as his weapons of choice in nearly every jam. There’s some bloopy clavinet in the Melt jam for about 15 seconds, and it returns for several minutes of the Mike’s second jam, trying to keep up with Trey’s sonic adventurism. The synth, meanwhile, is completely absent; it’s usage on this tour seems limited primarily to Ha Ha Ha and Frankenstein thus far, neither of which show up on this night. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3e1b0ef9-b5ed-4c42-b95f-af417b871905_379x170.jpeg" alt="" width="379" height="170" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/board-patch/6b09c87a35.webp" alt="" loading="lazy" width="379" height="170" /></figure>
 
 Of course, Page still has plenty to contribute with his more traditional keyboards. His grand piano acts as a tether in the deepest improv of Melt and Mike’s, a calm force that pulls the band back from Trey’s sound collaging. Still, there is perhaps a sense that his loyalty to the piano and organ hold Phish back in their textural pursuits, particularly on the evidence that at least two big stylistic leaps (1997 and 2017) were propelled by increased usage of clavinet and synthesizer, respectively. Perhaps a future SBD will catch a moment where they play a more prominent role.
 

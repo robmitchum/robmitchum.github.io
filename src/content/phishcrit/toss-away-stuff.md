@@ -6,6 +6,7 @@ showDate: "1996-12-02"
 showLine: "12/2/96 – Phoenix, AZ – America West Arena"
 city: "Phoenix, AZ"
 venue: "America West Arena"
+tour: "Fall 1996"
 setlist:
   - set: "SET 1"
     text: "Rocky Top > AC/DC Bag, Bouncing Around the Room, You Enjoy Myself, I Didn't Know, Theme From the Bottom, Gumbo, Julius"
@@ -19,7 +20,7 @@ My feelings on this show — and to be honest, at this point of the tour — a
 
 This entire show is a little bit short and a little bit backwards, opening with Rocky Top, dropping YEM in the first set and Ya Mar in the second. There’s two funkable songs, Gumbo and Wolfman’s, that have yet to funkify, and scant foreshadowing of 1997 and beyond. It’s a very 1996 show, on the home court of Charles Barkley and Dan Majerle. The Phoenix crowd is light (only 5800 of a 10k capacity), but they’re enthusiastic, including the guy coughing up a lung in the taper section, an ambient addition that hits different in 2021. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c8396af2-5124-47ad-b894-36d92fac5b0a_2560x1444.jpeg" alt="" width="1456" height="821" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/toss-away-stuff/1b4ec83357.webp" alt="" loading="lazy" width="1360" height="767" /></figure>
 
 It also features two of the Fall 96 highlights I haven’t had much time to talk about except in passing: Theme and Taste. Neither of these songs open up into big Type II jams — at least not at this point in time — and neither are blatantly prophetic about the band’s next evolution. But they are songs that had very good years in 1996, likely the MVPs off of *Billy Breathes*, even if their live debuts predated the studio versions. If you’re looking for performances that capture the year without either predicting the future or recapitulating the past, Theme and Taste are your best bets.
 
@@ -31,6 +32,6 @@ Taste has taken [a jagged path](/phishcrit/alter-my-place/) to this point, and t
 
 The songs are pretty different, but the new jam section of Taste hits a similar flavor as the Theme jam — recognizably Taste throughout (except when Trey is teasing “Norwegian Wood”) but deeply inventive and communicative. Start tonight’s fantastic version at about 6:00, when Trey finds himself in a DEG-like tangle, quickly joined by Page and Mike, with some extra splashes from Fishman to punctuate. For the next three minutes, it’s flock of birds musical synchronicity, and it recalls Page’s assessment in *The Phish Book* — “Taste represented an exciting new style of playing for us because, while it’s based on a traditional Latin groove, it’s by no means traditional Latin music.” 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/54ba7123-645e-4c49-985a-390b8184b81d_780x596.jpeg" alt="" width="780" height="596" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/toss-away-stuff/942faf1fe2.webp" alt="" loading="lazy" width="780" height="596" /></figure>
 
 If you’re just listening for big jams, unique moments, and hints of the future — as I, admittedly, will plead guilty to doing often — you might miss these advances. But the improvements within Theme and Taste in 1996 are just as important to Phish’s future, as broader, bigger songs that also enable new forms of full-band jamming that sounds more 3.0 than 1997. The next batch of Phish originals will follow their lead, perhaps streamlining the composed sections from their very complicated baseline, but leaving space for improv that goes beyond the tension/release or slow-build forms of old. As they mature, somewhat under the radar, so too does the band.

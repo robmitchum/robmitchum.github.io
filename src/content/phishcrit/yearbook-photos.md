@@ -6,6 +6,7 @@ showDate: "1995-12-28"
 showLine: "12/28/95 – Worcester, MA – Worcester Centrum"
 city: "Worcester, MA"
 venue: "Worcester Centrum"
+tour: "New Year’s Run 1995"
 setlist:
   - set: "SET 1"
     text: "Split Open and Melt, Gumbo > The Curtain > Julius, Guyute, Horn > Rift > Fast Enough for You, Possum"
@@ -22,7 +23,7 @@ At its best, the Phish New Year’s Eve run is a synopsis of the year that it co
 
 The run is also better when it comes after a short break, when fall tours creep into early or mid-December and there isn’t much time to forget the evolutions of the calendar year. 1995 boasts the shortest hiatus between fall tour and holiday run from when the four-show New Year’s tradition was started in 1992 through the present day: a mere 10 days, the same vacation length as the mid-tour break after Halloween. It’s also the first year where they set up shop at only two venues, the Worcester Centrum and Madison Square Garden, instead of pulling up stakes every night. The first half of the run even marks their first return to Worcester since a previous New Year’s classic, the aquarium antics of 12/31/93. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2fee0bfc-3dab-4636-a13a-4b7fdb214b6a_485x380.jpeg" alt="" width="485" height="380" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/yearbook-photos/4818c3f753.webp" alt="" loading="lazy" width="485" height="380" /></figure>
 
 All the ingredients were there for 1995 to be an exemplar year-capper, and the extra shine is apparent from the very first show. 12/28 tends to be the runt of the holiday run’s litter — savvy Phish fans know that, especially in 3.0, it’s the warm-up show, where the band finds its footing and maybe, at best, begins to tease their plan for the big party at the end of the long weekend. But not 1995, which delivers a message that there was no easing in necessary with a Melt opener.
 
@@ -36,7 +37,7 @@ By the time fans heard that live album in late June 95, Tweezer had changed agai
 
 In its 22-½ minutes, the 12/28 Tweezer manages to recapitulate all of these phases, without ever losing its focus. Trey leaps into the jam with a raunchy rhythm tone and there’s a little bit of start-stop, but it’s Mike who takes charge, introducing a strange, sing-songy repeated two-note pattern (listen for it around 8:30, or 16:30 if you’re listening to the *[Live Bait 7](https://plus.livephish.com/#/catalog/recording/707)* SBD) that the whole band picks up on and tosses back and forth for the next few minutes — Fishman even ends up singing it. It’s exactly the kind of experimental, Zappa-esque cartoon theme they preferred in Fall 94, the only difference being that they hold it for longer than a commercial break.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a8f73039-0961-4269-bcb1-bf2f4b234231_3540x1324.jpeg" alt="" width="1456" height="545" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/yearbook-photos/2bc2a64610.webp" alt="" loading="lazy" width="1360" height="509" /></figure>
 
 But the section that follows is pure 95, most notably in how Trey steps back (notably, without the mini-kit) to share the spotlight. Here again, Mike is assertive, foreshadowing the next night’s bassfest with an extended and exotic solo over Fishman’s dark Latin shuffle. There’s a patience and restraint to this stretch (roughly 11:00 to 17:00) that the Phish of a year ago couldn’t have pulled off without interrupting it for a megaphone-and-drill-and-vacuum interlude, or something similarly absurd. It just casts a textural spell and slowly builds in intensity, all four members adding ingredients to the cauldron. 
 

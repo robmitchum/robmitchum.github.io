@@ -6,6 +6,7 @@ showDate: "1995-10-31"
 showLine: "10/31/95 – Rosemont, IL – Rosemont Horizon"
 city: "Rosemont, IL"
 venue: "Rosemont Horizon"
+tour: "Fall 1995"
 setlist:
   - set: "SET 1"
     text: "Icculus, Divided Sky, Wilson > Ya Mar, Sparkle > Free, Guyute, Run Like an Antelope, Harpua"
@@ -22,13 +23,13 @@ substackUrl: "https://phishcrit.substack.com/p/the-real-them"
 ---
 ## I. Assemble The Musicians
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0d781e89-06bf-4b29-b1fc-52571a03401d_1512x980.jpeg" alt="" width="1456" height="944" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-real-them/3bf3ca24b4.webp" alt="" loading="lazy" width="1360" height="881" /></figure>
 
 “Now we’d like to play for you the better part of an album what we wrote, about something that was very dear to us when we were little. It’s a story about a mod kid, and we call it *Quadrophenia*. It’s all four of us, it’s kind of an in-joke...it’s not just a looking back, it’s a kind of a bring it up to date. *Quadrophenia*’s about where we’re all at today.”
 
 \- Pete Townshend, [Philadelphia Spectrum 1973](https://www.youtube.com/watch?v=Bv6bCr4K7z8)
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ae92cdec-1096-4b7a-a6d5-6ba2bf53fc22_640x430.jpeg" alt="" width="640" height="430" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-real-them/9347aa718c.webp" alt="" loading="lazy" width="640" height="430" /></figure>
 
 *Quadrophenia* is The Who’s collective autobiography. It explicitly references their early mod days as The High Numbers, it’s thick with imagery from the mid-60s Britain where the band formed and Pete Townshend’s memories of teenage angst. But it also attempts to create a complicated symbology through the main character Jimmy’s split personality, a four-way representation of the band itself: brash Roger, sensitive Pete, sullen John, raucous Keith. It’s the ultimate realization of Townshend treating The Who like an entity separate from himself, a rock n’ roll avatar for expressing small feelings in arena-size, painfully loud statements.
 
@@ -40,7 +41,7 @@ Narratively, it’s a coming-of-age tale, ending with the realization that nosta
 
 ## II. The Book is Getting Its Ass Kicked!
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6bb1e8ca-2733-4a72-a2d6-1b5b37431a3b_766x1080.jpeg" alt="" width="766" height="1080" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-real-them/1abec0fb78.webp" alt="" loading="lazy" width="766" height="1080" /></figure>
 
 For a year that’s light on narration, the first set is thick with Phish lore. Cracking the book on Icculus for the first time in almost a year (and the last time for 4 years), Trey sets the night’s expectations for weirdness and evil spirits. The set-closing Harpua — 1995’s only complete version, and the last until the Clifford Ball — includes a fantastic Mike dream recap that is deeply unsettling, searing his delivery of “BABY RACOONS!?!?!” into my mind for 25 years and counting. Neither go deep into Gamehendge, with Harpua’s storytelling largely an excuse to squeeze in one last “Beat It” tease and tell their own story about a Jimmy, but the bookends are still a noteworthy return to the early mythology of Phish.
 
@@ -52,7 +53,7 @@ Similarly, The Who prologued the *Quadrophenia* portion of their sets in 1973-74
 
 ## III. Is It Me, For A Moment?
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/aab87be1-5143-44b5-ab4d-ea225c8ad9a8_800x503.png" alt="" width="800" height="503" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-real-them/ea56aa8f02.webp" alt="" loading="lazy" width="800" height="503" /></figure>
 
 Let’s cut to the chase here: the *Quadrophenia* set is a mixed bag, the least of the 1.0 album covers, though admittedly that establishes a very high lower bound. It deserves a ton of credit just for being a huge swing: another double album, likely harder to play than *The White Album* even with 13 fewer songs to learn, and not a lazy choice from The Who catalog.
 
@@ -76,7 +77,7 @@ The steadily-growing intensity of this tour has been a main narrative of this to
 
 ## IV. Everybody Knows Wookies Can’t Play Chess
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3e4fcf6f-3a5a-4133-91c4-247fb5473227_800x567.png" alt="" width="800" height="567" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-real-them/48097a0a13.webp" alt="" loading="lazy" width="800" height="567" /></figure>
 
 As I mentioned [the other day](/phishcrit/down-the-road/), there’s no follow-up show to get that post-Halloween bump; after tonight, the band gets a much needed week off before rebooting in Atlanta. So all the post-exam giddiness gets concentrated into the third set of the night, or even to its first 40 minutes: the longest-ever You Enjoy Myself.
 
@@ -86,7 +87,7 @@ Once again, the spirit here is more important than the literal music; it’s a v
 
 Fittingly for that combustible mixture, the show ends with a literal explosion, a deep rock nerd reference to Keith Moon’s [prank gone wrong](https://www.youtube.com/watch?v=gu42_-Dp4Tw) on the Smothers Brothers show in 1967. Trey and Fish’s [stage destruction](https://youtu.be/UvjHYYpZ7tw?t=952) (while Mike and Page hilariously putter along on banjo and upright bass) actually feels ever so slightly too real, a savage catharsis worthy of a mod-rocker street battle. Reading between the lines of the quotes up above, it sounds like learning and playing *Quadrophenia* wasn’t the smoothest experience, and the tour so far has had its share of frustrating ups and downs. To move forward, Phish doesn’t need to explode the past — that symbolism feels a touch extreme. But like Jimmy realizes on the rock, clinging to nostalgia can only hold you back. It’s time to evolve.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2ebc204d-da7c-47b2-9629-c18ec3ecd6a2_1067x360.jpeg" alt="" width="1067" height="360" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-real-them/17f44c538a.webp" alt="" loading="lazy" width="1067" height="360" /></figure>
 
 **Postscript:**
 

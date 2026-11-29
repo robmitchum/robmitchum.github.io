@@ -6,13 +6,22 @@ showDate: "1994-10-23"
 showLine: "10/23/94 – Gainesville, FL – University of Florida Band Shell"
 city: "Gainesville, FL"
 venue: "University of Florida Band Shell"
+setlistSource: "phish.net"
+tour: "Fall 1994"
+setlist:
+  - set: "SET 1"
+    text: "Chalk Dust Torture -> My Friend, My Friend, Sparkle > Simple > Poor Heart, Stash -> Catapult -> Stash, Tela > Maze, Sample in a Jar"
+  - set: "SET 2"
+    text: "Runaway Jim, Bouncing Around the Room -> Halley's Comet > You Enjoy Myself -> The Vibration of Life -> You Enjoy Myself, Down with Disease > Purple Rain > Hold Your Head Up, Harry Hood, Fee, Good Times Bad Times"
+  - set: "ENCORE"
+    text: "The Squirming Coil"
 substackUrl: "https://phishcrit.substack.com/p/bluff-in-a-band-shell"
 ---
 *A Live One* is a fraud. Oh sure, there’s PA music and a Lights Down cheer at the start of each disc, and tracks are connected via realistic crowd noise. The two discs pretty much match the set length and structure of a typical two-set evening with Phish. There’s even a little scrap of info in the booklet — which has partially made its way over to streaming services — that says “Recorded Live, Clifford Ball, 1994.” But I did some digging, and friends, what if I told you the whole thing was a hoax? That this setlist doesn’t exist anywhere in the Phish.net data? There’s not even a venue called the Clifford Ball, and the festival with that name didn’t happen until 1996!
 
 OK, every Phish fan in 2019 knows that *A Live One* is a compilation. And back in June 1995, when it came out, anyone who wasn’t first encountering Phish via their double-disc live record probably figured it out pretty quickly as well. But back then, releasing a highlights compilation instead of a full show wasn’t a controversial move, it was just what bands did. Even the Dead had only dabbled in the practice at that point, and then only through archival releases, with *One From The Vault* in 1991 and the launch of the Dick’s Picks series (which started with an incomplete show) in 1993. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6dccb784-956c-4d9f-9b09-5c468c54450b_960x960.jpeg" alt="" width="960" height="960" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/bluff-in-a-band-shell/93a604ed86.webp" alt="" loading="lazy" width="960" height="960" /></figure>
 
 Instead, for their first live release, Phish recapitulated the method by which the Dead started putting their live reputation into record stores. Just like *Live/Dead*, they professionally recorded a bunch of shows, then used the raw material to compile an optimized simulacrum of a typical night on tour. And jokey lede aside, *A Live One* does a pretty good job – everything’s in its right place, more or less. A Bouncin’ opener and first set YEM might feel a bit off, but front-half placement of Stash, Gumbo, and Chalk Dust checks out, Wilson is a reliable second set opener at this point, the big jam comes in the third quarter, and you wrap it up with a Coil encore. It’s an impressive forgery, even for those with the expertise to spot it.
 
@@ -28,7 +37,7 @@ Take this night’s *ALO* representative. Late in the second set, they play the 
 
 \===
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e300b6f0-8e4d-4771-95ca-baec22891144_600x450.jpeg" alt="" width="600" height="450" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/bluff-in-a-band-shell/b0cc4ee151.webp" alt="" loading="lazy" width="600" height="450" /></figure>
 
 Now given that wonderful, ecstatic description, would you have pictured it happening on the stage above, which looks better suited to a family reunion than a rock concert? Could you imagine it would have happened on a Sunday night, near the end of a free show tacked on to the itinerary too late for the band to even announce it in their official newsletter? That it was played to a smattering of diehards who stuck around to complete the full four-show swing through Florida, a group likely outnumbered by curious onlookers idly checking out the commotion on campus? Does it seem possible that such holy music came immediately after Fishman’s vacuum-sucking piss take on Prince’s “Purple Rain,” and the sped-up Argent cover they use to chase him off the stage? That it was followed by a ditty sung through a megaphone about a weasel’s rivalry with a chimpanzee?
 

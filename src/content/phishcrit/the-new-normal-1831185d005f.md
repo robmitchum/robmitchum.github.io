@@ -6,6 +6,15 @@ showDate: "1994-07-14"
 showLine: "7/14/94 – Canandaigua, NY – Finger Lakes Performing Arts Center"
 city: "Canandaigua, NY"
 venue: "Finger Lakes Performing Arts Center"
+setlistSource: "phish.net"
+tour: "Summer 1994"
+setlist:
+  - set: "SET 1"
+    text: "Runaway Jim, Bouncing Around the Room, Punch You in the Eye > Stash -> The Man Who Stepped Into Yesterday > Avenu Malkenu > The Man Who Stepped Into Yesterday, Scent of a Mule, Fluffhead > The Horse > Silent in the Morning, Run Like an Antelope"
+  - set: "SET 2"
+    text: "Also Sprach Zarathustra > Sample in a Jar, Maze, If I Could, Uncle Pen, You Enjoy Myself > Sparkle > Big Ball Jam > Harry Hood, Highway to Hell"
+  - set: "ENCORE"
+    text: "Chalk Dust Torture"
 substackUrl: "https://phishcrit.substack.com/p/the-new-normal-1831185d005f"
 ---
 Time plays tricks on Phish fans. With the bountiful feast of streamable shows we have instant access to today, it’s easier than ever to lose track of the context around a given show, or to misapply the expectations of another era. My current obsession with the Amsterdam ’97 box set — the most direct possible hit on my Phish target — can’t help but color a quick jaunt back to 1994. But even though only three years separate the two Julys, the band is in a completely different place, in terms of both artistic intentions and career goals.

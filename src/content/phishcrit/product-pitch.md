@@ -6,6 +6,7 @@ showDate: "1997-08-11"
 showLine: "8/11/97 – Noblesville, IN – Deer Creek Music Center"
 city: "Noblesville, IN"
 venue: "Deer Creek Music Center"
+tour: "Summer U.S. 1997"
 setlist:
   - set: "SET 1"
     text: "Makisupa Policeman -> Maze, Water in the Sky, Guyute, Guelah Papyrus, Limb By Limb, Horn, Run Like an Antelope"
@@ -22,7 +23,7 @@ The second half of Marc Allan’s infamous quote, “Phish could urinate in its 
 
 So I’ll take this opportunity to make a pitch for my dream Phish archival release: a Deer Creek ‘90s box set. I’m not the only person with this idea; it comes up from multiple accounts every time someone drops a “what show should they release next?” prompt on Twitter. But since Phish archivist Kevin Shapiro has pulled a couple photos/stubs from this newsletter (always with attribution, thanks Kev!), I might as well shoot my shot. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/63ac8c86-5d7a-4cda-8f70-f4f595146bfa_400x300.jpeg" alt="" width="400" height="300" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/product-pitch/a9f8571ebd.webp" alt="" loading="lazy" width="400" height="300" /></figure>
 
 My proposal is simple: release the two-night runs from 1997, 1998, and 1999. We already have 1995 and the better of the two 1996 shows, and I’m tempted to toss in the 2000 run for the Moby Dick madness of 7/11 alone, but six shows is already a hefty stack of discs, and it’s in the wrong decade thematically. Shapiro has done a good job of sprinkling some of the must-hears from this trio of runs on to LivePhish: the 8/10/97 Melt is on Vol. 12, 8/2/98 Ghost is on #19, 8/3/98 Gumbo is on #7, and the exquisite 7/25/99 MFMF > My Left Toe > Whipping Post sequence was on the Curveball From The Archives. But the full shows are all worth hearing, and provide a vivid cross-section of Phish’s late-90s development.
 
@@ -34,10 +35,10 @@ So by the time Phish hit the stage at Deer Creek, they were warmed up and the so
 
 Across the six shows, you get a full range of emotions. There will be chills – not just the moments described yesterday, but also the howling Ghost on 8/2/98 and a noisy Disease/2001 fakeout on 7/26/99. There will be unique thrills – one of their all-time best one-off covers in Smashing Pumpkins’ “Rhinoceros” in ‘98 and the abridged performance of Joni Mitchell’s “Woodstock” in ‘99. And there will be laughs – Fishman’s rasta birthday salute to Chris Kuroda and lyric amnesia performance of Purple Rain on 7/25/99, Mike’s debut of “I Get A Kick Out of You” (with kicks) on 8/2/98.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4aedff63-2cae-4d0e-b81d-1d5e173fcc7f_618x1000.jpeg" alt="" width="618" height="1000" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/product-pitch/a6a1957125.webp" alt="" loading="lazy" width="618" height="1000" /></figure>
 
 8/11/97 might have the most to benefit from this hypothetical release, as it’s likely the least-heard show of these six. I suspect that cleaning up the audio will reveal hidden depths in the set openers Makisupa > Maze and Timber, highlight the spooky dynamics of Guyute and Vultures, and preserve Piper’s slow build and the relaxed funk of the YEM without the “Sweater Song” bro chatter.
 
 Still, 8/11/97 would probably rank 6 out of 6 shows in my proposed box set – the discs would stay shiny and unscratched relative to the others. It’s sort of a hangover show from the crazy night previous and a return to the choppy flow and short sets that have held back much of August 97. But that’s the value of a comprehensive box set, which doesn’t just cherry-pick the flawless performances but provides a range of highs and lows, a more honest and deep portrayal of the era in question. And Kevin, if you need someone to write the liner notes, I’m available.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a19b4c83-f4b1-43e6-81fa-ca0d10fa75ec_500x178.jpeg" alt="" width="500" height="178" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/product-pitch/4aa9d3853c.webp" alt="" loading="lazy" width="500" height="178" /></figure>

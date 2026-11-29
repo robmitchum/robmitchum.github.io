@@ -6,6 +6,7 @@ showDate: "1999-09-28"
 showLine: "9/28/99 – Pelham, AL – Oak Mountain Amphitheatre"
 city: "Pelham, AL"
 venue: "Oak Mountain Amphitheatre"
+tour: "Fall 1999"
 setlist:
   - set: "SET 1"
     text: "Wolfman's Brother, Sneakin' Sally Through the Alley, Tube, Ginseng Sullivan > Roggae, Maze, Wading in the Velvet Sea, Harry Hood"
@@ -22,7 +23,7 @@ I don’t think it’s fair to say that this tour is struggling, exactly. But we
 
 Happily though, we’ve reached the best back-to-back shows of the September/October run, a midweek duo in the Mid-South – not a traditional Phish stronghold. And if this was the product of some conscious mid-tour retooling, I think you can ascribe this turnaround to Phish returning to what’s always worked. That’s a tricky concept; don’t misconstrue me as saying these shows are better because they went back to playing “the old stuff.” But here in Alabama – and tomorrow in Memphis – there does seem to be a greater willingness to creatively engage the comforts of the past after three weeks of relentlessly pushing towards the future. 
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/3799644e-c151-47c6-afb3-5b592beda73c_2048x1536.jpeg" alt="" width="1456" height="1092" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/comfort-food/70da4f945f.webp" alt="" loading="lazy" width="1360" height="1020" /></figure>
 
 Comfort food doesn’t necessarily mean going back to the beginning. The first set in Pelham starts with a triple dose of 1997 vintage, a year that Phish has mostly kept at arm’s length in this campaign. It would have been very easy – and popular – if Phish had milked the cowfunk sound for the remainder of the 90s. Instead, they’ve been extremely sparing in its use and have mostly overwritten the style into an entirely new sound, even in songs such as Ghost that were once intrinsic to the trend.
 
@@ -32,7 +33,7 @@ Later, the band reaches farther back to warhorses that they’ve mostly kept in 
 
 For instance, it’s Tweezer to the rescue after a little mini-set of potential next singles gets set two off to a slow start. At first, Tweezer threatens to be overwhelmed early by a squall of cat-like bweeoooos, but it finds a steady confidence, spacey but brawny, that gets them to Makisupa, a safer space for Trey’s glitched-out effects. A breakdown-filled YEM brings the show full circle back to the cowfunk launchpad, and just generally provides a satisfying ending[^1] where many sets have floundered towards the finish line. Sometimes the old tricks stick around because they just work. 
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/797f88b2-f033-4439-8e82-c867ba7605fa_725x375.jpeg" alt="" width="725" height="375" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/comfort-food/47eed422e2.webp" alt="" loading="lazy" width="725" height="375" /></figure>
 
 Tie a bow on it with a Halley’s – itself missing for 29 shows – into Tweeprise encore, and you’ve got yourself a setlist that doesn’t shy away from the expected. But that’s not a problem for Phish, who can never truly return to the alluring safety of nostalgia; when you’re an artist that’s always evolving, the material, no matter how old, almost always remains fresh when you circle back to it. I understand the band’s occasional desire to avoid the path of least resistance, but sometimes when the music is unsettled, some familiar faces can put them back on solid footing.
 

@@ -6,6 +6,7 @@ showDate: "1996-08-12"
 showLine: "8/12/96 – Noblesville, IN – Deer Creek Music Center"
 city: "Noblesville, IN"
 venue: "Deer Creek Music Center"
+tour: "Summer U.S. 1996"
 setlist:
   - set: "SET 1"
     text: "Ya Mar, Split Open and Melt, Esther > Chalk Dust Torture, Weigh > It's Ice > Dog Faced Boy, Taste, The Oh Kee Pa Ceremony > Suzy Greenberg"
@@ -26,13 +27,13 @@ The Phish that returned to the United States in August 1996 was, if anything, ta
 
 1995 was a big year for song debuts, between the content dump at [the Voters For Choice benefit](/phishcrit/you-cant-hide-from-yourself/) and the new material sprinkled across the summer and fall tours. Some of these tunes, such as Theme and Cars Trucks Buses, arrived fully formed and made it to the studio and live rotation with minimal changes. Others had a more difficult birth, none more so than Taste, which went through several iterations over 1995: Taste, then The Fog That Surrounds, then the “Tasty Fog” hybrid.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f5e0a3ed-caf3-4656-b38c-b37e408d383e_550x300.jpeg" alt="" width="550" height="300" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/touch-up-jobs/37a8dc1c3a.webp" alt="" loading="lazy" width="550" height="300" /></figure>
 
 The [first appearance](/phishcrit/lets-tune-it-up-and-play-some-music/) of the final draft of Taste showed a ton of promise, inspiring Carlos Santana and Karl Perazzo to hop in right away and stretch it out. Its other three European appearances weren’t quite as wild, but showcased a sensible stripping-down of the song to its most interesting features: Fishman’s cephalopodic drum part, a beautifully interlocking arrangement (I love that one recurring high piano note), a combo of the best vocal parts from Taste 1.0 and Fog That Surrounds creating a then-unique Trey/Fish duet, and a jam that puts Page’s piano front and center. The song won’t truly fly until that Page solo eventually hands off to Trey, but versions such as 7/12/96 are a tidy little joy, and a testament to the importance of constant revision.
 
 Prince Caspian didn’t go through the same degree of public tinkering, but it did feel distinctly half-baked whenever it showed up in 1995, a fragment without a clear start or finish. Studio time fixed that problem, as it now has its strummy intro and quiet/loud dynamic coda, smoothing out its ability to contribute to a set’s construction. As for where the band puts it, that may be an issue — tonight it burbles out of a Simple that was running out of gas, but for much of the year that G-C chord progression is going to be an unwelcome intruder to many a promising jam. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/dc75b91d-6419-4457-8dc8-66058fd57e69_600x367.png" alt="" width="600" height="367" loading="lazy"><figcaption>Absolute Muppets</figcaption></figure>
+<figure><img src="/phishcrit/images/touch-up-jobs/75b4690684.webp" alt="" loading="lazy" width="600" height="367" /><figcaption>Absolute Muppets</figcaption></figure>
 
 ## ReHoist The Sails
 
@@ -42,7 +43,7 @@ All three Diseases of U.S. Summer 1996 thus far have been patient and probing, q
 
 It’s cheating a little to call Simple a *Hoist* song, even if it was written and recorded during that session, and it only got dusted off once in Europe. But like Disease, the song is well on its way to becoming one of the bright spots of ‘96, with strong versions in 3 of the first 7 shows of summer. Following the Tweezer Rule of “song with one repeating riff = blank improvisational canvas,” Simple is proving to be a malleable inspiration as well, equally capable of going arena rock or delicately ambient, and it does both on this night before it is cut off by Caspian. It’s got some ways to go before reclaiming its brief November 1994 status as a jam monster, but it’ll soon be consistently turning out versions that reach the teens.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/16bf2f23-2a61-4a19-9768-6ba613b08193_600x218.jpeg" alt="" width="600" height="218" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/touch-up-jobs/97ddb63b9f.webp" alt="" loading="lazy" width="600" height="218" /></figure>
 
 ## Clubhouse Guys
 

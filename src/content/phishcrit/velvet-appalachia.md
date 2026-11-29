@@ -9,7 +9,7 @@ substackUrl: "https://phishcrit.substack.com/p/velvet-appalachia"
 
 *“That's what we're shooting for...Sun Ra meets Velvet Underground at a bluegrass festival. In the middle of Appalachia.”*
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/46ea194c-7a0b-4537-94b3-2a54c2848219_450x350.jpeg" alt="" width="450" height="350" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/velvet-appalachia/116e2e4a49.webp" alt="" loading="lazy" width="450" height="350" /></figure>
 
 This quote, from a goofball interview the band gave [Burlington’s Vox magazine in May 1995](https://web.archive.org/web/20001008082908/http://www.phish.net/archives/interviews/1995/19950510.html), ended up as the thesis of my journey through Summer 95. Trey and Jon were likely joking — it’s quickly followed by a reference to *Deliverance* and Mike suggesting the alternative self-description “Iggy Pop meets Jerry Garcia and kicks his ass” — but like all good jokes it contains a kernel of truth. Phish were about to embark on a tour that would challenge their audience like never before, adding the three ingredients listed above to their established geek-prog base, welding the collective polyphony of bluegrass to the dissonance of experimental rock and the uncompromised vision of the Arkestra. As aspirations go, you can’t do much better.
 
@@ -19,7 +19,7 @@ For this collection, I’ve decided to omit those big jams, putting the spotligh
 
 As brief as it was, the Summer 1995 tour left me pretty exhausted, as most of these shows and featured jams presented heavy meals. Doing them all in roughly the same timespan as they were played — 22 shows in a bonkers 27 days — put my Phish-listening endurance to the test, and may have influenced me to rate this tour slightly lower than many fans. But when readers pushed back on my lukewarm reactions to some of the tour’s most famous shows or jams, we always concurred that the deep-dive experiments of Summer 95 were a necessary step for the band, a probe sent to the outer limits of what they could get away with sonically now that they had hit the touring big time. On the subsequent tour, they took a step back from that frontier, and in doing so produced one of their consensus classic runs. But there’s no Fall 95 results without the long nights in the lab of Summer 95. Here’s a dispatch from that month of boundary-pushing and discovery.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fb426b52-12a6-4fca-b696-cd224ba77539_450x350.jpeg" alt="" width="450" height="350" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/velvet-appalachia/b330ce5064.webp" alt="" loading="lazy" width="450" height="350" /></figure>
 
 *Chalk Dust Torture (6/20)*
 
@@ -41,7 +41,7 @@ If you need a breather after that Mike’s Groove workout, I completely understa
 
 Phish weren’t quite the all-cylinders arena-rock force they would be by the end of the year, but they could solo it up with the best of the jam circuit when they weren’t raining noise jams down on unsuspecting hippies. The secret sauce that puts them beyond their peers in this zone is the Trey-Fish partnership/rivalry, two virtuosos playfully egging each other on. That competitive spirit would hit its zenith in the fall, but as this Possum demonstrates, it was rounding into form in the summer too. What would normally be a gradual, linear escalation from foot to peak gets taken to and past the point of absurdity, passing through Dave’s Energy Guide and finding extra gear after extra gear. Perhaps uneasy with any macho excess it suggests, Phish chases it with an appropriate dose of Gen X sarcasm: a coda of Ha Ha Ha.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/435ce88a-6dc7-4cd4-9745-fa132c89806f_450x449.jpeg" alt="" width="450" height="449" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/velvet-appalachia/94f046e188.webp" alt="" loading="lazy" width="450" height="449" /></figure>
 
 *David Bowie (6/13)*
 
@@ -63,7 +63,7 @@ One would think that Melt would have had a bigger season, since it had grown int
 
 A subtly unorthodox version that begins its customary climb from the quietest of spaces — just Trey plucking harmonics in a quiet, undersold amphitheater, soon joined by a halting Fishman pattern. The loping rhythm creates an unusual, unsteady vibe to the jam which might not be to everyone’s taste, but it pays off in a roof-rattling peak that feels vindicated. On a tour where the band was stingy with its emotional release valve, it’s the perfect punctuation mark.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/97037d5b-5c5b-4944-a8c7-46e565398bf8_300x431.jpeg" alt="" width="300" height="431" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/velvet-appalachia/7e3e4da9fa.webp" alt="" loading="lazy" width="300" height="431" /></figure>
 
 **Summer 95 Essays:**
 

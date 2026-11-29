@@ -6,13 +6,22 @@ showDate: "1994-10-13"
 showLine: "10/13/94 – Oxford, MS – “Grove Area Parking Lot”"
 city: "Oxford, MS"
 venue: "“Grove Area Parking Lot”"
+setlistSource: "phish.net"
+tour: "Fall 1994"
+setlist:
+  - set: "SET 1"
+    text: "Llama, Gumbo > All Things Reconsidered > Down with Disease > I Didn't Know, Foam, Fast Enough for You > Sparkle > Stash"
+  - set: "SET 2"
+    text: "The Old Home Place > Run Like an Antelope, If I Could, It's Ice, Amazing Grace, Mike's Song > Simple > Mike's Song > Yerushalayim Shel Zahav, Weekapaug Groove, Foreplay/Long Time, Cavern"
+  - set: "ENCORE"
+    text: "Fire"
 substackUrl: "https://phishcrit.substack.com/p/animal-house-3620a6323e07"
 ---
 Phish started as a college band. They thrived as a college band. And in some ways, they’ll always be a college band, as a good chunk of their fanbase chases the dragon of university days nostalgia on current tours. But this label is almost as confining and diminutive as their eternal status as heirs to the Grateful Dead. People who “grew out” of their Phish phase can use “college band” as their catch-all excuse, music they only tolerated because it was what the dudes with the best grass played in their dorm room. And it’s not too far a distance from “college band” to “party band,” a reputation that has at times backgrounded the music in favor of the scene, the drugs, and inattention.
 
 To their credit, Phish never really bristled too much at this status. They’re self-aware enough to realize that they started in a dorm lounge, spent their early years in campus bars, and through most of the 90s booked tours that looked like an NCAA team’s schedule. From a business perspective, these were all wise decisions, grabbing their target audience as close to home as possible. But occasionally — and increasingly, as the 90s progress — the “college band” mantle would inevitably clash with the band’s higher artistic targets.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/feec6b9c-157a-4071-a549-4b0c9ad99350_1024x768.jpeg" alt="" width="1024" height="768" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/animal-house-3620a6323e07/c3dc6af0ec.webp" alt="" loading="lazy" width="1024" height="768" /></figure>
 
 Take this show, the venue of which is described on [Phish.com](http://phish.com/) as simply “Grove Area Parking Lot, University of Mississippi.” For a band that would headline a sold-out Madison Square Garden in two and a half months, this is a humbling setting. The Grove may be known as the “Holy Grail of tailgating sites,” but that’s not exactly the ideal setting for a prog-improv band beginning to stretch its wings. Today, The Grove has a proper concert venue, but at the time the parking lot was literally a…parking lot, [next to an all-girl dorm](http://https//twitter.com/saseale/status/702593547653005313). The [ticket stub](http://golgiproject.com/files/phish/1994/1994-10-13.jpg) reads “Presented by the Student Programming Board.” It’s as college as an environment can be (although, it was not, as Trey’s banter would indicate, Homecoming weekend — that was [two weeks later](http://www.olemisssports.com/trads/homecoming.html) in 1994).
 

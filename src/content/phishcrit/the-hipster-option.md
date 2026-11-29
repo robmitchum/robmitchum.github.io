@@ -6,6 +6,7 @@ showDate: "2000-06-14"
 showLine: "6/14/00 – Fukuoka, JPN – Drum Logos"
 city: "Fukuoka, JPN"
 venue: "Drum Logos"
+tour: "Summer Japan 2000"
 setlist:
   - set: "SET 1"
     text: "Carini, The Curtain > Cities, Gumbo -> Llama, Fee, Heavy Things, Split Open and Melt"
@@ -22,11 +23,11 @@ Like all Phish fans, I have a lot of arrows in my quiver when I hear those glori
 
 But for a certain type of music snob – the ones I’m typically surrounded by, to be honest – this is the show I recommend. If somebody raised on indie rock, experimental jazz, or minimalist electronic thinks they’re “too cool” for Phish but is at least willing to be convinced otherwise, I can’t think of a better argument. This is Phish at their most post-rock, a genuine RIYL for folks into Sonic Youth’s SYR records, the extended Tortoise family tree, or The Necks. It’s the only official Phish release that would fit into a WFMU playlist, *[Frow Show](https://www.wfmu.org/playlists/jj)* aside, or that could have conceivably earned a BNM on [Pitchfork](https://pitchfork.com/artists/24159-phish/) (assuming blind taste test conditions).
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/0c915cac-f352-44cb-91bb-94ec6688be74_500x375.jpeg" alt="" width="500" height="375" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-hipster-option/6ade818f54.webp" alt="" loading="lazy" width="500" height="375" /></figure>
 
 The only problem is that if that recommendation ever works – and it hasn’t so far – it’ll be pretty misleading. Because this night in the venue intriguingly called Drum Logos really doesn’t sound like any other performance Phish has ever played. Sure, there are distant cousins, most notably in the late-night secret festival sets played before and since, but there’s no other show that so successfully infuses that singular energy into the traditional two-set framework. And while 6/14/00 represents the culmination of sonic experiments Phish had been cultivating for at least three years, it marks the extreme projection of that trajectory, just poking into the razor-thin slice on the Venn diagram between jamband and the avant garde.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/66807b8c-40f0-4663-9b2f-dc0617da9924_2832x830.jpeg" alt="" width="1456" height="427" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-hipster-option/3a7b93caec.webp" alt="" loading="lazy" width="1360" height="399" /></figure>
 
 That continuity is confirmed by how this show picks up fairly close to where [the last one](/phishcrit/levels-test/) left off. Opening with Carini would suggest a heavier approach on this night, but it’s really just a safe space for them to burn off any excess energy right at the top. Same goes for The Curtain and prog theatrics – they navigate the song’s scripted labyrinth ably, then put that breed of composed epic on the shelf until the very last song of the show.
 
@@ -46,7 +47,7 @@ It’s another island before the second “Fukuoka Jam,” which is shorter but 
 
 That it’s merely a “pretty good” 2001 is understandable; they’ve extracted what’s normally the meat of the Strauss-cum-Deodato cover and spread it out over the entire preceding hour. In fact, were it not for that pesky Walk Away, you could argue for this being a 2001 with a record-breaking 23-minute intro instead of a nearly set-long Twist. Either way, it’s almost disappointing coming back to the familiar turf of Phish-style funk between the two peaks, after a half-hour of unprecedented excursions (interrupted by four minutes of James Gang).
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/3379935c-3498-4981-b2d5-34dd45998f17_1376x624.jpeg" alt="" width="1376" height="624" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-hipster-option/2684ddad92.webp" alt="" loading="lazy" width="1360" height="617" /></figure>
 
 And that’s where this set almost throws me into an existential crisis about my Phish fandom. They are undeniably my favorite band – this newsletter would be a really perverse project if they weren’t – but they aren’t my *ideal* band, which is a picky but important distinction. On 6/14/00, they get just about as close to that personal taste utopia as any musical artist has ever gotten, but it’s only a fleeting glimpse, the result of factors that would be nearly impossible to recreate. It’s the Phish I love to recommend to my indie-leaning friends, a Phish that I would likely be even more obsessed with, if that’s even possible. But if I’m being honest, it’s not the *true* Phish.
 

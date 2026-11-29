@@ -6,6 +6,7 @@ showDate: "1995-11-30"
 showLine: "11/30/95 – Dayton, OH – Ervin J. Nutter Center"
 city: "Dayton, OH"
 venue: "Ervin J. Nutter Center"
+tour: "Fall 1995"
 setlist:
   - set: "SET 1"
     text: "Sample in a Jar > The Curtain > Ha Ha Ha > Julius, NICU > Bathtub Gin, Rift > Fast Enough for You > The Lizards, Fire"
@@ -24,7 +25,7 @@ You ever think about how calendars are just, like, a societal construct, man? So
 
 This deep philosophical discussion is inspired by my best Phish friend Andrew Peerless, the person I have seen the most shows with, dating back to an Ohio weekend run in 1998. Tonight in Dayton was Andrew’s first show, beating me to the scene by a crucial nine months, and he’s long insisted that this night should be considered a honorary member of the esteemed “December 1995” club, having missed the month’s official start by less than an hour. His argument gained support from the official LivePhish release of the concert in late 2019, only the third non-Halloween, non-December show from the tour to receive that designation thus far. You’d have to be a real calendar nihilist to grandfather in the 10/21 Lincoln or 11/14 Orlando shows, but you certainly could fudge a bit on the Dayton date.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7a7bcf25-c1c8-4d5f-b20a-b588e4f8433f_1709x1053.jpeg" alt="" width="1456" height="897" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/without-peer/454c2ccb06.webp" alt="" loading="lazy" width="1360" height="838" /></figure>
 
 So let’s test that assertion out. Does the band’s debut at the Nutter Center (one of the best venue names, bar none) feel like a significant leap forward? Does it contain the qualities that make December 95 one of the most revered months in Phish history? Is it worthy of being included in the pantheon? 
 
@@ -40,7 +41,7 @@ That famous December 95 intensity is also found in this stretch, though maybe a 
 
 Still, there’s enough momentum remaining to produce one of the fastest Makisupa tempos you’ll ever hear, and that keeps the wheels greased for Antelope, the moment (along with The Curtain) that most frightened young Peerless. “I just remember feeling like Antelope couldn’t possibly build any more and then not believing it kept building… and then having that experience three or four times. I’m pretty sure I clutched my chest and turned to my friend Paige (female, does not play piano) and said “good God” when it finally peaked,” he reports. Provoking terror and heart palpitations in unsuspecting first-timers — that’s the December 95 experience, baby.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3b44064a-de99-4654-87f2-8a2a090275ff_3880x2269.jpeg" alt="" width="1456" height="851" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/without-peer/3c5ad374fb.webp" alt="" loading="lazy" width="1360" height="795" /></figure>
 
 Finally, after a bit of a late second-set lull thanks to the inescapable Mule and Strange Design, a rare Harry Hood encore provides the arena-rock sized spectacle that will define the next month’s triumphs. It’s not a Hall of Fame version, but in its confident pace and fluent emotional manipulation, it represents a band that has no uneasiness about playing at a venue just a half step below the East Coast arenas where their debuts have so far produced mixed, nervous results. I’d quote Peerless here, but he had to leave early to get a ride home from his Mom (sorry, still jealous he got to see a 95 show).
 

@@ -6,6 +6,7 @@ showDate: "1999-07-09"
 showLine: "7/9/99 – Columbia, MD – Merriweather Post Pavilion"
 city: "Columbia, MD"
 venue: "Merriweather Post Pavilion"
+tour: "Summer U.S. 1999"
 setlist:
   - set: "SET 1"
     text: "Limb By Limb, Farmhouse, Back on the Train, Divided Sky, Train Song, Llama, Driver, Runaway Jim"
@@ -22,7 +23,7 @@ substackUrl: "https://phishcrit.substack.com/p/slowcore-deliberations"
 
 But playing at a more deliberate pace can be a controversial move for a jamband; just ask Dead & Company. Even if the motivations are artistic instead of age-related, a noticeable downshift can be easily misinterpreted as a lack of enthusiasm. Manic energy was a key component of Phish in the 90s, whether they were [staging intra-band tempo competitions](/phishcrit/devil-horns/) or [running through segues at the speed of thought](/phishcrit/snowstorm/). When that delirium is MIA, it’s hard to tell whether the band is making a stylistic choice or just simply not feeling it. 
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/c94380c1-1444-48d6-a91e-e7e4ee3f89d2_4800x7104.jpeg" alt="" width="1456" height="984" loading="lazy"><figcaption>Photo courtesy Aaron Hawley. Be like Aaron, send me your summer 99 photos!</figcaption></figure>
+<figure><img src="/phishcrit/images/slowcore-deliberations/dd168af626.webp" alt="" loading="lazy" width="1360" height="2013" /><figcaption>Photo courtesy Aaron Hawley. Be like Aaron, send me your summer 99 photos!</figcaption></figure>
 
 I’m mostly inclined to think 1999 shows are the former rather than the latter, but this date is an exception. It’s a show that starts out chill and only gets more placid as it goes, despite the occasional attempt at forced caffeination. The positioning of What’s The Use? in the middle of the second set could be a clue that this was an intentional move, but if so, it’s taking the slowcore Phish experiment to an extreme that just isn’t going to fly on a Friday night in the Maryland suburbs. [Charlotte’s minimalism](/phishcrit/music-for-amphitheatres/) made for a sparkling, serene second set that only felt out of alignment with the setting; tonight’s just sounds groggy.
 
@@ -32,6 +33,6 @@ After the fourth Meatstick in five shows (maybe a bit excessive), it’s Mike’
 
 It’s followed by a Twist that immediately takes the same diminuendo path in its own jam, the second song in a row to strip all the way down to Fishman playing nearly unaccompanied. Weekapaug finally succeeds in a late-set resuscitation, with another Trey-slow/band-fast segment that hilariously reveals itself as a jam on “Macarena” – hey, you gotta get inside the head of the competition in order to beat it. The Hood encore is much better suited to the show’s tranquilized atmosphere, and it manages to rally for the traditional peak that the band had been avoiding or abandoning all night long. 
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/6e151df9-8f93-41fe-8343-ee767ac257cf_637x228.jpeg" alt="" width="637" height="228" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/slowcore-deliberations/d10a887622.webp" alt="" loading="lazy" width="637" height="228" /></figure>
 
 Their ability to flip that switch late implies that the earlier jams were the result of a deliberate choice to probe in a quieter direction. Maybe tonight was just a case of finding the outer bounds of that approach, after initial attempts in Alpharetta and Charlotte proved promising. But pulling back on the volume and tempo only works if the sonic textures are compelling enough to sustain attention, and that part of the equation doesn’t show up at MPP. It’s a swing and a miss, but as long as it was driven by curiosity instead of apathy, it’s a worthy experiment.

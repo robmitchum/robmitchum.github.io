@@ -6,6 +6,7 @@ showDate: "1998-08-09"
 showLine: "8/9/98 – Virginia Beach, VA – Virginia Beach Amphitheater"
 city: "Virginia Beach, VA"
 venue: "Virginia Beach Amphitheater"
+tour: "Summer U.S. 1998"
 setlist:
   - set: "SET 1"
     text: "Punch You in the Eye, Bathtub Gin, The Lizards, The Moma Dance, Birds of a Feather, Esther, Roggae, Bouncing Around the Room, David Bowie"
@@ -26,7 +27,7 @@ At every lyrical pause, the roar comes back again. When Trey hits the first solo
 
 I’ve listened to the Terrapin Station encore hundreds of times, and while Phish’s performance is fantastic, it’s the crowd’s reaction that always gives me chills. For a band who loves tension/release dynamics, this moment is one of the ultimate releases of the 90s, the consummation of over a decade of “will they or won’t they?” drama. It may seem weird in 2023, from the other side of Phil & Phriends, Fare Thee Well, and dozens of sit-ins by members of the Dead with Phish and vice versa. But in 1998, it was controversial to even suggest that Phish might some day cover the Grateful Dead again.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/f49029f9-fafd-45cb-918f-3a5b82346ec3_1170x894.jpeg" alt="" width="1170" height="894" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/inspiration-flow/65a0fc7fef.webp" alt="" loading="lazy" width="1170" height="894" /></figure>
 
 Granted, that was mostly fan projection. As Goose fans know all too well today, it’s very hard to escape the shadow of your jamband forefathers, and playing a direct cover is just asking for the comparison to be permanently tattooed. Even in 1998, three years after Jerry Garcia’s death, it was still customary for the Dead to come up in every article about Phish, never mind that they were selling out virtually every non-stadium venue in the United States at the time. As a reflexive reaction, the “intelligent” Phish fan take was to make like Peter the apostle and deny the Dead’s influence entirely – okay yeah sure, they started out playing Dead covers at their first few dorm cafeteria shows, but they really grew into their own sound fairly quickly, you know.
 
@@ -40,7 +41,7 @@ Because Terrapin Station really was the absolute best choice, not Scarlet or Fir
 
 It’s cute how nervous they are about it. By playing three additional songs after an obvious set two closer in YEM, it sounds like they’re putting off the big encore reveal as long as they possibly can, even delaying to shout out their massage therapist Eric before Hello My Baby. They play the song so well that it’s almost *too* rehearsed, missing the X factor of the Dead’s usual jalopy chaos. But I think you can hear how much it means to all four of them to be playing their parts – Trey doing Jerry, of course, but also Page channeling Keith, Mike Phil-ing his ass off, Fishman somehow approximating the glorious wobbly sound of two sort-of-synced drummers.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/0a4f6b77-f068-40b9-bdd4-3ec2e34e272e_824x224.jpeg" alt="" width="824" height="224" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/inspiration-flow/bc54459ddd.webp" alt="" loading="lazy" width="824" height="224" /></figure>
 
 And by finally doing it, they sent a message much deeper than merely “man, it’s a bummer that Jerry died.” In some ways, overtly avoiding playing any Dead was worse than just giving in; it allowed the externally-enforced narrative around Phish to dictate their decisions. Finally playing the Grateful Goddamn Dead was a clear signal that Phish didn’t have to let the constant comparison bother them any more – 1998 is Phish’s imperial phase, the absolute peak of both their powers and their hubris, and if paying tribute to Jerry with a song that almost all of them saw him play felt right, then they didn’t have to second-guess it any more. 
 

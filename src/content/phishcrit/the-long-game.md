@@ -6,19 +6,28 @@ showDate: "1994-11-02"
 showLine: "11/2/94 – Bangor, ME – Bangor Auditorium"
 city: "Bangor, ME"
 venue: "Bangor Auditorium"
+setlistSource: "phish.net"
+tour: "Fall 1994"
+setlist:
+  - set: "SET 1"
+    text: "Suzy Greenberg, Foam, If I Could > Maze, Guyute, Stash, Scent of a Mule, While My Guitar Gently Weeps"
+  - set: "SET 2"
+    text: "Halley's Comet > Tweezer > The Mango Song > Axilla (Part II), Possum, The Lizards, Sample in a Jar"
+  - set: "ENCORE"
+    text: "The Old Home Place, Foreplay/Long Time, Tweezer Reprise"
 substackUrl: "https://phishcrit.substack.com/p/the-long-game"
 ---
 What is the purpose of a live album? More often than not, it’s just a cynical solution to contract obligations, a fast, easy, and cheap way for a band to fulfill the last album of their deal or a space-filler for times of writer’s block or studio troubles. It can be a historical artifact for bands with deep vaults, a bonus-disc reason to buy a new reissue, or a souvenir for fans who want to take home more than a t-shirt. 
 
 But occasionally, the live album is a statement by a band whose concert reputation far exceeds the commercial success of their studio work. It’s a chance to document (with maybe a little post-production help) the buzz around the type of band that you’ve got to see in person to understand. *Live at Leeds* is probably the paragon of this category — The Who were already famous, but none of their singles or LPs had really captured the chaos of their nightly set. But you can also include *Alive!*, *Frampton Comes Alive*, *Waiting for Columbus*, *At Budokan*, *Kick Out The Jams*, and other records that ended up being their respective artist’s definitive release.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/70ad0e28-ef9c-4085-8903-57a88dfc763e_800x418.jpeg" alt="" width="800" height="418" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-long-game/e919ac704e.webp" alt="" loading="lazy" width="800" height="418" /></figure>
 
 For Phish, 1994 was the perfect time to take a swing at this kind of live album. Although they were on a major label and headlining arenas and sheds, their albums hadn’t really made much of a dent on radio or charts. That Elektra budget allowed them to haul a 24-track mobile studio around with them for the entire tour and the NYE run, giving them 50 shows of music to choose from in assembling the final product. *A Live One* was their chance to show the whole music world what the word-of-mouth was all about; that they weren’t just run-off from the Dead scene, but a viable and singular concert powerhouse.
 
 So why in the world did they choose the Bangor Tweezer? It really can’t be stressed enough what an outlier this version was, at the time they played it, even just in pure numbers. The 31 minutes of the Bangor Tweezer are 23.6% of the *A Live One* runtime, and nearly half the length of the second disc. Apart from You Enjoy Myself, the band hardly ever flirted with even the *20*\-minute barrier in October 1994, never mind the half-hour frontier. The three Tweezers preceding Bangor all fell between 11 and 13 minutes, and the last two were very straightforward — they could’ve shown up anywhere in 1990-1993 without sounding anachronistic.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7fb76e31-057a-44f4-9f30-39e0d7d6e135_1600x1080.jpeg" alt="" width="1100" height="743" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-long-game/3c4ed5eeee.webp" alt="" loading="lazy" width="1360" height="918" /></figure>
 
 \[See also [@mdphunk](http://twitter.com/mdphunk)’s [Tweezer Tableau dashboard](https://public.tableau.com/profile/matt5850#!/vizhome/TweezerSoCold/TweezerSoCold), it’s better than my graph\]
 
@@ -34,7 +43,7 @@ Clearly, putting this half-hour jamstrosity on the band’s first live album was
 
 Remember that 1994 (and 1995, when *A Live One* was released) was still a time when they were still very much trying to escape the Dead’s shadow. One thing the Bangor Tweezer has going for it is that it’s the kind of jam the Dead would *never* have played, even at their Dark Starriest — it’s too clinical, convoluted, and music school nerdy. Phish knew they were good at long, patient, emotional peaks, and they’re in evidence on Hood and Slave, just as the band’s ability to straight up rawk is demonstrated by Chalkdust and Wilson. But the Tweezer represents a jamband scene angle more unique to Phish, mapping the pretzeled progginess of a composition like You Enjoy Myself (the 2nd-longest track on ALO) onto a free jam. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/76d79dff-b088-490c-9584-1f10744b61f1_448x259.jpeg" alt="" width="448" height="259" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-long-game/589c78147f.webp" alt="" loading="lazy" width="448" height="259" /></figure>
 
 That their chosen method of delivering that message took up so much real estate on *A Live One* was a big risk, though the fact that the live album was still their biggest seller to date (maybe still is?) justifies the decision. One could still argue that a different Fall 94 jam could have played the same role as the Bangor Tweezer much more effectively — I’m curious about how the Phish-naïve would have responded to the Providence Bowie in the same spot — or maybe they could’ve merely excerpted their favorite parts, as they did with the even-longer Bozeman Tweezer and interstitial track Montana.
 

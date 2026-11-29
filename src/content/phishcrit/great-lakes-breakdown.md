@@ -6,6 +6,17 @@ showDate: "1994-11-20"
 showLine: "11/20/94 – Madison, WI – Dane County Exposition Center"
 city: "Madison, WI"
 venue: "Dane County Exposition Center"
+setlistSource: "phish.net"
+tour: "Fall 1994"
+setlist:
+  - set: "SET 1"
+    text: "Chalk Dust Torture, Fee > Scent of a Mule, Stash, If I Could, Little Tiny Butter Biscuits, My Long Journey Home, Dooley, Divided Sky, Sample in a Jar"
+  - set: "SET 2"
+    text: "Also Sprach Zarathustra > David Bowie, Glide, Axilla (Part II) > Reba, Simple > Rift > Hold Your Head Up > Terrapin > Hold Your Head Up, Julius > Cavern"
+  - set: "ENCORE"
+    text: "Icculus"
+  - set: "ENCORE 2"
+    text: "Fire"
 substackUrl: "https://phishcrit.substack.com/p/great-lakes-breakdown"
 ---
 Even with yesterday’s lengthy purge, it’s hard for me to escape the gravitational pull of all the bluegrass this week. So let’s put a bow on Reverend Jeff Mosier’s Bluegrass Bootcamp and simply rank their sets together during this five-night swing through the Midwest, re-listening to them all and picking out the best parts so you won’t have to. As [stated yesterday](/phishcrit/why-did-i-leave/), the Parking Lot Jam after 11/19/94 is the easy #1, so consider this listicle the race for the silver medal.
@@ -14,7 +25,7 @@ Even with yesterday’s lengthy purge, it’s hard for me to escape the gravitat
 
 If you rule the after-show hootenanny out of bounds, this night’s bluegrass segment is the most stock mini-set of the week, with frequent fliers I'm Blue, I'm Lonesome and My Long Journey Home joined by the second consecutive Little Tiny Butter Biscuits, aka Trey’s Fiddle Spectacular. I’m not even sure I trust the show notes that Rev. Jeff Mosier played with them on this trio of songs; at one point, a heckler yells “Where’s the Reverend?” and Fish responds, “The Reverend is dead! The good Reverend has passed away. We don’t need him any more, obviously.”
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/97a46436-ac5f-403c-a123-ca79fefb7297_599x384.jpeg" alt="" width="599" height="384" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/great-lakes-breakdown/7085f9295b.webp" alt="" loading="lazy" width="599" height="384" /></figure>
 
 Fortunately, one song from this show’s soundcheck circulates widely and adds a little extra salt: a slow version of “Fixin’ To Die” with Trey on lead vocals. It’s an easy song to [Blues Hammer](https://www.youtube.com/watch?v=ZaM6lTmhnak), but the band (again without Rev. Mosier’s help) arranges it to sound like a sleepy Alumni Blues. It’s very soundchecky, but an interesting multi-tasking of their bluegrass homework material into their typical warm-up routine.
 
@@ -38,7 +49,7 @@ The encore really was the best place for these segments, saving the actual sets 
 
 Then they move to electric instruments for the week’s real gem, playing “[To France](https://www.youtube.com/watch?v=ISkZs9xOoaw),” a fun little instrumental written by Mosier for the Aquarium Rescue Unit. It’s 2-½ minutes of quirky jazz-grass fusion that makes me wish Phish had gone that direction instead of the more traditional recreations; but then again, quirky jazz-grass fusion was kind of what ARU was already there for. “To France” gradually builds into a livelier arrangement of “Fixin’ To Die,” much more capably sung by Rev. Jeff, and featuring some hot sauce solos in between the verses with all the Phishy counterpoints that have been missing from the other bluegrass tunes. It’s a much less deferential take on the genre, and all the more thrilling for it.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/34ed52f3-4511-4aa7-a717-824cc9f3ea3a_224x350.jpeg" alt="" width="224" height="350" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/great-lakes-breakdown/daf4e60413.webp" alt="" loading="lazy" width="224" height="350" /></figure>
 
 Let’s close out the run with something I found in the [taper notes](https://phish.in/1994-11-19#) on phish.in too late to use in yesterday’s post: a remembrance from Rev. Jeff Mosier of the week, and the Parking Lot Jam in particular. It’s touching, and a good reminder of why this extended sit-in helped shape the future of Phish, even if the results at the time didn’t always translate to tape:
 

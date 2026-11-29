@@ -6,6 +6,15 @@ showDate: "1994-07-16"
 showLine: "7/16/94 – North Fayston, VT – Summer Stage at Sugarbush"
 city: "North Fayston, VT"
 venue: "Summer Stage at Sugarbush"
+setlistSource: "phish.net"
+tour: "Summer 1994"
+setlist:
+  - set: "SET 1"
+    text: "Golgi Apparatus > Down with Disease -> NO2 > Stash, The Lizards, Cavern > The Horse > Silent in the Morning > Maze > Sparkle > Sample in a Jar"
+  - set: "SET 2"
+    text: "Run Like an Antelope -> Catapult -> Run Like an Antelope, Harpua -> Also Sprach Zarathustra > Harpua > AC/DC Bag > Scent of a Mule, Harry Hood, Contact > Chalk Dust Torture"
+  - set: "ENCORE"
+    text: "Suzy Greenberg"
 substackUrl: "https://phishcrit.substack.com/p/a-collision-of-fragments-f80d0639a8ec"
 ---
 ## They look up in the sky…
@@ -15,7 +24,7 @@ The first strike occurred at 5:13 eastern U.S. time on July 16th. For observers 
 
 The Shoemaker-Levy 9 impact continued for a full week, with 21 fragments striking Jupiter over that time. The largest impact was estimated to produce an explosion equivalent to 6 million megatons of TNT, and the massive craters were visible for several months following the event, dark blemishes on the marbled surface of the gas giant.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/927e3016-55d7-4067-8aa3-f6a939729ceb_481x414.jpeg" alt="" width="481" height="414" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/a-collision-of-fragments-f80d0639a8ec/fc5dd920c4.webp" alt="" loading="lazy" width="481" height="414" /></figure>
 
 It was the first time that scientists were able to watch and study the live collision of two solar system objects. The event’s legacy was a better understanding of the protective role Jupiter plays for other planets in the solar system, with its powerful gravity capturing comets, asteroids, and other celestial bodies that might otherwise collide with Earth, producing more frequent extinction-level events. This phenomenon gave Jupiter a new nickname among astronomers: “The Cosmic Vacuum Cleaner.”
 

@@ -6,6 +6,7 @@ showDate: "2000-10-04"
 showLine: "10/4/00 – Chula Vista, CA – Coors Amphitheatre"
 city: "Chula Vista, CA"
 venue: "Coors Amphitheatre"
+tour: "Fall 2000"
 setlist:
   - set: "SET 1"
     text: "The Moma Dance > It’s Ice > Bouncing Around the Room > Funky Bitch, Reba, Dog Faced Boy, Run Like an Antelope"
@@ -22,7 +23,7 @@ After a weekend of urgent desperation in Las Vegas and Phoenix, the start of Phi
 
 *“It was a real emotional time, but in a positive way,” Anastasio said. “I mean, the last week of Phish I honestly don’t think any of us slept at all. We just stayed up all night for, like, a week, as evidenced by our raspy version of “Twist” on Leno. But it was amazing, because no one was sleeping \[because\] we didn’t want it to end.”*
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/1e22b2d4-e769-4dc2-a3a3-8ccc67ce0377_1461x1057.png" alt="" width="1461" height="1057" loading="lazy"><figcaption>Don’t look too excited, boys.</figcaption></figure>
+<figure><img src="/phishcrit/images/circular-economy/37cd80875d.webp" alt="" loading="lazy" width="1360" height="984" /><figcaption>Don’t look too excited, boys.</figcaption></figure>
 
 That all-nighter (all-weeker?) daze is also audible the next night in Chula Vista, a barely two-hour show the band sleepwalks through, despite two days (mostly) off. Instead of the bustouts and inside jokes of the previous weekend, it’s a very vanilla setlist. There’s no hint of “is this the last time we play this song?” urgency either, everything is as standard as the [International Prototype Kilogram](https://en.wikipedia.org/wiki/International_Prototype_of_the_Kilogram). Pleasantly mellow saunters through Reba and Jibboo work fine, but the fatigue takes the edge of songs like Antelope and 2001.
 
@@ -30,7 +31,7 @@ It all suggests that sleep deprivation was maybe not the best strategy for going
 
 It’s in Southern California where these factors seem to really weigh on them, and that LA-SD sprawl is where they’re spending forgettable evenings tonight and tomorrow. My guess is that it has something to do with the proximity to the power centers of the American entertainment industry; Phish wasn’t ever a band that had to impress the suits, but all the hobknobbing with A&R dudes and celebs probably rubs off. It leaves Chula Vista feeling a lot like the safe version of themselves they put forward doing programs like [The Mark and Brian Show](/phishcrit/traveling-salesmen/) and [Hard Rock Live](/phishcrit/cram-session/) back in May.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/9d7e4974-6fe8-4382-836a-5cf41d8633fc_447x148.gif" alt="" width="447" height="148" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/circular-economy/dd8c3a4ad8.webp" alt="" loading="lazy" width="447" height="148" /></figure>
 
 That’s a year-long full circle the band probably isn’t proud of, going from biting their tongue and following the new album promo playbook back around to…doing the same thing by cheating on their buddies Conan and Dave with their archrival. There may only be two *Farmhouse* songs in Chula Vista’s setlist, but the rest of it plays like a “don’t scare the normies” sampler, a Phish live album you could buy with your pumpkin spice latte at Starbucks. It’s an unfortunate consequence of the abrupt hiatus decision; if a break wasn’t so urgently needed, surely they would have held on to celebrate their legacy on friendly turf, instead of compromising it in a region and industry they never cared to crack.
 

@@ -6,6 +6,7 @@ showDate: "2000-09-14"
 showLine: "9/14/00 – Darien Center, NY – Darien Lakes Performing Arts Center"
 city: "Darien Center, NY"
 venue: "Darien Lakes Performing Arts Center"
+tour: "Fall 2000"
 setlist:
   - set: "SET 1"
     text: "Punch You in the Eye > Reba, Albuquerque, Carini, The Oh Kee Pa Ceremony > Suzy Greenberg > Jam"
@@ -22,7 +23,7 @@ When Phish released its first batch of *Live Phish* CDs in September 2001, *Volu
 
 It’s a mission well accomplished. This is a standout show, in the dual contexts of the fall 2000 tour in and the *Live Phish* series. If those CD releases were meant to paint a more complete representation of the show/tape experience, *Volume 3* is an excellent representative of a particular kind of treasured performance, one powered by jams in unexpected places and expansive takes on classic rock covers. But as a stop on Phish’s final pre-hiatus tour, it’s almost as much of an anomaly as the show in Japan three months prior, presenting a rose-tinted picture of Phish at the end of their first era.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/1fba7006-b9c3-4e5e-8f5e-d9df3b7f121b_768x768.webp" alt="" width="768" height="768" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/false-optimism/192f0dd6bb.webp" alt="" loading="lazy" width="768" height="768" /></figure>
 
 Important for a show that’s less than 2-½ hours of music, the band gets started early with delicious, oppositely-flavored jams in Reba and Carini; the latter being Trey’s odd reason they selected this show[^1]. But it’s the Suzy where the show achieves liftoff and perhaps justifies one of the possible use cases for the much-maligned *Volume 5*[^2] – setting the bar low. That show had a Suzy too, and was a bit of a bustout for the fan favorite that became a rarity in the late 90s. But the Alpine version is so perfunctory that they forget a verse, whereas here, they just can’t stop playing it.
 
@@ -40,7 +41,7 @@ There are still stumbles, for sure; it sounds a lot like it’s running out of c
 
 As it starts to drift back into more typical tiresome 2000 territory, they pull out a brief ambient jam then another deep cut cover. Here, the split out into yet another “Darien Jam” is a bit misleading – this is a pretty normal Crosseyed by modern standards. But since it’d be another year and 12 more volumes before the *Remain in Light* set got an official release, it’s the first officially released demonstration of Phish’s ability to capture *and extend* that pivotal Heads/Eno sound.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/4161cbbc-6239-4635-bed8-e56a6091170d_550x191.jpeg" alt="" width="550" height="191" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/false-optimism/f794584725.webp" alt="" loading="lazy" width="550" height="191" /></figure>
 
 The best shows of a tour are always a bit dishonest, capturing the band at an elevated level that wouldn’t be possible to reach every night. That’s part of the reason for this project, to listen to all the in-between shows that reflect the flawed, fascinating hard work that sets up the all-time classics. But like Fukuoka, Darien 2000 almost feels like a fraud – it’s much closer in structure to a “typical” Phish show, but it also features high-end, democratic jamming that was becoming increasingly hard to find at the time. As a live album, it’s a perfectly fine choice to show where the band landed at the end of a torrid decade. But as a promise for the future, it may have offered false hope that Phish’s present-day health was higher than it actually was.
 

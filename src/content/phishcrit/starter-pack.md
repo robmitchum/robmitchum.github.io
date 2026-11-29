@@ -6,6 +6,7 @@ showDate: "1996-07-22"
 showLine: "7/22/96 – Cologne, GER – Tanzbrunnen"
 city: "Cologne, GER"
 venue: "Tanzbrunnen"
+tour: "Summer Europe 1996"
 setlist:
   - set: "SET 1"
     text: "Sample in a Jar > Poor Heart, Cavern, Maze, Bouncing Around the Room, Stash, A Day in the Life, You Enjoy Myself"
@@ -22,7 +23,7 @@ So if this collection of songs is what they settled on to be most likely to conv
 
 Two years after the release of *Hoist* and three years after its live debut, Phish is still determined to make Sample happen. Sometimes the band cynically appears to conflate “easy to play” with “mass appeal,” and they don’t get any easier than Sample, which features the first six chords learned by anyone who picks up a guitar. You can’t say the same for Bouncin’, a deceptively simple ditty that boasts a weird time signature shift and intersecting round-like vocal and instrumental melodies that show off the band’s formidable cohesion. And yet Bouncin’, as the default single from *A Live One*, seemingly caught far more ears than Sample. Then again, Cavern might be the catchiest of the three 4-minute tunes, and the fatal commercial flaw of its goofy-ass lyrics can get away with one on foreign audiences.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3f3957ad-4dae-4e47-8e5c-2d7974a026d1_565x270.jpeg" alt="" width="565" height="270" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/starter-pack/6126f5745e.webp" alt="" loading="lazy" width="565" height="270" /></figure>
 
 I maintain my stance that Down with Disease — the actual first single from *Hoist* — would’ve been far better song to flog across Europe to guitar-worshipping Santana fans. Or Free, the single from their forthcoming album, would’ve satisfied as well, with its heroic riff and supplemental percussion. But perhaps Phish was advised against playing any songs that new German fans couldn’t find at the local Plattenladen.
 
@@ -36,7 +37,7 @@ If you bought a ticket to a Santana concert, you probably like solos. Guitar sol
 
 Stash is similarly deceptive and rewarding. Owners of Santana’s *Greatest Hits* might hear it as an extended guitar solo, while fans who own all the records where Carlos changed his name to Devadip and jammed on Coltrane with John McLaughlin will get down with Phish’s mastery of improvisational tension/release dynamics. These aren’t the songs that are going to jam the deepest — as if Phish would in a 45-minute opening set — but Maze and Stash are definitely songs that can be appreciated on multiple levels.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fe5be2ac-8cab-4701-806c-7cea3eb2fcf2_400x568.jpeg" alt="" width="400" height="568" loading="lazy"><figcaption>Not sure there was a smaller font possible for Phish.</figcaption></figure>
+<figure><img src="/phishcrit/images/starter-pack/86dbd81f35.webp" alt="" loading="lazy" width="400" height="568" /><figcaption>Not sure there was a smaller font possible for Phish.</figcaption></figure>
 
 ## The Safest of Covers
 

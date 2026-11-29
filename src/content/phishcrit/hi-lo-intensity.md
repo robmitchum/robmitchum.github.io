@@ -6,6 +6,7 @@ showDate: "1998-11-18"
 showLine: "11/18/98 – Greenville, SC – Bi-Lo Center"
 city: "Greenville, SC"
 venue: "Bi-Lo Center"
+tour: "Fall 1998"
 setlist:
   - set: "SET 1"
     text: "Back at the Chicken Shack, Birds of a Feather, Farmhouse > My Soul, Guyute, Lawn Boy, Love Me, David Bowie, Carolina"
@@ -24,7 +25,7 @@ Since I’m not interested in whatever Skip Bayless or Pat McAfee are blathering
 
 There are eras of Phish that would be very effective workout supplements. You could go with any lightning-fast early-90s show – where the band itself was often doing heavy cardio as they played – or a Fall 95 show full of sprinting-through-a-brick-wall jams. Fall 97 is somehow equally well suited for mind and body, with the groove-based improv providing a steady metronome for a long elliptical sesh. But Fall 98 is often laughably bad for gym listening, even when I’m usually loving the sounds back at home. 
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/4dada094-c047-4ada-91eb-1faa0616d967_640x360.jpeg" alt="" width="640" height="360" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/hi-lo-intensity/0586d7fb4a.webp" alt="" loading="lazy" width="640" height="360" /></figure>
 
 That’s sort of related to the set flow issues I’ve been a broken record about these last few shows, and Greenville isn’t a comeback on that front. That Moma > Albuquerque in the middle of the second set is a real speedbump, a late-show Fluffhead is always tough to work around, and the Zero closer is a hat on a hat. They’re jumping around to whatever equipment is unoccupied, instead of a disciplined focus on a particular muscle area.
 
@@ -32,7 +33,7 @@ But there are other features of Fall 98 that share the blame for Phish’s un-gy
 
 Then there’s the ‘98 jamming style, which isn’t super present in this show, but still tends to lower the overall heart rate. The Bowie is long but measured, burbling along at a low-intensity steady state without mixing in many sprints. Slave delivers a classic Phish slow build – great for a simulated climb on the stationary bike – but its weird placement in the set makes it less of an exclamation point than usual. The exception is Wolfman’s, which ducks the typical collapsing arc of the season and instead sounds about twenty years ahead of its time, riding a gooey rail before flipping into a happy-go-lucky climax over an uplifting chord progression.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/1cd20526-40fc-4abd-9dfa-6a933d433821_469x268.jpeg" alt="" width="469" height="268" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/hi-lo-intensity/a1b037cd01.webp" alt="" loading="lazy" width="469" height="268" /></figure>
 
 On the second gym visit listening to this show, that’s where I jumped to first; it’s an energy-drink jam no matter if it’s the default mode for nowadays Phish. But for all that I adore about Fall 98, I don’t think the tour’s highlights will make the workout playlist much when this month’s research is complete. It’s possible those same qualities affected people’s enjoyment in real time; I’m not saying that going to a Phish show is like going to the gym, but I’m certainly sore in similar ways after each experience. As Phish’s target started to drift from the body up to head, they lost some of the immediate, visceral effects people came to expect. You can still feel the burn, but more often than not, it’s the slow kind.
 

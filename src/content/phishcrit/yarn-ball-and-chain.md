@@ -6,6 +6,7 @@ showDate: "1997-03-01"
 showLine: "3/1/97 – Hamburg, GER – Markthalle"
 city: "Hamburg, GER"
 venue: "Markthalle"
+tour: "Winter Europe 1997"
 setlist:
   - set: "SET 1"
     text: "Cities > The Oh Kee Pa Ceremony, Down with Disease, Weigh, Beauty of My Dreams, Wolfman's Brother -> Jesus Just Left Chicago, Reba, Hello My Baby, Possum"
@@ -22,7 +23,7 @@ The Storm Thorgerson-designed cover of *Slip Stitch and Pass* depicts a man runn
 
 *Slip Stitch and Pass* is a very strange live album. It’s the opposite of *A Live One* in so many ways; where their live debut was a carefully-curated selection of original highlights from an entire tour, the follow-up is drawn from a single show, eccentrically deconstructed to fit on one CD and packed full of covers. The band issued it like a missive, with Mike definitively stating in [an interview on Phish.com](https://web.archive.org/web/19980111014046/http://www.phish.com/slip/mike-int.html): “The tape represents what we feel is a new era for the band.” It was the Rosetta Stone that all fans need study to understand what was happening to Phish in 1997. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1d7652e2-7f61-477e-b2a0-f47412e95810_600x596.jpeg" alt="" width="600" height="596" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/yarn-ball-and-chain/43b0e768ce.webp" alt="" loading="lazy" width="600" height="596" /></figure>
 
 So it was more than a bit perplexing that so much of *Slip Stitch and Pass* is based on the works of other artists. It begins with a cover of Talking Heads, slots a ZZ Top song two tracks later, and includes a Mike’s Groove centerpiece that interlaces no less than Pink Floyd, The Doors, and The Rolling Stones. Some deep cuts aside, it’s a typical hour on classic rock radio, interrupted by [a commercial for The WB Network](https://www.youtube.com/watch?v=MvN5ujfBWl0). Trey even referenced his local Philadelphia station when [talking about the record](https://web.archive.org/web/19980111014033/http://www.phish.com/slip/trey-int.html) to Parke Puterbaugh:
 
@@ -36,7 +37,7 @@ But as much as they’re taking the piss out of self-serious classic rock, they 
 
 “I think it shows we’re trying to put out a fun album and we're not trying to show what we can do as much as provide fun,” Mike said. “Playing covers, for me, has always had that role. It takes some of the ego away, when you haven't written the song.”
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f480ddf8-ac28-46de-af65-bf3bc6821e6f_800x800.jpeg" alt="" width="800" height="800" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/yarn-ball-and-chain/22cae88c60.webp" alt="" loading="lazy" width="800" height="800" /></figure>
 
 Killing the ego has been Phish’s goal for the last year-plus, and the Wolfman’s Brother — the primary reason for releasing this particular show — is the consensus moment where that mission is finally accomplished. As stated previously, [Mike’s new bass](/phishcrit/cactus-in-bloom/) played a key role, and it truly does sound brilliant (as does Page’s rig) on both *Slip Stitch* and the full-show SBD. But another door is unlocked in Wolfman’s and other moments of this show which makes Hamburg feel like a revelation. Per Trey:
 
@@ -48,7 +49,7 @@ The lesson drawn from Hamburg and the clubs of Europe in early 1997 isn’t spec
 
 It’s a move foretold by the rediscovery of Cities, already a half-speed experiment compared to the original Talking Heads version. And it’s reprised in the Doors-y second jam of Mike’s, which immediately, telepathically drops tempo and unspools into the leisure suit of Lawn Boy. The blistering Weekapaug that follows (the only version of the tour) is all the more exhilarating for those dynamics; it’s a 0-to-100 G-force, instead of just another sprint in a set full of them. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5761ee17-c7b5-44f0-88cc-e798db3c517a_611x518.jpeg" alt="" width="611" height="518" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/yarn-ball-and-chain/b4732cf219.webp" alt="" loading="lazy" width="611" height="518" /></figure>
 
 So the symbol of the giant yarn ball is pulling double duty. It’s the band trying to escape its past and its influences, while still maintaining a comforting tether. It’s a resistance force intentionally applied in an attempt to rein in the band’s natural instinct to move as fast as possible, an unshakable reminder that slowing down can pay dividends too. And it’s about balance between the transcendental and the absurd, staying true to the playfulness at the core of Phish while also making a very serious effort to reinvent the band.
 

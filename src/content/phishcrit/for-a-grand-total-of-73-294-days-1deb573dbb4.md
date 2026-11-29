@@ -27,7 +27,7 @@ This fall, those compensations seemed to lose their effectiveness. With Trey foc
 
 Overall, the band seemed distressingly short on ideas — one of the most frightening things for a Phish fan to process. Suddenly, another hiatus, or worse, seemed inevitable, maybe even advisable. Heading into the tour’s last week, that unpleasant, compulsive thought got louder and louder: was Phish dying? And if Phish was dying, where did that leave us? The first two weeks of fall tour forced us to grapple once again with Phish’s mortality, and reflectively, face our own mortality as well.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/57ff08a3-2d05-4950-8b49-b746952ea1b1_300x300.jpeg" alt="" width="300" height="300" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/for-a-grand-total-of-73-294-days-1deb573dbb4/675f81f4d6.webp" alt="" loading="lazy" width="300" height="300" /></figure>
 
 ## II. Phish is Undead
 So, of course, for their Halloween gag, they dressed up in corpse paint, climbed on top of a haunted house, and played eleven new songs about people meeting grisly ends — one of their most thrilling sets of the era. Phish *was* dead, and it was awesome.
@@ -48,9 +48,9 @@ Yet remarkably, this material sounds both improvised and composed, both new and 
 
 Democratic songwriting, songs derived from jams — these were also the talking points laid out by the Phishbill for Halloween 2013 regarding *Wingsuit.* I still believe that *Wingsuit’s* injection of fresh material into the catalog was critical for the band’s continued vitality, but in hindsight, there was very little about that set of songs that they hadn’t done before, and maybe even ill-advisedly included some things that they don’t do as well any more. But *Chilling, Thrilling —* in its exploration of less-traveled directions, in its digestion of elements of 3.0 improv styles, in its lyrical-instrumental directness, in its brave acknowledgement that they don’t play the way they used to — sounds like a path forward.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ec91eb46-b95f-499e-8f98-f1fd68427e8d_60x39.jpeg" alt="" width="60" height="39" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/for-a-grand-total-of-73-294-days-1deb573dbb4/e73256c9f8.webp" alt="" loading="lazy" width="60" height="39" /></figure>
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/38ba3cf2-3e8a-45cd-90f8-3044aa358e86_599x392.jpeg" alt="" width="599" height="392" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/for-a-grand-total-of-73-294-days-1deb573dbb4/1a7cd8f36c.webp" alt="" loading="lazy" width="599" height="392" /></figure>
 
 Photo by Rene Huemer, from [@Phish\_FTR](https://twitter.com/Phish_FTR/status/528989662430658560)
 

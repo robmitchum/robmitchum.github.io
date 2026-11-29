@@ -6,6 +6,7 @@ showDate: "2000-10-05"
 showLine: "10/5/00 – Irvine, CA – Verizon Wireless Amphitheater"
 city: "Irvine, CA"
 venue: "Verizon Wireless Amphitheater"
+tour: "Fall 2000"
 setlist:
   - set: "SET 1"
     text: "Chalk Dust Torture, Guyute, Wolfman’s Brother -> Sneakin’ Sally Through the Alley, Limb By Limb, Come on Baby Let’s Go Downtown > Beauty of My Dreams > Axilla, Horn > Possum"
@@ -22,7 +23,7 @@ Here’s the thing that bothers me about that quote from Trey I included yesterd
 
 I don’t really want to speculate about what they were doing offstage that was so fun during their extended Lost Weekend; I don’t want to know. I’m more interested in how often they sound like they’re enjoying each other’s company onstage, in the two-or-so hours of nightly audio evidence we have. And the answer, at least in these first two California shows is…not much?
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/f4c6d240-0a1e-42c1-907f-bc2055715c91_1009x475.jpeg" alt="" width="1009" height="475" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/frayed-connections/402e639a95.webp" alt="" loading="lazy" width="1009" height="475" /></figure>
 
 For all the [moral flaws](/phishcrit/problematic-gambling/) of Las Vegas, they certainly sounded like they were having a blast in Sin City, with all the usual signs: weird bustouts, inside jokes, silly covers, surprising segues, communicative jamming – maybe not so much the last two, unless you include [Phoenix](/phishcrit/unforgettable/). But the dazed performance in [Chula Vista](/phishcrit/circular-economy/) possessed none of those qualities. Irvine is a relative improvement, but the occasional moment where the band seems to be genuinely enjoying each other’s company on stage just throws the rest of the workmanlike music into sharper relief.
 
@@ -32,6 +33,6 @@ There’s more time to stretch out in the second set, but not much more to say. 
 
 The exception in the middle is the Bowie, a surprisingly nuanced version in between the loudness wars. There’s a couple of minutes of free-floating space before the hi-hat comes in, and a smooth pullback in the middle of the jam, enabling a period of conversation instead of competition. Eerie lines from Page and Mike inspire Trey to seek out a complementary part, and even Fishman seems to be drumming melodically to match it. It’s the kind of completing each other’s sentences chemistry that used to be second nature for the band, instead of the awkward anti-silences that’s their current default.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/c201fb09-f2c5-445c-a8d2-058b5efbd254_447x148.gif" alt="" width="447" height="148" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/frayed-connections/c4df33f2d7.webp" alt="" loading="lazy" width="447" height="148" /></figure>
 
 There’s still time for one good inside joke, a Zero gradually slowing down to sludge metal levels while Trey hoarsely warbles Fast Enough For You over the top, producing a convincing impression of a dying battery. Maybe a bit on the nose given the state of the band at this point! Taken together, these are pretty slim pickings for moments where the band sounds like lifelong companions and collaborators, not just co-workers. Maybe all the touchy-feely stuff was happening offstage and out of public view. But for a band that has always let its friendship fuel its creativity, these final shows are largely stiff and formal occasions.

@@ -6,6 +6,7 @@ showDate: "1996-10-23"
 showLine: "10/23/96 – Hartford, CT – Hartford Civic Center"
 city: "Hartford, CT"
 venue: "Hartford Civic Center"
+tour: "Fall 1996"
 setlist:
   - set: "SET 1"
     text: "Punch You in the Eye, Poor Heart, AC/DC Bag, Foam, Hello My Baby, Character Zero, Rift, Theme From the Bottom > Run Like an Antelope"
@@ -19,7 +20,7 @@ If the modern era of Phish has made anything clear, it’s that Jon Fishman is t
 
 Fishman’s improbable longevity is the #1 reason Phish still sounds so vital 38 years (!) into their career, long after similar bands started slowing down (cough, the Dead, cough cough). But Fish’s singular talent has long given Phish an advantage over their multiple-percussionist jamband peers — with only one drummer, they can be much more nimble between and within songs, more easily attaining the mind-meld necessary for the most thrilling improvisation. At his best — and he’s often there — Fish sounds like two drummers but behaves like one, facilitating a band dynamic few can match.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/24d171cb-bb06-48a7-8da2-d978004b9906_600x445.png" alt="" width="600" height="445" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/four-sticks/5e0b9951c2.webp" alt="" loading="lazy" width="600" height="445" /></figure>
 
 So it’s always weird, and somewhat risky, when another drummer joins him on stage, as Bob Gullotti does here for the entire second set and encore. Fish and Gullotti had played together before on the Surrender to the Air project, both the recording and [the New York City shows in April](/phishcrit/there-are-other-worlds/). But while that was a free-jazz group of equals, Gullotti’s presence here is definitely an imposition; even his drumset is kind of awkwardly squeezed in between Fish’s kit and the front of the stage. It’s a delicate balance that the second guest drummer in two nights threatens to topple.
 

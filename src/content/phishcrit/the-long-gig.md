@@ -20,7 +20,7 @@ Time is important to Phish, as it would be for any artist that has performed for
 
 So it makes perfect sense that New Year’s Eve is the main Phish holiday, played almost every year they’ve been active and the scene of many of their most historic moments. It’s a celebration organized around a clock and a countdown, and you always leave the party – or the show – in a different year from when it started. And that’s multiplied a thousandfold when midnight marks the liminal space between a year, century, and millennium simultaneously. New Year’s Eve 1999 had to be big enough to match this once-in-several-lifetimes convergence.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/a14710c4-7b90-4d10-a197-1f5eae9e554d_1742x1167.png" alt="" width="1456" height="975" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-long-gig/bd25a02106.webp" alt="" loading="lazy" width="1360" height="911" /></figure>
 
 Phish’s solution to that challenge was itself premised on time. They’d kicked around the idea of The Long Gig, or The LG, almost since the beginning of the band, when their bond was forged through multi-hour Oh Kee Pa Ceremonies. The original idea was to lock an unsuspecting crowd inside an arena and play continuously from Friday night to Sunday morning, or until everyone but the band had tapped out and left. For practical reasons, that got scaled back to “only” midnight-to-sunrise, but the central conceit was the same: how would extended performance warp the Phish experience, both how the music was played and how it was perceived by the thousands of ears in the audience?
 
@@ -34,7 +34,7 @@ That’s “almost” because I’m too old now to stay up all night – I’m d
 
 Maybe the best segment of the [After Midnight podcast](https://www.osirispod.com/podcasts/after-midnight-phishs-big-cypress-festival/) is the play-by-play of Phish’s slow journey to the stage, a ride that involved missed pyro targets, mounted police, chainsaws, spotlight blindness, a mismeasured hot dog dock, and accidentally disconnecting most of the light rig. It’s very hard to explain to outsiders how jazzed we were to see that damn hot dog. But it’s a reflection of my particular strain of Phish nerdiness that – amidst all the countdown mayhem happening around me – a large part of my brain was thinking “wait, they recorded a studio version of Meatstick?!?”
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/1124a18d-98a7-4e4f-b45d-fc2057df9a27_717x621.png" alt="" width="717" height="621" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-long-gig/36e397b961.webp" alt="" loading="lazy" width="717" height="621" /></figure>
 
 ## 12:00 a.m. - Auld Lang Syne > Down with Disease
 
@@ -44,7 +44,7 @@ That’s probably why this Disease is played at breakneck speed and spends the f
 
 But after 12 minutes or so, they finally burn off enough of that pre-midnight fuel to ease back. Trey loops his sustain and finds a riff to explore, Fish dials it down, Page moves to clavinet, and we’re into the first true example of overnight set jamming, patient and dense. Thanks to the video, it’s possible to see that Trey is already on his keyboard 20 minutes into the set, but with the restraint to just add a few melodic blips beneath Page’s incongruously contemplative piano before returning to guitar. Around the 20th minute, they find a lovely two-chord progression that’s like a lapping sea. In Madison Square Garden, dodging balloons or syncing up with choreographed dancers, it’s hard to imagine them finding such a relaxed theme so early in the new year. Did I mention we were already in a 20-minute-plus jam? Maybe they really were just going to jam all night and play a 7-hour Disease, triumphantly reprising its closing riff at sunrise?
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/4493d2d0-7edb-4014-9c78-e39be0191e96_1349x1177.png" alt="" width="1349" height="1177" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-long-gig/2936efbb67.webp" alt="" loading="lazy" width="1349" height="1177" /></figure>
 
 ## 12:27 a.m. - Llama, Bathtub Gin
 
@@ -66,7 +66,7 @@ Lou Reed to the rescue; now there’s a guy who knew how to navigate an all-nigh
 
 Here’s the surprising thing about this jam: it’s fun! I moaned a [couple](/phishcrit/straight-face/) [times](/phishcrit/training-tradeoffs/) this year about how Phish 1999 was relatively humorless, and that’s not just due to the lack of bustouts and hijinks, but also the very serious tone of jams going in either of the year’s preferred ambient or heavy-groove directions. The middle stretch of this Rock and Roll finds a sweet spot that alternates between funk and power chords led by a playful-as-hell organ part from Page, that has a sense of humor their improvisation largely avoided at the time. It’s a brief flash – the late night setting works too well for the band to stay away from shoegazing for long, and the sequence that pushes this jam past the half-hour mark is a prolonged *Siket*\-y flutter anchored by some incredible Mike minimalism and enhanced by the digital crackles on the YouTube audio.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/2cc284e3-5468-403e-a2e3-1843fce95d32_1178x1736.png" alt="" width="1178" height="1736" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-long-gig/614b592e9a.webp" alt="" loading="lazy" width="1178" height="1736" /></figure>
 
 ## 1:51 a.m. - You Enjoy Myself
 
@@ -88,7 +88,7 @@ The Crosseyed jam takes a pretty long time to gain its footing – an indulgence
 
 OK, but I also needed to use the bathroom (both then and now), and Fishman probably did too.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/dd8df924-e550-47dc-ab30-05f6355e0fe6_1746x1005.png" alt="" width="1456" height="838" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-long-gig/9bd8d13329.webp" alt="" loading="lazy" width="1360" height="783" /></figure>
 
 ## 2:42 a.m. - Sand > Quadrophonic Toppling
 
@@ -106,7 +106,7 @@ It’s an extended lull where I have to wonder if it *might* have been a good id
 
 But while the decision-making is questionable, I gotta tip my cap to the fact that they are still musically on their game as we enter the second half. Reba may be a little rough around the edges, but I could barely stand up at this point in the night, so it’s hard to get persnickety about how flawlessly they execute a fugue. A headbanger like Axilla comes off a little groggy this late at night, but I like the Uncle Pen call – it’s nice to have some Phishgrass representation in this set, and it still sounds pretty sharp.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/ef52d6bf-2681-4caa-b69b-1ce7ba3bcccb_927x817.png" alt="" width="927" height="817" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-long-gig/270d1dd56c.webp" alt="" loading="lazy" width="927" height="817" /></figure>
 
 ## 4:06 a.m. - David Bowie, My Soul
 
@@ -134,7 +134,7 @@ When I started this project by live-tweeting 1993 shows, I learned to dread the 
 
 But by the end of the 90s they weren’t doing Fish features every night, or even every tour. So it was a pleasant surprise and perfect timing that they tucked in a Syd Barrett cover with an absolutely awful vacuum solo just about exactly where it would go if the set was normal size. Paired with Page’s jazz crooner, it’s a nice respite of early-morning slap-happiness between some very heavy jams, and it set up a 10-year callback to [the “Phish 2000” joke](https://phish.net/setlists/phish-november-02-1990-glenn-miller-ballroom-university-of-colorado-boulder-co-usa.html). There’s a path not taken where this set just completely devolves into silliness as the band’s sanity starts to slip – the “last set of Coventry” approach, if you will. I’m not sure that would have worked, but I might have preferred it in the short-term to what came next.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/41841fa7-5a37-473e-b257-90aec4e778a2_1573x1183.png" alt="" width="1456" height="1095" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-long-gig/8a69bedfae.webp" alt="" loading="lazy" width="1360" height="1023" /></figure>
 
 ## 6:01 a.m. - Roses Are Free
 
@@ -150,7 +150,7 @@ Yet in a way, it’s appropriate that this set includes what I perceive as a fai
 
 And importantly, it shows that the band does indeed have a limit, that they are human. The clumsiness of this jam only reinforces how miraculous the preceding six hours of music were; that they were able to play something as magical as the After Midnight Reprise only an hour before this mess is a true feat of endurance and talent. I was even somewhat relieved to find my own Phish breaking point; you can’t listen to just one band forever, right? Right?
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/07154eec-1460-443d-b832-df4682ec5b14_783x1548.png" alt="" width="783" height="1548" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-long-gig/22c5ca31ec.webp" alt="" loading="lazy" width="783" height="1548" /></figure>
 
 ## 6:36 a.m. - Bug, 2001 > Wading in the Velvet Sea
 
@@ -166,6 +166,6 @@ The band was out of there almost immediately, and we were almost as fast – we 
 
 *Happy New Year, everyone. May your 2025 be safe and happy. Thank you, as always, for reading all this nonsense. See you in May.*
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/50014e04-0545-4267-bf21-ee193fc0c4a6_1654x1172.png" alt="" width="1456" height="1032" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-long-gig/8d2767e532.webp" alt="" loading="lazy" width="1360" height="964" /></figure>
 
 *.*

@@ -6,6 +6,15 @@ showDate: "1994-10-12"
 showLine: "10/12/94 – Memphis, TN – Orpheum Theatre"
 city: "Memphis, TN"
 venue: "Orpheum Theatre"
+setlistSource: "phish.net"
+tour: "Fall 1994"
+setlist:
+  - set: "SET 1"
+    text: "My Friend, My Friend > Reba, The Sloth, Poor Heart, Split Open and Melt, The Lizards, Guelah Papyrus, Julius, Sweet Adeline"
+  - set: "SET 2"
+    text: "Peaches en Regalia > David Bowie, Bouncing Around the Room, Scent of a Mule, You Enjoy Myself, Nellie Kane, Beaumont Rag, Foreplay/Long Time, Harry Hood, Sample in a Jar"
+  - set: "ENCORE"
+    text: "Good Times Bad Times"
 substackUrl: "https://phishcrit.substack.com/p/the-tribe-has-spoken-61b8554584cb"
 ---
 Think of October 12th, 1994 as a reality show (pretend reality shows were a thing in 1994). Phish, with the dust-shaking first weekend of shows behind them, are settling in for their two-month fall crawl across the country. There’s no new album to push and there’s a 16-track mobile studio following the band around recording their first official live release, nothing’s stopping them from playing the songs that best demonstrate their current strengths. But what songs are those, exactly? The last few weeks of summer found a sweet spot that wasn’t so much song-oriented as set-oriented, seguefests and rock operas and mashups that wouldn’t translate as well in a best-of-tour format. The live album needs to be cleaner, simpler, and, ideally, require less copyright clearance.
@@ -28,4 +37,4 @@ Finally, the tryouts reach their final trialist in Harry Hood. It’s a fun quir
 
 So that’s a rose for YEM and Hood, a “pack your knives and go” for Reba, Melt, and Bowie. Obviously, nobody’s really making any A Live One decisions yet five shows into the tour. And Phish is professional enough to not adjust their approach just because they’ve got a more expensive recording rig preserving every note. But what eventually ended up on ALO is a clue to what Phish thought they were doing well at the time — or at least, a compromise between what they thought they were doing well and what they thought they could sell to a broader audience. Even this early in the fall, that vision is starting to take shape.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0cd4e36f-8244-434d-b519-49715e598a6e_1024x583.jpeg" alt="" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-tribe-has-spoken-61b8554584cb/4375a59d04.webp" alt="" loading="lazy" width="1024" height="583" /></figure>

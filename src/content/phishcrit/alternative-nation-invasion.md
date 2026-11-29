@@ -6,6 +6,7 @@ showDate: "1996-07-13"
 showLine: "7/13/96 – Dour, BEL – Dour Festival"
 city: "Dour, BEL"
 venue: "Dour Festival"
+tour: "Summer Europe 1996"
 setlist:
   - set: "SET 1"
     text: "Sample in a Jar > Runaway Jim, Cavern > Reba, Poor Heart, Split Open and Melt, Fire, Funky Bitch, Chalk Dust Torture, You Enjoy Myself"
@@ -18,7 +19,7 @@ Phish worked off their Amsterdam hangover as part of a multi-night, multi-band b
 
 Possibly, the bookers just figured it was a bunch of young American bands, so how different can they be? But for all the tension I’ve picked up on in shows opening for Santana this month, slotting Phish into this lineup is an even weirder fit. Santana fans might at least be swayed by a Chalk Dust or a Zero or, at the very least, a Hendrix or Zeppelin cover. But what would someone who showed up to hear “Just A Girl” or “Where It’s At” think of YEM? 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a20f9af5-0982-486a-b22c-174ee5db1d1d_520x330.jpeg" alt="" width="520" height="330" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/alternative-nation-invasion/ed77053c41.webp" alt="" loading="lazy" width="520" height="330" /></figure>
 
 1996 was a weird time in modern rock music, as alternative rock had continued to splinter post-grunge into a multitude of sub-sub-genres. Huge late 1995 albums by Oasis (*Morning Glory*) and Smashing Pumpkins (*Mellon Collie*) continued to dominate, sprawling records that wouldn’t feel too out of place on classic rock stations. Rootsier sounds from Jewel, Tracy Bonham, and Phish’s friendly rivals DMB continued to do well, and pop-friendly versions of punk and ska were on the rise with Green Day, Rancid, and No Doubt crossing over.
 
@@ -26,7 +27,7 @@ Sugar Ray’s appearance at Dour is probably most ominous, as the rise of rap-ro
 
 It’s hard to see where Phish would have gained a foothold into this commercial world, if they still desired it. Following DMB through that rootsy backdoor is the most obvious course of action, but Phish was never that interested in folk-rock; even if a new, originals-focused form of the acoustic mini-set will debut next month, it’s not exactly filled with radio-friendly songs. As for rap-rock, well, there will be some unfortunate crossover there in a few years, but for now its backwards-hat energy is about as far from Phish as possible. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9447ddab-3781-402b-8ce1-c620d260fecc_450x350.jpeg" alt="" width="450" height="350" loading="lazy"><figcaption>oh no</figcaption></figure>
+<figure><img src="/phishcrit/images/alternative-nation-invasion/27d309c24c.webp" alt="" loading="lazy" width="450" height="350" /><figcaption>oh no</figcaption></figure>
 
 Phish’s best hope is to appeal to young European rock fans in the epic, throwback-y comfort food manner of Oasis, who — commercially at least — had easily won the Brit-Pop wars by this point. But Sample or Cavern are never going to cut it for fans used to “Champagne Supernova,” and I would love to hear how a Gallagher brother would react to the YEM vocal jam. Half of the Phish set at Dour chooses songs that would likely be just *too much* for most alt-rock fans, Reba and Melt and YEM appealing to a Zappa-prog sensibility that could not be more out of fashion, if it ever was in the 90s. 
 

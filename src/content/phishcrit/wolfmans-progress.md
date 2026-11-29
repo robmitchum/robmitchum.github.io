@@ -6,6 +6,7 @@ showDate: "1998-07-24"
 showLine: "7/24/98 – The Woodlands, TX – Cynthia Woods Mitchell Pavilion"
 city: "The Woodlands, TX"
 venue: "Cynthia Woods Mitchell Pavilion"
+tour: "Summer U.S. 1998"
 setlist:
   - set: "SET 1"
     text: "The Moma Dance > Runaway Jim, Bouncing Around the Room, Stash, My Soul, Taste, Golgi Apparatus, Loving Cup"
@@ -22,7 +23,7 @@ I’ve argued a couple times already that 1998 represents the start of a new mus
 
 But the funk does feel like less of a singular obsession in 1998. After 11/17/97, nearly every Fall 97 show found its way to several minutes of wah, clav, breakbeats, and Lead Mike, and since it usually happened in each night’s signature jam, the sound looms large in the collective Phish memory. The improvisational highlights of 1998 are a more diverse crew, with some throwbacks to mid-90s shredding and examples of a new more atmospheric sound mixed in.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/3ac15cab-7495-4a04-9ca4-fc91c14b198e_2500x1250.jpeg" alt="" width="1456" height="728" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/wolfmans-progress/98be95b915.webp" alt="" loading="lazy" width="1360" height="680" /></figure>
 
 And yet, the funk is never far from their minds. Tonight’s centerpiece, the biggest Wolfman’s since the previous year, is funkadelicized from start to finish – without the locked-groove metal jam of [Worcester](/phishcrit/you-paid-us/) or the torrential rock peaks from [Champaign](/phishcrit/break-it-down-break-it-down/). You can draw a straight line to this Wolfman’s from its breakthrough 16 months prior in [Germany](/phishcrit/yarn-ball-and-chain/), the Reveille that launched this whole era. But on closer listen, that straight line travels through a prism, splintering into a rainbow of sounds that can all be called “funk” but offer a much broader palette for Phish to work with.
 
@@ -38,6 +39,6 @@ It’s around the 11th minute where the experience starts to show. Trey begins l
 
 It spills out into a big solo, the maximalist ending of last fall’s [Assembly Hall take](/phishcrit/break-it-down-break-it-down/), but eventually settles on some chunky riffage, a la the [Gorge Mike’s](/phishcrit/power-trio/), but this time alternating between windmilling power chords and taut cowfunk like Phisih are playing both halves in a battle of the bands. Shit yeah, it’s cool. Then Trey triggers a bweeoooo, and it quickly dissolves the minimalist structure of funk into the interstellar ambient sound that the new year has brought us for the final 3 minutes, until Fish’s 2001 drum part kicks in. 
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/d4082717-de3d-40b7-8893-2b8aef111b82_550x198.jpeg" alt="" width="550" height="198" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/wolfmans-progress/a7d371689b.webp" alt="" loading="lazy" width="550" height="198" /></figure>
 
 That’s a lot of distance traveled in just one jam, but it’s all music that can be hyphenated to “-funk,” showing off the flexibility of the genre. It’s what Phish figured out that a thousand jambands in their wake never did – funk offers so much more than just rotely mimicking “Super Bad,” it’s a whole new vocabulary that can be reassembled into a multitude of variations, everything from *Headhunters* to *Maggot Brain* to *Entertainment!*. Part of the joy of 1998 is hearing Phish learn that lesson in real time, playfully exploring and experimenting with funk’s frontiers just as they’d done with rock and roll’s. We’re a long way from Hamburg.

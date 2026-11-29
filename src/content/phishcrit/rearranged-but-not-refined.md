@@ -6,6 +6,7 @@ showDate: "1999-06-30"
 showLine: "6/30/99 – Bonner Springs, KS – Sandstone Amphitheatre"
 city: "Bonner Springs, KS"
 venue: "Sandstone Amphitheatre"
+tour: "Summer U.S. 1999"
 setlist:
   - set: "SET 1"
     text: "Bathtub Gin, Farmhouse, Tube, Horn, Back on the Train, Maze, Limb By Limb, Golgi Apparatus"
@@ -22,13 +23,13 @@ Phish had never made its fans wait as long as they did in 1999, narrowly missing
 
 Compounding this long absence was a radical shift before Phish even played a note in the suburbs of Kansas City. On lights down, Phish came out from backstage and…walked to entirely new parts of the stage, the first permanent change of their stage setup since the Vermont days of yore. Page got to stay in the same place, but Fishman had moved to the center and back off the front line, enabling Mike to slide to his right and be leapfrogged by Trey, now set up far stage left.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/db362d9c-f318-4e7e-8541-756462a5bb52_900x506.png" alt="" width="900" height="506" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/rearranged-but-not-refined/9d2aa8f9ce.webp" alt="" loading="lazy" width="900" height="506" /></figure>
 
 In one of those details that would sound completely insane to anyone outside of Phish fan culture, this small change was *earth-shattering*. The four-across lineup was an element that felt absolutely essential to the Phish experience and ethos, a necessary adaptation to the narrow Nectar’s stage that the band had stuck with even as the venues around them swelled to the biggest rooms in the country. It became a symbol of how Phish was different from other bands: there’s no frontman here, no featured member/backing musician hierarchy, just four equal contributors on a level playing field.
 
 As such, “merely” rearranging the band’s gear raised all sorts of questions. Was Mike moving to (roughly) center stage a reflection of his more assertive role in the band since 1997? Was Trey trying to subvert his Type A tendencies by moving to the wing? Was Fishman moving to the back somehow a demotion? Was Page like, “hell no, I ain’t moving all this stuff”? 
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/0caef2c1-a281-418a-a543-11d4e03c14c5_850x516.webp" alt="" width="850" height="516" loading="lazy"><figcaption>Everything in its wrong place (except Page).</figcaption></figure>
+<figure><img src="/phishcrit/images/rearranged-but-not-refined/a635f8f8ae.webp" alt="" loading="lazy" width="850" height="516" /><figcaption>Everything in its wrong place (except Page).</figcaption></figure>
 
 There was nothing to do but wait and hear how the reshuffling would play out musically, and with an n of one, the results were inconclusive. Tonight’s show feels slightly askew, but it’s hard to tell if that’s the new stage arrangement or the accumulated rust of six months spent apart. Certainly, Trey’s setlist-crafting skills aren’t quite in midseason form; Gin is a ballsy call to launch a tour, but opening set two with Coil and closing with Stash is opposite day stuff, and what did the people of Kansas do to deserve that encore?
 
@@ -42,7 +43,7 @@ The other debut was pulled from Phish’s “new” album, mail-order only relea
 
 If you’ve been reading the essays for a while, I’m sure you can anticipate my reaction to this development: it absolutely rules. Since at least early fall 1997, it has sounded to my ears like Phish was trying to recapture the magic of those late night Bearsville sessions in front of a crowd, and finally they found a way to do it – just pretend the best studio jams were compositions as worthy of live performance as Meat or Shafty or Frankie Says. Poetically, they debut My Left Toe just a couple songs after a now-rare performance of Swept Away > Steep, the last time they attempted to port a studio-as-instrument experimentation to the live setting. This time around, it would work much better, creating some of the band’s most open platforms for textural improv.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/9901f5ed-76d9-415e-a9df-8abbf10d8c4a_500x169.jpeg" alt="" width="500" height="169" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/rearranged-but-not-refined/cb58414ba9.webp" alt="" loading="lazy" width="500" height="169" /></figure>
 
 So three debuts with unusual pedigrees, a jumbled up setlist, and band members standing in different places – the long wait for Phish 1999 was over, but off to a disorienting start. And by the time they end it playing their most ambitious concert ever, all of these curious seeds would bloom into themes that define what is one of the band’s most interesting *and* divisive years. All the unsettling and unfamiliar sensations of opening night weren’t going to dissipate quickly, instead hovering over an era where the band’s feverish pace of reinvention may have finally brushed up against its limits.
 

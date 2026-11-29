@@ -6,6 +6,7 @@ showDate: "1995-12-04"
 showLine: "12/4/95 – Amherst, MA – Mullins Center"
 city: "Amherst, MA"
 venue: "Mullins Center"
+tour: "Fall 1995"
 setlist:
   - set: "SET 1"
     text: "Julius, Gumbo, Divided Sky, Punch You in the Eye, Stash, My Mind's Got a Mind of its Own, Axilla (Part II), The Horse > Silent in the Morning, Hello My Baby, While My Guitar Gently Weeps"
@@ -22,7 +23,7 @@ Even the classic Phish months have their off nights. Oddly enough, both December
 
 It’s hard to pinpoint exactly why this show feels off. Maybe they were still sore after that [New Haven Tweezer](/phishcrit/devil-horns/), even with the off-day in between to recuperate. Or maybe the off-day itself is to blame — when you’re riding a hot streak, the worst thing you can do is stop and take a breather. Perhaps with two shows and four sets to stretch their legs on, they didn’t quite floor it as much as they did on the tour’s one-night-stands, removing the leadfoot delirium that is key to the Fall 95 sound. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/32ee067d-2060-41f7-9dc2-efd875561051_800x533.jpeg" alt="" width="800" height="533" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/threat-of-a-mule/2aa5ddcbf8.webp" alt="" loading="lazy" width="800" height="533" /></figure>
 
 Yet the show is not without its highlights, including another strong first-set Stash and a mid-second-set Antelope that I suspect would be better remembered (or at the very least jam-charted) if it wasn’t for a gauzy AUD. My favorite performance on the night is a song that I associate most with this particular tour, but haven’t really had the chance to dig into yet: Timber (Jerry The Mule), or as it was known by fans for many years, Timber Ho! 
 
@@ -36,7 +37,7 @@ I’m not sure why a bunch of geeky Vermont white kids decided (probably unwisel
 
 That’s where it lands tonight, and Timber sets an eerie tone that the rest of the set, unfortunately, can’t match. The song’s off-kilter chords and frenetic, tom-heavy drums lead to a jam that typically bottles the dissonant experiments of Summer 95 into a more digestible serving, 7 or 8 minutes of uneasiness befitting the story of a mule brutally murdering a man. There’s always something *wrong* about a good Timber jam, coalescing from the paranoid scales Trey plays, the unpredictable clatter of Fishman’s drumming, and the metallic horror-soundtrack piano Page prefers. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c54e5299-e01b-4d35-8935-a91ab1c60314_1023x573.jpeg" alt="" width="1023" height="573" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/threat-of-a-mule/9b0c257ff4.webp" alt="" loading="lazy" width="1023" height="573" /></figure>
 
 In a weird way, the 12/4 Timber feels like the night’s most direct sequel to the 12/2 Tweezer while never coming within a mile of the tempo of that flamethrower — it’s the chopped-and-screwed version. Despite skating on the edge of cacophony, it builds over its five minute jam in a very Phishy way, experimental but with a payoff, a terrifying mini-narrative that suits the song’s dark lyrics. 
 

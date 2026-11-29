@@ -6,6 +6,7 @@ showDate: "1999-09-25"
 showLine: "9/25/99 – The Woodlands, TX – Cynthia Woods Mitchell Pavilion"
 city: "The Woodlands, TX"
 venue: "Cynthia Woods Mitchell Pavilion"
+tour: "Fall 1999"
 setlist:
   - set: "SET 1"
     text: "Tube > Runaway Jim, Ya Mar, Horn, Limb By Limb, On Your Way Down, Sleeping Monkey > Wilson"
@@ -18,7 +19,7 @@ listen:
     url: "https://phish.in/1999-09-25"
 substackUrl: "https://phishcrit.substack.com/p/supporting-cast"
 ---
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/2d542991-a317-448b-8507-86f84a0ed136_1920x960.jpeg" alt="" width="1456" height="728" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/supporting-cast/1419d92ae2.webp" alt="" loading="lazy" width="1360" height="680" /></figure>
 
 OK, back to glass half-full for today. We’ve talked about a number of songs on this tour that have benefited from the spillover of the TAB approach (Ghost, Gin) or briefly recaptured the jamming styles of old (the Boise Bag, the Chula Vista Boogie On). On the occasion of this “[average-great](https://medium.com/the-phish-from-vermont/average-great-da486dc5e3fa)” (© Charlie Dirksen) show on the outskirts of Houston, I want to shine the light on a few of the tour’s less celebrated songs that appear tonight. None of them are heavy hitters, but they’re consistently filling in the spaces between the highlights with quiet excellence, sometimes following the musical trends of the year, sometimes bucking them.
 
@@ -42,6 +43,6 @@ I’m hard on Caspian ‘round these parts, and it sometimes causes me to miss i
 
 I’m cheating with this last one, because you could certainly consider 2001 a “heavy hitter” in 1999. But this last appearance before a monumental installment of Deodatoed Strauss deserves note, because it feels like an important step on the way to Memphis. Out of a chaotic Rock and Roll ending, they rush into the first peak at a 93-94 pace. But then they settle in deeeeeep, with Mike seizing the means of jam production and laying down a thick disco backbone when Trey disappears into his loops and keys. There have been plenty of jams this year where Trey abandons the other three; this one sounds like they’re all having a blast without him – when he returns to guitar, Trey abruptly wraps it up like he felt left out (it drops into Frankenstein, so I can’t stay mad).
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/83bc9674-e26d-4378-91bc-2b31d27803fb_982x583.jpeg" alt="" width="982" height="583" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/supporting-cast/4ccc4c3022.webp" alt="" loading="lazy" width="982" height="583" /></figure>
 
 Taking a step back, that’s a motley mix of Phish tunes that covers a wide span of eras, from one of their favorite covers in the 80s through the track that gave *Trampled By Lambs and Pecked By The Dove* its name. It suggests that the 1999 sound was more versatile than I’ve given it credit for, though I also suspect its influence on this five-pack of songs ranges from intentional to accidental. In an alternate timeline where the hard-driving TAB songs stayed in TAB, maybe the focus is instead on these promising strands: mellow [“Ring of Fire”](/phishcrit/the-ring-of-fire/)\-style ambient or shoegaze expansions of older material. Instead, they’re side dishes that complement the tour’s bolder choices, subplots that flesh out the main narrative.

@@ -6,6 +6,7 @@ showDate: "1995-12-01"
 showLine: "12/1/95 – Hershey, PA – Hersheypark Arena"
 city: "Hershey, PA"
 venue: "Hersheypark Arena"
+tour: "Fall 1995"
 setlist:
   - set: "SET 1"
     text: "Buried Alive > Down with Disease > Theme From the Bottom, Poor Heart, Wolfman's Brother > Chalk Dust Torture, Colonel Forbin's Ascent > Fly Famous Mockingbird, Stash, Cavern"
@@ -24,7 +25,7 @@ There are rules of grammar for Phish shows, regulations on what is supposed to h
 
 Hershey kicks off the legendary month of December 1995 by violating one of the band’s most ironclad rules. For a decade they had played Mike Gordon’s song called, inventively, Mike’s Song. For the last seven years they had paired it with Weekapaug Groove, usually providing the bread of a sandwich around I Am Hydrogen, though lately mixing up those middle ingredients. But until tonight in Hershey, they had never grafted the two songs directly together, a...bread sandwich, I suppose, but way tastier than that metaphor sounds. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0d0177b6-b038-417b-a773-8f75cd05e28d_600x394.jpeg" alt="" width="600" height="394" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/norm-breakers/48d463a1ad.webp" alt="" loading="lazy" width="600" height="394" /></figure>
 
 As an affront to Phish norms, Mike’s -> Weekapaug is as dramatic as opening a show with Tweezer Reprise, a trick they’ve pulled twice already this tour. But while it may be the greatest four minutes in live rock music, Tweeprise is usually the same four minutes every time. Directly connecting the open potentials of Mike’s and Weekapaug is like touching the jumper cables together, guaranteed to generate sparks and even danger. That’s reflected here in the fact that this Weekapaug starts — and remains for 8 and a half minutes — in the wrong key: F instead of the normal D, lending the song a new layer of derangement.
 
@@ -36,7 +37,7 @@ The mini-kit, as ever, threatens to bring down the party, but Trey swings his gu
 
 With such an unconventional beginning and without Hydrogen or a substitute breather in between, there’s no way they could just play a typical Weekapaug. The higher than normal key makes the song feel extra manic, no doubt because they’re concentrating twice as hard at playing a familiar song in an unfamiliar scale. There’s the slightest attempt at a funk jam, but this is not the time or place — Trey wah pedals his way back to a furious pace and refuses to release, whipping the band on faster and faster and faster. It’s almost painful to [watch the long shot starting at 28:50](https://youtu.be/doaoi334okI) of Mike blurrily slapping almost too rapidly for a standard-definition camcorder to capture.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a5937352-f444-4f8a-97dd-15767202d449_792x444.jpeg" alt="" width="792" height="444" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/norm-breakers/da09832676.webp" alt="" loading="lazy" width="792" height="444" /></figure>
 
 Phish’s collective finger stays in the socket for the rest of the show, even across closed-jam songs such as Mango, Wilson, and Suspicious Minds. The Bowie that closes the set is the year’s shortest, believe it or not, but so feral it feels like anything longer would collapse the venue in a cloud of cocoa smoke. It’s almost a throwback to Bowies before the song led the charge into experimental marathons in Fall 94, but so much heavier than any early 90s version.
 

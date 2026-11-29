@@ -6,6 +6,7 @@ showDate: "1995-12-17"
 showLine: "12/17/95 – Lake Placid, NY – Olympic Center Ice Rink"
 city: "Lake Placid, NY"
 venue: "Olympic Center Ice Rink"
+tour: "Fall 1995"
 setlist:
   - set: "SET 1"
     text: "My Friend, My Friend > Poor Heart > A Day in the Life > Run Like an Antelope, The Mango Song > Tube > Stash, The Lizards, Chalk Dust Torture"
@@ -26,7 +27,7 @@ December 95 is widely considered the first Phish peak, the culmination of everyt
 
 Phish has never been comfortable being known as “Trey’s band,” and 1995 feels like the first year where they’ve really taken major evasive action against that identity. On stage, this resistance took the form of Trey’s new percussion kit, a secondary instrument that allows him to switch from melodic lead to rhythmic contributor at will. I came into the tour planning to defend against the somewhat-maligned mini-kit, but as it invaded more and more songs, I yielded to the same frustration many fans felt in 1995 — good intentions aside, why would one of the greatest guitarists avoid his chosen instrument, often in the middle of the night’s most exciting improvisational passages?
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d62e6d48-57e7-4e5a-bbee-d3d5556bf3ab_1200x839.jpeg" alt="" width="1200" height="839" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/happy-xmas-tour-is-over/af177b9e24.webp" alt="" loading="lazy" width="1200" height="839" /></figure>
 
 But you can’t argue with results. Maybe it wasn’t entirely the result of Trey’s instrument-switching, but Fall 95 definitely shows Page taking a leap forward in confidence, an increased willingness to step up and steer jams when the guitarist sits back. In this show, he’s practically the featured performer for the back half of set 1, taking his usual solos in Mango Song and Lizards but also leading the charge through Tube with a multi-board display as Trey picks up his sticks. He’s also still reliably providing counterpoint through excellent Stash and Hood jams, and bridges the gap between Tweezer and Tweeprise with a piano solo — the third show in a row where he’s given an extended spotlight after last night’s Coil and the Philly Gin pre-rotation. 
 
@@ -42,7 +43,7 @@ The others are also starting to get in on the act, with Page exploring his newis
 
 It all adds up to the progenitor of the Ambient Phish that will become increasingly important as they embrace their inner Eno, occasional flashes of the droney transitions and space-rock soundscapes that will spring from the cowfunk reinvention. The [controversial](/phishcrit/the-loud-part-quiet/) “wall of sound” Hood ending from earlier in the tour may have disappeared, but similar approaches live on in the Bowie intro or stretches like the two minutes between Free and 2001 in this show, which sounds like it could have been lifted from *The Siket Disc*...an orbital drift that the tidy, clean sound of their olden days could never have produced.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fcf68ead-2f2e-4edb-ad65-759d80a5461a_600x906.jpeg" alt="" width="600" height="906" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/happy-xmas-tour-is-over/30ee804e4c.webp" alt="" loading="lazy" width="600" height="906" /></figure>
 
 ## Jukebox Heroes
 
@@ -52,7 +53,7 @@ The MVP of this embiggening effort is without question Jonathan Fishman, who has
 
 Yet it’s very Phish that, simultaneous to perfecting this arena-rock sound, they’re also immediately trying to subvert it. It’s here that the rebuilding project remains incomplete; attempts such as Acoustic Army or the Rotation Jam to parody the excesses of a Big Loud Rock Concert end up tanking set momentum, and hijinks-laden shows like [Hampton](/phishcrit/middle-act/) or [Philly](/phishcrit/slap-shot/) weren’t up to the standards of other nights down the stretch. They also seem to realize right away that it’s a creative dead end, because as much as they like and enjoy emulating The Who or Zeppelin or other Monsters of Rock, that’s not precisely their ultimate goal as musicians. Not to get ahead of myself, but the story of 1996 is partially how they work their way out of this discomfort, when the easy path would’ve been to just embrace it.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3ab2b824-9311-4926-8da9-b7f5c4cc6f92_576x1376.jpeg" alt="" width="576" height="1376" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/happy-xmas-tour-is-over/d80ee5c2ae.webp" alt="" loading="lazy" width="576" height="1376" /></figure>
 
 The challenge of what to do when you’ve reached the top has paralyzed many an artist, and it tripped up Phish at least twice in their career. But before we get into that, there are four more shows to play, including one of their greatest of all time. The first night in Lake Placid gave fans the stock version of Phish at their December 95 best, the second night provided both that display and exciting glimpses of the features they’d yet to fully unveil. Either way, they’ve earned a victory lap, and starting in eleven days, we’ll get it.
 

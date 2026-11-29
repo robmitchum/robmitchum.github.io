@@ -6,6 +6,7 @@ showDate: "1999-12-12"
 showLine: "12/12/99 – Hartford, CT – Hartford Civic Center"
 city: "Hartford, CT"
 venue: "Hartford Civic Center"
+tour: "Winter 1999"
 setlist:
   - set: "SET 1"
     text: "Heavy Things, AC/DC Bag, Strange Design, Divided Sky, Beauty of My Dreams, Bug, Stash, Chalk Dust Torture"
@@ -22,7 +23,7 @@ With just eight shows left in the year, I’m starting to think about how we des
 
 For one, the more ambient, textural strain of Phish improvisation really began in 1998; I started yapping about it on [the second show of that year](/phishcrit/destiny/). And while the Summer ‘99 experiments with *The Siket Disc* material brought that sound to the stage in its most purified form, “ambient” – in Eno’s “as ignorable as it is interesting” sense – doesn’t really feel like a good fit for describing the TAB-heavy focus of fall. The December tour does an excellent job of hybridizing these two jamming breeds, but “spacey” doesn’t seem sufficient to describe the fiery results in highlights such as the [Palace Gin](/phishcrit/destination-bound/) or the [Portland Halley’s](/phishcrit/trial-run/).
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/90ad78ab-e2bb-47d6-93e6-878202388f52_785x442.webp" alt="" width="785" height="442" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/label-maker/1bd7abae66.webp" alt="" loading="lazy" width="785" height="442" /></figure>
 
 Tonight features another of the month’s landmark jams in a Drowned that goes past the half-hour mark. It’s a little surprising that this one hasn’t yet seen a Live Bait/From The Archives release, as it feels like an iconic jam for the tour even beyond its impressive size. It might not be the best jam Phish played all December, but it’s certainly representative of what they were doing at the time, and it feels like the perfect specimen to try and nail down a satisfying descriptor for the year.
 
@@ -34,6 +35,6 @@ It’s pure 1999, but the path it took there casts this ambient sequence in a wh
 
 It’s what makes Phish’s approach to this kind of music so unique; not too many minimalist electronic/experimental acts have a Jonathan B. Fishman at hand. Or to stick with The Who, it’s as if they found a way to do the synthy part of “Won’t Get Fooled Again” without making Keith Moon wear headphones and sit most of it out. The combination on display in these last ten minutes of Drowned – and the windmilling exercises that preceded them – reveal the best description of Phish 1999 that I can come up with: arena ambient.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/f4f414a9-63a2-4a55-84cb-647d8d22d5ff_528x189.jpeg" alt="" width="528" height="189" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/label-maker/795bc26e8b.webp" alt="" loading="lazy" width="528" height="189" /></figure>
 
 As far back as [the Ring of Fire set](/phishcrit/the-ring-of-fire/), I grappled with what “ambient” means in a Phish context; they’re not exactly Jim O’Rourke’s [Steamroom](https://steamroom.bandcamp.com/). The tension of that set was between Phish explicitly trying to play like Brian Eno and fighting their reflexes to produce pyrotechnics – “there’s too much gravitational pull towards the traditional structures of arena rock in their DNA,” I wrote. Where 1999 succeeds is finding a third option that reconciles those two oppositional goals, while retaining the ability to tip the scales in one direction or the other as needed. Arena ambient – like “cowfunk,” it’s a bespoke genre that only makes sense for a band as flexible, skilled, and curious as Phish, and it’s the label I’ll use going forward for the final phase of their metamorphic 90s.

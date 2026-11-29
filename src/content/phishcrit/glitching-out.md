@@ -6,6 +6,7 @@ showDate: "1999-12-05"
 showLine: "12/5/99 – Rochester, NY – Bluecross Arena"
 city: "Rochester, NY"
 venue: "Bluecross Arena"
+tour: "Winter 1999"
 setlist:
   - set: "SET 1"
     text: "Carini > Gotta Jibboo, Back on the Train, Taste, Bug, Sparkle, Tube, Lawn Boy, Ginseng Sullivan, Twist"
@@ -22,7 +23,7 @@ The classic Phish Decembers of 1995 and 1997 were both able to capitalize upon t
 
 So when Phish attempts to play a sleepy, songy Sunday show in Rochester to close the tour’s first weekend, the crowd and the universe align against them. The rowdy GA environment of the former Rochester War Memorial is a constant hum of popping balloons, whistles, and restless din, especially noticeable on the slow songs. Technical glitches – unintentional or otherwise – threaten to derail the big jams. And the song making its premiere is one of the band’s most infamous. Eventually the band gives in to popular demand and plays four high-energy set closers in a row. Surrender to the flow is their signature advice, after all.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/080d8987-678a-4371-8875-f90ecfc03994_1200x891.png" alt="" width="1200" height="891" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/glitching-out/ffd5e0cefa.webp" alt="" loading="lazy" width="1200" height="891" /></figure>
 
 But for most of the show, I think the tension works – certainly better than this show’s mediocre reputation, at least. There’s a trilogy of uniquely restrained T-songs in the first set; Taste burbling instead of peaking, Tube giving Trey’s synth its nightly workout, Twist premiering the new arrangement cooked up for *Farmhouse*. As in [the Palace](/phishcrit/destination-bound/), there’s a tasteful confidence to these performances, Phish indulging the right to play at their own pace and resist the crowd’s desire for predictable fireworks.
 
@@ -30,7 +31,7 @@ They’re ready to crank the volume for the second set though, leading off with 
 
 The night’s final round of confrontation takes the shape of Jennifer Dances, one of – if not the most – reviled songs in the Phish catalog. I have to admit, I don’t understand why; it doesn’t stand out as significantly cornier than the other 98-99 pop ballads, and it’s got an earwormy hook. Gun to my head, I might even prefer it to Heavy Things. But it seems doomed from the start, drawing mild applause from a Rochester crowd that was likely expecting something more enticing after Trey’s “this is definitely a very, very favorite room of ours” intro banter.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/a6caaea1-373c-46b5-88d5-8dd5afe5043a_631x226.jpeg" alt="" width="631" height="226" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/glitching-out/99d24461c4.webp" alt="" loading="lazy" width="631" height="226" /></figure>
 
 So they pivot to that streak of loud crowd pleaser punctuation marks. Based on the yikes-y moments in Fluffhead and the *Return of the King*\-like ending structure, I’m guessing the band’s heart wasn’t totally in it. But at some point, you give the people and the gremlins what they want, even if Phish knows that it’s not a sprint, it’s a marathon – a marathon with another marathon waiting at the end.
 

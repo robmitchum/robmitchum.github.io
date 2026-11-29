@@ -6,6 +6,15 @@ showDate: "1994-07-06"
 showLine: "7/6/94 – Montreal, QC – Theatre St. Denis"
 city: "Montreal, QC"
 venue: "Theatre St. Denis"
+setlistSource: "phish.net"
+tour: "Summer 1994"
+setlist:
+  - set: "SET 1"
+    text: "Llama, Fluffhead > Julius, Bouncing Around the Room, Reba, Axilla (Part II), My Mind's Got a Mind of its Own, Carolina, David Bowie"
+  - set: "SET 2"
+    text: "The Landlady > Poor Heart > Tweezer > Lawn Boy, Chalk Dust Torture -> Big Black Furry Creature from Mars > Sample in a Jar > Big Black Furry Creature from Mars, Harry Hood, Tweezer Reprise"
+  - set: "ENCORE"
+    text: "The Old Home Place, Nellie Kane, Memories, Funky Bitch"
 substackUrl: "https://phishcrit.substack.com/p/potential-energy-b6b6f619fad6"
 ---
 There is a destination that 1994 has been traveling towards, and it has a name, not just a calendar date: A Live One. There’s some funny math involved here, as A Live One didn’t actually come out until June 1995, and it is, of course, an “artificial” Phish show, with two fake sets built from Fall 94 highlights (and one summer excerpt that we will encounter in the very next show). But Point A and Point B of 1994 in Phish history absolutely must be considered Hoist and A Live One, and the headline story how they went from a consciously studio-focused (in other words, not trying to “recreate the live experience”) record to a double-CD live album with six songs reaching well into double-digit minutes.

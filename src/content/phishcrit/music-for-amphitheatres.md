@@ -6,6 +6,7 @@ showDate: "1999-07-07"
 showLine: "7/7/99 – Charlotte, NC – Blockbuster Pavilion"
 city: "Charlotte, NC"
 venue: "Blockbuster Pavilion"
+tour: "Summer U.S. 1999"
 setlist:
   - set: "SET 1"
     text: "Back on the Train, What's the Use?, Billy Breathes, My Mind's Got a Mind of its Own > Sneakin' Sally Through the Alley, Axilla > Rift, Wolfman's Brother > Maze, Loving Cup"
@@ -22,7 +23,7 @@ Now that the parameters for the 1999 sound were established, it was time to see 
 
 Consider the second set, where only four of seven songs contain lyrics, and one of those (YEM) only barely. It’s eight full minutes before the drumbeat for 2001 kicks in, and almost six more before the band hits the first peak – basically 14 minutes before the band plays anything pre-composed. The show is nearly a half hour old before the first vocals come in, and after 11 minutes of Disease rawkin’, they disassociate it right back down to the free-floating ooze of My Left Toe – two songs out of three that are delineated by a drum pattern and little else. 
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/02ee4b15-9166-4011-bcfe-2dbc247b0873_750x438.jpeg" alt="" width="750" height="438" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/music-for-amphitheatres/f1a334a4c3.webp" alt="" loading="lazy" width="750" height="438" /></figure>
 
 My Left Toe builds glacially to Velvet Sea, but then melts back into My Left Toe – or so the setlist says. I want to believe, but there’s really nothing that definitively marks the two-minute coda as the *Siket Disc* track, it’s just another quiet, droney interstitial bridging an old ballad to a new one. But I love the suggestion that *Siket*\-style ambience is constantly lurking in the background of this set, providing creative bleed between songs and knitting them into a seamless, elegant suite. It even rubs off on YEM, which gets an unusually minimal treatment in the jam section with a very LOUD Mike surrounded by Trey and Page chitters.
 
@@ -30,7 +31,7 @@ It’s not a flawless maneuver, at least not this early in the year. The 2001 bu
 
 There’s also a valid question of how this deep and abstract set played in the room, or rather, the North Carolina shed named for an extinct video store chain. It’s a Wednesday night, so maybe 20,000 Phish fans didn’t expect to throw down *that* hard, but a second set with 30 minutes of noise jamming and two slow songs – one getting only its second performance ever – is still a bold choice. We’re only two years removed from reliable funk dance parties and two further years from Phish at peak classic rock flammability. Most fans in attendance were likely not equipped, emotionally or pharmaceutically, to take a deep dive into structure-free loops and synths on a cool July night.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/ebc59ce2-1c2a-4c9f-a932-ff2b1ce750cb_494x173.jpeg" alt="" width="494" height="173" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/music-for-amphitheatres/5bf424b7e6.webp" alt="" loading="lazy" width="494" height="173" /></figure>
 
 Phish, of course, coated their experimental medicine in plenty of sugar, leaving room for an encore full of Blueshammering with special guest Derek Trucks. The first set is also an amicable mixtape of genres and deep cuts, with Sally and Wolfman’s providing plenty of time for fans to show off their Soul Train moves before Phish switched to the material more suited for chin-stroking. 
 

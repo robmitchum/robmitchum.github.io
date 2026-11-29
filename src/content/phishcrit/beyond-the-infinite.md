@@ -6,6 +6,7 @@ showDate: "1998-12-29"
 showLine: "12/29/98 – New York, NY – Madison Square Garden"
 city: "New York, NY"
 venue: "Madison Square Garden"
+tour: "New Year’s Run 1998"
 setlist:
   - set: "SET 1"
     text: "Rock and Roll > Funky Bitch > Punch You in the Eye > Horn, Ginseng Sullivan, Split Open and Melt, Brian and Robert, Guyute, My Soul, Free Bird"
@@ -22,7 +23,7 @@ I made a lot of [bold claims](/phishcrit/island-time/) going into 1998, confiden
 
 It’s a classic case of the highlights distorting the full story. 2001 contributed a trilogy of monumental versions that spanned 1998, from the Island Tour to The Gorge to The Garden. These three performances are pretty darn close to my platonic ideal of Phish: astonishingly patient and collaborative, chock full of ideas, deep with texture that rewards close listening but eminently danceable and inviting on the surface. Even without seeing the kick-ass light show that assuredly accompanied each version, these hold up as some of the year’s best moments.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/75353aa1-e7a3-4e35-9726-38b55b4e2f58_1646x1229.png" alt="" width="1456" height="1087" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/beyond-the-infinite/5c12949ec2.webp" alt="" loading="lazy" width="1360" height="1015" /></figure>
 
 Those headlines would suggest a wealth of 2001s across the year, but it turns out Phish was surprisingly sparing with the Strauss. It only got played 11 times across 70 shows, and as the ambient sound of 1998 developed, it saw less action instead of more – played only 3 times in fall with two whopping 10-show stretches on the bench. And while the song reached double digits almost every time out, I didn’t find another gem in the ballpark of the Big Three. It’s never not interesting, but 2001’s open world setting also makes it very sensitive to the band’s mood at the time, for sometimes better and sometimes worse.
 
@@ -32,7 +33,7 @@ But as soon as that drumbeat kicks in, Trey chooses violence. Putting on a fierc
 
 After the first peak – which doesn’t interrupt the groove one bit – the band spends its third jam segment in what could be considered standard funk mode. But the definition of that standard has changed dramatically in twelve months. Compare/contrast with the funk jams of [12/30/97](/phishcrit/overtime/), which sound positively skeletal compared to this performance. Some of the surface characteristics, including a Mike-forward balance and a bweeoooo, are still the same, but the sound is so much fuller, with the accumulated sonic debris of the first two segments still whizzing around the mix and Trey introducing his reverse-delay as a late ingredient to take it deeper into the wormhole.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/aaa86ef2-7e49-4277-9e64-18dbde6754c3_779x298.jpeg" alt="" width="779" height="298" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/beyond-the-infinite/6a10b1a8bd.webp" alt="" loading="lazy" width="779" height="298" /></figure>
 
 It may have been unreasonable to have expected 2001 to reach this heightened level every time out in 1998, but its inconsistency between the tentpoles speaks to the transitions under the surface of this very confident year. I [declared](/phishcrit/destiny/) that the 98-00 Phish jamming style emerged fully formed in the middle of the 4/3 Roses – a jam that sounds a lot like the mid-peak segment of this 2001 – but it was never going to be that simple. It seems like Phish had a good sense of what they wanted to sound like from the jump, they just struggled all year to find the best songs to contain it. While 2001 might be the right kind of open space that could facilitate this sonically-dense minimalism, it still has the occasional composed marks to hit[^1]. 
 

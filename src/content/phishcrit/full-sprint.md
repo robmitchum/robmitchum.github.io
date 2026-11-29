@@ -6,6 +6,7 @@ showDate: "1995-10-21"
 showLine: "10/21/95 – Lincoln, NE – Pershing Auditorium"
 city: "Lincoln, NE"
 venue: "Pershing Auditorium"
+tour: "Fall 1995"
 setlist:
   - set: "SET 1"
     text: "Tweezer Reprise, Chalk Dust Torture, Guelah Papyrus, Reba, Wilson > Cars Trucks Buses, Kung > The Lizards, Strange Design, Acoustic Army, Good Times Bad Times -> Tweezer Reprise"
@@ -22,7 +23,7 @@ Up is down, the Earth is rotating clockwise, dogs and cats living together...Phi
 
 Tonight in Lincoln is the earliest Fall 95 show to have the official LivePhish seal of approval. And if you were doing a swing through this legendary tour entirely inside the app — there are 8 SBDs available as of press time, so it’s a hefty mini-tour all its own — you’d think that Phish hit the ground at an absolute sprint in the final quarter of 1995. If you’ve been following this newsletter, you know...that’s not true. But aside from [the hidden treasure of Compton Terrace](/phishcrit/turn-the-page/), this is indeed the first show that resembles the Phish that would end the year with Madison Square Garden in the palm of their hand.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1eff8c7e-2cc6-48bd-a54f-2a4b7755ec4f_620x376.jpeg" alt="" width="620" height="376" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/full-sprint/622509c877.webp" alt="" loading="lazy" width="620" height="376" /></figure>
 
 That first-ever Tweeprise opener is perfectly symbolic in two important ways. On one hand, you have the expectations-violation we talked about [in Austin](/phishcrit/keep-phish-weird/), an opener that nobody could have predicted. Particularly, since it’s not even closing out an earlier un-reprised Tweezer like some later Reprise openers...it’s just a Tweeprise, out of absolutely fucking nowhere. On the other hand, it’s Phish rejecting the entire premise of a warm-up, beyond even the level of the safe Set 1/adventurous Set 2 dichotomy, to the scale of the very first *song*. There’s no easing into the water tonight, it’s a running tackle into the deep end, from an energy sense at least.
 
@@ -30,7 +31,7 @@ These twin objectives repeat themselves throughout the show. Kung also spontaneo
 
 Phish is also in maximum prankster mode vis a vis the upcoming Halloween set, responding to either online or offline rumor mills about a *Thriller* costume by threading Michael Jackson teases throughout the show. There’s “Black or White” — previously heard way back in early 93 [on Jimmy’s turntable](https://phish.net/setlists/phish-february-12-1993-mid-hudson-civic-center-poughkeepsie-ny-usa.html) — and “Beat It” (RIP EVH) worming into both Hood and Suzy. The latter song also gets a blast of the “Stairway to Heaven” solo, for good measure, deliciously adding new tinder to the Halloween speculation. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8708b177-b14f-4a41-b13a-4e92b42d6c95_522x288.jpeg" alt="" width="522" height="288" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/full-sprint/2f447ded50.webp" alt="" loading="lazy" width="522" height="288" /></figure>
 
 But beyond the setlist notes, the important thing is the incredibly manic energy Phish sustains throughout this show. There are lulls, to be sure; the first set settles down after Tweeprise/Chalk Dust with Guelah and again later with a Strange Design/Acoustic Army pairing, while the second set drops a Lifeboy in amongst the titans. But Phish could have strummed Acoustic Army for 2 hours and the GTBT > Tweezer Reprise (technically Tweezer Reprise Reprise, or Tweepriseprise) would have still felt like being shot out of a cannon. Set 2 uses Sparkle like interval training after Lifeboy’s cooldown, and even the Fishman song can’t trip up the bullet-train momentum, as they revive Purple Rain for its only 1995 appearance.
 

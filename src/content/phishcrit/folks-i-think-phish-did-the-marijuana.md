@@ -6,6 +6,7 @@ showDate: "1996-07-12"
 showLine: "7/12/96 – Amsterdam, NED – Melkweg"
 city: "Amsterdam, NED"
 venue: "Melkweg"
+tour: "Summer Europe 1996"
 setlist:
   - set: "SET 1"
     text: "Wilson > Divided Sky, Horn, Split Open and Melt, Ya Mar > Funky Bitch, Taste, Theme From the Bottom, Tweezer > Llama"
@@ -28,7 +29,7 @@ Case in point: this show. We can spend a lot of time, and we probably will, deba
 
 Kids today, when recreational marijuana is legal in a third of the United States, may not understand the mythology of Amsterdam in the mid-1990s. At the time, the idea of a place where weed was legal and readily available was about as fantastical as saying you could travel to Rotterdam and ride a unicorn. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8863f3a8-ec93-4d09-9b3f-9fc9114880f0_2048x1536.jpeg" alt="" width="1456" height="1092" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/folks-i-think-phish-did-the-marijuana/59302e83c0.webp" alt="" loading="lazy" width="1360" height="1020" /></figure>
 
 As a result, every Phish fan with the means to get to Europe sometime this month circled Amsterdam as their top priority. The opportunity to see the band without the usual extracurricular challenges of scrounging up drugs, sneaking them into a venue, and discreetly using them was too good to pass up. Predictably, it was the first (maybe only?) show of this European swing to have more ticket demand than supply, with many unlucky fans left on the outside of the 700-capacity Melkweg.
 
@@ -36,7 +37,7 @@ What’s amusing is that Phish apparently had the same plan for Amsterdam that t
 
 Soon, it becomes clear that the main symptom of Phish being over-marijuana-cated is the inability to remember how their own songs end. Like a parody of pot use, the band gets excited about a new idea and starts strong, then slowwwwwly gets distracted until they forget what they were doing, so they start playing something else and the cycle repeats. The show notes on phish.net say it all, with poor “\[1\] Unfinished” getting a real workout. Seven times! And even that is being generous, in my opinion. It’s possible that they even lost track of what set they were playing, given that this show has an inexplicable third set that lasts all of 25 minutes before someone reminds them they still have to drive to Belgium tonight.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/79b9edf9-d629-470a-83e6-2a092a2d9fc9_600x450.jpeg" alt="" width="600" height="450" loading="lazy"><figcaption>Photo by Josh Tizel.</figcaption></figure>
+<figure><img src="/phishcrit/images/folks-i-think-phish-did-the-marijuana/93e1954e60.webp" alt="" loading="lazy" width="600" height="450" /><figcaption>Photo by Josh Tizel.</figcaption></figure>
 
 The other side effect of over-imbibing is that Phish loses several gears on their transmission; if Fall 95 was like a supercharged sportscar, this show is a van in neutral rolling down a gentle slope. In the second set, Trey misguidedly calls for uptempo numbers — Mike’s, Antelope, Suzy — only for the jams to meander in no particular direction with none of their usual zest. There are a few flickers of improv inspiration, but they mostly sound like a slowcore Pink Floyd cover band, and they’re inevitably and quickly snuffed out as someone in the band chases another shiny object. Jokes aside, it’s a scientific demonstration of just how critical it is for Phish to maintain a high baseline of energy at this point in their career.
 
@@ -44,6 +45,6 @@ By the back half of the second set, it’s almost sketch comedy. Following Purpl
 
 Of course, nobody in the venue probably cared, being just as zonked as the band. Reader Josh Tizel, one of the few sober people in attendance, reports “It was clear that the whole band was too stoned to play at their usual level. The crowd didn't seem to mind though. We were delighted with the shenanigans and looseness of the show...The third set was even more of a train wreck musically, but again, everyone in the crowd was having a BLAST and no one cared at the time that things had gone pear-shaped musically.”
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b15f14da-38e4-431b-9d51-6b87364b6eec_600x450.jpeg" alt="" width="600" height="450" loading="lazy"><figcaption>Another photo from Josh. Pretty sure Trey has worn that shirt every night of Europe so far.</figcaption></figure>
+<figure><img src="/phishcrit/images/folks-i-think-phish-did-the-marijuana/df281cdd03.webp" alt="" loading="lazy" width="600" height="450" /><figcaption>Another photo from Josh. Pretty sure Trey has worn that shirt every night of Europe so far.</figcaption></figure>
 
 There’s not too much insight to glean from this show other than to laugh at it, which I hope the band is able to do too, if they’re not too embarrassed. If nothing else, it shows just how hard it is to do what Phish does; like operating heavy machinery, you should not do it on heavy medication. Of course, they’d eventually figure out how to balance the Betty Ford Clinic backstage with the performance onstage, and even how to effectively utilize some of the same spacey and open-ended (literally) side effects of this show. Structurally and musically, tonight in Amsterdam is only a few clicks off from 6/14/00 in Fukuoka, another small venue show in a foreign land with infinitely better results. While that show was enshrined in the first batch of LivePhish, 7/12/96 is left as a mere footnote and a drug PSA...though whether it’s pro- or anti- is for you to judge.

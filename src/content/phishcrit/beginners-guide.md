@@ -6,6 +6,7 @@ showDate: "1995-12-14"
 showLine: "12/14/95 – Binghamton, NY – Broome County Veterans Memorial Center"
 city: "Binghamton, NY"
 venue: "Broome County Veterans Memorial Center"
+tour: "Fall 1995"
 setlist:
   - set: "SET 1"
     text: "Suzy Greenberg > Llama, Horn > Foam, Makisupa Policeman > Split Open and Melt, Tela, Taste That Surrounds, My Sweet One, Frankenstein"
@@ -22,11 +23,11 @@ In 2001, Phish finally opened their archival floodgates with the original Live P
 
 As someone who has spent an alarming amount of time thinking about [improvisational rock bands releasing their archives](https://www.osirispod.com/podcasts/36-from-the-vault/), I’ve definitely got some thoughts about the Live Phish series. But it’s a different animal from the Dick’s Picks series, which told the Dead’s story through the superfan tape collector lens of its namesake, Dead archivist Dick Latvala (and after Dick’s death in 1999, his successor David Lemieux). The process behind Live Phish selections is murkier — Phish archivist Kevin Shapiro is less of an eccentric character than Dick, and the band members themselves played a role in the selection of shows early on, unlike the delegating Dead. “The members of Phish are very hands-on in just about every sense of the organization, so it’s really their decision what, when and if,” Shapiro [told Charlie Dirksen in 2000](https://mbird.org/2000/01/kevin-shapiro/), and at least four of the original Live Phish series, volumes 17 through 20, were explicitly selected by Mike. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/dfa01dc1-94ff-456a-9635-fbd6df098a9a_600x450.jpeg" alt="" width="600" height="450" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/beginners-guide/5c18c8ad7b.webp" alt="" loading="lazy" width="600" height="450" /></figure>
 
 The approaches for releasing Dick’s Picks and Live Phish were also very different. The former was originally only available via mail order and micro-targeted to the headiest of fans, released in a steady, though accelerating, drip of one volume at a time. Live Phish releases went out to record stores everywhere and were released in batches, with the first five volumes dropping simultaneously in September 2001 and all making [the Billboard albums chart](https://www.billboard.com/charts/billboard-200/2001-10-06) (between Volume 2 at #93 and Volume 4 at #127) the week after their release. So while you could read a lot into the Dead’s decision to release [a little-known 1973 show](https://open.spotify.com/album/7kllcqzsmi744saUQQ7DiB?si=ZaQXs2X-TV2cY3-oHOzBWQ) as their first-ever peek at the archive, Phish fogged up the narrative right away by releasing shows from 1995, 1994, and 2000 (3x!) all at once.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e7c30ea2-a7d0-4460-96f9-7454a4f10fe7_770x770.jpeg" alt="" width="770" height="770" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/beginners-guide/bb72b08c40.webp" alt="" loading="lazy" width="770" height="770" /></figure>
 
 That said, they had to put the #1 on somebody’s spine, and 12/14/95 was the show they chose as the flagship edition of their still-running program (the day this essay runs, they’re announcing another addition to their streaming/download service, I’m guessing [11/28/94](/phishcrit/keep-it-in-the-freezer/)). It was a somewhat eccentric choice for the time — by then, December 95 was already considered a peak month for Phish, but Binghamton likely would not have won any fan polls for the best show of the month. Today, thanks to official release bias, it’s one of the highest-rated shows of December (trailing only 12/31 and 12/1), but it still doesn’t have the historical reputation of 12/1, 12/2, 12/9...or New Year’s Eve, which wouldn’t get its own official release until 4 years later.
 
@@ -42,7 +43,7 @@ The second frame bears the improvisational burden, and it does so with aplomb an
 
 It’s also good newbie bait that the set’s two improv highlights take very different approaches. This Tweezer punctures [another one of my theories](/phishcrit/more-with-less/) — that the 12/2 Tweezer, while exhilarating, was not a direction Phish wanted to pursue — by offering a pocket edition of that jam’s drag race, absolutely roaring out of the Timber interlude as Trey and Fish resume battle. If there’s a saving grace for my hypothesis, it’s that they only speed metal for about 3 minutes before moving out of it into an entirely new direction, a rhythmically vertiginous stretch that is more similar to [the first Tweezer released by Phish on a live record](/phishcrit/the-long-game/) than New Haven.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4432b489-edfb-4b5a-8165-7e75426d50db_513x295.jpeg" alt="" width="513" height="295" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/beginners-guide/7348fcc3d5.webp" alt="" loading="lazy" width="513" height="295" /></figure>
 
 Then there’s the Halley’s, the Nancy song with essentially no jam history before this performance, though by the time it hit record shelves, that novelty was lost. No matter; historical significance aside, this jam slays, based largely around an incredibly confident theme Trey seemingly conjures out of thin air (it’s got a little “Oye Como Va” to it, and has all the trappings of a tease, but if nobody’s identified it by now…). Some of that Tweezer intensity comes back when it hits double-time just before the 8th minute, but the melodic inspiration lifts it into entirely new space. It’s the “goosebumps” moment, for sure. 
 

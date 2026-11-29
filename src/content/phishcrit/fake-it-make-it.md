@@ -6,13 +6,21 @@ showDate: "1994-12-30"
 showLine: "12/30/94 – New York, NY – Madison Square Garden"
 city: "New York, NY"
 venue: "Madison Square Garden"
+setlistSource: "phish.net"
+setlist:
+  - set: "SET 1"
+    text: "Chalk Dust Torture, Wilson, Rift, AC/DC Bag > Sparkle, Simple, Stash, Fee > Scent of a Mule, Cavern"
+  - set: "SET 2"
+    text: "Sample in a Jar, Poor Heart, Tweezer, I'm Blue, I'm Lonesome, You Enjoy Myself, Purple Rain > Hold Your Head Up, Harry Hood, Tweezer Reprise"
+  - set: "ENCORE"
+    text: "Frankenstein"
 substackUrl: "https://phishcrit.substack.com/p/fake-it-make-it"
 ---
 Here are some of the other musical acts that headlined Madison Square Garden in 1994: Barbara Streisand, Phil Collins, Aerosmith, Robert Plant & Jimmy Page, Nine Inch Nails, Eric Clapton, ZZ Top, Rush, Melissa Etheridge...and the Grateful Dead. 
 
 Here are some of the musical acts that played the Late Show with David Letterman in December 1994: Toad the Wet Sprocket, Prince, Stone Temple Pilots, Tony Bennett, Aaron Neville, Mary J. Blige, Bad Religion, Willie Nelson, Big Head Todd & The Monsters...and Darlene Love, naturally.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5ffb0f53-3fec-476e-9ecc-1cce23a4764f_600x400.jpeg" alt="" width="600" height="400" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/fake-it-make-it/372e4b300b.webp" alt="" loading="lazy" width="600" height="400" /></figure>
 
 That Phish would put themselves among this company is ambitious, to say the least. These are artists that had already been successful for decades or had recently topped the charts. Phish was neither. *Hoist* had peaked at #34 two weeks after its release, and disappeared from the charts by mid-summer. Down With Disease got one spot higher, to #33 on the “Mainstream Rock” chart, but was gone in a month. And yet they booked, and sold out, the “World’s Most Famous Arena” the night before New Year’s Eve, a feat that no doubt attracted the attention of Late Show bookers.
 
@@ -28,6 +36,6 @@ Later that night, they bring the same cheerful refusal to compromise to Madison 
 
 But you can’t say they don’t dance with the one that brung ‘em. The second set features a Tweezer that’s right in line with its Fall 94 versions, adventurous and inconsistent, without the highlights or storytelling of the previous night’s Bowie...but that’s an unfair standard. There’s a song in the bluegrass setup, and a stately YEM that unspools patiently. But I think it’s most crucial that they let Fish do his thing, with an appropriately epic Purple Rain. I almost wish they had played the dang Big Ball Jam, just to underline the absurdity of headlining such a storied room without sacrificing any of their essential quirkiness. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2220d9ff-b389-4767-91c2-ade5cb9b3ae6_785x576.jpeg" alt="" width="785" height="576" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/fake-it-make-it/ca27bc7227.webp" alt="" loading="lazy" width="785" height="576" /></figure>
 
 So it’s apropos that this long day begat the *ALO* Wilson, a performance that, more than anything else, celebrates that Phish had reached this lofty level without compromise. Here is a band with no hits that can sell out one of the world’s legendary concert venues and, just by playing the same note four times, can make 20,000 people yell a fictional evil dictator’s name. Here is a song from a nonsensical fantasy world rock opera that includes a lyric just outright listing off Trey and Tom Marshall’s college buddies, and it sounds like the most transcendent arena rock, recorded on the same stage as *The Song Remains The Same*. Now, improbably, it gets played and chanted along to in baseball and football stadiums whenever a player named Wilson does something good. It’s an apt symbol of how Phish got to Madison Square Garden by their own path, and they’d continue to do so, 62 times and counting.

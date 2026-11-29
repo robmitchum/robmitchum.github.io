@@ -6,6 +6,15 @@ showDate: "1995-07-03"
 showLine: "7/3/95 – North Fayston, VT – Summer Stage at Sugarbush"
 city: "North Fayston, VT"
 venue: "Summer Stage at Sugarbush"
+setlistSource: "phish.net"
+tour: "Summer 1995"
+setlist:
+  - set: "SET 1"
+    text: "My Friend, My Friend > Poor Heart > Run Like an Antelope, Loving Cup, Sparkle > It's Ice, If I Could, Maze, Strange Design, Free > Cavern"
+  - set: "SET 2"
+    text: "Timber (Jerry the Mule) > David Bowie -> Johnny B. Goode -> David Bowie, AC/DC Bag > The Lizards > Big Black Furry Creature from Mars, A Day in the Life > Possum, The Squirming Coil"
+  - set: "ENCORE"
+    text: "Simple, Amazing Grace"
 substackUrl: "https://phishcrit.substack.com/p/open-ending"
 ---
 Phish’s party on the ski slopes of Sugarbush brought an intensive summer course to a close. With 22 shows in 27 days, there wasn’t much time to relax or reflect on how the music unfolded between June 7th in Idaho and July 3rd in Vermont, either for those playing it, those watching it, or those writing about it a quarter-century later. But Phish, especially when they’re playing shows, never stands still. So it’s time for my usual end-of-tour rubric: What are the things they could do in the final shows that they couldn’t do at the start of summer, or at the end of last year?
@@ -16,11 +25,11 @@ The two nights in Sugarbush aren’t the best shows of the tour (I’m going wit
 
 One of the pleasures of diving deep into this tour has been the occasional unexpected flash-forward to my favorite years of Phish, the psych-funk of 97 and its disintegration into the rich ambient of 98. The premature birth date of the former phase is usually charted back to the Albany YEM of 12/9/95, with a jam on “Theme From Shaft” previewing the sound of the future. But there are little teases of “James Brown on his worst night” throughout Summer 95, notably in the 6/30 Weekapaug Groove, where 6:30 - 10:30 is a fall 97 premonition, complete with a stop-start jam and Trey wah-pedal breakdown at 9:00. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9403a90e-e1d3-471b-9da8-32dd3e334a35_300x199.jpeg" alt="" width="300" height="199" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/open-ending/6c1cc0e4e6.webp" alt="" loading="lazy" width="300" height="199" /></figure>
 
 Two nights later at Sugarbush, they’ll excavate the syrupy strut of Camel Walk, a song that hovered over the sound of 1997 while only appearing three times, for the first time in 758 shows (it’s greeted with silence). In the second set, Page’s lightly-used clavinet gets a starring role in Makisupa Policeman, which builds to a layered drone crescendo reminiscent of the godly 11/19/97 version and many arena-ambient 98/99 moments. The tools might not all be there yet, both in terms of band gear and band mentality, but by starting to experiment more deeply with texture in 1995, the seeds were planted to bloom in two years’ time. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1e3dc4ed-39c0-4e32-9c39-b54489c748dd_410x288.jpeg" alt="" width="410" height="288" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/open-ending/9f989c7021.webp" alt="" loading="lazy" width="410" height="288" /></figure>
 
 ## The New Songs (and Old New Songs)
 
@@ -38,7 +47,7 @@ July 1st has a couple great examples of this exercise paying off. The rare secon
 
 Democracy also helps the half-hour Sugarbush Bowie move more compellingly than its equally prolonged but denser relative in Jones Beach. There’s Page leading the Bathtub Gin jam on clavinet, Mike nudging the band into a deranged stretch at 16:00, Trey brusquely triggering a maniacal run through of Johnny B. Goode, and Fishman taking the captain seat after it’s done. For the second time, the jam out of the baffling Chuck Berry cover is a keeper, with Timber-style drums keeping an otherwise noisy stretch from losing momentum and paving the path back to the song’s finale.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/adf7952b-20e1-41f4-bdd1-b994794f7eae_692x301.jpeg" alt="" width="692" height="301" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/open-ending/4a6234e8e8.webp" alt="" loading="lazy" width="692" height="301" /></figure>
 
 ## Spread It Round
 

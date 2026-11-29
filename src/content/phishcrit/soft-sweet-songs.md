@@ -6,6 +6,7 @@ showDate: "1995-09-27"
 showLine: "9/27/95 – Sacramento, CA – Cal Expo Amphitheater"
 city: "Sacramento, CA"
 venue: "Cal Expo Amphitheater"
+tour: "Fall 1995"
 setlist:
   - set: "SET 1"
     text: "Wolfman's Brother, Rift > Free, It's Ice > I Didn't Know, The Fog That Surrounds, Strange Design, Chalk Dust Torture, The Squirming Coil"
@@ -22,7 +23,7 @@ When people talk about the Fall/Winter 95 tour they’re mostly talking about De
 
 “It’s really great to be playing again, it’s been too long,” says Trey between I Didn’t Know and The Fog That Surrounds, and oh for the time when 86 days between Phish shows was a long break. But even with such a short layoff, by modern standards, the first show of fall does not really feel contiguous with the last show of summer. By the end of that tour, the band had eased up slightly on the nightly hellscapes and endurance tests they dropped on unsuspecting jamfans through the midwest and mid-Atlantic, but it was still generally a white-knuckle experience, full of experimentation and extension.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fa3001d5-d2ac-4a12-95cb-90cdd6d0625f_1200x636.jpeg" alt="" width="1200" height="636" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/soft-sweet-songs/67c7ab636c.webp" alt="" loading="lazy" width="1200" height="636" /></figure>
 
 This show is very much...not that. It’s easy to chalk it up to the usual reasons: early-tour rustiness (though they did have two days of rehearsals at the Oakland Coliseum Arena) or the influx of new material. Five songs make their debut tonight — or maybe 4-½ is more accurate, given that The Fog That Surrounds is a Taste revision — and a lot of the summer debuts join them. Eight of the 18 songs played tonight debuted in 1995, so any Central California fans not tapped into the tape trading market would have been quite befuddled. 
 
@@ -32,7 +33,7 @@ But the other three, while they’re never going to grow into Phish staples, are
 
 You can add one more song to that list that might not technically be new, but after a long absence, might as well be starting its second life: Wolfman’s Brother. Appearing for the first time since June 1994 (87 shows, if you’re keeping score), Wolfman’s was the first *Hoist* song to get exiled to limbo, its laid-back groove too easygoing for a band that still liked to sprint. Opening the tour with the song is a surprising statement that won’t really pay off — the song only appears six times this tour and still won’t hit its stride for another couple years. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/02fa93b9-8a80-49fa-89bf-0f89415724b5_1058x592.jpeg" alt="" width="1058" height="592" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/soft-sweet-songs/62ffa480ba.webp" alt="" loading="lazy" width="1058" height="592" /></figure>
 
 What stands out about this quartet of songs is how they are all, for lack of a better word, chill. That’s not at all foreshadowing of what’s to come this year; December 95 is a lot of things, none of them chill. But the fall debuts join the new summer songs in stretching out the palate of a Phish show, expanding their emotional and sonic range in a more nuanced sense than the old Phish diversity of “we play 16 different genres, all of them fast.” It also feels like a course correction from Summer 95, a tour that in many ways felt like the terminus of the Maximum Intensity approach for Phish. 
 

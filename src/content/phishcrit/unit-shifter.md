@@ -6,6 +6,7 @@ showDate: "1996-11-18"
 showLine: "11/18/96 – Memphis, TN – Mid-South Coliseum"
 city: "Memphis, TN"
 venue: "Mid-South Coliseum"
+tour: "Fall 1996"
 setlist:
   - set: "SET 1"
     text: "Cars Trucks Buses, Timber (Jerry the Mule), Poor Heart > Taste, Billy Breathes, Chalk Dust Torture, Guelah Papyrus, Ginseng Sullivan, Reba, Character Zero"
@@ -19,7 +20,7 @@ substackUrl: "https://phishcrit.substack.com/p/unit-shifter"
 
 Phish! It’s your favorite A&R guy, Artie Fufkin! Hearing great things about the tour, fellas, great things. Some of my southeast contacts said you played “Gin and Juice” for a half hour the other week? Love the genre crossover, baby! And I also heard a rumor about some unreleased songs you played the other night. Vibration of Life? Smells like a hit!
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/309ad954-94c2-4dae-9c63-260ecdb77e61_1280x720.jpeg" alt="" width="1280" height="720" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/unit-shifter/3cbab69fef.webp" alt="" loading="lazy" width="1280" height="720" /></figure>
 
 But guys, let me get serious for a moment. We gotta talk about *Billy Breathes*. Now you know the whole team at Elektra Records supports the way Phish does things. And despite our focus groups describing the *Billy Breathes* cover art as “disturbing” and “off-putting at best,” we debuted at #7 with a bullet. No complaints there! But guys, the record’s falling faster than my bank account when I’m in Vegas, y’know? #32 in the second week, #50 the week after, and now…#63. You guys want to do those *Crash* numbers, don’t you? I don’t want to tell you what to do on the road, that’s not my job, but would it hurt to promo the new album a bit?
 
@@ -37,7 +38,7 @@ Until tonight, when the drums don’t even come in for nearly that long, and the
 
 That’s likely because 2001 turned out to be the perfect fit for all of the prophetic elements I’ve been cataloging this last month. For a piece with classical origins, it’s quite simple: no key changes or even chord changes outside of the main melody. Deodato demonstrated how you can stretch out the spaces between peaks with your preferred permutation of jazz-funk, and Phish folds in their own box of new sonic tricks: a bed of guitar loops, synthesizer, and clavinet, and a more streamlined pocket from Mike and Fish. It’s precisely the platform for four-way jamming they’ve been pursuing, and the mode they’ve found here will soon spread to many other songs in the catalog.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7d8fcf38-7b4a-4a02-9c41-e01d623de9ec_2048x1192.jpeg" alt="" width="1456" height="847" loading="lazy"><figcaption>Stub from @rollinfuego.</figcaption></figure>
+<figure><img src="/phishcrit/images/unit-shifter/f5cc86715a.webp" alt="" loading="lazy" width="1360" height="792" /><figcaption>Stub from @rollinfuego.</figcaption></figure>
 
 But it doesn’t happen quite yet. The Simple that follows is one of the year’s best in a banner year for the song, but it still wobbles through the usual 1996 mini-kit routine before a rather excellent recovery. Tweezer offers another opportunity to revisit what they’ve discovered earlier in the set, but the visit of Gary Gazaway keeps it in the box. Gazaway bringing back that Jon Hassell processed trumpet from Halloween (my first thought when he shows up in Tweezer was that Page found a really wild synthesizer tone) is a welcome reprise, but El Buho is a historical afterthought in the wake of 2001’s long-awaited breakthrough.
 

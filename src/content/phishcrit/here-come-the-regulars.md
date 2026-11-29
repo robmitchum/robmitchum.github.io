@@ -6,13 +6,22 @@ showDate: "1994-12-03"
 showLine: "12/3/94 – San Jose, CA – San Jose State University Event Center"
 city: "San Jose, CA"
 venue: "San Jose State University Event Center"
+setlistSource: "phish.net"
+tour: "Fall 1994"
+setlist:
+  - set: "SET 1"
+    text: "Wilson > Divided Sky, Guelah Papyrus, Scent of a Mule, Run Like an Antelope, Guyute, Sample in a Jar"
+  - set: "SET 2"
+    text: "Frankenstein, Suzy Greenberg > Buried Alive, Gumbo, Slave to the Traffic Light, The Landlady, Hold Your Head Up > Touch Me > Hold Your Head Up, Alumni Blues > Julius, Cavern"
+  - set: "ENCORE"
+    text: "Golgi Apparatus"
 substackUrl: "https://phishcrit.substack.com/p/here-come-the-regulars"
 ---
 I ranted [yesterday](/phishcrit/west-coast-tape-delay/) about the musical let-down of the December shows with horns, but there’s also a logistical consequence of spending roughly half the show catering to guests. Tonight in San Jose, the entire second set is played with the Giant/Cosmic Country Horns, and the rare use of an opening act shortens the time left for unadulterated Phish even further. Silicon Valley fans only got an hour and change with the core four, and in that hour Phish gave them just about the most generic 1994 set imaginable. 
 
 Aside from the only *slightly* less common Guelah Papyrus and Wilson, the first set is packed with songs that appeared at least once every three shows in Fall 94. Three of these songs — Scent of a Mule, Guyute, and Sample in a Jar — are in the top 6 for [most-played songs on the tour](https://www.setlist.fm/stats/phish-13d6ad51.html?tour=33d6d43d), with Sample the king of [the entire damn year](https://www.setlist.fm/stats/phish-13d6ad51.html?year=1994), tallying 71 (!) performances in 125 shows. If they had somehow squeezed Simple and Disease in there too (Julius shows up with the horns, natch), 12/3 Set I would perfectly capture the heaviest-rotating new songs of 1994. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0b9a09e2-2379-40bc-b9c5-7fe5da92639c_960x636.jpeg" alt="" width="960" height="636" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/here-come-the-regulars/6ebb87af58.webp" alt="" loading="lazy" width="960" height="636" /></figure>
 
 Since we’re almost to the end of the year — and since this show’s horns set isn’t too different from 12/2’s, aside from an interesting take on Slave and the one-off revival of Touch Me — it’s worth thinking about what the persistently high frequency of these songs says about Phish in 1994. I’ve already tried to put [Simple](/phishcrit/the-national-anthem-7f0dff960dbc/) and [Disease and Julius](/phishcrit/arena-concessions/) in context, but what about the other three, which haven’t evolved much over the course of 1994, and wouldn’t really grow too far afield in the future either? Despite their stasis, this trio does a pretty good job of symbolizing the conflicting directions pulling at Phish in this pivotal year, occasionally producing sparks of genius, and sometimes producing...well, sets like this one.
 
@@ -30,7 +39,7 @@ In questing my way across 1994, I’ve learned to embrace the frequent Samples f
 
 For 1994, Mule is most interesting in how uneasily it sits next to the actual bluegrass studied and performed by the band throughout the year and particularly in the Fal. It’s strange that they never attempted Mule in the acoustic lineup; it would have been difficult to play, probably, but how much more so than Foreplay/Long Time? Instead, it floats around the structure of 1994 shows, never quite finding an unobtrusive place to land, a throwback to Phish genre experiments of the past at a time when they’re growing out of such dalliances.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d1fd1bd7-5625-4cb2-8419-78d8d9c53b74_400x141.jpeg" alt="" width="400" height="141" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/here-come-the-regulars/be90221c62.webp" alt="" loading="lazy" width="400" height="141" /></figure>
 
 ## Guyute
 

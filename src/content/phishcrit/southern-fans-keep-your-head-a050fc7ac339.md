@@ -6,13 +6,22 @@ showDate: "1994-10-15"
 showLine: "10/15/94 – Pelham, AL – Oak Mountain Amphitheatre"
 city: "Pelham, AL"
 venue: "Oak Mountain Amphitheatre"
+setlistSource: "phish.net"
+tour: "Fall 1994"
+setlist:
+  - set: "SET 1"
+    text: "Wilson > Sparkle > Simple -> Maze, Glide, Reba > Down with Disease > Golgi Apparatus"
+  - set: "SET 2"
+    text: "Also Sprach Zarathustra > Runaway Jim, Halley's Comet -> Scent of a Mule, You Enjoy Myself -> Catapult -> You Enjoy Myself, Amazing Grace, Foreplay/Long Time, Bouncing Around the Room, Suzy Greenberg"
+  - set: "ENCORE"
+    text: "Drums, The Maker"
 substackUrl: "https://phishcrit.substack.com/p/southern-fans-keep-your-head-a050fc7ac339"
 ---
 I’m fascinated by the still-intact regionalism of the jamband scene. In a modern music industry where artists can globally distribute music instantaneously, radio stations are nationally homogenized, and major record labels seek maximal demographic crossover, the idea of a local scene and home-field allegiances seems quaint and antiquated. But in the jam world, the country remains carved up into fiefdoms where particular bands claim pre-eminence.
 
 For instance, Phish, the one band that could have claimed national jamfan unity post-Dead, has receded in 3.0 to their power base of New England, drawing smaller and smaller crowds outside of those markets. The Southeast remains Widespread Panic turf, the West Coast is still dominated by the extended Grateful Dead universe, Umphrey’s McGee has risen to the top rank in the Midwest, and so on. Obviously these bands still play all over the country, but reading the tea leaves of who gets billed over who at the various jam festivals and what venues these bands can fill in various cities gives you a pretty good sense of how the pecking order shifts with the map.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ab0a9550-4b50-4979-9b86-ba8a8993d76e_750x270.jpeg" alt="" width="750" height="270" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/southern-fans-keep-your-head-a050fc7ac339/8f31661445.webp" alt="" loading="lazy" width="750" height="270" /></figure>
 
 The early 90’s were much the same, beneath the shadow of the Dead’s semi-ambulant corpse. If anything, there was even more competition and balkanization, particularly in the northeast, where alumni of the Wetlands scene pursued a friendly rivalry all the way to the mainstream charts. Phish was both a part of this battle and above it — pulling the alpha move of only playing a handful of HORDE dates in 1992 and 1993 with their peers Blues Traveler, the Spin Doctors, and Aquarium Rescue Unit.
 

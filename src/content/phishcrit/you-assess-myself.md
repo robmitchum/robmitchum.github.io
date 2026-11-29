@@ -6,6 +6,7 @@ showDate: "1996-11-29"
 showLine: "11/29/96 – Daly City, CA – The Cow Palace"
 city: "Daly City, CA"
 venue: "The Cow Palace"
+tour: "Fall 1996"
 setlist:
   - set: "SET 1"
     text: "Frankenstein, NICU, Cars Trucks Buses, Character Zero > Divided Sky, Bathtub Gin, Life on Mars?, Maze, Suzy Greenberg"
@@ -21,7 +22,7 @@ I’ve been pretty hard on Phish over the course of this tour. But I’m not rea
 
 **Trey**: “During 1996 we were really trying to get to this kind of music we were hearing in our heads, a way of playing where everybody was an equal part of a grid. At the same time we were going through transitional external changes, like adjusting to bigger rooms. Eventually, it all came together when we stopped trying so hard.”
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3af672c2-eb4d-4b17-aba0-80a342ea45ec_1200x900.jpeg" alt="" width="1200" height="900" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/you-assess-myself/d2c9f3fa4b.webp" alt="" loading="lazy" width="1200" height="900" /></figure>
 
 **Trey (again)**: “We’d been imagining a different kind of music even before this show, and were already changing in our heads. I remember West Coast shows before the New Year’s show that suggested how our ideas about what the band could be had already preceded our ability to do it. So we were still relying on our old bag of tricks to get us through some of these gigs.”
 
@@ -33,7 +34,7 @@ On Black Friday, the Cow Palace was sold out — you can rely on the SF hippies
 
 As for “playing where everybody was an equal part of a grid,” there are flashes, most notably in YEM, one of the fall’s most fertile laboratories for the 1997 sound. Phish.net describes it as “odd jamming,” due to Trey breaking a string, but it’s pretty standard 1996 stuff, with a nice sparse breakdown, hints of “Spooky,” and a big twirly Trey peak stretching it out to a luxurious 28 minutes. It’s quite good, but by now they’ve repeatedly proven they can do a strong funk jam in a song that has had “funk jam” practically written into its notation since the early 90’s; it’s past time for the style to spread to new hosts.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/dacee380-52ba-4632-b227-4374dad544f7_2743x1565.jpeg" alt="" width="1456" height="831" loading="lazy"><figcaption>Stub from @zakyfarms</figcaption></figure>
+<figure><img src="/phishcrit/images/you-assess-myself/245f000e88.webp" alt="" loading="lazy" width="1360" height="776" /><figcaption>Stub from @zakyfarms</figcaption></figure>
 
 These gripes would be classic Phish fan entitlement, but the band’s own dissatisfaction grants a reprieve. In the mid-90s, when post-show band discussions were still allowed, nobody held Phish to a higher standard than themselves. I’m pretty sure the band felt the need for change more than the fans; I’ve heard from plenty of readers who had a grand old time at Fall 96 shows I’ve brushed off as mediocre, and no less a jaded vet than [Charlie Dirksen](https://phish.net/reviews/1376281801-Icculus.html) found plenty to love in this seemingly unremarkable night at the Cow Palace. They likely could have spent another couple years slowly iterating on their arena-rock phase, but as they told Gehr in early 1997, they decided to punch the accelerator instead.
 

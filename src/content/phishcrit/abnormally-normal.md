@@ -6,6 +6,7 @@ showDate: "1999-10-04"
 showLine: "10/4/99 – Normal, IL – Redbird Arena"
 city: "Normal, IL"
 venue: "Redbird Arena"
+tour: "Fall 1999"
 setlist:
   - set: "SET 1"
     text: "Uncle Pen, Funky Bitch, Vultures, Runaway Jim, Jesus Just Left Chicago, Limb By Limb, Wilson > Down with Disease"
@@ -24,7 +25,7 @@ If Phish had played Normal at *any* point in their career, I would have found it
 
 Now, it’s objectively cool that they brought the Phish Late 90s Juggernaut to these out-of-the-way locales. But it’d be even cooler if they used these smaller dates like they deployed Europe and soon will use Japan – as low-pressure environments for aggressive experimentation. You know, reward the diehards who drove down I-55 on a Monday instead of setting out early for Long Island, and maybe blow the minds of a few curious Midwestern students while you’re at it. 
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/5725d0a5-c5fe-4b47-b0e2-41e83483fae0_1200x675.jpeg" alt="" width="1200" height="675" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/abnormally-normal/047da2cb77.webp" alt="" loading="lazy" width="1200" height="675" /></figure>
 
 Instead, Ames ([apart from its Gin](/phishcrit/autumn-bells/)) and Normal are exceedingly, well, normal Phish shows. They not only feel like environmental flashbacks to the college circuit days, they feel like the musical equivalent, just with an updated songlist. Back in the early days of this project, I used to talk about the Phish “calling card” show, where they rolled into an unfamiliar town and sprayed out everything they could do, shotgun-style, just hoping to find something that would grab each and every person in the crowd. Here for a prog epic? A classic rock or jazz or bluegrass cover? A build-to-peak jam? Music to dance to? Music for headbanging? A guy in a dress playing a household appliance? We got you, Phish said.
 
@@ -36,7 +37,7 @@ Broadening out and adding some new pins to the map could have brought them back 
 
 Because with only four shows left, the progress made over Fall 99 has been as flat as the Central Illinois landscape. This show wouldn’t have sounded weird if it had happened in the first week of the tour instead of the last, and that’s not an observation you can usually make about a Phish fall tour in the late 90s. Compare Worcester ‘98 to the Las Vegas Halloween shows, or the Albany ‘97 run to Denver’s – there’s a pretty big progression over those similar-length tours, driven by a mix of road madness, nightly honing, and rapid maturation of new ideas. With one last weekend to go in 1999’s equivalent run, that difference isn’t as obvious.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/7435aeb6-b682-491f-9243-7e129ada9edb_500x293.jpeg" alt="" width="500" height="293" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/abnormally-normal/951f79680f.webp" alt="" loading="lazy" width="500" height="293" /></figure>
 
 Okay, I’m using a little selection bias – if you toss in the December shows as part of the late 1999 story, I think you can hear a more significant difference from starting blocks to finish line. But the second installment of the year’s tour trilogy should be the weird, ambitious one, the Empire Strikes Back that shakes up all the puzzle pieces and leaves them in precarious cliffhangers before the triumphant finish. Instead, we get normal nights in Normal, a band settling for the routine at a time they could get away with the strange and unusual.
 

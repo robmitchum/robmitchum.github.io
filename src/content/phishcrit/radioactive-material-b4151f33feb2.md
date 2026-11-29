@@ -6,6 +6,15 @@ showDate: "1994-07-13"
 showLine: "7/13/94 – Patterson, NY – Big Birch Concert Pavilion"
 city: "Patterson, NY"
 venue: "Big Birch Concert Pavilion"
+setlistSource: "phish.net"
+tour: "Summer 1994"
+setlist:
+  - set: "SET 1"
+    text: "Buried Alive > Poor Heart > Sample in a Jar, Foam, The Mango Song, Down with Disease > Fee -> It's Ice > Fast Enough for You, I Didn't Know, Split Open and Melt"
+  - set: "SET 2"
+    text: "Possum, Cavern -> Wilson -> Cavern > NICU -> Tweezer -> Julius -> Tweezer -> Big Black Furry Creature from Mars -> Tweezer -> Mound > Slave to the Traffic Light > Suzy Greenberg"
+  - set: "ENCORE"
+    text: "My Sweet One > Tweezer Reprise"
 substackUrl: "https://phishcrit.substack.com/p/radioactive-material-b4151f33feb2"
 ---
 There’s something elemental about songs, in the Periodic Table sense of the word. Drill inside them, and you get the protons and electrons of chords, melodies, and rhythms; even deeper, the subatomic particles of individual notes and timbre. A level above songs, and you get the molecules of album sequences and concert setlists, combinations and contexts that create complex effects from simple building blocks. But most importantly, songs are — at least for 99.9% of pop music — immutable for a given artist. Just as carbon is (almost) always carbon, the Rolling Stones performing “Satisfaction” is usually going to sound exactly the same.

@@ -6,6 +6,7 @@ showDate: "1996-10-18"
 showLine: "10/18/96 – Pittsburgh, PA – Civic Arena"
 city: "Pittsburgh, PA"
 venue: "Civic Arena"
+tour: "Fall 1996"
 setlist:
   - set: "SET 1"
     text: "Runaway Jim, Guelah Papyrus, The Old Home Place, Cars Trucks Buses, Stash, Strange Design, Divided Sky, Billy Breathes, Taste, Sample in a Jar"
@@ -19,7 +20,7 @@ On the third night of tour, the band shakes off its cobwebs. Perhaps it’s just
 
 There’s really nothing to complain about a show with a six-song second set that fits in Maze, YEM, Reba, and Hood. So of course, being a Phish fan, I will complain. And complaining was in the air at the time of this show. Curious about the early takes on this tour and the release of *Billy Breathes*, I dug into [the rec.music.phish archives](https://groups.google.com/g/rec.music.phish) for mid-October 1996, and found a sea of discontent. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1f6de5a0-93fb-4b52-844c-efb9b6c3ca06_800x494.jpeg" alt="" width="800" height="494" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/stretch-goals/6d81d9fbc9.webp" alt="" loading="lazy" width="800" height="494" /></figure>
 
 Though it’s considered one of their best studio efforts today, the online Phish community seemed pretty underwhelmed by *Billy* when it was brand new, scratching their collective head at the production (gasp, overdubbed guitar parts!) and belly-aching about “selling out;” kids, if you weren’t alive in the 90s, “selling out” was the subject of approximately 50% of all music conversations. One particularly snarky r.m.p. denizen simply posted “There should be a warning label on *Billy Breathes* that reads: Caution: Bandleader just had a baby, may affect songwriting contained on album.” Daaaaaang.
 
@@ -33,7 +34,7 @@ Naturally, they talk about drugs and the Dead and, yup, “selling out.” To my
 
 Things never change! That resistance in the fall of ‘96 took the very familiar form of “why are they playing so many new songs???” and “why do these songs sound different in the studio than live???” and “why are they writing this mushy shit???” — you could teleport practically all these threads to Phantasy Tour in 2019 and just change the song names. But the deeper tension is between the fans who want Phish to stay preserved in amber and the band, which wants to constantly evolve. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b2b156c9-8f6d-4f27-8f53-5481245f67d1_1067x590.jpeg" alt="" width="1067" height="590" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/stretch-goals/abc7627791.webp" alt="" loading="lazy" width="1067" height="590" /></figure>
 
 10/18/96 nails that dilemma. As I said, it’s a really solid show full of very good versions of fan favorites: Stash, Divided Sky, Reba, and Hood chief among them. The classics-only run of the second set is only interrupted briefly by a Waste breather. It’s a show that wouldn’t sound out of place in Fall ‘95, even if it wouldn’t be a standout. I’m sure everyone went home happy.
 

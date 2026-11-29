@@ -6,6 +6,7 @@ showDate: "1999-12-03"
 showLine: "12/3/99 – Cincinnati, OH – Firstar Center"
 city: "Cincinnati, OH"
 venue: "Firstar Center"
+tour: "Winter 1999"
 setlist:
   - set: "SET 1"
     text: "First Tube, Wolfman's Brother, Bouncing Around the Room, Back on the Train, Billy Breathes, AC/DC Bag > Possum, Slave to the Traffic Light"
@@ -22,13 +23,13 @@ The second show of the December run marks the bow of the tour’s undisputed MVP
 
 It’s a rapid ascent for the song, which debuted – for Phish purposes – less than three months ago with [a fine version at The Gorge](/phishcrit/fraternal-twins/). Sand seemed to arrive fully formed, prowling its way past the 18-minute mark, picking up almost seamlessly from the lengthy TAB versions of the spring. But its first appearance turned out to be a bit of an outlier for the fall – Trey goes for a noisier approach instead of exploring his pedals, and you can feel Mike and Fish bristling at the bass/drums restrictions a bit, which adds a nice tension to the jam. Subsequent versions in September and October felt like a step back, as they tinkered with the tempo and hesitated to ride the jam for more than 12-14 minutes.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/17e5e6cf-3a7a-4059-8b53-d8ce0536399f_1200x888.png" alt="" width="1200" height="888" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/first-chance-to-dance-trance/8e86d89f49.webp" alt="" loading="lazy" width="1200" height="888" /></figure>
 
 The song was always going to be a big challenge for Phish, a band that lives to play complicated parts and constantly shapeshifting jams. Keeping Mike and Fishman locked in to a single part for a quarter-hour goes against all their natural instincts, and space had to be found for Page in a song originally written for a trio. Even Trey, who cooked up the experiment with Russ Lawton and Tony Markellis, struggled to adapt, sometimes overplaying his part against the static backdrop.
 
 But one promising trend emerged over the course of the fall Sands, as they experimented with playing *less*. Often the most interesting part of the song, to my ears, was the first couple minutes after the vocals, when Trey let the song breathe and mostly conspired with Page to add textural detail around the brutalist rhythm. When the jam inevitably built to an overdriven roar, that was less compelling, verging on egocentric.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/db75a7c9-67df-4bfc-aa09-acf55b448702_1200x616.png" alt="" width="1200" height="616" loading="lazy"><figcaption>Cincinnati media were tackling the important issues that weekend.</figcaption></figure>
+<figure><img src="/phishcrit/images/first-chance-to-dance-trance/da0d9b27f7.webp" alt="" loading="lazy" width="1200" height="616" /><figcaption>Cincinnati media were tackling the important issues that weekend.</figcaption></figure>
 
 After that constructive two-month working vacation, Sand comes back with more of what I like and less of what I don’t. Instead of attacking the jam right away, Trey approaches it more like a recent-vintage 2001, adding a foundation of loops and keyboard parts, then gently winding melodies between Mike and Fish’s pillars. Page is also in Deodato mode, filling out the space with warm Rhodes and tasteful synth accents. It’s extremely patient, bringing to mind the ambient/electronic genre branch of trance – methodical but changing in subtle ways, a musical hypnosis that’s subcutaneously psychedelic. It starts to get a little noisier in the last few minutes, but never detonates the Trey pyrotechnics that dominated most fall versions.
 
@@ -40,4 +41,4 @@ There are limits to this strategy, as evidenced by a set-closing Hood that goes 
 
 And then just as quickly, they’ll lose interest. It’s fascinating that there are only two Sands in the entirety of 2.0; perhaps a hangover of the song’s heavy airplay immediately pre-hiatus, perhaps a byproduct of deeper intraband dynamics. But we’ll get there eventually. For now, Sand’s time has come, and the song is a beneficial cause, not a symptom.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/955dd790-2e62-4720-ab6a-7f73a2acecfe_1200x719.png" alt="" width="1200" height="719" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/first-chance-to-dance-trance/02add2bd2a.webp" alt="" loading="lazy" width="1200" height="719" /></figure>

@@ -6,6 +6,7 @@ showDate: "2000-07-07"
 showLine: "7/7/00 – Burgettstown, PA – Star Lake Amphitheatre"
 city: "Burgettstown, PA"
 venue: "Star Lake Amphitheatre"
+tour: "Summer U.S. 2000"
 setlist:
   - set: "SET 1"
     text: "Chalk Dust Torture, Gumbo, Divided Sky, Boogie On Reggae Woman > Funky Bitch, Maze -> Shafty -> Maze, Back on the Train, The Curtain > Character Zero"
@@ -22,7 +23,7 @@ I’ll tell you one thing I’m excited for when the band’s 2001 hiatus enable
 
 I do try to carve out time for the highlights though, as curated by my social feed and the band’s YouTube channel. At the time of this writing, I’ve spun the Manchester Tweezerfest, the Pittsburgh What’s Going Through Your Mind, and the Austin Ruby Waves – all the obvious stuff, but I don’t have time yet to go digging for the more subtle pleasures. I hope nobody out there thinks I’m a 1.0 purist that doesn’t care about modern-era Phish; on the contrary, hearing how vital and creative they remain today is fuel when the going gets tough covering the past. After publishing my essay on [the dreary, exhausted Walnut Creek show](/phishcrit/quittin-time/), it was so refreshing to queue up the 42-minute jam they had just played the night before, 9,131 days after that low point.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/d9b6a42d-e933-4f67-883a-ef8808275268_1024x768.jpeg" alt="" width="1024" height="768" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-beat-goes-on/50ee5d1d5d.webp" alt="" loading="lazy" width="1024" height="768" /></figure>
 
 Nevertheless, it is pretty jarring to jump back and forth between 2000 and 2025. I would argue the band is far more adventurous today than they were in the final stretch of 1.0, playing democratic jams that are not just longer but packed full of distinct themes and passages. But I do think the 2000 model has the edge on *edge* – there is a frightening intensity to the older shows that has, understandably, been smoothed over as the band gracefully aged. When I see a show now, I feel like I’m in the comfortable hands of four wise masters; back in 2000, it had the unsettling thrill of being on an out-of-code rollercoaster throwing bolts.
 
@@ -40,7 +41,7 @@ Spread out over a whole show, that risks one-dimensionality. But Fishman is alwa
 
 It’s too bad they didn’t show the same deference on Split, where around 9:00 he tries to initiate what would have been a cool stop-start jam – but the rest of the band plays right over it. That’s okay; less than a minute later, he’s locked in with Mike to create a demonic disco beat that they could have explored for a lot longer, if the fourth quarter of this show wasn’t in such a rush. Hey, it’s a long drive to Alpine Valley.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/77aa46ca-c9ac-45fb-a238-f8dba6e4217f_346x125.jpeg" alt="" width="346" height="125" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-beat-goes-on/9555475344.webp" alt="" loading="lazy" width="346" height="125" /></figure>
 
 Missed opportunities like that make me think that Fish is a lot happier today than he was in 2000. The band’s ability to listen to each other and immediately pounce on each other’s ideas is better than ever, I’d argue, and he triggers some incredible moments in this summer’s Tweezerfest and Ruby Waves. Then again, his playing on the What’s Going Through Your Mind is awfully 2000-esque, a relentless, driving beat that finally opens up to some caveman theatrics in the last ten minutes. It’s ample evidence that Fishman is now and always was an absolute machine, one that happily never runs out of upgrades.
 

@@ -6,6 +6,7 @@ showDate: "1998-07-16"
 showLine: "7/16/98 – George, WA – The Gorge Amphitheatre"
 city: "George, WA"
 venue: "The Gorge Amphitheatre"
+tour: "Summer U.S. 1998"
 setlist:
   - set: "SET 1"
     text: "The Squirming Coil, NICU, Stash, Reba > Fast Enough for You > When the Circus Comes, Run Like an Antelope"
@@ -24,7 +25,7 @@ As we are now underway in 2023 with yet another Phish summer tour, it’s the an
 
 But simply saying that some of Phish’s Greatest Hits were better in that decade is a criminal flattening of history. In the early 90s, these songs found their initial footing; in the middle years, they were blown up to arena size and stretched out in unpredictable directions. But I would personally argue that another special thing about 1998 is that some of these classic Phish tunes were never played as consistently interesting, with just the right balance of technical proficiency and creative expansion. 
 
-<figure><a href="https://www.reddit.com/r/phish/comments/10vrh9d/gorge_98_photos_since_everyones_talking/"><img src="https://substack-post-media.s3.amazonaws.com/public/images/e8a29da7-d4a8-473c-a03b-a6b6c772a016_1500x856.jpeg" alt="" width="1456" height="831" loading="lazy"></a><figcaption>From keplermikebee on <a href="https://www.reddit.com/r/phish/comments/10vrh9d/gorge_98_photos_since_everyones_talking/">Reddit</a>.</figcaption></figure>
+<figure><a href="https://www.reddit.com/r/phish/comments/10vrh9d/gorge_98_photos_since_everyones_talking/"><img src="/phishcrit/images/gorges-and-peaks/3fb5ad861e.webp" alt="" loading="lazy" width="1360" height="776" /></a><figcaption>From keplermikebee on <a href="https://www.reddit.com/r/phish/comments/10vrh9d/gorge_98_photos_since_everyones_talking/">Reddit</a>.</figcaption></figure>
 
 Later years would see the first part dip hard, and the second part would move on to other songs in the 3.0 era. But in 1998, the band could still hit the changes *and* find playful ways to freshen up the improvisation. That’s on display here in the neglected first half of the shiny new *Gorge ‘98* box, an evening deep in the shadow of the monster that follows. On paper, it’s an aggressively old-school setlist for the second night of a tour, with only two songs post-*Hoist* in attendance. But the playing within that material bears all the fingerprints of what Phish was actively working on in 1998.
 
@@ -34,7 +35,7 @@ But they find a way to do more than hit that modest goal, thanks largely to Trey
 
 Trey sticks to the bit too, playing wah guitar for 4 full minutes, shifting on a dime to a more traditional and lyrical Reba solo, then circling back to bweeooo-funk for the final two minutes as it dissolves into a double feature of dusklight ballads. It’s a Reba that couldn’t have been played in any other year, one that achieves the ethereal glide of classic versions while introducing just enough spice to keep it novel.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/9629f8df-3138-4a36-8475-ec1e4f5aea07_545x200.jpeg" alt="" width="545" height="200" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/gorges-and-peaks/caf7e3bbff.webp" alt="" loading="lazy" width="545" height="200" /></figure>
 
 You could say something similar about the second set Bowie, though it doesn’t recycle the exact same trick. Bowies of old were either intensity accumulators or wild deconstructive excursions into free jazz and noise; tonight’s is much more mellow by comparison, even accessible, if you can use that term for a 19-minute performance. While it doesn’t sacrifice its usual menace, it’s cut with the calm confidence I mentioned yesterday as the defining mood of summer ‘98. Here, the MVP is Fish, who keeps the pace tightly shackled, even slowing it subtly as it nears the peak (pay attention in the 13th minute), adding a controlled determination to the jam that makes it all the more disarming when he finally lets loose.
 

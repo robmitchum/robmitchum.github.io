@@ -6,6 +6,7 @@ showDate: "1998-07-02"
 showLine: "7/2/98 – Copenhagen, DEN – The Grey Hall"
 city: "Copenhagen, DEN"
 venue: "The Grey Hall"
+tour: "Summer Europe 1998"
 setlist:
   - set: "SET 1"
     text: "Birds of a Feather, Cars Trucks Buses, Theme From the Bottom, Brian and Robert, Meat, Fikus, Shafty, Fluffhead, Ginseng Sullivan, Punch You in the Eye > Character Zero"
@@ -22,7 +23,7 @@ On their third night in Freetown Christiania, Phish empties their pockets of the
 
 While there were still four more months before we could hear these songs in their polished studio form, the last batch of debuts assembled a provocative teaser trailer. A year prior in Dublin, they’d debuted big, anthemic tracks such as Twist and Piper and hard-rock crunchers Saw It Again and Vultures, but the 1998 newbies could be classified as either gentle, atmospheric ballads (Roggae, Brian and Robert) or odd, discomforting curios. 
 
-<figure><a href="http://tdk-c90.blogspot.com/2020/09/1998-07-02-phish-copenhagen-christiania.html"><img src="https://substack-post-media.s3.amazonaws.com/public/images/db511780-1148-49f0-afea-29b1494e9e35_1698x1145.jpeg" alt="" width="1456" height="982" loading="lazy"></a><figcaption>Photo from <a href="http://tdk-c90.blogspot.com/2020/09/1998-07-02-phish-copenhagen-christiania.html">From the Basement</a>.</figcaption></figure>
+<figure><a href="http://tdk-c90.blogspot.com/2020/09/1998-07-02-phish-copenhagen-christiania.html"><img src="/phishcrit/images/creepy-cousins/5e164ee846.webp" alt="" loading="lazy" width="1360" height="917" /></a><figcaption>Photo from <a href="http://tdk-c90.blogspot.com/2020/09/1998-07-02-phish-copenhagen-christiania.html">From the Basement</a>.</figcaption></figure>
 
 That latter group is what we hear from tonight, with the unveiling of Meat and Fikus (and Shafty, per Trey, who has apparently forgotten how the Island Tour ended). That these songs are odd, discomforting, and curious is not particularly surprising given that they are Mike tunes – although in the spirit of the time, the songwriting credits go to all four + Tom. But they are sufficiently out of step with what Trey earlier describes as the “smash hits” of the Phish catalog, and he summarizes the mini-set of premieres as both “mellow little tunes” and “quiet little Phish songs.”
 
@@ -34,7 +35,7 @@ Trey also introduces the Meat-Fikus pair by saying “one of them is slow and fu
 
 Shafty works in similarly subdued fashion, slinking along lecherously on another ominous Mike bassline. But the contrast here is even sharper given that it was preceded by a first draft, Oblivious Fool, that was as straightforward a blues-rock romp as they come. In this isolated live appearance (it won’t return until July 2000), Phish at least lets Shafty off the leash for a few minutes before bringing it back down to the smolder of the album version, but it still refrains from the big shreddy climax of a typical Moma or Ghost. 
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/e7651a43-3e5d-4530-a4d0-019786258f03_660x298.jpeg" alt="" width="660" height="298" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/creepy-cousins/7faebc2b1e.webp" alt="" loading="lazy" width="660" height="298" /></figure>
 
 It’s a pretty compelling three-song run, and definitely the type of sequence Phish would only attempt in a small venue. In addition to being new/almost-new, all three songs are sparse and muted – not ballads, but languorous and experimental. All three also capture the vibe Phish sought to capture on *The Story of the Ghost*: a late-night haze, kinda horny, kinda spooked. 
 

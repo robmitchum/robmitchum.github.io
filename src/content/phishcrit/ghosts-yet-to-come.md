@@ -6,6 +6,7 @@ showDate: "2000-05-22"
 showLine: "5/22/00 – New York City, NY – Radio City Music Hall"
 city: "New York City, NY"
 venue: "Radio City Music Hall"
+tour: "NYC 2000"
 setlist:
   - set: "SET 1"
     text: "My Soul, Chalk Dust Torture, Billy Breathes, Heavy Things, Back on the Train, Split Open and Melt, Sparkle > Horn, Bathtub Gin"
@@ -22,7 +23,7 @@ I’ve enjoyed the recent run of Phish prestige magazine profiles, even if they 
 
 For that Phish-curious crowd, I thought they were excellent primers on what makes Phish such a special band, and can anecdotally report that it got a few of my hater friends to give them another shot (results pending). And they both contained just enough nuggets to keep us sickos happy. Like the fact that Kevin Shapiro is just sitting on some transferred tapes of Big Cypress, or that the Mondegreen secret set (and maybe others?) had planned out key changes and “energy levels,” or that Trey was inspired by seeing Fugazi in 1989.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/cc9e1e63-c57c-4b00-b5c4-e017a2197d21_568x452.jpeg" alt="" width="568" height="452" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/ghosts-yet-to-come/3b270589b6.webp" alt="" loading="lazy" width="568" height="452" /></figure>
 
 But for me, the most exciting parts are when the band (well, usually Trey) talks about specific jams. It was very gratifying that Trey selected the 7/10/99 Chalk Dust as a guide to the magic of Phish improvisation, since that was [my pick for similar purposes](/phishcrit/highest-efficiency/). The singling out of the Tahoe Tweezer and the Alpine Ruby Waves as pivotal moments in the band’s modern era also tracks nicely with online discourse and my own personal ears.
 
@@ -30,7 +31,7 @@ Phish doesn’t usually get so specific when they talk about their live performa
 
 I bring it up now because, of those first four jams pressed to wax, the only 1.0 representative is tonight’s Ghost. This was not a huge upset, as the Radio City Ghost has long had its banner hung in the fan-favorite hall of fame. But the official endorsement still means something, particularly as the only selection to date that wasn’t from an already-released show and in a series with such a heavy recency bias.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/db340748-0c89-4da4-977a-465326558be0_300x400.jpeg" alt="" width="300" height="400" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/ghosts-yet-to-come/488376bc0e.webp" alt="" loading="lazy" width="300" height="400" /></figure>
 
 Because the context of that younger company recasts the role that the Radio City Ghost plays in Phish’s long timeline. I’ve always thought it was a very good jam – no contrarian hot takes here – but it never really struck me as an era-defining one. Perhaps due to the truncated nature of post-Cypress Phish, it took a long time for this version’s influence to spread as compared to the immediate impact of its Denver ‘97 forefather.
 
@@ -46,7 +47,7 @@ Then at 7:00, in a surprising swerve, Trey partially yields the synth floor to h
 
 After a brief return to the main Ghost theme at 13:45, you’d expect this jam to either fizzle out or explode into hard-rock fireworks. But the back half is almost melancholy, the band arriving at a minor-key chord progression that contrasts against the still danceable beat. Once again it’s Mike in the captain’s chair, soloing for large chunks of it while Trey stabs away at that heartbreaking theme and Page embellishes on piano. Eventually, Trey switches to arpeggios but they cling to the bittersweet mood for much longer than you’d expect, feinting at a breakout at 23:00 but instead shrinking down even further to a coda filled with melodic miniatures.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/7b887698-48c2-4d9d-8d13-ba45dd1ce3a5_660x300.jpeg" alt="" width="660" height="300" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/ghosts-yet-to-come/d2036e4882.webp" alt="" loading="lazy" width="660" height="300" /></figure>
 
 It’s a rightly revered jam, and a singular one – its sound is not at all like what comes to mind when I think of 2000, the next couple weeks of international travel aside. But revisiting it today, it feels more familiar; in fact, it feels a lot like the other jams selected for the LP on LP series. The atmospheric, unhurried pace echoes the Bethel Waves soundcheck, the fluid movements between bespoke themes recalls the Alpine Ruby Waves, the role of Page’s synthesizer in shaping the mood aligns with the Deer Creek Simple.
 

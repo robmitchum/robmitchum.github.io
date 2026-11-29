@@ -6,6 +6,7 @@ showDate: "1995-11-28"
 showLine: "11/28/95 – Knoxville, TN – Knoxville Civic Auditorium"
 city: "Knoxville, TN"
 venue: "Knoxville Civic Auditorium"
+tour: "Fall 1995"
 setlist:
   - set: "SET 1"
     text: "Stash, Dinner and a Movie > Bouncing Around the Room > Foam, I Didn't Know, Divided Sky, Guyute, Hello My Baby, Sample in a Jar"
@@ -22,7 +23,7 @@ The Tennessee shows at the end of November are a bit of a side mission, a distra
 
 “I am a creation of this man’s will,” [Fishman prologues dramatically](https://youtu.be/qbJnoRzuxZI?t=20). “I, everything that I am and everything that I’ve done, has been because of his operation of the strings of my puppet being in his hand.”
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b43408f2-d881-43e1-9433-2fb7afb35165_1280x720.jpeg" alt="" width="1280" height="720" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/music-to-read-the-newspaper/d780c1b0c2.webp" alt="" loading="lazy" width="1280" height="720" /></figure>
 
 I’ll admit to a blind spot when it comes to Hampton and his various projects over the years, from the Hampton Grease Band to Aquarium Rescue Unit to countless other configurations. It’s personally a little baffling why he was such a guru for Phish, appearing with the band annually in the early 90s, welcoming Phish members (most frequently Mike and Fish) to play with his bands many times more, even starring in Mike’s 2001 film, *Outside Out*. Phish jamming with ARU makes historical sense, as they were peers in the 90s jamband world, but I’ve never really understood Col. Bruce’s whole deal, or why an older, portly man with a mustache was such a figurehead for that whole scene.
 
@@ -30,7 +31,7 @@ So I called in my fellow scholar in jambandology, Jesse Jarnow, to help explain.
 
 “I think Bruce was a big influence on Fish & Mike especially, once they met him, as sort of their own ‘local’ Beefheart/Sun Ra that they could be pals with,” Jesse wrote back. “Bruce was both an older outsider with some cosmic theories and also had pretty remarkable taste in music and musicians. Not only that but he was a serious underground music lifer who'd been sweating it out as a professional weirdo for two decades by the time they met him.”
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c8e44b61-ae5d-43b9-8760-de7c0b8281a9_758x422.jpeg" alt="" width="758" height="422" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/music-to-read-the-newspaper/29ade8baaf.webp" alt="" loading="lazy" width="758" height="422" /></figure>
 
 Hampton first came to “fame” with the Hampton Grease Band, a group rock critics often triangulate at the center of the Venn diagram where the Dead, the Allmans, and the Mothers of Invention overlap...and time-shifted about 15 years, that’s not a terrible description of Phish either. Apart from maybe *Junta* (the version with “Union Federal”), Phish never made an album as out there as the Grease Band’s *Music To Eat* — for which it’s obligatory to mention its legend as the “second worst-selling album in the history of Columbia Records” — but it certainly sounds like the kind of record they’d have in heavy rotation back at Goddard College.
 
@@ -40,7 +41,7 @@ The double LP is full of long, multi-segmented songs, nominally psych-rock at it
 
 As tonight’s serenade would indicate, the influence of Col. Bruce is felt strongest in the onstage persona of Jonathan Fishman, a ball of hair in a dress who, when he’s not behind the kit, deploys a number of non-musical objects musically and musical instruments un-musically while singing, er, non-traditional lead vocals. You could drop him into any of the photos or stories of the Hampton Grease Band live and he’d fit right in. Throughout Phish history, any danger of Phish sinking into muso navel-gazery is sabotaged by Fishman; he’s the force of chaos threatening to knock Trey’s musical charts into the gutter at any moment. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/40576110-4336-47e5-aaa8-ec9c899b414a_500x250.jpeg" alt="" width="500" height="250" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/music-to-read-the-newspaper/a654bc4348.webp" alt="" loading="lazy" width="500" height="250" /></figure>
 
 More broadly, Col. Bruce arguably serves as an avatar for staying true to Phish’s inherent weirdness and never letting their audience get comfortable. Perhaps it wasn’t a coincidence that they played such a commercially suicidal show in the *Hampton* Coliseum last time out. Fall 1995 could have easily been a tour where Phish “cleaned up their act” to satisfy bigger crowds and migratory Deadheads, but they mostly couldn’t help themselves — dialing back on the narration songs feels like the only concession of the tour. Their prankster spirit has held all the way up to the present era, where wacky experiments such as acrostic sets and Kasvot Vaxt have injected new life into the band and shows (e.g. 7/14/19 or 12/30/19) that reach the deepest sublime also dip into the completely ridiculous. They wouldn’t be Phish if they weren’t being mischievous dorks.
 

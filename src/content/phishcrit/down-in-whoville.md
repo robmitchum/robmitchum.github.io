@@ -6,6 +6,7 @@ showDate: "1995-12-29"
 showLine: "12/29/95 – Worcester, MA – Worcester Centrum"
 city: "Worcester, MA"
 venue: "Worcester Centrum"
+tour: "New Year’s Run 1995"
 setlist:
   - set: "SET 1"
     text: "My Friend, My Friend > Poor Heart > Down with Disease > Taste That Surrounds > NICU > Stash, Fluffhead, Llama, Sweet Adeline"
@@ -22,7 +23,7 @@ You almost got the feeling that Phish regretted choosing *Quadrophenia*. Since [
 
 The conspicuous Who-shaped hole could feed a conspiracy theory that Phish hadn’t connected with this costume as deeply as they did the previous year’s. The rehearsal process was reportedly more of a chore, the show itself wasn’t quite the instant legend of its predecessor — if only due to losing the shock factor of “they really are going to cover an entire classic double album.” Maybe the lack of a horn section discouraged a revival, or pulling individual songs from the narrative of the overall rock opera felt wrong. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f2f1f9a0-e78e-4dbf-b79f-3aa69b52a9d7_1224x968.jpeg" alt="" width="1224" height="968" loading="lazy"><figcaption>Close enough</figcaption></figure>
+<figure><img src="/phishcrit/images/down-in-whoville/45a891b06f.webp" alt="" loading="lazy" width="1224" height="968" /><figcaption>Close enough</figcaption></figure>
 
 But focusing on the lack of actual Who songs misses the broader influence learning *Quadrophenia* had on the entire tour. Since mid-October, when Halloween prep presumably started in earnest, Phish jams have consistently ended up in spaces clearly inspired by The Who, while not explicitly ringing up any songwriting royalties for Pete Townshend. Unlike The Beatles, whose influence on Phish was mostly born out in the studio over a year later, The Who immediately left an imprint on the live show, at a time when their brash, loud confidence was exactly what Phish needed to learn.
 
@@ -34,7 +35,7 @@ All those implicit puzzle pieces are made explicit in tonight’s featured jam, 
 
 That’s probably why tonight’s Gin steering into The Real Me feels so natural, even inevitable. It’s pure speculation whether it was planned or not — my hunch is no, given how roughly it’s executed (which isn’t a knock) — but a large part of its appeal is how quickly the band, then the audience, catch on to what is happening. From the time the idea enters Trey’s head in the 11th minute and he starts feeling around the first chord, you can hear the band getting in line. He hits the progression for the first time at 11:50 (in [the merged SBD](https://www.youtube.com/watch?v=PxnTQqHDzFE)), the whole band is with him by 12:05, and a sizeable chunk of the Centrum knows what’s happening within ten seconds (go to [the AUD](https://phish.in/1995-12-29/the-real-me) for that), at least a half minute before the vocals come in. The segue is maybe the one single minute that best exemplifies how locked in Phish and everything around them was by the end of 1995.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9d5f9baa-75da-4b9a-ac96-89ee578be7c5_1000x353.jpeg" alt="" width="1000" height="353" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/down-in-whoville/aed24bb86c.webp" alt="" loading="lazy" width="1000" height="353" /></figure>
 
 It also must be said that tonight’s performance of The Real Me is *so* much better than the Halloween original, despite Trey’s throat-frog. Some of that is the running start of emerging from a jam instead of three minutes of ocean sound effects, some of it may be the lower pressure environment outside of the full album cover. But between this return and the Drowned in two nights, it’s clear that Phish is just more comfortable with mimicking The Who than they were two months earlier, not to mention in adding their own imprint to the songs. 
 

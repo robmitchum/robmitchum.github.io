@@ -6,6 +6,7 @@ showDate: "1999-09-26"
 showLine: "9/26/99 – New Orleans, LA – Kiefer UNO Lakefront Arena"
 city: "New Orleans, LA"
 venue: "Kiefer UNO Lakefront Arena"
+tour: "Fall 1999"
 setlist:
   - set: "SET 1"
     text: "Sweet Virginia, First Tube > AC/DC Bag, Dirt, Guyute, Bouncing Around the Room, Cars Trucks Buses, Funky Bitch, Mozambique, Cavern"
@@ -22,7 +23,7 @@ I consider myself to be fairly knowledgeable about Phish scene lore, and given t
 
 Whatever the ritual’s provenance, I’m guessing that this show was a big one for the Uno kids – it’s right there in the name of the venue! And I’ve played enough of the actual game to know exactly which Uno card this show brings to mind: the reverse card. Not as overtly malicious as the dreaded Draw Two/Four/Press the Uno Attack Button, the reverse card can nevertheless be a little stinker, breaking up the flow of a game and disrupting the plans of the person to your right or left. It’s also, like all Uno cards, wonderfully 70s in its design, with two big chonky arrows pointing opposite directions. Tonight’s show feels like that card looks, pointing towards both the past and the future and making some abrupt decisions that trip up momentum. 
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/cae9a272-9d06-45be-9e05-a08625e8c94f_1920x1080.jpeg" alt="" width="1456" height="819" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/reverse-card/8ce6b8d14c.webp" alt="" loading="lazy" width="1360" height="765" /></figure>
 
 The most obvious backward-facing detail is that this is, somehow, Phish’s first show in New Orleans since Jazzfest, nearly 3-½ years prior. That’s a long time to avoid a city that adores improvisational music, although Fishman managed to find his way onto NO stages with Jazz Mandolin Project and Galactic in the interim. It also means it’s Phish’s first arena show in NOLA, coming deep into the arena-rock era – the last time they played a non-festival show here, it was at the 3,300-cap State Palace Theatre.
 
@@ -32,7 +33,7 @@ Earlier in the set there’s another, more eerie premonition, as Phish debuts a 
 
 Set 2 reverses course to face the past with the classic Twist-Piper pairing, one I’ll always associate with their debut year of 1997. Unlike [my treasured Palace show](/phishcrit/the-weight-of-time/), the first song provides the improvisational meat, and there’s more of the calm, conversational improv I described with Limb By Limb and Coil [yesterday](/phishcrit/supporting-cast/). It’s an interesting style emerging in the middle days of this tour, one that could come off as static or mere Type I noodling without a close listen, but surprisingly layered on further inspection, offering a democratic counterpoint to the totalitarian TAB material. Here, it’s well served by Twist’s Latin-jazz aura, creating its own tidal build in advance of Piper’s slow-motion crescendo.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/e368d1b9-17b0-4b84-b501-fd1b85258f0d_994x580.jpeg" alt="" width="994" height="580" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/reverse-card/0414c9ca7a.webp" alt="" loading="lazy" width="994" height="580" /></figure>
 
 That’s a promising start to a second set, but after that the reverse cards start flying fast and furious. Mountains in the Mist is rapidly maturing into a gorgeous breather song, but doubling down with Heavy Things – which the second set should get a restraining order against – saps the remaining energy. After an unusually long pause where someone (Mike? Trey on some very low synth notes?) mysteriously teases “Call to the Post” twice, it feels like they need a reset. And a patient Birds almost provides it, before they go low for Meat, high for Disease, and back low for Meatstick – the ol’ Diseased Meat Sandwich.
 

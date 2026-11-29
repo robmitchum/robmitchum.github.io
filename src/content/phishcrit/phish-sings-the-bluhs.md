@@ -6,6 +6,7 @@ showDate: "1997-02-25"
 showLine: "2/25/97 – Munich, GER – Incognito"
 city: "Munich, GER"
 venue: "Incognito"
+tour: "Winter Europe 1997"
 setlist:
   - set: "SET 1"
     text: "Runaway Jim > My Soul, One Meatball, Little Red Rooster, Got My Mojo Working, Stash, Waste > Taste, Loving Cup"
@@ -22,7 +23,7 @@ If you were listening to the winter European tour in real time and trying to pre
 
 Chenier is mostly known as a zydeco artist, his accordion bringing a Cajun flavor to his take on blues, jazz, and R&B. But Phish has no accordion (get on that, Page!), and their arrangement of My Soul is a straightforward 12-bar blues, punctuated by guitar and piano solos and shrill backing vox. Debuting in London, My Soul would go on to feature in 8 of the tour’s 14 shows, not to mention 30 of the 67 shows in 1997. They *really* liked playing My Soul.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6289db28-a34e-4dd6-b4ca-2c87dc8b5908_800x461.jpeg" alt="" width="800" height="461" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/phish-sings-the-bluhs/a9348912f8.webp" alt="" loading="lazy" width="800" height="461" /></figure>
 
 And I *really* did not/do not care for it. There are very few Phish songs I would say I outright despise, but My Soul is the very first one that comes to mind. I didn’t even see it that much, only running into it about once a year in the 90s. But I’ve been baffled to watch it become something of a desirable bustout in the 3.0 era. Unless you kids are just being ironic, I never can tell.
 
@@ -32,7 +33,7 @@ But that doesn’t apply when Phish plays the blues, when they are unfailingly p
 
 That’s right, the same LRR that Bobby Weir tormented millions of Deadheads with in the 80s and 90s. Vocally, it’s in much more capable hands with Ms. Ellis, and there’s no slide guitar, thank the gods. But where the Dead could at least offer a convincingly (if maybe not always intentional) shambling and loose blues backing groove, Phish is just too competent, like a blues band you’d hear in a nice family restaurant, or a Lifetime rom-com set in a tourist blues joint. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2965eae2-ac28-4d51-aa67-7b2fa6372cb0_189x165.jpeg" alt="" width="189" height="165" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/phish-sings-the-bluhs/231a94349c.webp" alt="" loading="lazy" width="189" height="165" /></figure>
 
 They sound more at ease later in the show when they play a song (Loving Cup) by the greatest blues-rock band of all time, and another (La Grange) by the greatest American blues-rock band of all time. The Stones and ZZ Top may have started out playing blues standards, but they found their greatest success by hybridizing the genre with other forms. Phish are natural hybridizers themselves; in fact they’re hybridizers of those hybridizers, transforming classic rock a further epoch beyond its blues-swiping origins. 
 

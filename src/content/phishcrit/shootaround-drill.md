@@ -6,13 +6,22 @@ showDate: "1995-06-08"
 showLine: "6/8/95 – Salt Lake City, UT – Delta Center"
 city: "Salt Lake City, UT"
 venue: "Delta Center"
+setlistSource: "phish.net"
+tour: "Summer 1995"
+setlist:
+  - set: "SET 1"
+    text: "Don't You Want To Go?, Ha Ha Ha > Runaway Jim > Guelah Papyrus, Mound, Fast Enough for You, Reba, Prince Caspian, Chalk Dust Torture"
+  - set: "SET 2"
+    text: "Simple > Rift > Free > Bouncing Around the Room > Tweezer -> Lifeboy > Poor Heart > Julius"
+  - set: "ENCORE"
+    text: "Good Times Bad Times"
 substackUrl: "https://phishcrit.substack.com/p/shootaround-drill"
 ---
 The Delta Center is an enormous arena, the home of the Utah Jazz both then and now. Capacity figures range from 12,000 to 18,306, which are the kinds of numbers Phish could pull off for special holidays on the East Coast by the end of 1994, but punches well above their weight class on the western side of the US. For reference, Red Rocks, for which these first two shows were pretty obviously an unofficial warmup, is about half the size of that upper estimate. 
 
 It’s no surprise then that this outsized venue was an unplanned backup, after weather forced the relocation of this show from the smaller [Wolf Mountain Amphitheater](https://www.sprung.com/case-study/arena-wolf-mountain-canyons-ski-resort/) in nearby Park City. That venue, which Phish would eventually play to kick off the US leg of next year’s summer tour, seems to be lost down the internet’s memory hole. But whether it’s this [bubble-dome](https://www.sprung.com/case-study/arena-wolf-mountain-canyons-ski-resort/) or this [bandshell](https://forum.phish.net/forum/permalink/1377636642), it’s hard to imagine a ski resort’s summer concert space holding the same amount of people as the SLC home court of Stockton and The Mailman.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1e62603b-3817-4243-8d2c-db5c3197eb98_1024x819.jpeg" alt="" width="1024" height="819" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/shootaround-drill/95839546f6.webp" alt="" loading="lazy" width="1024" height="819" /></figure>
 
 Even if all of those Wolf Mountain ticketholders made it over to the Delta Center with only 24 hours notice, the Delta Center was probably pretty empty on this night. But when the lights are down, you can’t see past the first few rows anyway. So Phish could consider this an early-year dry run for the sort of NBA-class arenas they’d frequent in the fall and winter — they’d go on to play the current or former courts of the Trail Blazers, Hornets, Pistons, 76ers, Wizards, and Knicks by year’s end. But after this show, they’d be outdoors for the next four months.
 

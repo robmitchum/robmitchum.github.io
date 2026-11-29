@@ -6,6 +6,7 @@ showDate: "1995-11-25"
 showLine: "11/25/95 – Hampton, VA – Hampton Coliseum"
 city: "Hampton, VA"
 venue: "Hampton Coliseum"
+tour: "Fall 1995"
 setlist:
   - set: "SET 1"
     text: "Poor Heart > A Day in the Life > David Bowie, Billy Breathes > Taste That Surrounds, Bouncing Around the Room > Rift, Wolfman's Brother > Runaway Jim"
@@ -22,7 +23,7 @@ In an age when any yahoo with a YouTube channel, podcast, or newsletter fancies 
 
 November 1995 is a fine month for Phish, but in the race for second place, I’d put it behind June and October, leaving only the stubby ends of July and September beneath it. The Midwestern run at the end of October is a triumph, leading up to the payoff of Quadrophenia, and it’s only natural that there’d be a refractory period after. At least November is a shallow one; it’s too consistent to be a hangover, it’s just more of a recalibration, facing a fresh conflict as the stakes grow even higher.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6c474ee6-869c-4ca0-8178-e6c4dfd4b4f8_1076x638.png" alt="" width="1076" height="638" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/middle-act/60ffe8a823.webp" alt="" loading="lazy" width="1076" height="638" /></figure>
 
 You can see it best in the dates that were no doubt circled on the band’s calendar from the very start. If you’ll allow a little bit of calendar-fudging, it’s a trilogy of The Palace of Auburn Hills, the Capital Centre/USAir Arena, and the Hampton Coliseum — three of the largest venues on the tour and, it must be said, three arenas frequented by the Grateful Dead, whose ghost still hangs over the fall. At The Palace, they tried to play a normal show and got swallowed up by the cavernous space; in Landover, they tried to jam their way out of a bad start and failed. So in Hampton they try a third strategy: Let’s Get Weird.
 
@@ -32,7 +33,7 @@ And that’s the normal set. Set 2 brings an obtuse Timber jam and a disquieting
 
 That’s followed by everyone on keyboards perversely not playing Keyboard Army, an off-model major-key, kinda rad Mike’s ending, a bluegrass mini-set, and the inevitable Strange Design before the safer shores of Weekapaug and Hood more closely approximate what sane people would expect from a rock concert. Just when those paying customers are feeling safe again, they end the set with the song from the dancing frog cartoon, play the slow version of the song they started the show with, and then attempt to reprise an *ultra-slow* version of the same song, where they finally find an absurd decision they can’t follow through on and bail out with a Hendrix cover. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7f1710fd-a76c-4f6c-8b42-b3e704c8bac1_454x264.jpeg" alt="" width="454" height="264" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/middle-act/c9cc22fee2.webp" alt="" loading="lazy" width="454" height="264" /></figure>
 
 Phew. As a connoisseur of Phish curiosities, I love it. But if it’s safe to assume that every Phish show is somebody’s first, it’s especially true on this tour, including thousands of Deadheads attempting to fill a void and likely a significant number picking the site of the famous “Warlocks” run to break the ice. What would a Phish novice make of the same country song reappearing thrice, in progressively decelerated form? Or the hairy man in the dress playing a series of instruments he’s clearly never attempted before? Or Kung? Would they even have stuck around for the excellent Hood, the night’s best indicator that Phish was perfectly capable of commanding the Mothership?
 

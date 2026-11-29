@@ -6,6 +6,7 @@ showDate: "2000-09-30"
 showLine: "9/30/00 – Las Vegas, NV – Thomas & Mack Center"
 city: "Las Vegas, NV"
 venue: "Thomas & Mack Center"
+tour: "Fall 2000"
 setlist:
   - set: "SET 1"
     text: "Walfredo, The Curtain With, Maze, Roggae, I Didn’t Know, Mike’s Song > Simple > Saw It Again, Esther > Weekapaug Groove"
@@ -26,7 +27,7 @@ It’s a counterintuitive night to go bustout mode, for both the Vegas revelers 
 
 Tonight is also the night where Trey makes the hiatus official, spending half of his narration time in Forbin’s setting the record straight. “What we’re planning on doing, so that you get the message clearly from us right here, is taking some time and writing some music and kind of getting our home life back together and recharg\[ing\] so we can hopefully get another 17 great years.” After a few hiccups, we’re at 19 more and counting, so mission accomplished!
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/8f7891dd-6fc9-4b7e-8711-f85bde330745_1400x1064.png" alt="" width="1400" height="1064" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/dream-operator/a8dbe37f8f.webp" alt="" loading="lazy" width="1360" height="1034" /></figure>
 
 After thanking the crew though, Trey goes off into a digression: “this very strange dream I had last night.” Given that he had just announced that his band – the primary focus of his adult life to that point – was (temporarily) breaking up, this feels like a significant psychoanalytic window into Trey and the band as this first era comes to a close. So I’m dusting off the ol’ dream dictionary for an interpretation that could help us make sense of the tour so far and the future yet to pass.
 
@@ -34,12 +35,12 @@ First, Trey talks about sitting in a field and seeing a crowd of people moving t
 
 But then, Trey is unable to eat the apple because he finds that his mouth has no teeth. Psychoanalysts around the world perk up when they hear about teeth dreams, those chompers apparently being “enigmatic symbols that often point towards some sort of loss in our lives.” Yup. Other interpretations include insecurity, anxiety, or a lack of control, all fitting terms for the improvisational style of the last two years. A mode best displayed tonight in an excellent Timber, a milky jam that oozes out over the start of set two.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/d2c11ca4-33d4-4055-9193-efc7ceae9c90_1383x1041.png" alt="" width="1383" height="1041" loading="lazy"><figcaption>Tonight’s the night</figcaption></figure>
+<figure><img src="/phishcrit/images/dream-operator/a25203de03.webp" alt="" loading="lazy" width="1360" height="1024" /><figcaption>Tonight’s the night</figcaption></figure>
 
 Dream Trey seemingly finds a solution when he sprouts a single giant tooth. That’s a pretty specific dental vision, and it’s hard to find an interpretation, but maybe this one from Freud fits: “Your subconscious might be conveying a sense of emerging potential or unanticipated changes.” It’s notable that Trey mentions “writing some music” in his farewell address, given that the year had only given us one new original, and a TAB leftover at that; the hiatus is already being spun as a necessary creative reset. But “unanticipated change” cuts both ways, and he quickly learns “you can’t eat an apple with one tooth,” disappointing the crowd – perhaps a premonition that 26 months off the road wouldn’t be enough to cure all of Phish’s ills.
 
 Anyway, it all becomes moot when the Earth flies too close to the sun, shriveling it up like a giant raisin. Sun dreams are symbolic of “creative life force, consciousness, and spiritual energy,” but Trey’s telling is more apocalyptic: “My first thought was that, ‘oh no, the Earth is going to burn up and that will be the end of everything’.” Instead, everyone gets crushed into a big pile and senses get more vivid, but even that sounds more like the body horror orgy in *[Society](https://www.youtube.com/watch?v=4Us1_sbw5WI)* than a utopian vision. “A huge pile of groping, a big groping pile of love. A slithering, groping pile of goo.”
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/8c34f74d-2a98-4d28-a06f-fd8ec6875c97_431x151.gif" alt="" width="431" height="151" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/dream-operator/2cd7010e8a.webp" alt="" loading="lazy" width="431" height="151" /></figure>
 
 Still, melting is “a positive symbol which is the stage before undergoing some sort of inner transformation.” If you squint, you can see a prophecy that this will all reach a happy ending eventually. But as an amateur interpreter, I feel like the words one uses to describe the dream are probably more important than the content of the dream itself. Trey is clearly trying to take the edge off his bummer announcement by weaving a classic mid-Forbin’s parable of band and audience symbiosis. In the tumultuous times of 2000, however, all that lovey-dovey imagery feels a bit passive-aggressive, hinting at what had become an adversarial relationship between the band, its fans, and its fame. After all, the difference between a dream and a nightmare is only a matter of perspective.

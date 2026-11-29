@@ -6,6 +6,7 @@ showDate: "1996-11-22"
 showLine: "11/22/96 – Spokane, WA – Spokane Arena"
 city: "Spokane, WA"
 venue: "Spokane Arena"
+tour: "Fall 1996"
 setlist:
   - set: "SET 1"
     text: "It's Ice > Runaway Jim, Wolfman's Brother, Taste, Ginseng Sullivan > Sample in a Jar, Fast Enough for You, Train Song, Stash, Cavern"
@@ -19,7 +20,7 @@ The jump from Missouri to Washington was accompanied by a rare two-day break, an
 
 But even on the off nights, they’re always working on something. The second set, as bipolar as it turns out, has multiple instances of a basic musical element Phish has usually avoided: repetition. At its simplest, pop music is all about repeating itself — find a hook and play it again and again. So of course, from the very beginning, Phish has avoided it, in both their songwriting and their improvisation. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/422bc6bb-d385-493a-ae94-9ef25e7ef3e0_728x485.jpeg" alt="" width="728" height="485" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/repeat-performance/61f5d99b8f.webp" alt="" loading="lazy" width="728" height="485" /></figure>
 
 Early Trey songs might have a hook (my 4-year-old has been requesting “bag it, tag it” a lot lately), but usually chase that melody with several different sections of proggy complexity (he always asks me to turn it off after the first 2 minutes). On the jamming side, one of Phish’s core exercises was about running away from repetition: the Hey Hole game, where as soon as they all lined up, someone was supposed to introduce a new idea to lead them away from that synchronicity instead of following it. Fall 1994 and Summer 1995 saw this rehearsal room approach crossing over to prime time, as the band played long, ADD jams that rarely settled in one place for more than a couple minutes.
 
@@ -31,6 +32,6 @@ In Spokane, the band also uses one of its older songs that’s happy to go throu
 
 As for jamming, the submission to repetition is more subtle and yet to take root. Disease, the longest track of the night, is relentlessly straightforward for most of its 13 minutes. But there’s a point about 9 minutes in where Mike and Fish conspire around a syncopated beat, playing it four times around before Trey rushes off to the next thing. It’s the kind of pattern that the band would later lean into, especially in the more fluid modern era, but here it’s discarded rapidly. Later, Maze sits inside its intro for an extra few rounds, finding another cool stop-start pattern that the crowd immediately fills with claps (the woos of yesteryear). 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/aafa20d8-5456-4da4-bad4-932ee782ac4a_1067x627.jpeg" alt="" width="1067" height="627" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/repeat-performance/82e992e8c5.webp" alt="" loading="lazy" width="1067" height="627" /></figure>
 
 That these flashes are so brief emphasizes how hard it is to deprogram from years of running from repetition. Phish’s default setting is “busy,” due in equal parts to their songbook and their easily distracted leader. Teaching an old dog new tricks takes time, and confusing dud shows like this one, with its fast-song/slow-song whiplash, tend to happen in the meantime. But sometimes the fastest way to move forward is to run in place.

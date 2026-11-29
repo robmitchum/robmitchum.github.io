@@ -6,6 +6,15 @@ showDate: "1994-07-03"
 showLine: "7/3/94 – Old Orchard Beach, ME – The Ball Park"
 city: "Old Orchard Beach, ME"
 venue: "The Ball Park"
+setlistSource: "phish.net"
+tour: "Summer 1994"
+setlist:
+  - set: "SET 1"
+    text: "My Friend, My Friend, Poor Heart, Down with Disease > Fee > NICU > Horn, The Old Home Place, Reba -> Over the Rainbow -> Reba, Axilla (Part II) > David Bowie"
+  - set: "SET 2"
+    text: "Split Open and Melt, The Lizards, Bouncing Around the Room, It's Ice > The Horse > Silent in the Morning > Julius, The Squirming Coil, Run Like an Antelope > Suzy Greenberg"
+  - set: "ENCORE"
+    text: "Fire"
 substackUrl: "https://phishcrit.substack.com/p/around-the-diamond-7d80e1be1d4c"
 ---
 In the pennant-chasing stretch of summer tour, Phish pitched a gem, featuring a stacked lineup of jams and a bullpen of surprise teases. A middle innings rally of Reba, Bowie, and Melt gave them all the runs they needed to win, even if they subsequently killed the momentum by bunting with Bouncin’. Just when the lead appeared to be slipping away, they called in the setup/closer combo of Antelope and Suzy, who shored up the win with literal fireworks. In the end, the show exceeded its box score, and kept their long winning streak alive.

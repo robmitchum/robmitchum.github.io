@@ -7,13 +7,13 @@ When Phish finished their Fall 1994 tour, they did something unusual: they liste
 
 *A Live One* did a great job, but that intensive editing process naturally left a lot of great material on the cutting room floor. It’s not just missing specific performances that could’ve replaced the chosen tracks, but also some more general characteristics of Phish as they existed in the early-to-mid 90s. No two-disc set could have captured every angle, and there are some aspects of the Phish experience that they, understandably, would leave off a release meant to enlarge their audience, not preach to the choir. But it still remained an incomplete picture.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ef9d26dc-c42b-4990-89a2-97333f3784e5_1000x750.jpeg" alt="" width="1000" height="750" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/another-live-one/5f3edb0a85.webp" alt="" loading="lazy" width="1000" height="750" /></figure>
 
 Happily, today we have one-click access to all the same music — albeit not all in the same multi-track SBD quality — as Phish did during their selection process. So upon completion of the Fall 94 essays, I decided to go back and build my own supplement to *A Live One*, containing some of the songs and sounds that Phish didn’t have room for. I mostly tried to follow the same format: two discs, roughly 75 minutes each. I ruled out including different versions of songs that appear on the official release; my apologies to the Mahaffey Hood. Phish pulled one track (Stash) from Summer 1994 and two (Bouncin’ and Wilson) from the NYE run, I restricted myself to the fall tour proper. Apart from that, it’s the same idea: approximate the structure of a typical Phish show and try to represent different aspects of their sound, circa late 1994. 
 
 You can listen to *[Another Live One](https://phish.in/play/another-live-one)* [as a playlist on phish.in](https://phish.in/play/another-live-one), with one slight, manual adjustment that I’ll explain momentarily. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/eeff8bb3-4918-4b23-90c2-43a5c531fa1f_400x278.jpeg" alt="" width="400" height="278" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/another-live-one/2192d48e2f.webp" alt="" loading="lazy" width="400" height="278" /></figure>
 
 ## Disc 1
 
@@ -47,7 +47,7 @@ Reba feels like one of the most essential Phish songs left off *A Live One*, tho
 
 Apart from Chalkdust, *A Live One* only hints at the full rock intensity that Phish shows could reach, setting up new fans for a shock when they hit their first show in the adrenaline-soaked year of 1995. Including any Fall 1994 Antelope would spoil the surprise and dissuade people from thinking they were just a nice, gentle hippie band, and none more so than this rabid 15-minute version, which accelerates repeatedly until Fishman starts emitting black smoke. Sure, they’d have to pay a few royalties to John Williams, but coming out four years before *The Phantom Menace*, Phish would’ve been ahead of the Star Wars revival curve.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f7101637-997a-4e01-9b2d-728fa9d1cfe6_570x484.jpeg" alt="" width="570" height="484" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/another-live-one/ecdcd97ef6.webp" alt="" loading="lazy" width="570" height="484" /></figure>
 
 ## Disc 2
 

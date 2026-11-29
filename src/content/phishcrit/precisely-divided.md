@@ -6,6 +6,7 @@ showDate: "1996-12-31"
 showLine: "12/31/96 – Boston, MA – Fleet Center"
 city: "Boston, MA"
 venue: "Fleet Center"
+tour: "New Year’s Run 1996"
 setlist:
   - set: "SET 1"
     text: "Axilla > Peaches en Regalia > Punch You in the Eye, Cars Trucks Buses, Stash, The Horse > Silent in the Morning > Divided Sky, Sample in a Jar > Tweezer Reprise"
@@ -21,7 +22,7 @@ New Year’s Eve 1995 casts a long shadow — at least a year long. For Phish, 
 
 As I’ve written again and again this year, that success established the central dilemma of 1996 as, “Now what?” Phish took a shotgun approach to answering that question. They spent the first half of the year off the road and recorded an album with an entirely different process than they had used before. They attempted to break into new overseas markets, swallowing their egos and opening for their mentor across Europe. Back home, they went even bigger, throwing their first major festival and bringing 70,000 fans to a pop-up community in upstate New York. And then, over the fall, they flirted with the most dangerous path away from the junction of NYE 95: they dabbled as an ordinary band.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7a2c898d-a625-4e68-8f02-e57130e5174f_1440x1127.png" alt="" width="1100" height="861" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/precisely-divided/3d568b165e.webp" alt="" loading="lazy" width="1360" height="1064" /></figure>
 
 Let me be clear: that’s “ordinary” on the sliding scale of jambands. To set the baseline, it’s most instructive to look at their nearest peers at the time, Dave Matthews Band and Blues Traveler. All three bands came up with roughly the same changing setlist philosophy, but DMB and Blues Traveler found the mainstream success that eluded Phish. It was a double-edged sword, backing them into the corner of “playing the hits” night in and night out. And they both submitted to expectations — DMB played “Ants Marching” at 113 out of 126 shows in 1996, Blues Traveler played “Hook” at 51 of 69 (though “Run-Around” only 22 times, surprisingly). The nightly formula became a mixture of hits, deeper cuts, covers, and usually just one big, planned improvisational showcase. It was nothing to be embarrassed about, since that’s roughly where the Dead landed in the 80s and 90s as well.
 
@@ -37,7 +38,7 @@ After all the hijinks in the first three shows, it’s a letdown that the NYE �
 
 Leading up to the gag, the music is rushed and professional. Simple and Hood both pleasantly burble through their jams, the latter achieving a hypnotic though peak-less effect, the former a dud after several excellent fall versions. The night’s highlight, Disease, is mostly balloon-popping and Trey geysers until a brief funk jam from 10:30-12:30 — as the first official jam of 1997 it’s thematically appropriate, but there have been better prophecies of the transformative year to come. Maybe the most interesting part of the tape is the weird SBD mix broadcast a day later on WBCN, which seems to think Phish is a Page-fronted project, complete with a hot mic picking up his moans (?) during solos. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6e62b3b2-cd3b-4fcd-a722-5a588ae9d168_837x300.jpeg" alt="" width="837" height="300" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/precisely-divided/75f14f6eea.webp" alt="" loading="lazy" width="837" height="300" /></figure>
 
 1996 couldn’t have ended any other way; it’s a fittingly frustrating capper to a frustrating year. Because we all know where this story goes, there’s not much angst in listening back to the year, but there also hasn’t been as much hidden knowledge to excavate as I had hoped. It’s clear that most of the big changes to Phish’s sound were happening offstage; there are plenty of exciting feints in the direction of 1997’s renaissance, but nothing that really gains traction by the time the calendar flips. Onstage, the gravitational pull is constantly in the direction of normalcy, the road happily left untraveled. After a year of renovation attempts, the riddle of how to top 1995 was left unsolved, waiting for more purely musical and drastic measures to unlock the solution.
 

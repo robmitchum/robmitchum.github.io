@@ -19,7 +19,7 @@ Playing with the Grateful Dead is both a blessing and a curse. Perform with just
 
 Nobody symbolizes this better than Phil Friend John Molo’s primary employer Bruce Hornsby, who was an MTV star in his own right before doing a couple tours of duty with the Dead in the 90s. Now, no matter how many [weird electronic records](https://ulyssa.bandcamp.com/album/contrahouse) he makes, “former member of the Dead” is a label he can’t escape, and ticket-buyers expect a Dead cover as much as “The Way It Is.” The same effect is playing out today with John Mayer, who can sell out arenas solo but now feels obligated to [throw a bone to the tie-dyes](https://www.setlist.fm/stats/john-mayer-23d6bc3b.html?year=2023) in the crowd at most shows.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/a38b66cd-c7ee-4121-863d-2d72c473a86e_1653x1225.png" alt="" width="1456" height="1079" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/a-short-time-to-be-there/9292cefa40.webp" alt="" loading="lazy" width="1360" height="1008" /></figure>
 
 In between, there’s countless more examples: Billy Strings, Joe Russo, Warren Haynes, Margo Price, members of Wilco and The National, Cass McCombs, Ryan Adams, Chris Robinson, Larry Campbell, Neil Casal, Mikaela Davis. All of them artists who held strong musical brands of their own going into playing with the Dead; all of them who left with both the benefits and unfair expectations of Deadhead approval. 
 
@@ -29,7 +29,7 @@ And even within that 1%, there was still skepticism that they were worthy heirs.
 
 It would seem to these biased ears that Trey and Page passed that test with honors, but the lingering skepticism 16 years later when Trey was announced in the Fare Thee Well lineup suggests not. Revisiting these tapes and the videos, it seems like the Warfield crowd was kind of stacked with those already converted to Phish – every time they drop into a Phish song during the run, it gets a loud reaction. But while these tapes quickly spread in Phish trading circles, and everyone on our side agreed our guys stepped up to the challenge, maybe they didn’t carry the same weight in Dead-land – there, these were Phil’s comeback shows, not a tryout/torch-passing.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/d63e51a5-a126-4e6e-b409-c7bd0ae586f6_1654x1196.png" alt="" width="1456" height="1053" loading="lazy"><figcaption>pat-pat</figcaption></figure>
+<figure><img src="/phishcrit/images/a-short-time-to-be-there/21ed418c81.webp" alt="" loading="lazy" width="1360" height="983" /><figcaption>pat-pat</figcaption></figure>
 
 But maybe that didn’t matter, and maybe Trey and Page passed a completely different test on behalf of Phish as a whole. They came into Deadworld, for just a brief three days, and left with their identity intact, no more Dead-affiliated than they were before. Yes, perhaps they were inoculated by a decade-and-a-half of lazy media comparisons, which [will never really stop](https://www.washingtonpost.com/style/2024/04/11/phish-sphere-las-vegas-trey-anastasio/). But the Phil & Phriends experiment ends up proving how smart it was to musically [keep the Dead at arm’s length](/phishcrit/inspiration-flow/) for so long, until they could meet them as near-equals. 
 
@@ -43,7 +43,7 @@ That made it easier, once these shows were finished, to go back to just being Ph
 
 In fact, 1999 Phish as a whole will sound as un-Dead as possible, as they continue to dive into minimalism, texture, and electronics. It’s arguably the closest they’ll ever come to contemporary, “fashionable” sounds, and the opposite direction from giving into the pressure of becoming officially Dead-approved. To fans, these Phil & Friends shows may have looked like a momentous vindication; to Trey and Page, it was truly just a side gig, a brief diversion in the broader narrative of Phish’s late 90s. Call it arrogance, but it’s that attitude that preserved Phish’s spot as the Dead’s true heirs.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/cad40342-2894-468b-a159-c6b9c0904bcf_531x296.jpeg" alt="" width="531" height="296" loading="lazy"><figcaption>“No babes in arms”??</figcaption></figure>
+<figure><img src="/phishcrit/images/a-short-time-to-be-there/9fa3350140.webp" alt="" loading="lazy" width="531" height="296" /><figcaption>“No babes in arms”??</figcaption></figure>
 
 In a way, it’s the Kimock vs. Trey battle recapitulated on a larger scale. A hundred post-Dead acts – including several featuring actual members of the Dead – have tried to scratch the post-Jerry itch in the safest way possible, forever chasing the old feelings through replication instead of evolution. Phish was one of the few - and definitely the best – who kept the spirit of the Dead alive without leaning too heavily on their sound. A quarter of a century later, it’s still true, with most jambands circling the same 60s cul de sacs while the post-Phish generation has largely failed to find new turf. The Dead’s shadow still looms large, and Phish, except for the occasional brief visit, did well to escape it.
 

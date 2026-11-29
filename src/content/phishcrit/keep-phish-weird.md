@@ -6,6 +6,7 @@ showDate: "1995-10-15"
 showLine: "10/15/95 – Austin, TX – Austin Music Hall"
 city: "Austin, TX"
 venue: "Austin Music Hall"
+tour: "Fall 1995"
 setlist:
   - set: "SET 1"
     text: "Buried Alive > Poor Heart > Slave to the Traffic Light, I Didn't Know, Demand > Llama, Foam, Strange Design, I'm Blue, I'm Lonesome, David Bowie"
@@ -22,7 +23,7 @@ After press time on [the Spokane Opera House essay](/phishcrit/the-loud-part-qui
 
 “Not finishing Harry Hood is worse than any blue balls I could think of. I just don't understand why they are teasing us,” wrote [Mugsy528](https://groups.google.com/g/rec.music.phish/c/X_2nDbf9Pvg/m/Fsm-i32iHNMJ). 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7c4bba9f-8074-4ce2-bbc8-95c562d6cabe_491x784.jpeg" alt="" width="491" height="784" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/keep-phish-weird/d6883edcb7.webp" alt="" loading="lazy" width="491" height="784" /></figure>
 
 “I heard that the reason phish has not been finishing Harry was because they are not allowed to say "you can feel good about hood" anymore because the hood company was getting mad at them,” speculated [Lizards420](https://groups.google.com/g/rec.music.phish/c/ZlcQyucyUl8/m/6p6hEhzJGsYJ).
 
@@ -36,7 +37,7 @@ It’s a thumb in the eye to all the fans who (I can almost guarantee) ran up to
 
 More generally, the second night in Austin finds Phish in a mood to subvert the expectations of any audience members who showed up expecting something similar to *A Live One*, or even continuity with the summer shows of just four months prior. Expecting a long, nasty Bowie? Well, it’s back in its canonical role as a first set closer, and the most interesting part isn’t the dissonant middle jam but the haunted house ambience of the intro, moaning its way out of acoustic bluegrass and not even turning on its hi-hat strobe for nearly three eerily weightless minutes.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4674ba28-b2ed-467d-97bd-4d1ab39e8bf0_1342x585.jpeg" alt="" width="1342" height="585" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/keep-phish-weird/73e07d9840.webp" alt="" loading="lazy" width="1342" height="585" /></figure>
 
 When they strike up Tweezer in the sweet spot of the second set, some audience members might have anticipated the experimental half-hour of *A Live One*, the hour-long travelogues of the summer, or even the manic medley of the Bomb Factory from the last time they visited Texas. But tonight’s Tweezer is mercilessly efficient, whittling down the idea smorgasbord of those earlier versions in favor of a concise thesis statement about the two sounds they’re most invested in developing right now. For the first half of the jam, it’s Trey working on his swagger, a cocksure lead over a steady rhythm section with Page flitting between co-lead and support roles. For the back half, it’s a dive into texture, as Trey sits back and refuses to play a clean note for five minutes while the rest of the band settles into an ominous groove.
 

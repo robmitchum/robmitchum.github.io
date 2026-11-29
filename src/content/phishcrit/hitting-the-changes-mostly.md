@@ -6,6 +6,7 @@ showDate: "2000-07-03"
 showLine: "7/3/00 – Camden, NJ – E Centre"
 city: "Camden, NJ"
 venue: "E Centre"
+tour: "Summer U.S. 2000"
 setlist:
   - set: "SET 1"
     text: "Down with Disease, Guelah Papyrus, My Mind's Got a Mind of its Own, Foam, Bathtub Gin, My Soul, Heavy Things, Fluffhead, When the Circus Comes, Run Like an Antelope"
@@ -22,7 +23,7 @@ When people point to down periods in Phish history, they usually focus on the fl
 
 I’ve been curious to hear whether 2000 started them down that path, and have been pleasantly surprised that they haven’t yet dropped off that cliff. Sure, there was that massacred My Sweet One in [Atlanta](/phishcrit/organic-oontz/), and the doldrums of [Walnut Creek](/phishcrit/quittin-time/) led to some real bum notes throughout the night, but they are not distractingly bad errors, easy to laugh off or sleep off. My first glance at the setlist for this show had me worried though – that first set’s carrying a lot of composed notes, in songs that haven’t been played very often of late.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/d700ba2b-0e00-4349-9c72-f5c28cdd2687_1605x1198.png" alt="" width="1456" height="1087" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/hitting-the-changes-mostly/a515ca1dc8.webp" alt="" loading="lazy" width="1360" height="1015" /></figure>
 
 There’s Guelah, unplayed for 52 shows, with its thorny Asse Festival middle. There’s Foam, on the shelf since Fall 98, one of the band’s most mathematical arrangements. And there’s the 2000 debut of Fluffhead, soon to be famous for the IT “Mike Says No” incident, a major signpost along the band’s decline. For bonus credit, the second set slots in Glide, one of Coventry’s most infamous disasters. In a year where the focus has largely been on more direct material like the minimalist TAB songs or relatively straightforward oldies like Gin, Disease, and Twist, those are bold selections.
 
@@ -36,6 +37,6 @@ It’s a divisive jam, heavy on the 2000 density. The first half builds to teeth
 
 And my hunch is that you have all those tricky, closed songs in the first set to thank for this openness (It doesn’t work as well the other direction; the Glide following the Jim brings more cringeworthy moments than anything in the first set). I’ve focused a lot in this disjointed year on the band’s strategies for syncing up, usually pointing to a 12-bar blues or a bluegrass number as their favorite exercise for tuning up their collective listening skills. But testing their muscle memory through the twists and turns of an early, proggy song they haven’t played in a while is another way to reconnect. If it’s a choice between hearing a B+ take on a mostly scripted epic or the My Soul/Heavy Things couplet that haunts this first set, I’ll take the predictable epic any day.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/aed6615a-b396-42a7-b02e-4f84d7d80f5e_550x183.jpeg" alt="" width="550" height="183" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/hitting-the-changes-mostly/080a91fee1.webp" alt="" loading="lazy" width="550" height="183" /></figure>
 
 [^1]: The phish.net [20-minute jam chart](https://phish.net/charts/twenty-minute) has the Drum Logos Twist down as longer, but that’s only if you include the first “Fukuoka Jam,” which I’d argue begins after Twist has closed out.

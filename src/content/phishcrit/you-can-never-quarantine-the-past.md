@@ -6,6 +6,7 @@ showDate: "1999-07-21"
 showLine: "7/21/99 – Burgettstown, PA – Star Lake Amphitheatre"
 city: "Burgettstown, PA"
 venue: "Star Lake Amphitheatre"
+tour: "Summer U.S. 1999"
 setlist:
   - set: "SET 1"
     text: "AC/DC Bag > Cities, Gold Soundz, Ginseng Sullivan, Limb By Limb, Funky Bitch > The Moma Dance > When the Circus Comes, Taste, Bittersweet Motel"
@@ -22,7 +23,7 @@ It is always annoying when someone tries to tell you how unique their musical ta
 
 Which is all disclaimer to boast that: I was one of approximately 10 people at the Star Lake Amphitheater to recognize “Gold Soundz” at this show, and I lost my damn mind. Seriously, I made such a scene that setlist scorekeepers from several rows around me came over to ask what it was Phish had just played. At setbreak, I butted into any conversation I overheard about the mystery cover to recommend *Crooked Rain, Crooked Rain* as one of the best albums *ever*, brah, you should really check it out.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/7a672613-6172-4feb-933f-610b2f1bf237_1200x1163.jpeg" alt="" width="1200" height="1163" loading="lazy"><figcaption>Five exclamation points.</figcaption></figure>
+<figure><img src="/phishcrit/images/you-can-never-quarantine-the-past/54107b56d3.webp" alt="" loading="lazy" width="1200" height="1163" /><figcaption>Five exclamation points.</figcaption></figure>
 
 Because as much as I adored Phish at the time, they were the outlier in my musical taste. I wasn’t writing for Pitchfork yet, but I was certainly reading it, and my Case Logic would have been packed for this trip with *Summerteeth*, *The Soft Bulletin*, *Keep It Like A Secret*, and, natch, *Terror Twilight*. The year after this tour, I started working at the snarkiest record store in Ann Arbor and living in a house that threw indie and emo shows in the basement. I was more likely to suffer [tragedy at a Yo La Tengo concert](https://www.theonion.com/37-record-store-clerks-feared-dead-in-yo-la-tengo-conce-1819566399) than a Phish show. 
 
@@ -40,7 +41,7 @@ Many years later, when I was pushing the concept of “indiejam” online as a m
 
 This My Left Toe might do the best job of demonstrating that phenomenon. For the first half, it plays fairly close to the album version and how we’ve heard it so far this summer, with the band building to a mighty roar, layer by layer by layer of grinding noise. Around 7 minutes in, Trey sounds ready to go into Caspian, but pulls back, and Page switching to piano a couple minutes later dispels the onrushing storm clouds immediately into sunnier skies. The song spends the rest of its time building to a glorious Phish peak with no shame, all the aggressive discordance of the first part resolved into pure, earnest joy. God bless Tortoise, but they could never. 
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/0ba54584-fee1-45c9-a13a-368b480b018c_1067x373.jpeg" alt="" width="1067" height="373" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/you-can-never-quarantine-the-past/6b789ebadd.webp" alt="" loading="lazy" width="1067" height="373" /></figure>
 
 That’s the promise of what I called “indiejam,” the ability to put deconstructive rock and unashamed musicality in close proximity and stir both heart and mind simultaneously. And as much as I’d hoped to find a band from the indie side to take the improvisational spirit of the best jambands and run with it into similar spaces, I’ve never found one that hit the same sweet spot as Phish did in 1999[^1]. For a brief moment, all the seemingly clashing flavors of my personal musical taste found harmony, and it was golden.
 

@@ -6,13 +6,22 @@ showDate: "1994-11-26"
 showLine: "11/26/94 – Minneapolis, MN – Orpheum Theatre"
 city: "Minneapolis, MN"
 venue: "Orpheum Theatre"
+setlistSource: "phish.net"
+tour: "Fall 1994"
+setlist:
+  - set: "SET 1"
+    text: "My Friend, My Friend > Possum, Guyute, If I Could, Foam, The Horse > Silent in the Morning > Poor Heart > Cavern"
+  - set: "SET 2"
+    text: "Halley's Comet > David Bowie, Sweet Adeline, The Lizards, Sample in a Jar > Slave to the Traffic Light"
+  - set: "ENCORE"
+    text: "Rocky Top"
 substackUrl: "https://phishcrit.substack.com/p/found-objects"
 ---
 Because he’s forced to live with me, my older son has heard Phish almost every day of his eight years of life. And apparently, this prolonged exposure prompted a neural adaptation where he can block out any and all Phish-related frequencies at will. I reached this conclusion last weekend, when we were listening to the 11/25/94 Purple Rain and he turned to me, eyes wide with alarm, and asked “What. Is. That. Sound?” 
 
 “Oh that? The drummer plays the vacuum!” I said, pouncing upon a rare moment of Phish interest and quickly calling up some photos on my computer.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d0593b54-b494-4669-a42c-81172f5fdca5_800x530.jpeg" alt="" width="800" height="530" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/found-objects/444cc3bf0d.webp" alt="" loading="lazy" width="800" height="530" /></figure>
 
 “Uhhhhh, okay,” he said, rolling his eyes, and turning back to his Legos. 
 
@@ -26,7 +35,7 @@ What follows is several remarkable, drum-less minutes, a Page/Trey conversation 
 
 Eight minutes later, Fish wanders back to the drum kit, and what follows is ten of the best minutes you’ll hear in Fall 94, a truly unique and wonderful stretch of improv. It flirts with Simple, Guyute, and Weekapaug, but is mostly driven by some fascinating Trey/Fish push-and-pull that foreshadows the style of 95, with Trey playing some uncharacteristically Tuareg-style lines (not for nothing did I compare it [on Twitter](https://twitter.com/phishcrit/status/1199347952583684097) to the [Gunn-Truscinski Duo](https://threelobed.bandcamp.com/album/ocean-parkway)). Then, in true Phish fashion, the band totally blows the dismount, which, even more than its length, might have disqualified it from *A Live One* contention. Alas.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a21af7ac-14df-4e99-a7ba-ff54ab2e8cbb_500x289.jpeg" alt="" width="500" height="289" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/found-objects/2151d32883.webp" alt="" loading="lazy" width="500" height="289" /></figure>
 
 But getting back to that strange middle section, it’s hard to imagine the final third hitting so hard without being preceded by an avant-garde diversion. It’s more than just the new tension/release effect [I described two shows back](/phishcrit/publication-bias/), it’s like a sonic palette cleanser, a very extreme exercise to get them off their primary instruments and break familiar habits. And it’s a practice that will continue to crop up in Phish history; we’re getting close to the Trey percussion kit era, Page will eventually get a real Theremin to tinker with instead of Fish’s appliance imitation, and in more recent years, there’s the Marimba Lumina and Mike’s drill. 
 

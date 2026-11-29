@@ -6,6 +6,7 @@ showDate: "1998-11-09"
 showLine: "11/9/98 – Chicago, IL – UIC Pavilion"
 city: "Chicago, IL"
 venue: "UIC Pavilion"
+tour: "Fall 1998"
 setlist:
   - set: "SET 1"
     text: "Llama, Horn, I Get a Kick Out of You, Divided Sky, Frankie Says, Dogs Stole Things, Poor Heart > Free, NICU, Bold As Love"
@@ -24,7 +25,7 @@ As [Phish was telling David Byrne](/phishcrit/we-spent-a-year-in-your-head/) abo
 
 “It may have had, in some ways, the biggest effect on us because I think we really learned the grooves. We really tried to get inside the grooves that were on the album. I know for me, personally, I took so much away from that. That sort of groove-oriented playing that we've done in the last few years. You know: *repetition*, pulling things out, putting it back, all that sort of thing, a lot of it was from learning that.”
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/3aabcda1-7c03-4b15-99d3-829f60d2b49d_1674x1236.png" alt="" width="1456" height="1075" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/go-round-in-circles/df900ede24.webp" alt="" loading="lazy" width="1360" height="1004" /></figure>
 
 I’ve been beating the drum about the role of repetition in Phish’s late-90s transformation for three years now, from [Albany](/phishcrit/more-with-less/) to [Los Angeles](/phishcrit/devil-horns-pt-2-the-hornening/) to [Worcester](/phishcrit/you-paid-us/) to [The Gorge](/phishcrit/power-trio/) to [Deer Creek](/phishcrit/dream-weavers/). Phish is, at their core, an extremely busy band, one that likes to play a lot of notes and progress through a bunch of different themes in a single song or jam. Reining in those instincts and doing more with less was the foremost challenge they gave themselves for the back half of the decade, and it paid off in generating an entirely new approach to improvisation that breathed new life into their career. 
 
@@ -36,7 +37,7 @@ Amusingly, it then lands pretty quickly on a familiar repetitive-riff theme – 
 
 I was delighted at the time to get a jam that measured up to the Bag > Ghost I missed two nights earlier, but nowadays, I’m not as enamored. It’s brief resemblance to the 8/3 Gumbo does it no favors, Trey’s well of inspired variations hitting bottom much quicker on a riff that is ever so slightly annoying[^1]. The counterpoint offered by the other three is also less compelling than that earlier jam – as I wrote in August, the SBD of that Gumbo is a revelation for how it reveals Mike’s role in the jam, but the Live Bait 10 release of this Gin doesn’t add much new detail.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/b21d4a32-6268-459d-96f5-62acae789d10_414x143.jpeg" alt="" width="414" height="143" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/go-round-in-circles/abe737271e.webp" alt="" loading="lazy" width="414" height="143" /></figure>
 
 The repetition bug comes back to bite again near the end of this show, when Trey humorously swipes Mike’s favorite C&C Music Factory tease at 12:40 in YEM[^2], then refuses to give the toy back until the bass solo at the end. It’s a shorter and punchier representative of the species, resolving into a full band fire in just a few minutes’ time. But it’s enough to confirm the continued presence of a notable Phish trend – the willingness to get stuck, to run in place, and to ride the line between aggravation and exhilaration.
 

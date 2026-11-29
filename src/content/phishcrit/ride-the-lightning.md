@@ -6,6 +6,7 @@ showDate: "1997-07-22"
 showLine: "7/22/97 – Raleigh, NC – Walnut Creek Amphitheater"
 city: "Raleigh, NC"
 venue: "Walnut Creek Amphitheater"
+tour: "Summer U.S. 1997"
 setlist:
   - set: "SET 1"
     text: "Runaway Jim -> My Soul, Water in the Sky, Stash, Bouncing Around the Room, Vultures, Bye Bye Foot, Taste"
@@ -22,11 +23,11 @@ The Raleigh ‘97 show never would happen today. The modern lightning storm poli
 
 Things were a lot more reckless in the 20th century. Phish, playing Taste and seeing 13,000 or so fans on the lawn under siege from the heavens, didn’t get the throat-slitting motion from their crew, so they just played *harder*, as you can clearly hear on the SBD or sorta see on the *Walnut Creek* DVD. Instead of sending folks back to their cars and extending the curfew, the band took a short set break and rushed back out for a second set barely an hour long. Whether it was the weather or the band’s new [get-in-and-get-out approach](/phishcrit/early-birds/) to sets, Raleigh is an unusually short show, albeit an extremely dense one – a torrential downpour instead of a long drizzle.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/290b772c-cc4c-4c29-b28d-950e5c6d89f6_1103x1500.jpeg" alt="" width="1103" height="1500" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/ride-the-lightning/a8f47eff45.webp" alt="" loading="lazy" width="1103" height="1500" /></figure>
 
 If Phish were hoping to ease back into large venues, these circumstances said otherwise. In Europe too, a storm show was unlikely to happen – they were either playing inside, or else playing to an outdoor audience so insignificant that there’d be no hesitation to cancel for weather. Their closest analogue was playing an infamously muddy edition of Glastonbury, but even then they were the first band on the first day, hardly at the peak of the weekend’s adverse conditions (and again, if they canceled, hardly anyone would’ve noticed).
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/250fe500-ba95-42a2-8e68-b495228c6cc9_1900x1267.jpeg" alt="" width="1456" height="971" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/ride-the-lightning/45e2f35066.webp" alt="" loading="lazy" width="1360" height="907" /></figure>
 
 Back in the USA, the show must go on. And Phish, as they love to do, use the environment to their advantage. After a somewhat wobbly first set that seems mostly concerned with handing out American debuts to some b-tier material – My Soul, Water in the Sky, Vultures, and Bye Bye Foot – the show ignites with that electric (sorry) Taste, one of the stars of Europe, as the storm kicks up. It’s not a song with the kind of straightforward intensity you would pick to accompany a natural fireworks display, but it does the job, particularly when Trey switches on his Leslie midway through his solo and the song *almost* cracks open.
 
@@ -38,6 +39,6 @@ But instead of being a safe fallback to what they know works, Raleigh II becomes
 
 The slow segue into Mike’s is one of Phish’s sneakiest, and the jam quickly dips into cowfunk and Trey-loop madness, before ending on a doom metal riff plus keyboard drones (is this [dungeon synth](https://daily.bandcamp.com/lists/dungeon-synth-list)?). If you want a 35-minute overture for everything to come in 1997, the dance-party euphoria and its Satanic complement, you can’t do much better than this Disease > Mike’s. Even the clumsy but satisfying segue into Simple (the opposite of the previous transition) fits a year that’s more about energy about execution. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/35c5f133-2245-4655-82a5-31ebdd602874_849x299.jpeg" alt="" width="849" height="299" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/ride-the-lightning/02b28e770b.webp" alt="" loading="lazy" width="849" height="299" /></figure>
 
 It’s a show that passes a lot of tests: Can Phish translate their European sound to a large venue? Check. Does it translate to, and maybe even thrive in, adverse weather? Also check. Can two 60-minute sets feel as satisfying as the 90-minute sets of old? Checkity check. More quickly than expected, Phish was challenged to hold fast to their 1997 approach in larger spaces and unpredictable conditions. Having proved storm-proof, the cross-Atlantic jitters were put to rest.

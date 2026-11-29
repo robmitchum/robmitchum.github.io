@@ -6,6 +6,7 @@ showDate: "1995-10-24"
 showLine: "10/24/95 – Madison, WI – Dane County Coliseum"
 city: "Madison, WI"
 venue: "Dane County Coliseum"
+tour: "Fall 1995"
 setlist:
   - set: "SET 1"
     text: "My Friend, My Friend, Paul and Silas, Taste That Surrounds, Fee -> Llama, The Horse > Silent in the Morning, Demand > Maze, Wolfman's Brother, Acoustic Army, Prince Caspian, Split Open and Melt"
@@ -22,7 +23,7 @@ Three songs into tonight’s show, a new Phish song debuts...for the third time.
 
 Taste was held back from the fleet of debuts at the [Voters for Choice benefit](/phishcrit/you-cant-hide-from-yourself/) in May, making its bow on June 7th in Boise. That first draft of the song isn’t too far off from where it would eventually end up, and the most complicated part — the bafflingly intricate instrumental where all four members are each playing in their own time signature — is already nailed down. Parke Puterbaugh, in his May 1995 visit with the band, described the hard work they were putting in.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/eef51c2e-f064-4ca2-b198-e97cd507808c_512x328.jpeg" alt="" width="512" height="328" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/alter-my-place/285b99a9ba.webp" alt="" loading="lazy" width="512" height="328" /></figure>
 
 “As they worked on ‘Taste,’ it fell to Fishman to juggle four rhythms — the three other musicians’, plus one of his own in 6/8 time. Afterward, Anastasio wandered over to the drums, excited because he thought he heard another implied counter-rhythm. He picked up a drumstick and tapped out the elusive fifth rhythm on a snare for Fishman, who attempted to incorporate it. They knew what they were aiming at but couldn’t quite nail it.”
 
@@ -36,7 +37,7 @@ Phish transmuting Latin music through their own filter is fine, but I’m more f
 
 It’s worth comparing Taste to Theme, another five-way composition (though intriguingly listed in the different order of Anastasio/Marshall/Gordon/McConnell/Fishman) that pretty much sounded fully baked right from its debut in Lowell. It’s majestic again tonight, and one could make a strong argument that Theme’s rookie year is its best year, when the song had a caustic edge that the studio recording sanded away for good. Perhaps Theme had a faster start because it’s also a collaborative song vocally, sung organically as a group instead of being yet another Trey lead or force-fed to Fish; Taste will only find stability when the verse vocals turned into a relay. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ce58dc02-24d1-426f-83c9-891de5059639_676x389.jpeg" alt="" width="676" height="389" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/alter-my-place/30a0fbb76e.webp" alt="" loading="lazy" width="676" height="389" /></figure>
 
 Or maybe the better comparison is Wolfman’s Brother, a song from the previous cycle but another group credit, *Hoist’*s only complete set (Anastasio/Marshall/Gordon/McConnell/Fishman again, if you’re keeping score). The Wolfman also shows up tonight in Madison, its last appearance for a month before being largely memory-holed again until it finally ripens in early 1997. Like all of its 94/95 performances, this one is pretty clunky, aspiring to a groove they can’t yet maintain; it’s a song that would only mature when the band’s collective improvisation caught up with their newfound collective composition.
 

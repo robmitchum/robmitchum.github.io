@@ -6,6 +6,7 @@ showDate: "1999-09-18"
 showLine: "9/18/99 – Chula Vista, CA – Coors Amphitheatre"
 city: "Chula Vista, CA"
 venue: "Coors Amphitheatre"
+tour: "Fall 1999"
 setlist:
   - set: "SET 1"
     text: "Tweezer, Roses Are Free > Wilson > Maze, Brian and Robert, Tube > Rocky Top"
@@ -22,7 +23,7 @@ I’m conscious of the fact that I’ve cast Trey as the villain of 1999, which 
 
 In 1999 and the years that follow, those qualities are still always present, they’re just sometimes misled by sloppiness, disconnected communication, and distraction. When those storm clouds occasionally clear, as they will continue to do through even the darkest days of 2.0 (or so I’m told), you can see Trey’s vision and its execution through Phish from its best angle. Annoyances turn to revelations, and what seems like ill-advised decisions start to look like they were just distorted by non-musical factors. 
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/8dd7b5c8-a194-42a1-a97a-261d6d4ec00f_1780x1218.png" alt="" width="1456" height="996" loading="lazy"><figcaption>My Bloody Valentrey</figcaption></figure>
+<figure><img src="/phishcrit/images/the-good-lieutenant/1f5fd8f224.webp" alt="" loading="lazy" width="1360" height="931" /><figcaption>My Bloody Valentrey</figcaption></figure>
 
 The band’s debut in Chula Vista is one of those moments of clarity, a reputation solidified by its 2018 soundboard release. Like [Boise](/phishcrit/to-the-throat/) – the other LivePhish selection we’ve covered so far this tour – it’s a show that makes me doubt my quarrels with the other early fall performances; as I said repeatedly this summer, [the soundboards really boost 1999 shows](/phishcrit/washed-out/) more than other eras of Phish. There’s obviously selection bias at play here – Shapiro’s not putting any duds behind the paywall – but with both shows, some of the same features that annoy me on an AUD end up thrilling me with cleaner sonics.
 
@@ -36,6 +37,6 @@ The reverse delay features heavily in his brief Wilson solo as well, and it’s 
 
 They must have so enjoyed the [Nutter Center](/phishcrit/so-stupendous/) throwback feel of that jam that it inspired Boogie On’s longest walk ever, a breakdown-filled jam which stays relatively sparse compared to the first set’s dense soundscapes. But things get bloopy again at the end of a long, semi-awkward Meatstick, and Trey’s Free solo expands upon Wilson’s as a one-man Branca symphony, probing the outer limits of how weird you can make electric rock guitar sound all by your lonesome. And while the Hood doesn’t do anything unexpected, it’s a welcome display of Trey’s more classic tone, masterfully controlled and dripping with emotion.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/64490f12-a8ca-42d1-b080-eeae293e8d3e_643x229.jpeg" alt="" width="643" height="229" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-good-lieutenant/a9d7d7e080.webp" alt="" loading="lazy" width="643" height="229" /></figure>
 
 It’s just a jaw-dropping display, a guitarist able to channel Kevin Shields and Bill Frisell one minute, Leo Nocentelli the next, then flip a switch to a note-filled tidal wave of Hendrix and Gilmour tone. Also: Rocky Top and Bouncin’. It’s Trey brimming with versatility, technique, and confidence…but with a skillset so large that it is always on the verge of eclipsing the band around him. Tonight, he corralls it enough to turn in a classic performance; other nights, when he loses hold of the reins, it’s an untamed beast that can smash up a show. In an era when Trey’s strengths and weaknesses were separated by the thinnest of barriers, the frustrating nights sometimes set up the biggest payoffs.

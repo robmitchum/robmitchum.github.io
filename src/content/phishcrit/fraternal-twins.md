@@ -6,6 +6,7 @@ showDate: "1999-09-11"
 showLine: "9/11/99 – George, WA – Gorge Amphitheatre"
 city: "George, WA"
 venue: "Gorge Amphitheatre"
+tour: "Fall 1999"
 setlist:
   - set: "SET 1"
     text: "Tube > Funky Bitch > Limb By Limb, Dogs Stole Things, Punch You in the Eye, Billy Breathes, Heavy Things, Guyute > Free"
@@ -22,7 +23,7 @@ The third show of the fall tour brought the last two major debuts of the season,
 
 Heavy Things started with a Phish-related side project too, but it wasn’t Trey’s. Debuted in early 1999 [by Tom Marshall’s band Amfibian](https://soundcloud.com/thunderburn/amfibian1999-02-03-heavy), the song was a Trey/Tom composition from the *Trampled by Lambs* days with lyrical input at various stages from Tom’s pal Scott Herman and Amfibian bassist Matt Kohut. Its progression is pretty interesting: the succinct lo-fi original could be a song by The Shins, while Amfibian’s version adds on a lengthy guitar-led jam and a couple outro sections. I’m not sure it’s “darker,” as Tom claims, but this form is much closer to a typical Phish song – the allegorical lyrics feel like something off *Rift*, the moody jam and fussy structure resembles late 80s/early 90s material.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/9ce29b1f-88cb-41bb-9b63-59a02a9980b3_834x1200.jpeg" alt="" width="834" height="1200" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/fraternal-twins/df5767e736.webp" alt="" loading="lazy" width="834" height="1200" /></figure>
 
 But Trey took the song back and remade it yet again, first with TAB in May. Russ and Tony’s thick sound was a weird fit for the chipper tune, and Trey lightened up the arrangement even further for Phish, turning it into marshmallow-soft pop right down to the saccharine “ooh-ooh-wah-ah” vocals at the end. It ends up being Phish’s most mainstream song since Sample – though more mainstream for 1979 than the rap-metal heyday of 1999 – and they’d be so confident in the new song that they’ll play it for their largest television audience ever at the end of the year.
 
@@ -32,7 +33,7 @@ Not so Sand, which has remained a Phish staple basically since this debut. It ar
 
 That this leads to the most exciting segment of the jam, with Trey snapping out of his effects pedal trance and responding with angry power chords, speaks to the differences between Phish and TAB and the potential perversity of making the former play like the latter. Before that point, there are stretches of the jam that sound like Trey – well, there’s no better way to put this – playing with himself, laying down loops and engaging with those instead of his fellow humans on stage[^1]. Only when his rhythm section goes off script does the jam leap to life.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/59aba257-1204-40e8-94ad-e7aad31bc37a_550x157.jpeg" alt="" width="550" height="157" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/fraternal-twins/542b3c2a02.webp" alt="" loading="lazy" width="550" height="157" /></figure>
 
 And once again, this approach breaks the containment of the TAB songs, influencing the band’s approach in other jams as well. Wolfman’s locks quickly into a solid acid-funk swagger driven by a very active Mike until breaking down into what starts as an ambient section and ends as Trey soloing solo. The Caspian is as grand as the gorge behind them, but Harry Hood wraps up its jam quickly and extends its length with a windmill ending strange enough to earn a shownote. The new Phish – in the form tonight of Heavy Things and Sand – continues to clash with the old Phish, and for now it’s equal parts frustrating and fascinating.
 

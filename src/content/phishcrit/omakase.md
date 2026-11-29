@@ -6,6 +6,7 @@ showDate: "1999-08-01"
 showLine: "8/1/99 – Niigata, JPN – Naeba Ski Resort"
 city: "Niigata, JPN"
 venue: "Naeba Ski Resort"
+tour: "Summer Japan 1999"
 setlist:
   - set: "SET 1"
     text: "Cities > Rift > Wilson > The Moma Dance > Divided Sky, Horn > Split Open and Melt, Poor Heart, Bouncing Around the Room > Run Like an Antelope"
@@ -26,7 +27,7 @@ An important overall point confirmed by the video is that Phish is clearly havin
 
 But Phish’s [instant chemistry](/phishcrit/small-in-japan/) with Japan leads to some well-intentioned missteps in this final show. In their eagerness to give Japanese fans the full 360° experience in just three days, Phish has to pack the final one with the signature songs they haven’t gotten to yet, regardless of flow or vibe or all the other usual reasons to pick the next tune. That creates a setlist that feels more like a checklist, and a grand finale that comes off as forced. 
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/06169a33-095e-4243-a668-56a937087be7_450x350.jpeg" alt="" width="450" height="350" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/omakase/5060e1d6e1.webp" alt="" loading="lazy" width="450" height="350" /></figure>
 
 The first half of the show is the casino buffet version of this concept, just a bunch of songs thrown together for no reason apart from novelty. But that’s often the case for first sets, so consider it another lesson in the Japanese fans’ tutorial. It’s the second set that sets unreasonable setlist expectations, containing as it does a Tweezer, a full Mike’s Groove, and a YEM. It’s the sundae bar at the end of that buffet, where it seems like a good idea to put all the candy toppings on top, ignorant of the stomach ache to come.
 
@@ -36,4 +37,4 @@ It’s the Mike’s Groove that lives up to the 7/30 innovation of “n00b setli
 
 That segment is possibly the most accurate portrayal all weekend of where Phish’s mind was truly at in Summer 1999, highlighting the disconnect of these shows from the tours that preceded and followed. It’s a reminder that the Japanese fans aren’t *really* getting the full, honest experience; with the band on their best behavior and playing the hits, the messiness – both thrilling and frustrating – of the current transitional period gets shoved into the closet. Instead, this weekend was just about throwing everything at the wall and seeing if the Japanese crowds flinched. When they didn’t, it laid the groundwork for the final great tour of the 1.0 era. 
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/12784f2d-c662-4a39-986f-f5e4a5a5dff4_1875x229.jpeg" alt="" width="1456" height="178" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/omakase/15cd991eaa.webp" alt="" loading="lazy" width="1360" height="166" /></figure>

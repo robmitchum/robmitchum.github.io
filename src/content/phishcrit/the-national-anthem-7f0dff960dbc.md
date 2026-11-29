@@ -6,6 +6,15 @@ showDate: "1994-06-22"
 showLine: "6/22/94 – Columbus, OH – Veterans Memorial Auditorium"
 city: "Columbus, OH"
 venue: "Veterans Memorial Auditorium"
+setlistSource: "phish.net"
+tour: "Summer 1994"
+setlist:
+  - set: "SET 1"
+    text: "Llama, Guelah Papyrus, Rift > Gumbo > Maze, If I Could > Scent of a Mule, Stash, Golgi Apparatus"
+  - set: "SET 2"
+    text: "Also Sprach Zarathustra > Mike's Song > Simple -> Midnight Rider -> Catapult -> Simple -> Icculus, Simple -> Mike's Song > I Am Hydrogen > Weekapaug Groove -> The Man Who Stepped Into Yesterday > Avenu Malkenu > The Man Who Stepped Into Yesterday > Digital Delay Loop Jam > Fluffhead, My Sweet One, Big Ball Jam > Jesus Just Left Chicago > Sample in a Jar"
+  - set: "ENCORE"
+    text: "Carolina, Cavern"
 substackUrl: "https://phishcrit.substack.com/p/the-national-anthem-7f0dff960dbc"
 ---
 Every four years, some of the most moving moments in the World Cup come before the games even start, when the teams line up for the playing of their national anthems. Far from the rote pre-game ceremony of American sports, the dueling anthems before a World Cup match bleed with all the emotion necessary for the proxy war of international sports. Beyond the song itself, there’s the players’ performance, belted out triumphantly, wailed with a teary eye, or muttered under breath. It’s a moment that both deepens stereotypes and enriches them, offering more insight into a team (and nation’s) character than the hours and pages of pre-game analysis.

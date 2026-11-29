@@ -6,6 +6,7 @@ showDate: "1996-10-19"
 showLine: "10/19/96 – Buffalo, NY – Marine Midland Arena"
 city: "Buffalo, NY"
 venue: "Marine Midland Arena"
+tour: "Fall 1996"
 setlist:
   - set: "SET 1"
     text: "My Friend, My Friend, Rift, Free, Esther > Llama, Gumbo, Down with Disease > Prince Caspian > Frankenstein"
@@ -19,7 +20,7 @@ Well, we made it four shows into Fall 96, but I can’t resist any more: It’s 
 
 Trey added his new toy back in Summer 1995, and given its controversial reputation, I fully expected to write an entire post about it at some point during that year’s coverage. But to my surprise, it never really got under my skin, staying restricted to a handful of songs (Free, Simple, YEM) and usually accompanied by some delightful drone loops controlled by an auxiliary set of foot pedals. I finally filed my mild complaints in mid-November, but only as part of a four-pack [airing of grievances](/phishcrit/complaint-hotline/).
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7a803e3c-b5a1-4122-88c1-e5695d8bf5e0_450x300.jpeg" alt="" width="450" height="300" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/tip-tapped-out/392f2caa70.webp" alt="" loading="lazy" width="450" height="300" /></figure>
 
 At the time, I acknowledged that Trey’s intentions were pure, even if the results were repetitive and often unsatisfying. The mini-kit was an act of self-sacrifice to get other band members to step up, a nut Phish had never quite cracked due both to Trey’s instinctual aggression and the natural leading role of the guitarist in most rock bands. Its addition was the most directly observable evidence of the band’s mission in 95-96 to find a new, more democratic approach, the unlocking of which would facilitate 1997’s new heights. 
 
@@ -29,7 +30,7 @@ Tonight’s appearance is particularly egregious, as Trey dives into the Disease
 
 It’s an unsparingly harsh illustration of the improvisational power dynamics in Phish circa 1996. Page and Mike’s strengths still lie in adding color and subtle nudges to the ideas originating from Trey; when given the spotlight, they’re not yet assertive enough to blaze new trails. On the percussion end, Fishman doesn’t need the help, and may even resent Trey’s offer — much of the drama of 1995 came from the two sparring on tempo, and here’s an even more intimate violation of his personal space. We’ll return to it later this year when more capable percussionists temporarily join the band, but I hardly ever think it works when Fish is forced to play with other drummers…his prodigious talents always sounds shackled, to my ears, even as recently as last month’s TAB shows. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f49c3ce2-0e00-4d8b-b205-25925b7b5bf7_518x296.jpeg" alt="" width="518" height="296" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/tip-tapped-out/6d63a14391.webp" alt="" loading="lazy" width="518" height="296" /></figure>
 
 Still, they just keep trying, and honestly, it makes sense, because it could have worked. New pieces of gear have often prompted leaps forward in Phish’s evolution, from Page’s grand piano in 1993, Trey’s digital delay loop in 1994, and Mike’s Modulus in 1997 to Page’s new synthesizer tones in 2017 and Trey’s new guitar in 2021. But they are also sometimes cul de sacs — the Marimba Lumina and Trey’s Echoplex pedal are recent examples, while Trey’s keyboard in 1999 falls somewhere in between inspiration and distraction. 
 

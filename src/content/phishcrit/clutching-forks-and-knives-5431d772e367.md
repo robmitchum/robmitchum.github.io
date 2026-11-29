@@ -6,13 +6,22 @@ showDate: "1994-10-07"
 showLine: "10/7/94 – Bethlehem, PA – Stabler Arena"
 city: "Bethlehem, PA"
 venue: "Stabler Arena"
+setlistSource: "phish.net"
+tour: "Fall 1994"
+setlist:
+  - set: "SET 1"
+    text: "My Friend, My Friend, Julius, Glide, Poor Heart, Divided Sky, Guelah Papyrus, Stash, Guyute, Golgi Apparatus"
+  - set: "SET 2"
+    text: "Maze, The Horse > Silent in the Morning, Reba, Wilson > Scent of a Mule, Tweezer, Lifeboy, My Sweet One > Tweezer Reprise"
+  - set: "ENCORE"
+    text: "Foreplay/Long Time, Cavern"
 substackUrl: "https://phishcrit.substack.com/p/clutching-forks-and-knives-5431d772e367"
 ---
 The first show of Phish’s 1994 was full of debuts — five total, including Fish’s take on “I Wanna Be Like You.” That flurry of first-timers was largely a matter of housekeeping, as the band added several songs to the repertoire that were recorded for Hoist before their first live performance. But it had also been three months since their last show; seven if you don’t count the NYE run as a proper tour. As prolific as Phish were at this stage, the Flynn Theatre show let loose the backlog and clued fans in on their headspace during their months off the road.
 
 Fall tour picks up just shy of three months since summer tour’s finish at Sugarbush, leaving the band with far less time to generate fresh material. The break was a fairly quiet one, with Trey’s wedding, a few Bad Hat dates, and a couple Burlington sit-ins as the only documented events. And with recording plans focused on the long-awaited live album, there wasn’t much of a push for songwriting. Thus, 10/7/94 at Lehigh University, despite Trey’s early-show promise of new songs, only unboxes two: an original they had been [tinkering with in soundchecks since at least Summer ’93](http://phish.com/tours/dates/sun-1993-07-18-i-c-light-amphitheater/), and a fairly unusual cover.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8a462fde-7990-414a-b696-2ab56c312f2f_2816x2112.jpeg" alt="" width="1100" height="825" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/clutching-forks-and-knives-5431d772e367/cd76a9babf.webp" alt="" loading="lazy" width="1360" height="1020" /></figure>
 
 That said, the debuts of Guyute and the bluegrassed Foreplay/Long Time are an excellent appetizer for the tour to come. If April 4th’s introduction of Mule, Disease, If I Could, and Wolfman’s Brother signaled a shift towards more traditional songwriting, Guyute was reassurance that they could still write radio-unfriendly proggy epics. If Fish’s new Jungle Book song was the usual novelty vacuum showcase, the rearrangement of Boston’s FM radio staple was…well, still a novelty, but a new, more promising style of live gimmickry.
 

@@ -6,6 +6,7 @@ showDate: "1997-02-22"
 showLine: "2/22/97 – Rome, ITA – Teatro Olimpico"
 city: "Rome, ITA"
 venue: "Teatro Olimpico"
+tour: "Winter Europe 1997"
 setlist:
   - set: "SET 1"
     text: "Walfredo, Also Sprach Zarathustra > Funky Bitch, Theme From the Bottom > NICU > When the Circus Comes, Talk, Split Open and Melt, I Didn't Know, Character Zero"
@@ -19,7 +20,7 @@ As I am very much not a musicologist, I’m wary of making any technical claims 
 
 But there’s a jamming shift in 1997 that I wish I had better language for. Generally, I’m not talking about the funk jams, though they are certainly a component. It’s more about the overall structure of a jam, the path that it follows and the strategies they use. Because I have a very strong (and obvious) late 90s bias, it feels like we are moving closer to what my brain perceives as “correct” Phish improvisation. But then it’s all the more noticeable when, in shows like this one, it’s not there.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1319aea8-a299-46e3-9730-3ea35518e595_1600x1071.jpeg" alt="" width="1456" height="975" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/tension-at-the-border/655e12540c.webp" alt="" loading="lazy" width="1360" height="910" /></figure>
 
 Roughly speaking, I think you can lump most early 90s Phish jamming into two buckets: the slow build and the tension-release. The first category is the bread and butter of almost every jamband, a steady chord progression that builds from quiet to loud, from serene to intense, providing a big crowd-pleasing climax. Primal Phish songs such as Slave, Hood, Reba, and Antelope were built around precisely this payoff, with a few Phish-y quirks or a proggy introduction thrown in to keep it interesting. 
 
@@ -31,7 +32,7 @@ Those are the qualities I associate with Fall 97 and the years beyond, jams that
 
 Thus far in Winter 1997, only the Disease > Carini of 2/17 has reached that high standard. Other jams have found fresh sonic territory, but haven’t yet reached the point of stringing those together — even the surprising first-set jams of yesterday’s show were largely built around one theme, with some brief interludes. If there’s been an improvisational theme for this tour, it’s been more around quiet, early ambient zones like last night’s Swept Away intro or tonight’s Hood, a minimalist sound that makes sense in these smaller venues.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/cdc33e1c-4f3f-4ae5-8ced-b9945de51d7f_654x592.jpeg" alt="" width="654" height="592" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/tension-at-the-border/9672a1d840.webp" alt="" loading="lazy" width="654" height="592" /></figure>
 
 But tonight’s main jamming approach is a throwback: the ol’ tension-release trick. It appears first in Split Open and Melt, another favorite tension-release vehicle where the tension is often delivered through the disappearance and reappearance of the three-note motif that marks the end of each cycle. Here, they never fully lose the grip on that structure, but there’s an exciting break near the end (11:15 ish) where the key changes ever so slightly, injecting some added danger just when it seems to be wrapping up.
 

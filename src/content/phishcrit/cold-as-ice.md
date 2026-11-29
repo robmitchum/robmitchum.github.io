@@ -6,6 +6,7 @@ showDate: "1996-10-16"
 showLine: "10/16/96 – Lake Placid, NY – Olympic Center"
 city: "Lake Placid, NY"
 venue: "Olympic Center"
+tour: "Fall 1996"
 setlist:
   - set: "SET 1"
     text: "Cars Trucks Buses, Down with Disease, Wilson > Buried Alive > Poor Heart, Billy Breathes, Mound > Sample in a Jar, It's Ice, The Horse > Silent in the Morning, Character Zero"
@@ -19,7 +20,7 @@ Was it all just a dream? The coronation at Madison Square Garden, the studio exp
 
 Hold up, I’m not going to spend the next two months piling on a tour that — apart from a couple historic shows, including possibly the most important decision of their entire career — is generally ignored by all the most completist Phish listeners. But fair or no, the circumstances of this show demand a direct 1995-to-1996 comparison, and that head-to-head is a bloodbath. Consider it an opportunity to get it all out of my system right at the starting line, so we can spend the remainder of the tour looking for fresher angles. 1996 defenders, we’ll see you back here tomorrow.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/54818dec-bcd0-48aa-ace6-71b7087a853b_1024x675.jpeg" alt="" width="1024" height="675" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/cold-as-ice/2dd81e36ba.webp" alt="" loading="lazy" width="1024" height="675" /></figure>
 
 Part of the unfairness of this 95 vs. 96 matchup is because 10/16/96 is that particular rarity in Phish’s live history: a record release show. It wasn’t billed as such, to my knowledge, but *Billy Breathes* came out the day before, which the band acknowledges by playing a whopping 9 of 13 tracks from their new album. The only songs left out of this wrap party are the already-familiar warhorses of Free and Theme, the acoustic-only Talk, and the brief interstitial Bliss, which wouldn’t get a live debut for another 22 years. Otherwise, the band is eager to break the seal (or that sparkly CD anti-theft sticker that required a blowtorch to remove cleanly) on their latest release, to the overall detriment of the show’s flow.
 
@@ -31,7 +32,7 @@ These struggles will last the entire fall tour, and the density of *Billy Breath
 
 That Simple is by far the most interesting song of the night, foreshadowing that it will be one of the top-tier jam vehicles for the rest of the year. But a large span of its 16 minutes are spent with Trey on his percussion kit, with Page switching between organ and piano to try to keep it afloat, unconvincingly. It’s an example of the mini-kit as momentum-killer, and more broadly, of Trey’s well-meaning but wrong-footed attempt at forcing band democracy. That it occurs just two weeks before the Halloween that would finally set that mission on the right track is all the more frustrating.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8ac6b8fb-db0e-4f2a-87d8-a2bc23692876_507x298.jpeg" alt="" width="507" height="298" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/cold-as-ice/b80de4d548.webp" alt="" loading="lazy" width="507" height="298" /></figure>
 
 Overall, the most jarring change when jumping straight from Lake Placid ‘95 to ‘96 is the lost sense of confidence. The triumph of December 1995 is a unique Phish peak, in that it’s not really fueled by a new experimental direction or creative breakthrough. Instead, it’s Phish at its most fully realized, playing with absolute belief in themselves and a swagger that pours out of the speakers, even 25 years later. Those ‘95 Lake Placid shows might be a step back from the highs of the month, but the energy of the room still crackles, while ‘96 just sounds…sleepy.
 

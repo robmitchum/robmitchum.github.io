@@ -6,6 +6,7 @@ showDate: "1998-11-25"
 showLine: "11/25/98 – Albany, NY – Pepsi Arena"
 city: "Albany, NY"
 venue: "Pepsi Arena"
+tour: "Fall 1998"
 setlist:
   - set: "SET 1"
     text: "Punch You in the Eye > My Soul, Roggae, AC/DC Bag > Lifeboy, David Bowie, Sleep, Driver, Good Times Bad Times"
@@ -22,7 +23,7 @@ Since the [Cincinnati](/phishcrit/five-way/) post, I have been informed that the
 
 In 1997 and 1998, Phish performed their own version of this ritual as they briefly tried to make a Thanksgiving weekend in Worcester into a traditional fall tour stop. Those three-night runs rode the wave of post-holiday relief, producing some very *interesting* shows that we’ve [grappled](/phishcrit/worcester-weirdos/) [with](/phishcrit/go-long/) [before](/phishcrit/you-paid-us/) and will get to soon. But it also positioned Phish in their Northeastern U.S. homebase for the week before Thanksgiving, putting them in familiar venues like the [Hartford Civic Center](/phishcrit/time-zone/) and The Knick on Turkey Day Eve.
 
-<figure><a href="https://nysmusic.com/2021/11/25/phish-goes-under-the-covers-in-albany-november-25-1998/"><img src="https://substack-post-media.s3.amazonaws.com/public/images/e7adce30-8cfe-4818-9cc5-84c0f78d828e_2048x1373.webp" alt="" width="1456" height="976" loading="lazy"></a><figcaption>Photo from <a href="https://nysmusic.com/2021/11/25/phish-goes-under-the-covers-in-albany-november-25-1998/">NYSMusic</a></figcaption></figure>
+<figure><a href="https://nysmusic.com/2021/11/25/phish-goes-under-the-covers-in-albany-november-25-1998/"><img src="/phishcrit/images/play-it-backwards/140a139840.webp" alt="" loading="lazy" width="1360" height="912" /></a><figcaption>Photo from <a href="https://nysmusic.com/2021/11/25/phish-goes-under-the-covers-in-albany-november-25-1998/">NYSMusic</a></figcaption></figure>
 
 Hartford ‘97 is a quiet ripper in the middle of Phish’s most famous tour, one of the few shows from that epochal month that hasn’t been touched by Shapiro’s benevolent hand yet. But Albany ‘98 feels like a reflection of that uneasy nostalgia I associate with this calendar date. It’s a show that is very focused on the past, with only two *Story of the Ghost* songs – remember when this tour was about new album promotion, like three weeks ago? – and the centerpiece jams coming in Bowie and YEM, two golden oldies. 
 
@@ -30,7 +31,7 @@ There’s also a feeling of stasis in the improvisation, amidst a tour that felt
 
 But in other corners of the show lie some clues to the future. Ironically, they come from a “backwards” effect: a Trey pedal that somehow mimics the sound of the reversed tape loops popular in late 60s rock. Someone in the comments will have to explain what it is exactly; I’m not a gearhead that’s up to the task. In his [2021 rig tour](https://youtu.be/kZKjKaQdW9w?si=M88HOnBVYXgO58dk&t=1200), Trey describes it as his “reverse” pedal, and [fan discussions](https://forum.phish.net/forum/show/1377755538#page=1) declare it a “reverse delay” – I’ll take their word for it.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/bef469a2-0b05-4b01-9288-0fc1b26425d7_838x296.jpeg" alt="" width="838" height="296" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/play-it-backwards/e2a5d3a8c4.webp" alt="" loading="lazy" width="838" height="296" /></figure>
 
 What I do know is that the effect will be a signature sound for 1999 (think the First Tube solo), and that it’s all over this show. It’s subtly there in the Bowie, the surprisingly vivid GTBT[^1], and parts of the 2001 jam, and especially present in Drowned, Caspian, and Llama. I’m sure there are earlier examples of the effect in other Fall 98 shows – it’s particularly notable in the space jam out of Lonesome Cowboy Bill on Halloween – but Albany is the show where it moves into the inner circle of Trey’s favorite pedals. 
 

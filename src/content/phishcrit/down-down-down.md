@@ -6,6 +6,15 @@ showDate: "1994-11-14"
 showLine: "11/14/94 – Grand Rapids, MI – DeVos Hall"
 city: "Grand Rapids, MI"
 venue: "DeVos Hall"
+setlistSource: "phish.net"
+tour: "Fall 1994"
+setlist:
+  - set: "SET 1"
+    text: "My Friend, My Friend, Scent of a Mule, Guelah Papyrus, Split Open and Melt, Bouncing Around the Room, The Landlady, Maze, Lawn Boy > Cavern"
+  - set: "SET 2"
+    text: "Peaches en Regalia > David Bowie, Yerushalayim Shel Zahav > Slave to the Traffic Light, Poor Heart > Julius, The Old Home Place, Nellie Kane, Sweet Adeline, You Enjoy Myself"
+  - set: "ENCORE"
+    text: "Golgi Apparatus"
 substackUrl: "https://phishcrit.substack.com/p/down-down-down"
 ---
 In doing some research, I stumbled upon an interview by the great Steve Silberman with Trey from the end of this tour, helpfully reposted by [Jambase](https://www.jambase.com/article/phish-trey-anastasio-interview-fall-1994-steve-silberman) last year. It’s a goldmine — you’ll probably be seeing it a lot here in the next month — because Trey is surprisingly candid about the tour they just played and how they hope to capture it on next year’s *A Live One*. For today’s post about the show at DeVos (ugh) Hall, one segment jumped out at me:
@@ -18,7 +27,7 @@ In doing some research, I stumbled upon an interview by the great Steve Silberma
 
 I love when members of the band cite specific performances that they enjoyed, but I’m even more interested when they mention one that they *weren’t* happy with; for a recent example, I’m fascinated by Mike’s ambivalence towards the “jam-filled” night of the Baker’s Dozen. Trey throwing an entire song under the bus, at least for this specific tour, is really intriguing, even more so given that it’s Melt, one of my favorite Phish songs to analyze. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a7e3583e-d2a7-4242-9672-198455385685_1088x555.jpeg" alt="" width="1088" height="555" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/down-down-down/ec52f0825e.webp" alt="" loading="lazy" width="1088" height="555" /></figure>
 
 Melt is a wild beast, and certain eras of Phish have struggled to tame it. It has a wider floor-to-ceiling range than most Phish jam vehicles, which, for all but the sloppiest eras, are competent and well-played at worst. Conversely, Melt, with its unusual rhythmic meter, has the highest chance of going completely wrong if the band is not at its sharpest and most communicative. In 3.0, it’s especially high-risk, high-reward, as the band has often struggled to stay tethered to its backbone while still exploring its potential for deep, dark jamming.
 
@@ -34,7 +43,7 @@ There’s no Tweezer in this show, but there is an absolutely massive, relentles
 
 Tension/release jams might be the oldest Phish trick in the book, but this Bowie takes it to a ridiculous extreme. Once the Bowie jam kicks off, there’s a ceaseless 9 minutes of atonal aggression, with the band trading various shards of anti-melodies and rolling the volume knob back and forth. In the 14th minute, the tension finally breaks...for 30 seconds, then it snaps right back to terror, eventually dropping out to silence so that the crowd can (spontaneously? Or [following band instructions](https://phish.com/tours/dates/mon-1994-11-14-devos-hall/)?) conduct a satanic ritual of solemn woos and claps. It’s a dress rehearsal for 12/29’s legendary haunted-house version, complete with a segment of creepy whistling before finally raging its way back into the sunlight. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5ca319d7-c1b1-464e-8d43-358de38edcb9_346x196.jpeg" alt="" width="346" height="196" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/down-down-down/67f0d56986.webp" alt="" loading="lazy" width="346" height="196" /></figure>
 
 What Tweezer and Bowie share is a much less fussy jam structure. Tweezer is barely a song at all, it’s just a riff that spills out into funky territory, loosely pointed at a dying-battery ending that was easily jettisoned when it proved no longer necessary. Bowie has much more going on before and after the jam, but the improvisational lines between are faintly drawn, little more than a starting key, a preference for the hi-hat, and an ultimate destination that lets Trey go The Full Van Halen. 
 

@@ -6,6 +6,7 @@ showDate: "1996-07-03"
 showLine: "7/3/96 – Trento, ITA – Stadio Briamasco"
 city: "Trento, ITA"
 venue: "Stadio Briamasco"
+tour: "Summer Europe 1996"
 setlist:
   - set: "SET 1"
     text: "Runaway Jim, Stash, Sparkle > Taste -> Llama"
@@ -18,13 +19,13 @@ In the summer of 1992, Phish got their first chance to go abroad, opening six sh
 
 “There’s a feeling we always talk about,” Trey told NPR in 1994. “When we went out with Santana, he had brought up this thing about The Hose...where the music is like water rushing through and as a musician your function is really like that of a hose. And well, his thing is that the audience is a sea of flowers, you know, and you’re watering the audience. But the concept of music going through you, that you’re not actually creating it, that what you’re doing is...the best thing you can do is get out of the way.”
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d1ce066e-cbfe-444f-a115-318c3d49dbb3_998x441.jpeg" alt="" width="998" height="441" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/lets-tune-it-up-and-play-some-music/c73a1999ca.webp" alt="" loading="lazy" width="998" height="441" /></figure>
 
 Four years later, Phish were once again opening for the guitar legend’s band, for their second excursion through the Old World. Over a busy July, Phish would open a dozen Santana concerts, play a multi-band Belgian festival with a funny name, and book five normal two-set shows in England, Holland, Italy, and Germany. It was an extremely tentative toe-dip into a new market, spent largely in the shadow of another artist, serving up 45-minute tasting samples of their music. Still, in a time where Phish was scouting for their next move, another run with their mentor might have seemed like a good source of inspiration.
 
 However, there was now a different power dynamic to this reunion. Later in 1996, when Phish will be selling out Madison Square Garden, The Spectrum, and The FleetCenter, Santana will be on Phish’s 93/94 circuit of more modest venues such as The Greek, The Sun Dome, and The Beacon. The year before, Phish had finally found record store success with *A Live One*, while Santana hadn’t seen a record go gold since before his opening act was formed. Of course Phish didn’t have (and never will have) a “Black Magic Woman” or “Oye Como Va” radio staple, but in 1996, Carlos Santana was still three years ahead of the massive cross-genre hit *Supernatural*, which would give his career an improbable second wind with a younger generation of fans.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/eb19c134-0769-4392-ad48-dbdc75d13532_450x294.jpeg" alt="" width="450" height="294" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/lets-tune-it-up-and-play-some-music/64adf96c41.webp" alt="" loading="lazy" width="450" height="294" /></figure>
 
 Where Santana still heavily outranked Phish in 1996 was international clout; by the time they linked up in Europe, the headliners had already played that year in Colombia, Brazil, Australia, Malaysia, Singapore, Thailand, The Philippines, and Korea. Their stage show is a polished, melting-pot crowd-pleaser, but it also doesn’t settle for the easy state-fair greatest-hits route. Sure, there’s the obligatory Black Magic Woman > Gypsy Queen > Oye Como Va medley in the middle, but there are also hints of Santana’s fusion phase (tonight’s show opens with a brief “In A Silent Way” jam), new age sermonizing (“Open up your heart and let it come into your house...I’m talking about making friends with angels”), and slightly Vegas-y — dare I say, “smooth” — Latin pop.
 

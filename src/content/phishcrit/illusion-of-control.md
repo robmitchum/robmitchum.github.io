@@ -6,6 +6,15 @@ showDate: "1994-11-22"
 showLine: "11/22/94 – Columbia, MO – Jesse Auditorium, University of Missouri"
 city: "Columbia, MO"
 venue: "Jesse Auditorium, University of Missouri"
+setlistSource: "phish.net"
+tour: "Fall 1994"
+setlist:
+  - set: "SET 1"
+    text: "Buried Alive > Poor Heart > Horn > Foam, Guyute, I Didn't Know, Bouncing Around the Room > Down with Disease, Sweet Adeline"
+  - set: "SET 2"
+    text: "Funky Bitch -> Jam -> Yerushalayim Shel Zahav, Cry Baby Cry > The Curtain > Blackbird, Runaway Jim -> Big Black Furry Creature from Mars, I'm Blue, I'm Lonesome, Little Tiny Butter Biscuits, My Long Journey Home, Harry Hood, Highway to Hell"
+  - set: "ENCORE"
+    text: "The Lizards"
 substackUrl: "https://phishcrit.substack.com/p/illusion-of-control"
 ---
 One of the most exciting things about Phish, I’d argue, is not knowing when and where the next big jam is coming from. Sure, there’s always going to be the big reliable jam vehicles, but the most intoxicating and addiction-feeding jams are those that arrive out of nowhere, when you least expect it. The Alpine Valley Ruby Waves is only the latest example, over a half-hour of deep improv sprouting from a new song that had only hinted at this potential previously. It was fascinating to hear Trey admit on the Long May They Run podcast that the band was just as surprised as we were when Ruby Waves broke out — they had actually planned to take Mercury for a long walk, he said, but the jam found them one song later.
@@ -27,7 +36,7 @@ I don’t use “addiction” lightly, as the Phish experience can overlap prett
 
 With the exception of the penny slots (Phish is an expensive habit), the rest are all uncomfortably on the nose: the compulsion to see every show you can, the superstition that if I wear my lucky shirt it means the band will play an all-timer, the unpredictability masquerading as a system that can be cracked (“Never miss a Sunday show!”), the FOMO, the, er, flashing lights. But it’s mostly the neurobiological stimulus of the unpredictable reward, and its scary ability to inspire compulsive behavior, that Phish shows and games of chance share in common. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/33845788-755b-4317-85e8-a7483884b024_1266x800.jpeg" alt="" width="1100" height="695" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/illusion-of-control/1fbb6c3040.webp" alt="" loading="lazy" width="1266" height="800" /></figure>
 
 That’s where surprise jams come in. We take this anything-can-happen rule for granted today, but in the early 90s, it hadn’t yet been added to the Phish quiver. Even for most of 1994, the setlists follow a pretty regular structure, with many songs earmarked exclusively for the first or second set and jams appearing reliably in designated positions and following familiar paths. As those jams started to get weirder and longer, they still were largely contained within the usual suspects: Tweezer and Bowie, most often, with the occasional expanded Stash or Mike’s or YEM or Antelope. 
 
@@ -41,7 +50,7 @@ And it’s always been so. I was flipping through The Phish Book the other night
 
 > We don’t play Tweezer as much as we did a few years ago, when we were consciously trying to stretch our jams out. Tweezer lent itself to that very well. We didn’t intend to make the Bangor Tweezer \[11/2/94\] half an hour long. On the other hand, there have been David Bowies where we said, “Let’s see how far we can stretch it out.” It takes a conscious effort sometimes, since we were inclined to play ten- or fifteen-minute Bowies and not take that *extra* ten or fifteen minutes. Once in Dallas \[5/7/94\] we decided to play Tweezer for the whole set, which was probably the beginning of our whole extended-song thing. But a lot of those jams weren’t very good in the end. When we were choosing material for *A Live One*, I’d hear these Bowies, Tweezers, and Antelopes and think, “That’s a good moment there, but man, the next five minutes kind of drags.”
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/11888470-9efd-4bc7-bb4e-27d48302f870_232x411.jpeg" alt="" width="232" height="411" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/illusion-of-control/d7e6da12e4.webp" alt="" loading="lazy" width="232" height="411" /></figure>
 
 Pre-planned or otherwise, I should stress that the 11/22/94 Funky Bitch is not just long and unexpected, it’s *good*. Like really, really good. The transition to the jam (at 6:50 on [the full-show SBD release of 11/22/94](https://open.spotify.com/album/5JgfD1A3lWR2vNyWJ3zfRo?si=aty11R41TauwJJgNkgO6Vg), which regathers Funky Bitch and Columbia Jam into one long track) is laughably deliberate; there’s a pretty abrupt key change, some rare-for-94 Page clavinet, and a Trey riff that sounds, perhaps not coincidentally, a little bit like Tweezer. But from there, unlike the academic, ADD path of the Bangor Tweezer or the Ann Arbor Simple, the jam feels organic and cohesive. It might not have the patience and rhythmic continuity of later Phish improv, but ideas are given the time they need to bloom and evolve, instead of changing course every couple minutes like a shot clock is going off. Particularly modern are the prolonged, ambient-tinged recoveries from near-silence at roughly 13:50 and 22:00, two moments where the band could’ve easily off-ramped into a new song and safer ground, but they chose the scenic route instead.
 

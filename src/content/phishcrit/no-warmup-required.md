@@ -6,6 +6,7 @@ showDate: "1997-02-21"
 showLine: "2/21/97 – Florence, ITA – Tenax"
 city: "Florence, ITA"
 venue: "Tenax"
+tour: "Winter Europe 1997"
 setlist:
   - set: "SET 1"
     text: "My Soul, Foam, Down with Disease > The Lizards, Crosseyed and Painless, You Enjoy Myself"
@@ -19,7 +20,7 @@ Every night, another piece of the puzzle clicks into place. Tonight’s advance 
 
 It’s not like Phish had never played a jammy first set before this show, but it’s still a rare enough occurrence to raise an eyebrow. But by the end of this fabled year, it will be almost commonplace for the band to come roaring out of the gate, no songy warm up necessary. It’s yet another sign that Phish is leaving the habits of old behind, this time in the meta sense of how they structure their entire evening of music. For years, Phish operated under the assumption that at least a portion of the night’s audience was seeing them for the first time, and the first set was often organized to ease those rookies into the pool. Now, even in the unconquered lands of Europe, they’re suddenly willing to throw everyone straight into the deep end.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d04e31e9-85c1-4951-9417-44d94c66ba51_946x630.jpeg" alt="" width="946" height="630" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/no-warmup-required/3ba33b5602.webp" alt="" loading="lazy" width="946" height="630" /></figure>
 
 It brings up one of my favorite Phish questions to ponder, that of intent vs. instinct. Did Phish consciously decide to suddenly start jamming early in the first set, or did they stumble into it? Certainly, song choice suggests the former. Disease, called in the third slot, has been steadily blooming into an improv powerhouse, with its most recent version in Amsterdam traversing deep waters. Crosseyed, in its four appearances to date, has yet to fail on pushing the band into new territory. And YEM had to be played tonight, a dozen years after Trey and Fish wrote it busking in the streets of Firenze, but it didn’t have to cap off a first set already full of long tracks.
 
@@ -27,7 +28,7 @@ But there are no guarantees in Phish. Disease has spent more of its young life a
 
 So it’s a delight that all three songs turn up in compelling, unhurried versions. Disease rages for a while, but Trey hits his eternal “Under Pressure” lick around 8 minutes, unlocking a multi-faceted second half of the jam: a calm passage followed by an itchy foreshadowing of Talking Heads, tied in a bow with a smooth return to the closing riff. Crosseyed features further loop experiments with a bit of tasteful synth woven in, though the potential is capped by mini-kit sections where Trey cosplays Perazzo instead of Belew. YEM is the most standard of the three, but given extra zip from its local relevance; the crowd dutifully whoops at every mention of the host city, while Fish mutters “this is a dream come true.” There’s not much flow to speak of between these songs — with a pleasant Lizards tucked in the middle — but it’s still a weighty first frame.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b448431c-fd75-459a-aefa-e43ac20f0d5b_782x445.jpeg" alt="" width="782" height="445" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/no-warmup-required/2fc85e69c5.webp" alt="" loading="lazy" width="782" height="445" /></figure>
 
 That unusual run of show also knocks the second half off-kilter. Antelope’s intense build doesn’t end in its usual rug-pull, but instead tips over into a heavy metal arrangement of Wilson that, according to rec.music.phish reports, inspired the rare sight of moshing at a Phish show. After that delirium, the setlist feels like it’s trying to restore the natural balance of the night, with a run of songs that feel more like a first set than a second. Going hard from the get-go is one thing, but playing two sets full of open-jamming risk is still either out of reach or farther than they are willing to go.
 

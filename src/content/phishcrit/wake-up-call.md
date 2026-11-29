@@ -6,6 +6,7 @@ showDate: "2000-06-28"
 showLine: "6/28/00 – Holmdel, NJ – PNC Bank Arts Center"
 city: "Holmdel, NJ"
 venue: "PNC Bank Arts Center"
+tour: "Summer U.S. 2000"
 setlist:
   - set: "SET 1"
     text: "Chalk Dust Torture, The Sloth, Taste, Bathtub Gin, Piper, If I Could"
@@ -26,12 +27,12 @@ After playing some of the worst solos I’ve ever heard him play in Raleigh, Tre
 
 But when they drop into a typically 2000-style overdriven Piper for the fifth song of the night, I start to worry about an overcorrection. You don’t want to squander the fruits of a rare mid-tour, three-day break right away, right? When they abruptly end the set after yet another gorgeous solo in If I Could, it seems like they might have already emptied the tank.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/f6c467a9-c607-4d27-8a26-d58fed0c7428_1200x1600.avif" alt="" width="1200" height="1600" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/wake-up-call/56bba966ee.webp" alt="" loading="lazy" width="1200" height="1600" /></figure>
 
 Thankfully, it’s a feint, or possibly some form of bathroom emergency (we’ve all been there). They come back out at top speed, and the Disease > Hood segment feels like they’re trying to speedrun a full set’s narrative arc in just 30 minutes. Disease – precisely the song they would play to celebrate a hiatus decision, just sayin’ – blazes brightly, before Hood eases off, thanks to some glowstick hijinks forcing Trey to take a deep breath.
 
 And unlike set one, they find additional places to take their foot off the gas. The mellower Jibboo is a lightly jammy breather, When The Circus Comes a moment of introspection. After a menacing Mike’s Song with a well-placed pause, I love the use of Albuquerque as an alternative to Hydrogen – it’s an especially quiet, frail version, a mood twist set up brilliantly by the intensity of the preceding jam and the first false ending. It brings the energy down so low, even the band doesn’t catch on right away when Trey starts playing Weekapaug, leaving him playing the rhythm part in isolation for 20 seconds – it sounds startlingly similar to the Doobie Brothers. It all leaves enough in reserve for a top-notch First Tube in the encore, though tacking on Loving Cup as well has me fretting again about load management.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/c87d14c0-9a3b-4b40-9383-5c56cb3c294d_440x149.jpeg" alt="" width="440" height="149" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/wake-up-call/476e3be045.webp" alt="" loading="lazy" width="440" height="149" /></figure>
 
 It’s a terrific show, set up for success by how deflated the last one felt. But it also unabashedly uses energy to paper over some of the band’s ongoing challenges. There’s not a lick of Japan flavor in this show, no new or recent vintage songs breaking out into new maturity, no summer festival they’re building towards. A crowd-pleasing setlist and a whole lot of musical pyrotechnics is enough for Phish to bust an early-tour slump, but not a sustainable strategy for a tour that still has three weeks to go. It’s a marathon after all, even if you sometimes need a sprint to shake off the cobwebs.

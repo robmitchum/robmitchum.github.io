@@ -13,13 +13,13 @@ Phish’s acoustic experiments of Fall 1998 seemed to die a quick death. After t
 
 Yet the acoustic set didn’t die, it just changed workplaces. When Trey announced his first solo jaunt, there was much speculation over whether he would play Phish songs or not. And the answer turned out to be “sort of” – music from his day job would indeed appear, but in the novel context of a nightly solo acoustic set. After [a test run at Higher Ground](https://phish.net/setlists/trey-anastasio-february-15-1999-higher-ground-winooski-vt-usa.html), Trey ended up alone at the microphone for 45-60 minutes each night, providing his own opening act appetizer to the TAB power trio main course.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/439f3faa-6fa7-4d99-8d26-d6a0ed882526_2173x1223.png" alt="" width="1456" height="819" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/open-mic/d5aac71bf8.webp" alt="" loading="lazy" width="1360" height="765" /></figure>
 
 As far as I can tell, Trey had simply never done this before, unless there are some early open-mic nights missed in the phish.net setlist archives. Trey’s side projects, to this point, found him submerging his ego even deeper into a musical collective – he yielded bandleader duties to Jamie Masefield in Jazz Mandolin Project and Bad Hat, and was just one of many prominent voices in his own [Surrender to the Air project](/phishcrit/there-are-other-worlds/). Even with Phish, where he has always been the undisputed leader, he’s as inconspicuous about it as possible, best symbolized by the classic four-across stage arrangement.
 
 But the inaugural TAB tour was about Trey stepping front and center and trying on some new roles. And for the acoustic sets, that role was one that’s usually routine for the figurehead of a successful rock band, but one that nevertheless feels awkward and alien in the context of Phish. Here, for the first time, was Trey as singer-songwriter. 
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/0ef82627-98ad-4779-9b71-bf937d394ad2_167x302.jpeg" alt="" width="167" height="302" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/open-mic/d42a342e78.webp" alt="" loading="lazy" width="167" height="302" /></figure>
 
 On paper, it’s weird that this would be weird: after all, Trey is the guy that sings and writes the vast majority of songs for Phish. But the concept of a “singer-songwriter” is almost antithetical to what makes Phish great. Part of that is the nature of the songs in Phish’s core catalog, which often feel composed in the classical/prog sense instead of strummed into being by a folk troubadour. But it also relates to the role of “songs” themselves in Phish’s performances, where they are often the starting point instead of the end goal. Most fans want to hear Tweezer because of what comes after the song part, not for the song itself. Suffice to say, that’s not how it is for most musical artists.
 
@@ -27,7 +27,7 @@ However, that view is definitely a fan’s perspective – maybe even my own par
 
 The smaller venues of TAB’s 1999 tour afforded Trey the opportunity to underline that shift. In addition to debuting a batch of folksy material, he can also strip down well-known Phish songs to their most basic arrangement. It’s a chance to highlight how his songwriting approach has evolved as well as to cast the old songs in a new light – not just familiar melodies to occupy our time until the jams, but compositions that can stand their own ground. 
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/c8cf13b0-a0e3-42fa-962e-789e1ed50dae_2167x1232.png" alt="" width="1456" height="828" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/open-mic/fa57375e18.webp" alt="" loading="lazy" width="1360" height="773" /></figure>
 
 The setlists of May ‘99 are dominated by the new stuff, with 5 of the 7 most played songs in the acoustic sets making their maiden voyage. And most of these songs definitely conform to a type: simple structures, pastoral imagery, titles with “in the” or “on the” in the middle[^1]. Some (Mountains in the Mist, Snowflakes in the Sand, Kissed By Mist) feel a bit too much like Trey consciously squeezing himself into a rootsy folk singer archetype; there’s even a political/topical song in Kissed By Mist, dedicated each night it’s played to tree-dwelling ecological activist Julia Butterfly Hill. 
 
@@ -37,7 +37,7 @@ This time through the tour, I was more drawn to Name, a mostly-forgotten song sq
 
 In fact, I would’ve liked to hear more in that Fahey/Basho/Bull vein from him in these shows, particularly as a way to improvise solo within more established songs. But Trey takes another tack when he pulls from the Phish catalog, one that he’s stuck with to this day and that I’m much less enthusiastic about. Night one in Ann Arbor sets the precedent with Possum and Bouncin’, which both provided opportunities for the audience ([me included](/phishcrit/my-trey-story/)) to fill in the missing vocal parts. But this gimmick also encouraged Trey’s worst crowd-pleasing impulses, and most of the acoustic Phish choices for the rest of the tour would encourage these sing-alongs instead of more creative or unanticipated rearrangements.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/2b5fe78a-6171-4669-bf9c-7943ef5b4813_960x580.jpeg" alt="" width="960" height="580" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/open-mic/405657db27.webp" alt="" loading="lazy" width="960" height="580" /></figure>
 
 More interesting are the little mini-suites that pop up in Chicago and Asheville, neat PYITE > Jim and Roggae > TMWSIY pairings that feel like Trey going wherever his wandering mind takes him. It’s an advantage of playing solo instead of in an ensemble, but one that is used far too sparingly. I also really enjoy the performances of Billy Breathes, not just for the novelty effect of Trey playing piano but because the instrument switch isolates the song’s fascinating harmonics, highlighting subtleties that go unheard in a full-band arrangement and arena acoustics.
 

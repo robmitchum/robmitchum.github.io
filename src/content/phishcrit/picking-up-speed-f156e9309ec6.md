@@ -6,6 +6,15 @@ showDate: "1994-06-30"
 showLine: "6/30/94 – Richmond, VA – Classic Amphitheater"
 city: "Richmond, VA"
 venue: "Classic Amphitheater"
+setlistSource: "phish.net"
+tour: "Summer 1994"
+setlist:
+  - set: "SET 1"
+    text: "Down with Disease > Gumbo > Rift, Guelah Papyrus, Split Open and Melt, Glide > Scent of a Mule, Bouncing Around the Room, Frankenstein"
+  - set: "SET 2"
+    text: "Wilson -> Maze, You Enjoy Myself -> Yerushalayim Shel Zahav -> You Enjoy Myself, Sparkle > Axilla (Part II), Harpua -> Kung -> Harpua > Honky Tonk Women > Harpua, Run Like an Antelope, Hold Your Head Up > Love You > Hold Your Head Up, Chalk Dust Torture"
+  - set: "ENCORE"
+    text: "Sleeping Monkey > Poor Heart"
 substackUrl: "https://phishcrit.substack.com/p/picking-up-speed-f156e9309ec6"
 ---
 When Phish gets really hot, the fanbase awards its highest honor: speaking not of great individual shows or runs, but labeling an entire month as a career highlight. The Hall of Fame goes August ‘93, December ‘95, and December ‘97, pages of the calendar where you can pick any show and find something magical. Even in the contentious world of Phish fandom, you’d have to be seriously trolling to suggest that these three months are anything less than the band at their very best.

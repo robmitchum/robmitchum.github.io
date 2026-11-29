@@ -6,6 +6,7 @@ showDate: "2000-09-24"
 showLine: "9/24/00 – Minneapolis, MN – Target Center"
 city: "Minneapolis, MN"
 venue: "Target Center"
+tour: "Fall 2000"
 setlist:
   - set: "SET 1"
     text: "Mellow Mood, Chalk Dust Torture, Back at the Chicken Shack, Sparkle, The Sloth, Divided Sky, Roggae, First Tube > Punch You in the Eye > Sample in a Jar"
@@ -22,7 +23,7 @@ If the axiom about Phish [always killing it in minor-league hockey arenas](/phis
 
 That said, they don’t immediately take the prescription set by another Mellow Mood opener. The first set is them turning a big dial that says “energy” and constantly looking back at the audience for approval, chasing the Marley with Chalkdust and the Jimmy Smith with Sparkle and Sloth. Then they settle in for the stargazing of Divided Sky and Roggae…before playing a closing trio of set openers like someone revving a hot rod through a pastoral scene.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/8b888ca5-9800-4cc3-946e-31a35fe6d0f6_570x760.webp" alt="" width="570" height="760" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/temperature-drop/c749624641.webp" alt="" loading="lazy" width="570" height="760" /></figure>
 
 Fortunately, the urge to defibrillate is out of their system for the second set, which opens with one of the tour’s finest jams in Cities. The song pours itself out into a drowsy funk jam, the slow-ride tempo and restraint leaving enough oxygen for all four band members to contribute and avoid [factionalization](/phishcrit/discord-and-rhyme/). In the 8th minute, there’s another crowd clap-along – man, they’ve been a scourge all tour – but it ultimately works to the jam’s benefit, as Fish mischievously moves off the beat he’d been riding from the start and opens up a new phase.
 
@@ -34,7 +35,7 @@ It picks up a little steam to dock with Free, but cranks the recliner back again
 
 The two threads combine for the big Sunday treat: the first Cool It Down since [the](/phishcrit/formerly-the-warlocks/) *[Loaded](/phishcrit/formerly-the-warlocks/)* [Halloween set](/phishcrit/formerly-the-warlocks/). That year’s album cover has the reputation of being the jammiest, but tonight’s VU selection gets three further minutes beyond its maiden voyage. First, it puts Trey in a slinky mood, interpolating “Spooky” and “San-Ho-Zay” within a few measures. Then, it eases back into another chillout jam, this time a little more grounded in Lower East Side chic, strutting on a bed of Rhodes and a dark groove.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/0ef51f87-d3d2-430a-828f-fa52394c514c_564x259.jpeg" alt="" width="564" height="259" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/temperature-drop/b627ae33a4.webp" alt="" loading="lazy" width="564" height="259" /></figure>
 
 Both the Cities and the Cool It Down are startling in their nonchalance, at a time when the mood around the band and the scene can best be described as frenzied. Phish tours tend to have a narrative arc, and they’re usually working towards or away from some big event. But the deadline of the hiatus isn’t like a Halloween show or a festival, and the build-up of energy feels less healthy, organic. That they could still open a release valve and get a little goofy and loose at the end of the tour’s third weekend is a familiar relief, a welcome sign that the Phish rule of law wasn’t entirely breaking down by the end of their first era.
 

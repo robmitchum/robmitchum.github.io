@@ -6,6 +6,7 @@ showDate: "1996-10-31"
 showLine: "10/31/96 – Atlanta, GA – The Omni"
 city: "Atlanta, GA"
 venue: "The Omni"
+tour: "Fall 1996"
 setlist:
   - set: "SET 1"
     text: "Sanity > Highway to Hell > Down with Disease > You Enjoy Myself, Prince Caspian > Reba, Colonel Forbin's Ascent > Fly Famous Mockingbird > Character Zero, The Star Spangled Banner"
@@ -23,7 +24,7 @@ Every band, no matter how hard it tries to be an equal democracy, has a leader. 
 
 Phish, from the very beginning, made all the right noise about being a band of equals. But Trey Anastasio was quite obviously the head of state — he wrote and sang almost all of the songs, crafted the band’s setlists, did most of the talking onstage, conducted the band as his orchestra interpreting his vision of a rock band with equal comfort in sophisticated composition and open improvisation. Trey is the most benevolent dictator possible, always eager to share the spotlight and credit with his bandmates. But there’s no debate over who called the shots for Phish from 1983 until today, and who holds the ultimate veto power.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ca73d849-49ad-475a-8ae6-85a90f6ec42a_1200x741.jpeg" alt="" width="1200" height="741" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-great-weave/21ede123a1.webp" alt="" loading="lazy" width="1200" height="741" /></figure>
 
 For Phish’s first phase, this hierarchy worked out just fine. I’m not aware of any band drama over their first fifteen years or so, apart from the very early departure of Jeff Holdsworth, and even that seemed like a him problem, not a them problem. With their success steadily growing, the path of least resistance would have been the status quo, keeping Trey alone at the helm, following the same trajectory that assembled a cult of personality around Jerry Garcia. 
 
@@ -31,7 +32,7 @@ Phish didn’t want to do that. Not out of some Behind The Music clash of egos, 
 
 1996 was a crossroads. Phish could carry on as they always had, with Trey not quite a frontman, but also not quite a band of true equals. Or they could keep hammering away at a more communal approach, even if it wasn’t yet working. Their indecisiveness and frustration left the year feeling unusually flat, an unwelcome interruption to the asymptotic path of the decade so far. If the democratization of Phish was going to work, they needed to find the secret formula fast; the alternative was stasis, at best, and dissolution, at worst. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1d32064c-a6cd-4203-8032-4c5865638e2d_600x948.jpeg" alt="" width="600" height="948" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-great-weave/1505b369d4.webp" alt="" loading="lazy" width="600" height="948" /></figure>
 
 ## II. Hi, I’ve Got A Tape I Want To Play
 
@@ -41,13 +42,13 @@ On *Remain in Light*, Talking Heads pushed against this narrative. Instead of By
 
 *The ideal, as Byrne put it, was that "in sacrificing our egos for mutual cooperation, we got something - dare I say it? - spiritual... This kind of spirituality is joyous and ecstatic and yet it's serious." A utopian paradigm.*
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e781e0b6-2682-430d-951a-e0314c182cf1_1674x1227.png" alt="" width="1456" height="1067" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-great-weave/bd761420fe.webp" alt="" loading="lazy" width="1360" height="997" /></figure>
 
 The legalities were [controversial](https://thequietus.com/articles/29028-talking-heads-remain-in-light-review-anniversary) — compositions were later credited to “David Byrne, Brian Eno, and Talking Heads,” to the irritation of drummer Chris Frantz and bassist Tina Weymouth — and the process did little to break the momentum of Byrne’s auteurship walling him off from Talking Heads. But the results were magnificent, a post-punk milestone and a perennial greatest-album-of-all-time-list resident. It’s the rare departure project that both succeeded in its artistic intent and produced a hit: “Once in a Lifetime,” a worthy contender for the defining Talking Heads song. The subsequent *Speaking in Tongues* and *Stop Making Sense* may have been the high water mark for the Heads’ commercial success, but *Remain in Light* remains their masterpiece.
 
 Forty-one years later, it’s still an astonishing album, and the quality that leaps out of the speakers is how selfless it is. Every track is a machine constructed from microscopic instrumental gears: itchy guitar, horn stabs, cyclical bass, cut-up text, percussion hits, synthesizer squiggles. It’s Borg-like; there’s no telling where the individual ends and the collective begins. But like everything in nature, the album is also subject to entropy — its groove gets slower and slower, looser and looser, until it divides and dissolves into pure noise. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e5fdefc9-75e1-418f-808d-03a197832aaf_600x352.png" alt="" width="600" height="352" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-great-weave/847de8a62b.webp" alt="" loading="lazy" width="600" height="352" /></figure>
 
 ## III. One Step Ahead of Yourself
 
@@ -63,13 +64,13 @@ All that enthusiasm pays off in the second set, the only Halloween cover costume
 
 They’re out of their comfort zone and loving it. Trey is finally free to play rhythm guitar for an extended period, except when he’s called up on to recreate Adrian Belew’s deranged guitar and synth-guitar solos, unleashing every guitar pedal trick he’s learned over the last two years and sounding totally unlike himself. Mike is forced into playing repeating lines instead of wandering Lesh-style between rhythm and melody. Page leans on synthesizer and clavinet tones more than ever before. Fishman describes the experience as “Drumming and Singing at the Same Time 101,” and it’s low-key the band’s best vocal performance possibly ever (one of the things they [tell David Byrne in 1998](https://www.youtube.com/watch?v=MqSWpMT-RVo) is that it got them all singing more, using “vocals as percussion instruments”). Perazzo’s percussion is essential, but the guest horns also kill it, particularly Gary Gazaway’s replication of Jon Hassell’s echo-dripping trumpet sound.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/680bb203-d833-4c05-ba10-aa6d5c406d94_600x353.png" alt="" width="600" height="353" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-great-weave/6e444f1a4b.webp" alt="" loading="lazy" width="600" height="353" /></figure>
 
 It’s foolish to think that Phish improved up on the original LP, but instead of rote mimicry, they created a new, parallel version that excels on its own terms. The Talking Heads own live performances, as heard on *The Name of This Band is Talking Heads* or the famous [1980 Rome bootleg](https://www.youtube.com/watch?v=GwWW742T0Wc), focused on the first five songs, played out of order and also rendered somewhat more sinister than on the record. It’s not an obvious album to play front-to-back live, with its descending BPM and a last third that is heavy on atmosphere, nearly spoken word. 
 
 Phish not only tastefully extended some of the songs but also organized them into more of a continuous suite; there’s really only one pause, before “Once In A Lifetime.” The first half is played even faster than the Heads’ versions — closer to the sweaty delirium of *Stop Making Sense* than the darker Rome ‘80. They also spruced up the darkness of side B with some conceptual hijinks, putting Mike in an easy chair (and Trey on bass!) for “Seen and Not Seen,” turning “The Overload” into live musique concrete meets Einstürzende Neubauten with the help of crew members on power tools. It’s the most relistenable Phish Halloween cover by a country mile.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fb237dd7-5985-4a38-b6a0-b0bcb748a4d2_600x352.png" alt="" width="600" height="352" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-great-weave/3c290c559f.webp" alt="" loading="lazy" width="600" height="352" /></figure>
 
 ## IV. Some of You People Just About Missed It
 
@@ -85,7 +86,7 @@ Despite the common wisdom that Hallowen 96 directly begat the cowfunk sound of 1
 
 Halloween ‘96 proved to Phish that they could do *that*, but also that it was going to take a much deeper makeover than they’d ever attempted before. The Phish catalog of originals wasn’t really set up for this kind of groove-based playing; you’re not going to be able to apply the lessons of “The Great Curve” to, say, “Horn” or “Lizards.” Tellingly, the third set of 10/31/96 doesn’t really carry over any of the themes of the cover set, despite Perazzo’s presence — only the last couple minutes of Simple sound of a piece with the musical triumph they had just achieved. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d56101d9-8996-4a19-991b-947c3cc7abdf_1253x447.jpeg" alt="" width="1253" height="447" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-great-weave/38153dab4b.webp" alt="" loading="lazy" width="1253" height="447" /></figure>
 
 Translating the ethos of *Remain in Light* into their own language was going to require new material (*Story of The Ghost* was largely written and recorded using the same procedure), the temporary shelving of old favorites, and a gamble that Phish fans would go along for the ride after mostly scratching their heads on Halloween. It also meant attempting a disruption of that natural order of bands, a true leader-less structure, a near impossible balance that the Talking Heads couldn’t even maintain for the entire recording of *Remain in Light*, never mind afterwards. To make the 1996 Halloween costume a guidepost instead of an anomaly, Phish would have to do what many bands tried and failed: to become a true foursome, a parliament of equals, a selfless tapestry.
 

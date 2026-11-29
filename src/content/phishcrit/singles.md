@@ -6,6 +6,7 @@ showDate: "1996-11-24"
 showLine: "11/24/96 – Portland, OR – Memorial Coliseum"
 city: "Portland, OR"
 venue: "Memorial Coliseum"
+tour: "Fall 1996"
 setlist:
   - set: "SET 1"
     text: "Poor Heart > AC/DC Bag > All Things Reconsidered, Bouncing Around the Room > Reba, Character Zero, Strange Design > Taste, I Didn't Know, Sample in a Jar, Run Like an Antelope"
@@ -19,7 +20,7 @@ A few people have asked me whether it’s been difficult to write about 1996, as
 
 But then there’s shows like this one, which I’ve listened through twice and…I’ve got nothing. It’s not that it’s a bad show, it’s perfectly fine. It’s just that it doesn’t do anything that I haven’t already written about this year. The most ear-catching moment is the 5-minute roar of noise that starts the second set, a long, drum-less 2001 intro reassuring that [the Memphis version](/phishcrit/unit-shifter/) wasn’t a flash in the pan. The deepest bustout is *Billy Breathes* leftover Strange Design at 19 shows, there’s another fine (very fast) Reba and YEM. Trey introduces Fish as Morton Charlton Heston for the 50th time and references The Beatles’ “Because” for some secret reason. It’s a Phish show.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c4c87d69-786c-4771-9b2b-fc79a7c0b594_1100x628.png" alt="" width="1100" height="628" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/singles/95336c9c5b.webp" alt="" loading="lazy" width="1100" height="628" /></figure>
 
 The troubling thing is that it’s merely a Phish show this late in the tour. We’re in the final two weeks of Fall ‘96, roughly the equivalent of [Albany ‘95](/phishcrit/more-with-less/) and The Spectrum shows in ‘97. Almost always, the band warms up as tours go on, and shows benefit from the sum of playing three hours together for weeks plus dipping deeper into the songbook plus a general late-tour slap-happiness. After some promising signs in the midwest, none of these factors really show up on the west coast run at the end of this tour, apart from the wackiness at the closer in Vegas. 
 
@@ -29,7 +30,7 @@ Because I’m me, I have a theory about why. Take a look at the 1996 Fall Tour i
 
 …
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e8b99409-c64b-46da-ac7b-de9e232dc5c7_450x350.jpeg" alt="" width="450" height="350" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/singles/fab993e6da.webp" alt="" loading="lazy" width="450" height="350" /></figure>
 
 …
 
@@ -41,6 +42,6 @@ The migratory pattern stems from another phenomenon I’ve mentioned a couple of
 
 That’s a noble cause, but it may have hurt the band in the long run. Multi-night stands have many benefits: the band and crew get a night and day without travel before the show, setlists get more creative to reward repeat attendees, and there’s the opportunity for multi-show narratives to emerge over four or six or eight sets. When the band keeps moving, it’s starting from scratch in each new location; great for the people showing up for just that night, less ideal for those following the entire tour, either in person or via tape. Under those circumstances, the fact that this show — 2001 jam aside — could’ve been played anywhere and anytime on this tour doesn’t seem so strange.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/daa88283-bab4-474b-8add-89c06c948ede_600x349.jpeg" alt="" width="600" height="349" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/singles/3d57376b6a.webp" alt="" loading="lazy" width="600" height="349" /></figure>
 
 Circumstantially, I don’t think the band was into this kind of itinerary either. They’ll never play another tour like this one again; 1997 starts the trend of two- or three-night stands at places such as The Gorge, the Worcester Centrum, and Hampton — regular stops forevermore. It’s the beginning of Phish’s long transition into a destination band, asking fans from various regions to gather at a handful of favorite spots rather than trying to blanket the U.S. (and dabble in Canada). Commercially, squeezing the map down to a handful of favorite venues might not be the best move; it’s hard to pick up casual fans if long-distance travel is a prerequisite for most of the country. But creatively, it works to everyone’s benefit. A rested band is a happy band, and a happy band means happy fans.

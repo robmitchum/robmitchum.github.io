@@ -6,6 +6,7 @@ showDate: "1997-02-28"
 showLine: "2/28/97 – Berlin, GER – Huxley’s Neue Welt"
 city: "Berlin, GER"
 venue: "Huxley’s Neue Welt"
+tour: "Winter Europe 1997"
 setlist:
   - set: "SET 1"
     text: "Carini, Paul and Silas > My Soul, Cars Trucks Buses, Peaches en Regalia > Stash, Swept Away > Steep > Ya Mar, Character Zero"
@@ -22,7 +23,7 @@ Longtime readers have probably noticed that I’m in a much better mood so far t
 
 That said, there are a couple minor faults starting to reveal themselves as this tour reaches its final weekend, some valid reasons why this winter European tour usually stands in the shadow of its summer cousin. We’ve heard [one breakthrough show](/phishcrit/extended-trailer/), and we’re on the eve of another, but the shows in between still record a band in transition. They’re trying lots of new stuff, which is good, but like any productive brainstorming session, not everything works right away. And on a relative off night like this one, a curiously short show in Berlin, those misfires stand out just a little bit more.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/159a4d76-fb06-49f8-a2d2-1d5504f5afae_600x408.jpeg" alt="" width="600" height="408" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/lemon-recipes/e979974b58.webp" alt="" loading="lazy" width="600" height="408" /></figure>
 
 One flaw I’ve already sort of covered: the [shrinking songlist](/phishcrit/forced-retirement/), which isn’t yet officially codified but is already showing some early effects. It’s most noticeable right now in some songs that are finding an unusually heavy rotation — maybe excusable given that the band is often playing in entirely different countries from show to show, but a little annoying for a listening project. I already moaned about My Soul’s persistence, but there has also been disproportionate amounts of *Billy Breathes* tracks such as Zero (7x), Waste (7x), Caspian (5x), and Taste (5x). Helpfully, most of these songs have taken a step forward — Caspian has developed an almost Coil-like Page outro, and Taste remains a joy each time out — but that’s still a lot of newish album promo. 
 
@@ -32,6 +33,6 @@ The other element that feels slightly off as this tour unfolds is one that doesn
 
 Type-A Trey made sure they played MFMF again, properly this time, in the very next show, but the do-over still showed some cracks in Phish’s perfectionism. That’s a trend that would only intensify over the next months and years of Phish, until “no one comes to see us hit the changes” became something of a new band philosophy. Up to a point, I don’t think this was a negative shift; any consequences of loosening up for their composed sections was far outweighed by the benefits to their improvisational approach. But in early ‘97, it sounds like they hadn’t quite yet come to terms with that trade-off, after so many years of making sure they almost always nailed the music as written on the page.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5fe89a7c-3fcf-41c0-9876-58e89d1a6d46_594x501.jpeg" alt="" width="594" height="501" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/lemon-recipes/dcc2d4e980.webp" alt="" loading="lazy" width="594" height="501" /></figure>
 
 From both of these small struggles, the band made lemonade. Not enough jam vehicles to go around? Let’s write some new ones! No longer meeting the high-bar performance standards of old? Well maybe those priorities needed changing anyway, and maybe the band needed to stop analyzing itself altogether and just let it go. What sounded like flaws at the beginning of the year would go on to produce some of its most durable strengths by the end.

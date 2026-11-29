@@ -6,6 +6,15 @@ showDate: "1994-07-05"
 showLine: "7/5/94 – Ottawa, ON – Congress Centre"
 city: "Ottawa, ON"
 venue: "Congress Centre"
+setlistSource: "phish.net"
+tour: "Summer 1994"
+setlist:
+  - set: "SET 1"
+    text: "Rift, Sample in a Jar, The Curtain > Letter to Jimmy Page > If I Could, Uncle Pen, Stash, Esther > Down with Disease, Sweet Adeline"
+  - set: "SET 2"
+    text: "Punch You in the Eye > Sparkle > Bathtub Gin > Lifeboy, Cities > You Enjoy Myself, The Great Gig in the Sky > Hold Your Head Up, Ginseng Sullivan, My Sweet One, Amazing Grace, Golgi Apparatus"
+  - set: "ENCORE"
+    text: "Good Times Bad Times"
 substackUrl: "https://phishcrit.substack.com/p/find-yourself-b33b08bbc5ec"
 ---
 Think of Ottawa. Capital city. Cold. Cold in the wintertime. Look over there! Canadian Parliament. It’s right on the river. The Ottawa River.

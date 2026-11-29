@@ -6,6 +6,7 @@ showDate: "2000-09-17"
 showLine: "9/17/00 – Columbia, MD – Merriweather Post Pavilion"
 city: "Columbia, MD"
 venue: "Merriweather Post Pavilion"
+tour: "Fall 2000"
 setlist:
   - set: "SET 1"
     text: "Guyute, Back on the Train, Bathtub Gin, Limb By Limb, The Moma Dance, Lawn Boy, Fluffhead, The Curtain With > Chalk Dust Torture"
@@ -22,7 +23,7 @@ September is a real mixed bag for me. On one hand, the weather is usually dippin
 
 I don’t know the allergy status of the members of Phish – maybe I’ll ask them in an interview someday – but I think they’re equally susceptible to September sickness. Isn’t Trey a bit froggy on most of those Dick’s Labor Day weekend runs? And I’ve [written before](/phishcrit/indian-summer/) about how September is a weird in-betweener month for Phish, in an awkward position that’s not quite summer, not quite fall. Y’all know I don’t like to use drugs as an explanation, but maybe part of their autumn equinox disorientation is a Benadryl or Sudafed haze?
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/d30b5f03-a12e-4472-b2a1-22813d2dcea6_560x315.png" alt="" width="560" height="315" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/through-the-fog/e222165cd6.webp" alt="" loading="lazy" width="560" height="315" /></figure>
 
 It may be the fact that I’m in one of those very hazes right now, but tonight’s stop in Merriweather Post Pavilion resonates with my September state of mind. With an assist from a bleary-eared AUD, it’s a show where Phish feels just a little bit out of it, though not really in a bad way. Instead of fighting against the fog, the band mostly leans into it, which inspires some unusual jams as well as jams in unusual places. No wonder it’s the fall 2000 show most plundered by Kevin Shapiro; selections from it have appeared on three different compilations, despite stiff competition from Merriweather history.
 
@@ -40,4 +41,4 @@ The same could be said for the one about mango deformities, which breaks contain
 
 It’s Phish back in the sonic laboratory of Japan, creating the kind of avant-garde music that nobody else would dare in a suburban Maryland shed. And if the band [confessed](/phishcrit/unfinished-business/) to that Far Eastern tour’s experiments being at least partially substance-driven, I’m willing to give antihistamines and pseudoephedrine their speculative due for this one. Maybe I’m just desperately projecting for allergy-sufferer representation, but whatever the cause, it’s a show that perfectly captures that (congested) late summer feeling.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/d98c41d7-b8b1-42be-af3a-dfa3c47ae89b_1024x458.jpeg" alt="" width="1024" height="458" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/through-the-fog/9fae7673de.webp" alt="" loading="lazy" width="1024" height="458" /></figure>

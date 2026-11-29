@@ -6,13 +6,22 @@ showDate: "1995-06-24"
 showLine: "6/24/95 – Philadelphia, PA – The Mann Center for the Performing Arts"
 city: "Philadelphia, PA"
 venue: "The Mann Center for the Performing Arts"
+setlistSource: "phish.net"
+tour: "Summer 1995"
+setlist:
+  - set: "SET 1"
+    text: "Fee > Rift, Spock's Brain, Julius, Glide, Mound, Stash, The Horse > Silent in the Morning, The Squirming Coil"
+  - set: "SET 2"
+    text: "Also Sprach Zarathustra > Halley's Comet > David Bowie, Lifeboy, Suzy Greenberg, Harry Hood, Acoustic Army, Sweet Adeline, Golgi Apparatus"
+  - set: "ENCORE"
+    text: "Bold As Love"
 substackUrl: "https://phishcrit.substack.com/p/four-man-acoustical-jam"
 ---
 There are those who would say that the song of Summer 95 was David Bowie, and others who would argue for Tweezer, or a representative from the new batch of songs that would go on to form the core of *Billy Breathes*. But in terms of frequency, all of these songs sit in the shadow of four men on stools, strumming acoustic guitars. Acoustic Army was the most-played song of the tour, played 12 times in 22 shows — more than Taste (10), Theme (9), or Free (7). It would remain at a fairly high frequency in the fall/winter, appearing in 15 of 54 shows, before vanishing entirely after 12/8, the rare case of a heavily-played Phish song entirely confined to a single calendar year. 
 
 Furthermore, Acoustic Army often turned up near pivotal moments of Summer 95 shows, in its usual late second set slot. It’s the first song played after both the Mud Island and Finger Lakes Tweezers, it chases hearty versions of You Enjoy Myself at Deer Creek and Jones Beach, and tonight, in the first of two shows at The Mann, it follows up a very pretty Harry Hood. After the sensory overload of these massive jams, Phish veers to the other extreme: a mellow, sometimes barely audible instrumental piece for four guitars, played nearly shoulder-to-shoulder at center stage. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/856748b0-ac7d-4626-af45-4176ea41e4a7_450x350.jpeg" alt="" width="450" height="350" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/four-man-acoustical-jam/acdde2e307.webp" alt="" loading="lazy" width="450" height="350" /></figure>
 
 On a tour that is mostly maximalist, Acoustic Army is counterintuitive. But it has clear roots in older Phish provocations, most obviously the barbershop songs, but also the bluegrass mini-sets of 1994, Fishman’s very occasional solo performances of his composition Faht (basically a visual gag, Man in Dress Plays Folk Guitar), or even farther back to “And So To Bed” from *The White Tape*. It combines a lot of the band’s favorite gags: playing very quietly in very large venues, forcing a partying crowd to listen closely, and even deploying a false ending to expose the noobs who cheer too early. 
 
@@ -28,7 +37,7 @@ That eight-handedness also reflects the band’s increased emphasis in 1995 on d
 
 Acoustic Army is just the first formalist step in this direction; later in 1995, it will be joined by Keyboard Cavalry (aka Keyboard Kavalry aka Keyboard Army), with all four members playing a piece of Page’s rig. Fall 1995 will also bring the first phish.net-official “Rotation Jam” of four total in the mid-90s, when the band trades places with, er, variable results. Still later comes Walfredo and Rock A William, songs (in the loosest sense) written for some of those alternative configurations. Finally, they’ll discover that the funk genre can have the same equalizing effect with much more palatable sounds, and the experiment takes off from there.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/557c734e-038e-45cb-a2ab-200eeaa346de_718x297.jpeg" alt="" width="718" height="297" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/four-man-acoustical-jam/9464d111a3.webp" alt="" loading="lazy" width="718" height="297" /></figure>
 
 There’s a third angle to Acoustic Army that I hadn’t considered until the [Deer Creek Dinner and a Movie](/phishcrit/primary-sources/) and its concurrent Twitter discussion. After jamband provocateur Thoughts on the Dead [called out Phish](https://twitter.com/ThoughtsOnGD/status/1273091347793285120) for the rock band cliche of acoustic-song-on-stools, he and Jesse Jarnow [engaged in some light banter](https://twitter.com/bourgwick/status/1273094529038585857) about the sincerity of the song and setup. Having previously encountered only the audio, it honestly had never occurred to me that Acoustic Army was anything but earnest, especially given that its winking, alliterative name was supposedly bestowed by the fans, not Phish themselves. 
 

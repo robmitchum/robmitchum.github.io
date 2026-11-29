@@ -6,6 +6,7 @@ showDate: "1995-12-09"
 showLine: "12/9/95 – Albany, NY – Knickerbocker Arena"
 city: "Albany, NY"
 venue: "Knickerbocker Arena"
+tour: "Fall 1995"
 setlist:
   - set: "SET 1"
     text: "Maze, Theme From the Bottom > NICU > The Sloth > Rift, Bouncing Around the Room, Free, Billy Breathes, Dog Faced Boy, Chalk Dust Torture"
@@ -22,7 +23,7 @@ Here’s a question for the Phish final exam: Is December 1995 so great because 
 
 I am, of course, referring to how the use of the Beavis and Butthead keychain predicted Page’s incorporation of samples into the Thrilling Chilling Sounds of the Haunted House and Kasvot Vaxt material.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/70f970d1-15bd-4e86-8561-295f2ad1154f_1171x802.jpeg" alt="" width="1171" height="802" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/more-with-less/683b116d1e.webp" alt="" loading="lazy" width="1171" height="802" /></figure>
 
 OK, not really. Tonight’s You Enjoy Myself is indisputably one of the most important jams in Phish history; you can question whether it’s one of the best and whether it is over/under/properly-rated, but not its significance in the overall evolution of the band. Played in the middle of one career peak, it somehow predicts the next, bending time and space to straddle both 95 and 97 in one 34-minute slice. There’s also a silent jam and sound effects, because Phish.
 
@@ -34,7 +35,7 @@ But for all the well-regarded moments in 12/1, 12/2, and 12/5, it’s possible t
 
 So the workshopping in Niagara Falls very well could have been an attempt to return to those priorities, which paid off right away in that fantastic show and its multiple breathtaking jams. Or consider the [12/8 Tweezer](/phishcrit/ju-ju-eyeball/) in comparison to its 12/2 predecessor, the former a much more relaxed, if still heavy, stroll through a number of different hard rock riffs instead of just the escalation of one idea to its breaking point. The throttle is definitely back from the first weekend of the month, allowing more room for improvisation to breathe and for all four members to contribute to the overall fabric. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1de4259b-e570-41f6-99b7-d32b6293a04d_740x390.png" alt="" width="740" height="390" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/more-with-less/1807335c85.webp" alt="" loading="lazy" width="740" height="390" /></figure>
 
 That culminates in the Albany YEM, a jam which, to be honest, saves a show that is a little lackluster otherwise. A huge snowstorm made outside conditions frightful — everyone I know who was at this show has a story about nearly totaling their car on the way to the Knick — and Phish was likely looking at a pretty empty arena when they hit the stage. So the first set is fun and loud but none too deep, and the second also takes a little time to build up speed, passing through another solid Timber and the aforementioned B&B hijinks. 
 
@@ -44,7 +45,7 @@ There’s something very Dead-y about it, it has to be said, akin to the ecstati
 
 It’s not minimalist by any stretch, but it’s so solid and so focused that the smallest little changes feel huge; the little lick Trey plays at 17:12 sounds immense after he has played with such subtlety for the preceding five minutes, as does the darting pattern he fires up 30 seconds later and gradually embellishes until he moves to his kit at 20:30. It’s already so democratic that the guitar break isn’t really necessary, but the groove has so much momentum by that point that the instrument switch doesn’t even rattle it, you just get unfiltered Mike and Page until Trey hops off his drums and right back into the central riff; he’ll do it again after the silent jam, tying the whole improvisation together nicely. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6f0f43d6-033e-4d20-b29d-386c5bd25de0_320x190.jpeg" alt="" width="320" height="190" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/more-with-less/8abf6c7f18.webp" alt="" loading="lazy" width="320" height="190" /></figure>
 
 On [12/5](/phishcrit/just-light-it-up/), I talked about how surprisingly straightforward Fall 95 jams are, rarely modulating off the typical key for a song’s jam and staying within those bounds even as it fluctuates in intensity or tempo or dissonance. What’s remarkable about the Albany YEM is that it holds all of those variables constant, just letting the funk-rock percolate and find its own path, without forcing it in any direction. That restraint, not Trey on his wah pedal, is what makes it sounds so prophetic for what Phish will do over the next five years, a dedication — not always successful! — to letting the music play them instead of the other way around. So like I hinted at in the beginning, the Albany YEM is all of the above: the natural culmination of the full-band interaction in the great Fall YEMs that preceded it, and a secret experiment for the future of the band.
 

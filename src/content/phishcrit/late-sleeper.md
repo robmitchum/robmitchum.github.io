@@ -6,6 +6,7 @@ showDate: "1995-11-18"
 showLine: "11/18/95 – North Charleston, SC – North Charleston Coliseum"
 city: "North Charleston, SC"
 venue: "North Charleston Coliseum"
+tour: "Fall 1995"
 setlist:
   - set: "SET 1"
     text: "Dinner and a Movie > Bouncing Around the Room > Reba, Lawn Boy, Punch You in the Eye > Slave to the Traffic Light, I'm Blue, I'm Lonesome, Sample in a Jar"
@@ -22,7 +23,7 @@ I’m going to read the tea leaves of the setlist here and conclude that Phish b
 
 Whatever the reason, something’s up with this show. The first set is only 54 minutes long, and jumps out the gates with a Dinner and a Movie > Bouncin’ segue that face-plants, even though it was a frequent pairing in the earlier 90s. Songs are all jumbled up in the wrong place: PYITE and Slave in the middle of the first set, Sample abruptly sending it to setbreak, and an AC/DC Bag > Sparkle to start the second like they’re trying to hard reboot the show. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/836345ad-678b-46e9-a451-d3f7a94fa33c_1200x800.jpeg" alt="" width="1200" height="800" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/late-sleeper/b509ed905e.webp" alt="" loading="lazy" width="1200" height="800" /></figure>
 
 Finally admitting their sleepiness via John Lennon’s Sir Walter Raleigh dis track purchases them a second wind, which they immediately reinvest in You Enjoy Myself. And boy (man), what a YEM this is — the Albany YEM looms ever closer, and tonight’s performance is sort of the JV edition. Instead of “Theme From Shaft,” it interpolates “Brick House,” Trey merrily playing the song’s central bass riff even before they get on the trampolines, and the remainder unfolds at a leisurely pace, in no hurry to reach its conclusion over a half hour after it begins.
 
@@ -30,7 +31,7 @@ If the triumph of the Albany YEM isn’t so much the funky foreshadowing (the *S
 
 I lamented the other day that Trey’s mini-kit is starting to infiltrate more and more songs, but I mostly dig it here; perhaps Fishman’s busier use of it in [West Palm Beach](/phishcrit/invasion-of-the-snowbirds/) inspired Trey to expand upon his usual clockwork rhythm. By the end of Trey’s *second* round on the kit — after a deliciously noisy and loopy interlude on guitar — you could almost write a Dead-style “Drums” into your setlist notebook, with the only melody coming from Page contributing synth washes and short piano fills as half the band hits things with sticks.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e648edf2-8e57-4dc3-aae1-674b68427097_738x401.jpeg" alt="" width="738" height="401" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/late-sleeper/e0e6391319.webp" alt="" loading="lazy" width="738" height="401" /></figure>
 
 But while Trey is not really playing lead in this YEM, he’s still *in the lead*, conducting the band through its various contours. Which gets at the central problem of the percussion kit, or later, Trey’s ‘99 keyboard and his occasional 3.0 hijacking of Fish’s Marimba Lumina; even with the best intentions of ceding leadership to the other members of the band, the instrument switch still dictates the state of play, and often immobilizes jams instead of opening them up. There’s far more potential when Trey stays on guitar but switches to mostly playing rhythm, which is why the segment from 12:22 - 15:55 here is the most predictive of the legendary YEM three weeks later and, by proxy, pretty much the entirety of 1997.
 

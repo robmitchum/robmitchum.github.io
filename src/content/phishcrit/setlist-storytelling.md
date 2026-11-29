@@ -6,13 +6,22 @@ showDate: "1994-11-25"
 showLine: "11/25/94 – Chicago, IL – UIC Pavillion"
 city: "Chicago, IL"
 venue: "UIC Pavillion"
+setlistSource: "phish.net"
+tour: "Fall 1994"
+setlist:
+  - set: "SET 1"
+    text: "Llama, Guelah Papyrus, Reba, Bouncing Around the Room, Split Open and Melt, Esther > Julius, Golgi Apparatus"
+  - set: "SET 2"
+    text: "Also Sprach Zarathustra > Mike's Song -> Simple > Harpua > Weekapaug Groove -> The Mango Song > Purple Rain > Hold Your Head Up, Run Like an Antelope"
+  - set: "ENCORE"
+    text: "Good Times Bad Times"
 substackUrl: "https://phishcrit.substack.com/p/setlist-storytelling"
 ---
 Let’s just take a moment and look at this beauty together:
 
 *Also Sprach Zarathustra > Mike's Song -> Simple > Harpua > Weekapaug Groove -> The Mango Song > Purple Rain > Hold Your Head Up, Run Like an Antelope*
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8e817db4-308b-4b62-95cf-5a66db5c061a_576x293.jpeg" alt="" width="576" height="293" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/setlist-storytelling/4cf2127188.webp" alt="" loading="lazy" width="576" height="293" /></figure>
 
 Oh baby, that’s the stuff. That setlist is like ASMR to me. Look at all those beautiful right arrows. You almost don’t even need to listen to the set to know that it’s good, it’s like reading a box score of a no-hitter. 
 
@@ -26,7 +35,7 @@ In order to make this leap, the band first had to go backwards, sacrificing thei
 
 In contrast to that set’s jagged line, 11/25 is all smooth contours. 2001, still in its concise infancy, is the perfect lead-in to any set, and always pairs exquisitely with Mike’s. The transition between Mike’s and Simple is well-practiced (maybe too much so) by this point, and the second jammed-out Simple gets to a weird enough place that the “oom pa pa” of Harpua isn’t a jarring interruption. A Harpua full of rowdy energy (and energy beams) spills over fittingly into Weekapaug, which navigates a high-difficulty segue into Mango Song by shifting the underlying rhythm. Page’s piano drives us from Mango to Purple Rain, which could have been a disruption but wasn’t — more below. The requisite HYHU is followed by the set’s longest pause and an unfortunate disc flip in the box set, but there’s a fiery Antelope to put the exclamation point on a grammatically perfect 80-minute set.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/dbc41858-8560-489b-b584-4be074eeaf83_1070x603.jpeg" alt="" width="1070" height="603" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/setlist-storytelling/f78ff07ebd.webp" alt="" loading="lazy" width="1070" height="603" /></figure>
 
 Intriguingly, they’re able to do this with songs that have been in the cupboard for a while. They’re starting to understand the magic of the Mike’s Groove bookends, which they only really started filling with non-Hydrogen material in 1993. Here, it wraps around a half-hour of music that, while excellent, could easily derail a set’s momentum — a very experimental Simple jam, and a lengthy Harpua narration. Instead of having to cold reboot the set after Jimmy’s plea for a pet dog, they can simply flow back into Weekapaug, a satisfying resolution. 
 

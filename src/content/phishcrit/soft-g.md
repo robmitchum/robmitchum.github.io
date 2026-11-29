@@ -6,6 +6,7 @@ showDate: "1999-07-20"
 showLine: "7/20/99 – Toronto, ON – Molson Amphitheatre"
 city: "Toronto, ON"
 venue: "Molson Amphitheatre"
+tour: "Summer U.S. 1999"
 setlist:
   - set: "SET 1"
     text: "Chalk Dust Torture, Sample in a Jar, Cars Trucks Buses, The Sloth, Divided Sky, Waste > Ghost, Wilson > You Enjoy Myself"
@@ -22,7 +23,7 @@ Scheduling a Phish show in Canada in 1999 was a bold choice. There’s never a g
 
 Which is why my underage friends and I – too scared to even bring a case of beer to Oswego – were psyched for Toronto. It’s Phish forecasting 101 that the seemingly inconsequential shows are where the magic happens, and all signs pointed to a Tuesday night in Toronto being this summer’s [Salt Lake City](/phishcrit/youve-gotta-get-em-good/) – the show after the high-profile event, in a city that was not really along the way from Oswego to Star Lake, never mind the whole border-crossing risk. All we needed was poor ticket sales and a Brad Sands pep talk to get something special.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/941e2014-cefb-4634-a049-67254d816c2e_1200x800.jpeg" alt="" width="1200" height="800" loading="lazy"><figcaption>My photography really fell off after Oswego, sorry.</figcaption></figure>
+<figure><img src="/phishcrit/images/soft-g/842715d0fd.webp" alt="" loading="lazy" width="1200" height="800" /><figcaption>My photography really fell off after Oswego, sorry.</figcaption></figure>
 
 Well, that didn’t happen. Instead, we got the opposite for the band’s first Canadian visit in 3 years: the most forgettable show of my Summer 1999 run. Now that I’ve listened to all the shows I missed, I’m ready to declare it the dullest point of the entire tour. At the risk of offending any of my northern neighbor subscribers, it’s a very Canadian show, in that it is polite, competent, and just a little bit boring. 
 
@@ -38,7 +39,7 @@ Mike is similarly the jam captain in YEM and 2001, though with somewhat less suc
 
 Which means we need to talk about Trey. There were and continue to be complaints that he “stopped playing guitar” on this tour, a criticism I find kind of silly; I generally like when he dives deep into shoegaze mode instead of blasting off in every jam. But I’ve frequently noted times in this tour where his effects pedal tinkering seems to short circuit a jam, creating previously rare situations where the rest of the band isn’t really sure what to do. Tonight’s most obvious occurrence is in Twist at 9:30, where Trey stops soloing and unleashes what can best be described as a series of cat noises, and the jam – and set –  just kind of fizzles out from there[^1].
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/77a8ec17-3abb-497c-a587-aa682c843697_651x227.jpeg" alt="" width="651" height="227" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/soft-g/fefbf0c265.webp" alt="" loading="lazy" width="651" height="227" /></figure>
 
 Too much is made about the similarities between improvisational music and comedy, but the old “Yes, and…” rule does fit both fairly well. When Summer 99 struggles, what I hear is Trey not holding up his part of that bargain, choosing to go in experimental directions that don’t offer an easy “and” for the rest of the band to build upon. Meanwhile, Mike – standing in the place where Trey used to stand – is throwing out an idea every bar, a multiverse of potential jam directions that only rarely find fertile soil. Happily, it’s not the way most shows or jams this summer go, but on uneventful nights like this one across the border, the tension is more audible than usual.
 

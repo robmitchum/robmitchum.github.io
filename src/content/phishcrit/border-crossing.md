@@ -6,6 +6,7 @@ showDate: "1996-11-23"
 showLine: "11/23/96 – Vancouver, BC – Pacific Coliseum"
 city: "Vancouver, BC"
 venue: "Pacific Coliseum"
+tour: "Fall 1996"
 setlist:
   - set: "SET 1"
     text: "Chalk Dust Torture, Guelah Papyrus, Cars Trucks Buses, Divided Sky, Punch You in the Eye, Midnight on the Highway, Split Open and Melt, Rift, Funky Bitch"
@@ -19,7 +20,7 @@ If there’s two things that don’t mix well, it’s jamband tours and border c
 
 According to the night’s Makisupa lyrics, Phish got their tour bus searched, and Trey didn’t dangle his stash in a secret enough place to avoid the drug-sniffing dogs. If true, the story raises several questions. Did the border patrol just confiscate the dope and let them pass? Isn’t it Rock Band 101 to give the drugs to a non-essential crew member in a separate vehicle, just in case of this exact situation? Did Trey learn his lesson about carrying illegal substances on his person? (No)
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1eae8c19-ac8d-4ed7-9602-8d92c32a454a_1024x576.jpeg" alt="" width="1024" height="576" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/border-crossing/ebf10c2edf.webp" alt="" loading="lazy" width="1024" height="576" /></figure>
 
 Whatever the exact circumstances, Phish came out of their unpleasant border experience with two silver linings. With the hours stuck at the border, they learned a new song: Hot Rize’s “Midnight on the Highway,” which made its one and only Phish appearance tonight (Mike had previously played it in an acoustic trio with the late Gordon Stone). It’s a pleasant bluegrass song, though redundant to the usual rotation of Uncle Pen, Ginseng Sullian, Nellie Kane, and The Old Home Place. It feels like it would’ve fit right in during the Rev. Jeff residency of Fall 94.
 
@@ -27,7 +28,7 @@ That’s not the only throwback of the night, as the show also features a triple
 
 But tonight’s unfurls over most of the second set, returning tour prima donna Simple to its original role as a Mike’s off-ramp, then moving through the aforementioned Makisupa and a fiery Axilla. The whole thing is played pretty aggressively (Trey even swears!), the pent-up anger a second positive after-effect of a night under police observation. There’s very little time for another round of funk training; tonight is fairly blistering from the Chalk Dust opener and first set Melt through the Good Times Bad Times encore.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2b8233c2-4857-44c1-aba7-e27ce59ed9c2_1053x564.jpeg" alt="" width="1053" height="564" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/border-crossing/018f75f1a5.webp" alt="" loading="lazy" width="1053" height="564" /></figure>
 
 It’s almost as though Phish jumped back two years in time when they crossed the international border. There’s a joke to be made here about Canada always being a couple years behind, but again, I’m trying to be kind to my northern readers. No, the more polite take is that it’s jarring to hear Phish slip so easily back into a previous self, or that there are even previous selves to revisit at this stage. You can’t have a throwback show unless the present sounds different from the past.
 

@@ -6,6 +6,7 @@ showDate: "1996-11-13"
 showLine: "11/13/96 – Minneapolis, MN – Target Center"
 city: "Minneapolis, MN"
 venue: "Target Center"
+tour: "Fall 1996"
 setlist:
   - set: "SET 1"
     text: "Down with Disease, Bouncing Around the Room, It's Ice, Ya Mar, Taste, Train Song, Reba, Character Zero, Sweet Adeline"
@@ -19,7 +20,7 @@ Phish had a busy day on November 12th, 1996. Early in the evening, they finally 
 
 Prince threw parties at his home compound/studio often, but this wasn’t just any night in Chanhassen. The occasion was a special pre-release party for Prince’s upcoming album *Emancipation*, with both triple record and performance celebrating the release of The Artist Then Formerly Known as Prince from his Warner Brothers contract. Despite Prince being a few years past his (admittedly massive) commercial prime, the event was simulcast live on MTV, VH1, and BET. He played a few new songs, a Joan Osborne cover (?), and “Purple Rain,” natch. Others in the crowd munching on dry boxes of Cap’n Crunch in lieu of cocktails included Boyz II Men, Donatella Versace, Mavis Staples and D’Angelo.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/84e9281f-a153-4cba-b982-dd8c0bb0f34e_1200x498.jpeg" alt="" width="1200" height="498" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/purify-yourself/71e62443ca.webp" alt="" loading="lazy" width="1200" height="498" /></figure>
 
 Phish, of course, showed up looking like dorks in Italian suits, [according to Mike](https://www.esquire.com/style/mens-fashion/a31212/style-profile-phish-mike-gordon/). But like probably everyone who ever saw Prince in the flesh, the night left an impression on them. As remembered in *[Rolling Stone](https://www.rollingstone.com/music/music-features/trey-anastasio-recalls-phishs-night-partying-with-prince-67805/)*:
 
@@ -33,7 +34,7 @@ But while he’s on his native instrument, you can imagine he’s doing his best
 
 Prince provided a well-timed role model that went deeper than his approach to guitar. The man did what he wanted. He didn’t avoid playing the hits live, but he also didn’t play greatest hits sets. Sometimes he would cover Joan Osborne, or [the Foo Fighters on the Super Bowl](https://www.youtube.com/watch?v=oeWO-cyMSCc). When I saw him in 2012, he orchestrated a gag that the show was over — the house lights came on, roadies started packing up band equipment — before running back out and playing a further 45 minutes. Prince made the audience come to him, he didn’t come to the audience; we still ate it up. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ff99c526-5140-44b1-98a8-232f4a66a54f_1084x599.jpeg" alt="" width="1084" height="599" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/purify-yourself/3640933a9c.webp" alt="" loading="lazy" width="1084" height="599" /></figure>
 
 As much as anything musical, Phish probably needed to see that uncompromising stance firsthand. They had tried it themselves in the extended jams of Fall 1994 and Summer 1995, but backed off, perhaps out of a sense that those experimental journeys were a speed bump for those just looking for a fun night out. Prince offered a singular example of how to do both, to constantly challenge yourself as a musician while still keeping the party going. It’s another piece of the puzzle for what would come together over the next year.
 

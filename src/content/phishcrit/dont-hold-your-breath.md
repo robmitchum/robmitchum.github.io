@@ -6,6 +6,7 @@ showDate: "1999-12-18"
 showLine: "12/18/99 – Hampton, VA – Hampton Coliseum"
 city: "Hampton, VA"
 venue: "Hampton Coliseum"
+tour: "Winter 1999"
 setlist:
   - set: "SET 1"
     text: "Harry Hood, Back at the Chicken Shack, Dog Log, Tube, Heavy Things, Back on the Train, First Tube, The Inlaw Josie Wales, You Enjoy Myself"
@@ -22,7 +23,7 @@ Faced with the stacking pressures of a Saturday night tour closer, a treasured v
 
 It’s anti-climax as climax, a Phish-y solution to yesterday’s problem of escalating expectations – when they go high, we go slow. The counterintuitive approach brings it full circle back to where the tour started back in [Auburn Hills](/phishcrit/destination-bound/), an opening night that seemed luxuriously relaxed even as its intensity ebbed and flowed. That control seemed to slip as the tour went on, or at least vary more from show to show. But Hampton night two recovers it just in the nick of time, both for ending the tour on a high note and setting up the grand finale in two weeks’ time.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/f8e3ff59-c89d-4fa6-80ee-394d6a3653e4_1657x1217.png" alt="" width="1456" height="1069" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/dont-hold-your-breath/be6a5986f7.webp" alt="" loading="lazy" width="1360" height="999" /></figure>
 
 Another word for that restraint is patience, which is a virtue for any Phish era. But it’s particularly crucial in this one, with the band’s sound at its most dense. The arena ambient sound works best when you’re still giving songs and instruments room to breathe, and that’s not always true at a time when *somebody* – not naming any names here – is really into loops and layers and sound effects.
 
@@ -30,6 +31,6 @@ After that early-show ease-in, you can feel the difference for the rest of the s
 
 Those moments also speak to another benefit of a casual atmosphere – enabling just enough silliness. Without regressing fully to the bustout-fest of 1998, this show pays subtle tribute to the box set by playing two of the rarities that it didn’t check off last year, plus a full-fledged Frampton jam in the second half of 2001. I know calling Page Bob Mayonnaise is a reference to the original, but I wish it had stuck around for the member of Phish with the shortest bench of nicknames.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/f6c1b13b-18b8-4d6d-a2bc-2d7385194a7d_509x180.jpeg" alt="" width="509" height="180" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/dont-hold-your-breath/998bb681d9.webp" alt="" loading="lazy" width="509" height="180" /></figure>
 
 All in all, it’s not a statement show, offering mere ellipsis instead of a punctuation mark at the end of the December ‘99 warm-up sprint. It just feels like a reassuring confirmation that everyone in the room already had one eye on Florida – the night before, the Everglades line from Water in the Sky got its first big roar – and that the band felt prepared for their unprecedented experiment in endurance. In retrospect, patience was maybe the most important supply to bank before the adventure that was about to unfold. Because good things would come to those who wait…and wait…and wait.

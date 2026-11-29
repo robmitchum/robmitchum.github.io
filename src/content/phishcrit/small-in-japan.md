@@ -6,6 +6,7 @@ showDate: "1999-07-31"
 showLine: "7/31/99 – Niigata, JPN – Naeba Ski Resort"
 city: "Niigata, JPN"
 venue: "Naeba Ski Resort"
+tour: "Summer Japan 1999"
 setlist:
   - set: "SET 1"
     text: "My Friend, My Friend > Golgi Apparatus, Back on the Train, Limb By Limb, Free > Roggae, Sparkle > Character Zero"
@@ -22,13 +23,13 @@ Like a lot of American views on Japan, the way we discuss their appreciation for
 
 Basically, Japan appreciates a good cult band, and by the end of the 90s, there was none bigger in America than Phish. That probably explains why they received such red carpet treatment from the Fuji Rock Festival on their first visit to the country. No other band on the bill got anywhere near as much time to play, never mind their own custom performance area – Limp Bizkit didn’t get a Field of Nookie stage to headline when they weren’t on the main stage. I highly doubt Phish had sold many records in Japan before they arrived, but their reputation as a too-weird-for-mainstream band that draws upon jazz, prog, indie, and Americana set them up perfectly for a Japanese crossover.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/1e787d55-35ae-4088-8f70-af81374df221_450x350.jpeg" alt="" width="450" height="350" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/small-in-japan/f5c2a29999.webp" alt="" loading="lazy" width="450" height="350" /></figure>
 
 Given that all three shows circulate as soundboards, it’s hard to draw too many conclusions about the audience reception. But tonight’s crowd feels a little more engaged than the first night’s (by the third night they’re chatting “Wilson” with a detectable accent), and you can feel the band responding in kind, with the deepest improvisation of the weekend in 2001 > Bowie. And the experience of feeling like just a humble cult band again – instead of their country’s improbably largest cult band – gets them into a zone they haven’t explored in quite some time. 
 
 Because while Phish was adept at balancing their cult side and their commercial side throughout the 90s, it still produced some tension. By 1999, Phish had spent four years playing nothing but arenas and sheds in the U.S., and were used to making the kind of grand gestures you had to occasionally do to keep those large rooms happy. That they still stuck to their core weirdness through that transition is what kept (and keeps) them special, but it was one of those old-timey scales tipping back and forth between crowd-pleasers and inside jokes.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/8bcf086e-b1b0-4c75-8787-18b38af6b218_450x350.jpeg" alt="" width="450" height="350" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/small-in-japan/4e40e038fd.webp" alt="" loading="lazy" width="450" height="350" /></figure>
 
 In Japan, even more than with the expat-heavy crowds of Europe, Phish could just go back to being the geeks building a fanbase one club-sized audience at a time. Tonight’s show has plenty of recent material, but there are segments that feel like the early 90s: the MFMF > Golgi opener, the Fluffhead > Coil closer, 2001 in its original post-setbreak spot. We even get a bit of vacuum – was Fishman lying in the first show when he said it didn’t make it to Japan? Or did they scrounge up a replacement Electrolux? – though its use in a duet with Tibetan monk Nawang Khechog is a little more high-brow than usual.
 

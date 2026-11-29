@@ -6,13 +6,22 @@ showDate: "1995-06-14"
 showLine: "6/14/95 – Memphis, TN – Mud Island Amphitheater"
 city: "Memphis, TN"
 venue: "Mud Island Amphitheater"
+setlistSource: "phish.net"
+tour: "Summer 1995"
+setlist:
+  - set: "SET 1"
+    text: "Don't You Want To Go?, Gumbo > NICU, Mound, Cavern > Possum, All Things Reconsidered, Amazing Grace, The Horse > Silent in the Morning, Spock's Brain > Split Open and Melt"
+  - set: "SET 2"
+    text: "Also Sprach Zarathustra > Poor Heart > Tweezer, Acoustic Army, While My Guitar Gently Weeps"
+  - set: "ENCORE"
+    text: "Simple, Rocky Top > Tweezer Reprise"
 substackUrl: "https://phishcrit.substack.com/p/audiobook"
 ---
 The best jams are stories, and the very best Phish jams are autobiographies. In their improvisational twists and turns, the band constructs a spontaneous memoir that takes listeners on a thematic, organic journey through a slice of their history. One might also interpret these performances as State of the Phish progress reports, but often they contain a recap of the timeline that brought them to the present moment, not to mention glimpses into the near future — as much prophecy as remembrance. 
 
 Tonight’s Tweezer is one of those jams. It not only settles the “how weird should we get?” question of yesterday’s show, it obliterates it: a 50-minute piece of improvised music slammed down right in the middle of the second frame and occupying more than 75 percent of the set and more than a third of the entire show. It remains the longest Tweezer to date, and the second-longest Phish jam of all time, trailing only the Worcester ‘97 Runaway Jim. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/30c25bee-7603-4e31-a91d-7a8827e7ea5d_640x360.jpeg" alt="" width="640" height="360" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/audiobook/c126e8daf0.webp" alt="" loading="lazy" width="640" height="360" /></figure>
 
 Yet despite this gargantuan length, the Mud Island Tweezer goes down way smoother than some of its peers. Where the Bangor and Bozeman Tweezers of last year are endurance tests, 6/14’s version is a page-turner, exploring the same astonishing number of ideas but doing so at a less disorienting pace, sustaining narrative momentum with confidence and patience. So here’s a synopsis of the jam in a dozen chapters, with the ghosts of Phish past, present, and future they conjure.
 
@@ -54,7 +63,7 @@ Surprisingly it’s Mike, not known at this time for taking the steering wheel, 
 
 Another fallow period, another point where they could have easily played a slowdown Tweezer ending, dusted off their hands, and moved on to the rest of the set. But Phish 95 fights through these thorny patches, confident that they’ll find new inspiration on the other side. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/27b9bf9f-e6a6-404e-8e1e-91608206e17c_600x356.jpeg" alt="" width="600" height="356" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/audiobook/a37845aebd.webp" alt="" loading="lazy" width="600" height="356" /></figure>
 
 ## X. 36:00
 

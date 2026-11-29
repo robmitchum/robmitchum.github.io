@@ -6,6 +6,7 @@ showDate: "1995-12-07"
 showLine: "12/7/95 – Niagara Falls, NY – Niagara Falls Convention Center"
 city: "Niagara Falls, NY"
 venue: "Niagara Falls Convention Center"
+tour: "Fall 1995"
 setlist:
   - set: "SET 1"
     text: "The Old Home Place > The Curtain > AC/DC Bag, Demand > Rift, Slave to the Traffic Light, Guyute, Bouncing Around the Room, Possum, Hello My Baby"
@@ -24,13 +25,13 @@ substackUrl: "https://phishcrit.substack.com/p/rolling-thunder"
 
 "The \[band\] wasn't performing for the audience, it was performing for itself and it decided to allow a few bodies the opportunity of observing what uncommercial music is all about.” - Gordon Venner, unknown local newspaper.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9a45cd3e-c4b8-4f92-8d5e-d21e31a8c9eb_820x312.jpeg" alt="" width="820" height="312" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/rolling-thunder/05a03095fe.webp" alt="" loading="lazy" width="820" height="312" /></figure>
 
 Twenty years before Phish’s monumental December 1995 run, another band barnstormed around many of the same New England towns and venues. Or maybe “band” isn’t quite the right word; the Rolling Thunder Revue was a traveling roadshow of musicians in orbit around Bob Dylan, coming and going as their schedules allowed. The two tours shared — two decades apart — the Niagara Falls Convention Center, the Providence Civic Center, the New Haven Veterans Memorial Coliseum, a passage through Worcester (though not the same venue), and a big finale in Madison Square Garden. 
 
 If you’ve been following Ray Padgett’s [Dylan Live newsletter](https://dylanlive.substack.com/) — which is finishing up a show-by-show run through the Rolling Thunder tour, and from which I [pilfered the above review excerpts](https://dylanlive.substack.com/p/interview-rolling-thunder-tour-manager?token=eyJ1c2VyX2lkIjo0OTM0LCJwb3N0X2lkIjoxODYyNDk1NiwiXyI6InVqN0IvIiwiaWF0IjoxNjA3MjE0MjIwLCJleHAiOjE2MDcyMTc4MjAsImlzcyI6InB1Yi0yNDk4MSIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.8eEt8Nopxt3dx-vAZCz_nmK56MSGsNwo3AEX83-CjZg) — you’re getting a deeper account of Rolling Thunder 1975 than last year’s fabulist Martin Scorcese documentary provided. Now it is absolutely coincidence — or at most, a sign of sluggish regional music venue investment in the 70s through 90s — that Rolling Thunder and Phish visited so many of the same New England venues. And the artists at the center of the two tours were in very different places; Phish reaching their first commercial summit, Dylan pulling back after the excesses of his 1974 reunion tour with The Band, playing cities with short notice guerilla-style. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3cb8d3eb-7216-428c-8a10-523edfee6826_1200x798.jpeg" alt="" width="1200" height="798" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/rolling-thunder/4b8c19cac9.webp" alt="" loading="lazy" width="1200" height="798" /></figure>
 
 But from different points of origin, both tours find themselves in similar zones, to my ears: the kind of feverish abandon of musicians in the absolute right place and time. [Listen](https://www.youtube.com/watch?v=b9WMhNqmWcc) or [watch](https://www.youtube.com/watch?v=Cii3aF2a8oE) Dylan and his crack RTR band Guam play “Isis,” cake makeup sweating off his forehead above crazy eyes, and tell me if you don’t catch some of the same intoxicating spirit as the New Haven Tweezer, even if the songs sound nothing alike. Those two reviews up top also suggest similar pressures on the two groups: large-venue headaches and the high-wire tension between self-indulgence and crowd-pandering that gets only more fraught when the crowd numbers in the five figures.
 
@@ -46,7 +47,7 @@ There’s a bit of a lull — even this set can’t yet trim the fat entirely �
 
 After the lethal-dose power-swing of Julius and the set’s second lull comes the set’s third improvisational treasure, and the best of the three: a second run at the blasphemous Mike’s > Weekapaug combo. Whereas Hershey’s direct soldering of the two songs ran on the giddy energy of breaking rules, this one is a monster on its own terms, just two of Phish’s most reliably exploratory songs, back-to-back with no chance to catch your breath or run to the urinals between. Instead, there’s a solid five minutes (from 12:45 of the Mike’s) where they’re simply playing the two songs simultaneously, as if that’s a thing bands just do. I’m not sure how you’d scientifically quantify such a thing, but it must be one of the longest segues in Phish history, if not the longest.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ee6d7ea5-44b2-4960-839d-6e3472cb319f_4032x3024.jpeg" alt="" width="1456" height="1092" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/rolling-thunder/8c3b122641.webp" alt="" loading="lazy" width="1360" height="1020" /></figure>
 
 When they finally get to the actual Weekapaug, they remember to modulate this time (at 0:48), and then proceed to cram every improv trick remaining in their inventory into the song’s 13 minutes. There’s a mind-blowing Trey solo, a brief funk jam that accelerates and diminuendos, and then the first proper digital delay loop jam since nearly a year ago in Providence, another deliciously dark surprise ending that balances the jubilation of just a few minutes earlier. It never finds its way back to Weekapaug; they sing Amazing Grace instead, as though trying to ward off the dark energy they themselves created.
 

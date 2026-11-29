@@ -6,6 +6,7 @@ showDate: "1998-07-03"
 showLine: "7/3/98 – Ringe, DEN – Dyrskuepladsen"
 city: "Ringe, DEN"
 venue: "Dyrskuepladsen"
+tour: "Summer Europe 1998"
 setlist:
   - set: "SET 1"
     text: "Stash, Beauty of My Dreams > Sample in a Jar, Guyute, Also Sprach Zarathustra > Down with Disease, Limb By Limb, Water in the Sky > My Soul, You Enjoy Myself > A Day in the Life"
@@ -20,7 +21,7 @@ Phish’s final day in Denmark took place at the Midtfyns Festival, a five-day e
 
 If you’re a long-time reader of the newsletter, you know that I spent a lot of time the last two summers grappling with Phish’s festival and opener sets in Europe. Just as they were asserting their dominance in the States, headlining huge venues all by themselves and sacrificing none of their idiosyncrasy, Phish willingly chose to go low status in Europe and play the traditional music industry game. Short sets for foreign crowds largely unfamiliar with Phish’s *very* specific deal and there to see other artists encouraged compromise, and they usually [gave in](/phishcrit/starter-pack/), playing a mix of wannabe singles, familiar covers, and songs with solos. 
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/5bcf39ee-3d62-4e3b-b734-7726defce3ee_1584x1180.png" alt="" width="1456" height="1085" loading="lazy"><figcaption>International Male, Mike Gordon</figcaption></figure>
+<figure><img src="/phishcrit/images/i-dont-hear-a-single/277c2212c7.webp" alt="" loading="lazy" width="1360" height="1013" /><figcaption>International Male, Mike Gordon</figcaption></figure>
 
 For the fourth time around the Old World since 1996, you’d think Phish might loosen up a bit for the sole festival appearance. After all, they’re a completely different band than they were just two years ago, even more dismissive of audience expectations back home and fully committed to using Europe as a quiet testing ground instead of a new market to conquer. But at Midtfyns, in front of a crowd of dozens, they fully revert back to the 96/97 festival repertoire, with the new arrangement of Water in the Sky the only anachronism.
 
@@ -28,7 +29,7 @@ Four of the 11 songs they play tonight appeared on the intro-to-Phish sampler *S
 
 But the biggest missed opportunity is that they don’t use this show to focus-group their next single. In October, they’ll pick Birds of a Feather to build hype for *The Story of the Ghost*, playing it on Letterman and getting [a needle drop on Dawson’s Creek](https://www.youtube.com/watch?v=FwCMpfMusbA)[^1]. I don’t know if they’d already made that decision three months earlier, but the 6/30 version sounded suspiciously single-ish, and it’s hard to spot another likely candidate on *SotG* (the “radio unfriendly” Ghost? Limb? Roggae?). Midtfyns provided a chance to try BOAF out on an unsuspecting audience and see if it won over any Phish virgins, but nope, here’s Sample again. Stop trying to make Sample happen, Gretchen, it’s not going to happen!
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/1f7ae9fd-63c8-4901-ab67-ab0ef2341640_594x800.jpeg" alt="" width="594" height="800" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/i-dont-hear-a-single/5bcbf7f43d.webp" alt="" loading="lazy" width="594" height="800" /></figure>
 
 Instead, the most juice in the set goes to 2001, the farthest thing from a single for a variety of reasons: it’s an instrumental cover of a jazz fusion cover of a classical piece used in a then-30-year-old film, that only really works if it goes ten minutes or so. And this one does, despite Phish being on their best festival behavior, producing the longest song of the night outside of a vocal-jam-less YEM. Perhaps 2001 was the right festival choice after all, grabbing the ear of any ravers lost on their way to the Moby set – at least the guy with the Keith Flint hair in front of the video bootlegger seems to catch the groove. 
 

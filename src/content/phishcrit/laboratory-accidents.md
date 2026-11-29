@@ -6,6 +6,7 @@ showDate: "2000-06-10"
 showLine: "6/10/00 – Tokyo, JPN – Zepp"
 city: "Tokyo, JPN"
 venue: "Zepp"
+tour: "Summer Japan 2000"
 setlist:
   - set: "SET 1"
     text: "Down with Disease, Sample in a Jar, Piper, Lawn Boy, Guyute"
@@ -22,11 +23,11 @@ If you doubted my claim that the first night in Japan immediately flipped Phish 
 
 But here’s the thing about experiments: they don’t always work out. By taking the shackles off, this show – and I suspect others to come this week – scratches the tension at the core of 2000 and the band’s struggle to find a new direction. The small rooms and attentive crowds of Japan might encourage Phish to explore quiet and sparse territories, but the gravitational pull of the band’s current phase is in the opposite direction: very loud, very dense.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/42ae1c31-58b3-4a25-855a-af21fd055a8a_1280x960.jpeg" alt="" width="1280" height="960" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/laboratory-accidents/cd1d790f31.webp" alt="" loading="lazy" width="1280" height="960" /></figure>
 
 Every era of Phish has its jamming center of gravity, the default style they are most likely to fall back on. In the early 90s, it was tension-release dynamics and slow builds, followed by periods of hard-rock windmilling, cowfunk, and arena ambient. At the turn of the millenium, that last one hadn’t yet expired, but it had spawned an evil, heavy shoegaze twin. Roughly speaking, an era that started with exploring textures ended with Trey trying to stack up as many of those sounds as possible, like a game of sonic jenga.
 
-<figure><a href="https://www.johngreene.org/japan.html"><img src="https://substack-post-media.s3.amazonaws.com/public/images/d3679779-67ef-4deb-9723-5935a6f20121_567x373.jpeg" alt="" width="567" height="373" loading="lazy"></a><figcaption>Photo via <a href="https://www.johngreene.org/japan.html">John Greene</a>.</figcaption></figure>
+<figure><a href="https://www.johngreene.org/japan.html"><img src="/phishcrit/images/laboratory-accidents/d7e27666d5.webp" alt="" loading="lazy" width="567" height="373" /></a><figcaption>Photo via <a href="https://www.johngreene.org/japan.html">John Greene</a>.</figcaption></figure>
 
 Before Phish can reach the minimal extreme of that relationship in four more nights, they have to go through the maximalist opposite tonight. Surprisingly, it doesn’t happen in Disease, a song that will spend the year particularly vulnerable to the high-decibel treatment. Tonight it avoids that fate, thanks to some unusual – maybe even *experimental* – restraint from Trey, who avoids his bweeoooo and synth crutches and focuses on rhythm guitar with only light effects. While it’s not exactly quiet, it’s at least lean and mean in how it navigates a propulsive rock progression before decaying naturally into a peaceful, weightless final section.
 
@@ -36,4 +37,4 @@ I’m all for noisy Phish, but that’s a long time to keep the throttle down �
 
 Those two early excursions burn off most of the improvisational energy for this show, apart from a promising but brief interstitial jam between Gin and Twist. Instead, the second set feels mostly interested in exploring the opposite of Piper’s density, the simple pleasures of playing quietly in a nice-sounding room. Both Gin and Twist burbling pleasantly without succumbing to complete entropy, and a fourth quarter heavy on ballads feels anticlimactic yet well suited to club acoustics. Pretty soon, they will figure out how to apply those benefits to unscripted material, but tonight, they’re still getting familiar with the laboratory conditions.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/97764392-657c-475d-b505-af7d02197601_1380x624.jpeg" alt="" width="1380" height="624" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/laboratory-accidents/b8970cad4f.webp" alt="" loading="lazy" width="1360" height="615" /></figure>

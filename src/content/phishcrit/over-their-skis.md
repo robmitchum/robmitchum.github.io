@@ -6,6 +6,7 @@ showDate: "1999-07-24"
 showLine: "7/24/99 – East Troy, WI – Alpine Valley Music Theatre"
 city: "East Troy, WI"
 venue: "Alpine Valley Music Theatre"
+tour: "Summer U.S. 1999"
 setlist:
   - set: "SET 1"
     text: "Guyute, Fluffhead > The Man Who Stepped Into Yesterday > Avenu Malkenu > The Man Who Stepped Into Yesterday -> Jam -> The Wedge, Character Zero"
@@ -24,7 +25,7 @@ But I’ll likely break my streak with this show, where my stance on its histori
 
 And yet, in a weird case of reverse attendance bias, I would argue that this Fluffhead…ain’t so hot? Beyond the wow factor of “woah, they’re jamming Fluffhead!” I think it carries the fingerprints of all the things that didn’t work about the band’s 1999 sound, a disconnected jam that only swells to its startling length by trying – and mostly failing – to work through it. And that take echoes my broader low opinion of this show, which on paper looks like a song-chaser’s dream, but which in person struck me as the first troubling sign that not all was well with Phish at the end of the 90s.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/8fc6865a-a3af-4e56-867c-23ca813f1ace_1849x1211.png" alt="" width="1456" height="954" loading="lazy"><figcaption>Trey wipes out at the end of Chalk Dust</figcaption></figure>
+<figure><img src="/phishcrit/images/over-their-skis/03eb203ad9.webp" alt="" loading="lazy" width="1360" height="891" /><figcaption>Trey wipes out at the end of Chalk Dust</figcaption></figure>
 
 But let’s deal with the Fluffhead first. It’s a pretty gutsy early show call – particularly on the heels of another composition-heavy opener in Guyute – and Trey’s already getting playful in the introduction. When it hits the jam, it’s standard procedure until he starts playing funk chords that break the structure of the song, putting everyone on thrillingly unsafe footing. Yet after he shoves the band into this unknown, Trey has shockingly little to contribute. The meat of the Type II section is essentially a YEM bass-and-drums jam driven by an admittedly filthy Mike disco line, but like other YEMs this summer, Trey is largely lost in his pedals. Eventually, he moves to keys and the other three try in vain to build something constructive around those annoying bird chirps before it dissolves into TMWSIY.
 
@@ -34,7 +35,7 @@ They’re offstage after less than 54 minutes, even shorter than the weather-sho
 
 And hell, I wasn’t immune to bribery myself – frickin’ Alumni Blues! But the show left a weird aftertaste in my mouth that has never faded. I wouldn’t normally read too much into body language, but this was the show where the new stage setup seemed to create a real divide in the band. All night, Trey was, for reasons I won’t speculate about, On One – moving around more than usual, seemingly having a blast despite the very audible miscues that riddled the show. Meanwhile, the rest of the band seemed like they were clinging to their leader’s manic mood for dear life, and unlike pretty much every Phish show I’d seen or heard before, they frequently lost their grip. 
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/4821e110-704c-40a9-b494-a2303189708c_500x178.jpeg" alt="" width="500" height="178" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/over-their-skis/2db02131ba.webp" alt="" loading="lazy" width="500" height="178" /></figure>
 
 Unfortunately, this show proved to be foreshadowing; my wild thesis is that this strange night in Alpine is the first show of the 2.0 era, or at least an early sneak preview. Longtime followers know my militant stance on the Phish years of 2002-2004; I sat them out entirely, and have barely listened to them since I came back to the band in 2009[^2]. But I’m familiar with the sad lore of those years, and all of its most notorious faults – sloppy playing, disconnected jamming, bustouts and surprising type II moments used as diversions – are painfully present right here in this show.
 

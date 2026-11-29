@@ -6,6 +6,15 @@ showDate: "1994-07-09"
 showLine: "7/9/94 – Mansfield, MA – Great Woods Amphitheatre"
 city: "Mansfield, MA"
 venue: "Great Woods Amphitheatre"
+setlistSource: "phish.net"
+tour: "Summer 1994"
+setlist:
+  - set: "SET 1"
+    text: "Runaway Jim, Foam, Gumbo > Maze, Guelah Papyrus, Scent of a Mule, Down with Disease > The Horse > Silent in the Morning > Run Like an Antelope"
+  - set: "SET 2"
+    text: "Also Sprach Zarathustra > Split Open and Melt, Fluffhead, Poor Heart > Tweezer -> Lifeboy > Sparkle > Big Ball Jam, Harry Hood, Suzy Greenberg"
+  - set: "ENCORE"
+    text: "Sleeping Monkey > Tweezer Reprise"
 substackUrl: "https://phishcrit.substack.com/p/where-the-sets-split-4943b9e49d4e"
 ---
 The transitional year of 1994 can be viewed as a long, slow metamorphosis to modernity for Phish. For the bulk of fans who hopped aboard in the back half of the 90s, certain aspects of 1993 and earlier years feel downright foreign — clubs and theaters, the occasional opening act, appearances at multi-band festivals, and a shotgun approach to tour booking, covering nearly every major market from coast to coast. But the summer of 1994 is nearly bookended by a format familiar to the next generation of fans: the two-night stand at a large outdoor venue.

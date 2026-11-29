@@ -6,19 +6,28 @@ showDate: "1994-10-10"
 showLine: "10/10/94 – Louisville, KY – Palace Theatre"
 city: "Louisville, KY"
 venue: "Palace Theatre"
+setlistSource: "phish.net"
+tour: "Fall 1994"
+setlist:
+  - set: "SET 1"
+    text: "Sample in a Jar > Divided Sky, The Horse > Silent in the Morning > Sparkle > Stash, Guyute, The Old Home Place, Ginseng Sullivan, Nellie Kane, Chalk Dust Torture"
+  - set: "SET 2"
+    text: "Golgi Apparatus, Maze, Esther > Tweezer, Fee -> Rift > Down with Disease > Hold Your Head Up > Love You > Hold Your Head Up, Slave to the Traffic Light"
+  - set: "ENCORE"
+    text: "Foreplay/Long Time, Tweezer Reprise"
 substackUrl: "https://phishcrit.substack.com/p/cold-spike-b2d62aefd974"
 ---
 There are multiple endpoints one could pick as the apex of 1994’s development, from the band’s first appearance at Madison Square Garden to the improvisational triumph of the 12/29/94 Bowie, even stretching so far as to June 1995 and the official release of the year’s highlights. But if you’re charting the path taken instead of the destination reached, the headlining story of the year would have to be the dramatic evolution of Tweezer.
 
 It’s difficult to imagine now, when the opening riff of Tweezer is Phish’s most reliable indicator that something special is about to happen, but until 1994, the song was not yet a guaranteed highlight. From its debut at an intramural college hockey team party in 1990 until they started playing actual hockey *arenas*, Tweezer largely stuck to a predictable formula: the barely-a-song riff loop of the composed section, several minutes of funk-rock build, then a draining-battery slowdown ending. The homogeneity of “Tweezer So Cold” in its formative years is betrayed by the song length, which (as the below graph shows) sticks stubbornly to the 10–12 minute range despite largely consisting of improvised sections.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/55130014-db41-4c1e-b55e-b8eac61c4450_60x33.png" alt="" width="60" height="33" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/cold-spike-b2d62aefd974/177f91e915.webp" alt="" loading="lazy" width="60" height="33" /></figure>
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/891d7263-ff6f-4645-bfbd-dab220080a6f_1023x577.png" alt="" width="1023" height="577" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/cold-spike-b2d62aefd974/c195ffe2af.webp" alt="" loading="lazy" width="1023" height="577" /></figure>
 
 *Tweezer median length by date, thanks Noah Lorang (@noahhlo)*
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9d998413-650e-4c9e-9487-4eb98b3c2072_698x390.jpeg" alt="" width="698" height="390" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/cold-spike-b2d62aefd974/e9dc8c3e84.webp" alt="" loading="lazy" width="698" height="390" /></figure>
 
 In 1993, a couple outliers start to appear. On May 6th in Albany, in the giddy homestretch homecoming of their marathon spring tour, a Tweezer rides Sweet Emotion and Crimes of the Mind jams to the cusp of the 20-minute barrier. They fall just short of that marker again in the summer, as the August ’93 magic blesses Tweezer in Kentucky on the 15th of that month, a rendition that touches upon Cities and Cocaine. It’s a typical pattern of pre-1994 improvisation, where the lengthier jams are often padded by teases, recognizable islands in the deeper sea explorations.
 

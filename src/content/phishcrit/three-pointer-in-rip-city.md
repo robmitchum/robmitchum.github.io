@@ -6,6 +6,7 @@ showDate: "1995-10-05"
 showLine: "10/5/95 – Portland, OR – Memorial Coliseum"
 city: "Portland, OR"
 venue: "Memorial Coliseum"
+tour: "Fall 1995"
 setlist:
   - set: "SET 1"
     text: "Chalk Dust Torture, Ha Ha Ha, The Fog That Surrounds, The Horse > Silent in the Morning, Cars Trucks Buses, Strange Design > Divided Sky, Acoustic Army, Julius > Suzy Greenberg"
@@ -26,7 +27,7 @@ But if Phish can get away with satisfying but fragmented shows early in their to
 
 The middle of the first set features a subtle oddity in a stretch that runs Silent in the Morning, Cars Trucks Buses, and Strange Design. Can you spot the trend? That’s right — for three consecutive songs, the spotlight is focused stage right on the most humble member of Phish, Mr. Page McConnell. Even at this mature stage of Phish, Page only sings lead on a handful of songs; besides those not on display in this segment, It’s Ice and Tela are the only others in regular rotation. So to get two of those vocal features sandwiched around the rare McConnell solo composition of CTB feels like a conscious decision to show the keyboardist some love that goes deeper than just occasionally yelling “LEO!”
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/03e623f7-1553-47d7-85de-a0c44c45096e_600x374.png" alt="" width="600" height="374" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/three-pointer-in-rip-city/1af5e07b5d.webp" alt="" loading="lazy" width="600" height="374" /></figure>
 
 Fittingly then, the Page-featuring set concludes with a Suzy Greenberg where Trey switches to percussion. It happens when Page usually solos anyway, but the additional responsibility inspires an extended turn, first on synthesizer and then on piano. Later, the Mule Duel gives Page new permission to get weird — not a move he could really pull in a Coil or McGrupp solo. And maybe it’s just the tapes, but his grand piano seems louder this tour, threatening to drown out Trey in the Runaway Jim jam and parts of the Bowie. Perhaps it’s the start of a mini-arc within Fall 95, building up to Page’s frontman responsibilities for the Quadrophenia set at the end of this month.
 
@@ -38,7 +39,7 @@ Like that Seattle YEM, this night in Portland also provides a micro-jam that sou
 
 It sounds for all the world like an excerpt from any 2001 played between 1997 and 2000, a fascinating hiccup at a time when the band’s Wagner-via-Deodato cover is played by the book night in and night out. 2001 is one of my absolute favorite songs to hear and see Phish play, so it’s been quite frustrating tracking its non-progress from July 1993 until the current show, doubly so knowing that I \*still\* have at least a year before it finally breaks out. So thanks to Phish for (accidentally?) providing a sneak preview of the cosmic voyages it will eventually embark upon, after a couple more cycles of band metamorphosis.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e4339bbd-78b4-4c49-a295-51b2e4cbd649_1964x1182.jpeg" alt="" width="1456" height="876" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/three-pointer-in-rip-city/cbd05f642b.webp" alt="" loading="lazy" width="1360" height="818" /></figure>
 
 ## Basically Big Holes
 

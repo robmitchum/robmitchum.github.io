@@ -6,6 +6,7 @@ showDate: "1995-12-08"
 showLine: "12/8/95 – Cleveland, OH – CSU Convocation Center"
 city: "Cleveland, OH"
 venue: "CSU Convocation Center"
+tour: "Fall 1995"
 setlist:
   - set: "SET 1"
     text: "Sample in a Jar, Poor Heart > Simple > Runaway Jim, Fluffhead, It's Ice, Acoustic Army, Prince Caspian, Good Times Bad Times"
@@ -22,7 +23,7 @@ I sometimes worry that I’m judging 1995 Phish by modern standards. It’s not 
 
 But I was also a Phish fan in Fall 95, even if I hadn’t seen them yet, and I was already fervently collecting the December tapes that looked good based on rec.music phish setlists and fan reviews. I don’t have those tapes at hand — they’re either collecting dust in my parents’ attic or a landfill — but I’m pretty sure I had 12/1, 12/2, 12/4, 12/5, 12/8, 12/9, 12/11, and the New Year’s run at the very least, all begged for through Prodigy Online B&P trades and received several weeks later in padded envelopes. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/74479ba2-74ab-4501-b643-d1db84d173bd_750x375.jpeg" alt="" width="750" height="375" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/ju-ju-eyeball/de428767b1.webp" alt="" loading="lazy" width="750" height="375" /></figure>
 
 I don’t know why I went after these particular shows. Probably most of them were just whatever I could get from a friendly tape partner as quickly as possible. Some of them I likely picked because the newsgroup discourse had already certified their featured jams as instant must-haves for any respectable Phish collector; the New Haven Tweezer and Albany YEM were pretty much immediately canonized, as I recall. 
 
@@ -32,7 +33,7 @@ In 1995, 16-year-old Rob was still all in on the dream of classic 70s rock, even
 
 It’s not far-fetched to hypothesize that hearing familiar songs played well was the main appeal for many Phish attendees in the mid-90s, and may still be to this day. Going to see Phish is not the same thing as seeing a Beatles or Zeppelin cover band, of course, but it could give you a close facsimile of those 70s sensations in the 90s, in the type of venue that suits loud rock music, for the very reasonable price of 20 bones. If they play some actual songs by those bands, all the better, and catching a brand-new Beatles cover might be more thrilling than catching a 20-minute jam.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8eacff6e-3b31-4e58-b25c-fdd799059d75_1067x653.jpeg" alt="" width="1067" height="653" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/ju-ju-eyeball/1b0c9a9f23.webp" alt="" loading="lazy" width="1067" height="653" /></figure>
 
 Happily for those fans, they don’t have to choose on this Friday night in Cleveland. The Tweezer, for all its length, is very accessible until it gets all Kungy, a pastiche of riffs that references the Iron Butterfly of the previous night, tomorrow night’s YEM jam, and the Zeppelin that has hovered over this entire leg of the tour. It lands in some Syd Barrett for the *advanced* classic rock aficionados out there, and after an odd mid-set Coil, Tweeprise > Antelope is further demonstration of Phish’s pyrotechnic abilities.
 

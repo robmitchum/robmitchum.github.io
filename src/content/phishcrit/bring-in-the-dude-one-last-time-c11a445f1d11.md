@@ -6,6 +6,15 @@ showDate: "1994-07-10"
 showLine: "7/10/94 – Saratoga Springs, NY – Saratoga Performing Arts Center"
 city: "Saratoga Springs, NY"
 venue: "Saratoga Performing Arts Center"
+setlistSource: "phish.net"
+tour: "Summer 1994"
+setlist:
+  - set: "SET 1"
+    text: "Chalk Dust Torture, Horn > Peaches en Regalia > Rift, Stash, If I Could, My Friend, My Friend > Julius, Cavern"
+  - set: "SET 2"
+    text: "Sample in a Jar, David Bowie, Glide, Ya Mar, Mike's Song -> Low Rider -> Mike's Song > I Am Hydrogen > Weekapaug Groove, Bouncing Around the Room, The Squirming Coil, Crimes of the Mind"
+  - set: "ENCORE"
+    text: "Golgi Apparatus, Rocky Top"
 substackUrl: "https://phishcrit.substack.com/p/bring-in-the-dude-one-last-time-c11a445f1d11"
 ---
 When I’ve talked about Hoist over the course of 1994, it’s usually framed as a failed experiment — an attempt for Phish to get “serious” that backfired and was largely abandoned by the time they completed their big spring/summer loop around the country. But that’s not entirely true. While the flavor of MOR-rock maturity they shot for with Hoist failed to make a significant dent in the mainstream, the band still did a lot of “growing up” in 1994, phasing out some of their more extreme quirks and developing a new, less-gimmicky approach for the larger venues on their itinerary.

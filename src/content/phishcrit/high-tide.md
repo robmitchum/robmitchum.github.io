@@ -6,15 +6,24 @@ showDate: "1995-06-15"
 showLine: "6/15/95 – Atlanta, GA – Lakewood Amphitheatre"
 city: "Atlanta, GA"
 venue: "Lakewood Amphitheatre"
+setlistSource: "phish.net"
+tour: "Summer 1995"
+setlist:
+  - set: "SET 1"
+    text: "My Friend, My Friend > Sparkle > AC/DC Bag, The Old Home Place, Taste, The Wedge, Stash -> I Didn't Know, Fluffhead, Run Like an Antelope"
+  - set: "SET 2"
+    text: "My Sweet One, Ha Ha Ha > David Bowie, Strange Design > Theme from the Bottom, Scent of a Mule, Acoustic Army, Slave to the Traffic Light"
+  - set: "ENCORE"
+    text: "Bouncing Around the Room, Frankenstein"
 substackUrl: "https://phishcrit.substack.com/p/high-tide"
 ---
 The 1995 Summer Tour may not have the Hall of Fame status of its fall counterpart, but it was pretty dang consistent. Putting some extremely basic data science on the phish.net ratings, the topography of the 22-show, 27-day run is fairly typical stuff for Phish: a slow start reaching a mid-tour peak, and then a steady plateau to the end, bent by a few late-tour disappointments. Still, only eight of the 22 shows fall below the 4 star rating that is roughly the default score for most fans, [the quantitative standard for “average-great.”](/phishcrit/average-great-da486dc5e3fa/)
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/23880526-d70f-4255-8153-8f17782c21bc_600x480.png" alt="" width="600" height="480" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/high-tide/40bd5391e8.webp" alt="" loading="lazy" width="600" height="480" /></figure>
 
 If you can make sense of my rudimentary ggplot skills, you’ll notice that tonight’s show in Hotlanta is a major contributor (along with the night before on Mud Island) to that early-tour peak. In fact, the first of Phish’s 11 shows to date at the Lakewood Amphitheatre is the 2nd-highest rated show of the entire summer, according to the extremely biased pool of people with enough free time to rate shows on phish.net. Only 6/26 from Saratoga tops it, and that’s a show with the thumb on the scale of an official LivePhish release. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/36b6a118-1bd1-4cd1-b30a-c989396e7397_950x533.jpeg" alt="" width="950" height="533" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/high-tide/d174fa2373.webp" alt="" loading="lazy" width="950" height="533" /></figure>
 
 On paper, it’s surprising that this show would rank so highly in a summer with many legendary, lengthy jams and beloved venues such as Red Rocks, The Mann, and Sugarbush. Lakewood has a pretty fantastic batting average, possibly the best among regular Phish stops in the South. But in this debut, there’s not really a standout jam in the band’s maiden voyage that earns named status in Phish lore — 26 minutes and jam-charted it may be, tonight’s Bowie suffers from being just one of many notable Bowies this summer — and no unique sequence of segues or rarities or debuts. 
 
@@ -26,7 +35,7 @@ There’s very little of that bar-band-in-an-amphitheater cheekiness at Lakewood
 
 That this buffet of material doesn’t collapse is testament to Trey’s progress in setlist construction. There’s a great flow in this show despite the lack of segues, and the recent trend towards the jamband cliche of songy first set/jammy second set is tweaked just enough to keep the audience both guessing and happy. Halfway through the first set, it diverges into deeper listening with Stash > I Didn’t Know, Fluffhead, and Antelope, while for the second consecutive night the centerpiece of the late set is a thick slab of improv, surrounded by more accessible options. Whether your top priority was dancing or chin-stroking, the show didn’t disappoint.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e239ca4b-1bcd-4a70-8d25-fa9d205474b5_575x333.jpeg" alt="" width="575" height="333" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/high-tide/93f08fca71.webp" alt="" loading="lazy" width="575" height="333" /></figure>
 
 True, that flow comes at the cost of some predictability. Antelope and Slave are about the easiest set closer calls in the Phish songbook, but you can’t argue with results — both are tremendous exclamation points in very different flavors. And slotting the new songs into their proper place freshen things up as well; Strange Design works great as a comedown from nearly a half hour of intense Bowie-ing, and both Taste and Theme are growing into their roles as reliable mid-set songs that provide a blend of composition, improvisation, and singalongability (if anyone there knew the words — or even the songs — yet). 
 

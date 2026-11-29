@@ -6,6 +6,7 @@ showDate: "1999-12-13"
 showLine: "12/13/99 – Providence, RI – Providence Civic Center"
 city: "Providence, RI"
 venue: "Providence Civic Center"
+tour: "Winter 1999"
 setlist:
   - set: "SET 1"
     text: "Tube, Cars Trucks Buses, Gumbo, The Moma Dance > Piper > Theme From the Bottom"
@@ -22,7 +23,7 @@ One of the recurring themes around these parts is the seasonality of Phish, the 
 
 So 1999 poses an interesting experiment: what does Winter Phish sound like? Sure, the December tour wraps up before the winter solstice, so it’s *technically* still fall, but no reasonable person considers the period between Thanksgiving and Christmas to be autumn. Particularly not where Phish charted their three-week run; the itinerary is solidly snow country, with most of it spent in the Great Lakes and the band’s northeastern stronghold. And while they played December shows in the same regions in ‘95 and ‘97, those tours had some fall weather build-up, while this one dropped right in with no preamble – the first show even included a Christmas carol, for Santa’s sake.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/0a7002c3-42c1-45d8-9805-09ecc552bf23_900x591.jpeg" alt="" width="900" height="591" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/polar-vortex/a7ca242e86.webp" alt="" loading="lazy" width="900" height="591" /></figure>
 
 This context was more obvious to me as I wrote about the last couple shows on a trip to Arizona; it felt particularly incongruous listening to Hartford and Providence next to the pool, surrounded by cacti. There is an iciness to their sound on this tour that just doesn’t sound right in bright sunshine, a deep chill that’s better suited to short, crisp days and long nights. Some of that is related to elements we’ve already discussed, such as [the relative lack of humor](/phishcrit/training-tradeoffs/) and the inherent frostiness of the [newer, trancier material](/phishcrit/first-chance-to-dance-trance/). But there are other wintry elements that add up to a distinct flavor for this tour, many on display in Providence.
 
@@ -36,6 +37,6 @@ Maybe it’s the soundboard effect, but it’s particularly striking how Page pl
 
 Even the questionable song selection that follows fits the seasonal framing. Maybe it’s my soft spot for John Fahey Christmas records, but Inlaw Josie Wales works great here as a comedown from the heaviness of Sand, a perfect instrumental for watching a blizzard through the window. Mountains in the Mist captures that same cozy peace, which could also justify the extremely mellow encore of a Horse-less Silent in the Morning and Heavy Things. It’s a weeknight show for sipping cocoa under a quilt, not a rager that calls for a loud exclamation point.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/3152cf27-35d9-42e2-8b14-68fd977d13e7_1067x382.jpeg" alt="" width="1067" height="382" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/polar-vortex/b2417900dc.webp" alt="" loading="lazy" width="1067" height="382" /></figure>
 
 Given all the wintry atmosphere on display, it’s ironic that the month will end in the swampland of Florida. But those of us who were in attendance at Big Cypress – not that we ever brag about it or anything – will tell you that it was quite chilly at night in the Everglades and, thanks to the set times and the tilt of the Earth, most of the music took place in darkness. So the winter games of December contributed to the marathon training as well, sharpening a shiver that will work as well in the wee hours of the South as it did in the single-digit temperatures of the North.

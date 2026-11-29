@@ -6,6 +6,7 @@ showDate: "1995-12-05"
 showLine: "12/5/95 – Amherst, MA – Mullins Center"
 city: "Amherst, MA"
 venue: "Mullins Center"
+tour: "Fall 1995"
 setlist:
   - set: "SET 1"
     text: "Horn > Chalk Dust Torture, Taste That Surrounds, The Lizards, Free, Esther > David Bowie, I'm Blue, I'm Lonesome"
@@ -22,7 +23,7 @@ I haven’t found a ton of band interviews from Fall 95, where the intense trave
 
 It’s a pretty fascinating perspective on the state of the Phish from the POV of the lighting board. The always practical Kuroda talks about specific shows over the years that he liked or found challenging and covers several themes that have come up on our essay voyage and assorted other minutia: the difficulties of adjusting on the fly for venues of wildly different sizes and types, the removal of the Minkin backdrop, the new practice of officially videotaping shows, the health benefits of the “mineral oil fog” they use to enhance the lights, and the increasing irrelevancy of their pre-prepared setlist:
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/38fa84e4-2ce5-4561-8d50-211be5aade6e_640x427.jpeg" alt="" width="640" height="427" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/just-light-it-up/67f9c6b821.webp" alt="" loading="lazy" width="640" height="427" /></figure>
 
 *A set list is no help because the band will literally sit in there for an hour and a half in their dressing room and formulate a set list, think about it, how they want the show to go, what would go good after this, then walk on stage and not play a single tune, not one. They won't even open with the first song, so it's pointless.*
 
@@ -32,7 +33,7 @@ The band’s larger improvisational risks get about half a sentence/thought; Bud
 
 *The entire show is based on mood in my opinion. You always see a nice cool pleasant look at the beginning of the Harry guitar solo, you won't see bright orange-red, hot. Speaking of Harry, before we had the strobes, the part where I normally strobe now in Harry, something like that would have been red, hot. Antelope jams are red but Reba jams start out nice and blue. That kind of thing. I'm very particular about trying to put the right mood out there for everything that goes on on-stage, in my opinion.*
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3637ce92-f4dc-4569-8389-3dfe494ea8ce_1000x517.png" alt="" width="1000" height="517" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/just-light-it-up/2fe357e224.webp" alt="" loading="lazy" width="1000" height="517" /></figure>
 
 They’re not painting full-show landscapes together yet, but Amherst Night 2 is definitely a show where Phish kept their light maestro on his toes. The first set is another hodgepodge like [the night before](/phishcrit/threat-of-a-mule/), but the second hangs on two monumental jams and some strange moments that would drive any normal LD straight from the board into the asylum, such as the brief accelerating heavy metal jam that launches straight out of Mule without warning and somehow finds its way to Lifeboy, of all things.
 
@@ -42,7 +43,7 @@ Deliberacy is usually Harry Hood’s bag, but tonight’s sets a brisk pace, mov
 
 Both jams represent an improvisational strategy I’m only now picking up on this time through the December shows. For most of their career, Phish is known for jams that travel long distances from their origin, modulating between keys or exploring several themes. December 95 jams...don’t really do that. They pick a key, start with an idea, and incrementally bat it around, sometimes for 15 minutes or more. In August 1993, jams would manically veer between teases and segues; by Fall 97 they’re constructing symphonic jams of two or three movements, each given several minutes to unfurl. But December 95 jams are monolithic, patient, direct. At worst, they can feel static; at best, they become subliminally hypnotic, ratcheting up the tension and intensity without any abrupt musical turns. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d3a24e7e-b2b7-4b74-84d5-d956bd9ddbb5_282x168.jpeg" alt="" width="282" height="168" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/just-light-it-up/d5f7e7ef33.webp" alt="" loading="lazy" width="282" height="168" /></figure>
 
 From where Kuroda’s sitting, that’s probably a welcome approach — he too can concentrate on a gradually evolving mood and thematic variations with his instruments of light instead of sound. For all parties involved, it’s probably a wise strategy for their first time around the arena circuit; do what you do best, just do it bigger. Three months into this tour, a dozen years into their career, it’s all reflex at this point, for Phish and their crew.
 

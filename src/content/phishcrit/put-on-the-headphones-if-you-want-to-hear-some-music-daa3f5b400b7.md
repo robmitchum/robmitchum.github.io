@@ -6,6 +6,15 @@ showDate: "1994-06-25"
 showLine: "6/25/94 – Cleveland, OH – Nautica Stage"
 city: "Cleveland, OH"
 venue: "Nautica Stage"
+setlistSource: "phish.net"
+tour: "Summer 1994"
+setlist:
+  - set: "SET 1"
+    text: "NO2 > Rift > Julius, NICU > Stash, The Mango Song > Sample in a Jar, Scent of a Mule, Tela, Chalk Dust Torture"
+  - set: "SET 2"
+    text: "Suzy Greenberg > Maze > Sparkle > Bathtub Gin, Axilla (Part II) > You Enjoy Myself, Hold Your Head Up > Cracklin' Rosie > Hold Your Head Up, Harry Hood, Golgi Apparatus"
+  - set: "ENCORE"
+    text: "Highway to Hell"
 substackUrl: "https://phishcrit.substack.com/p/put-on-the-headphones-if-you-want-to-hear-some-music-daa3f5b400b7"
 ---
 Toss out the first song, and this night along the Ohio River is pretty typical for 1994. A smattering of Hoist tunes, strong, though not exceptional, versions of Maze, You Enjoy Myself, and Harry Hood, a vacuum solo on a Neil Diamond song, and a joyful classic rock cover to send the fans home happy. It’s the very first seven minutes of the show that set it apart, featuring the highly unlikely revival of a ghost from the band’s deep past: the longest, never played track from their 1986 demo, known as The White Tape.

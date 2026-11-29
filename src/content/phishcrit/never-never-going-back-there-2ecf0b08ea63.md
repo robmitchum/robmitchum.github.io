@@ -6,6 +6,15 @@ showDate: "1994-07-08"
 showLine: "7/8/94 – Mansfield, MA – Great Woods Amphitheatre"
 city: "Mansfield, MA"
 venue: "Great Woods Amphitheatre"
+setlistSource: "phish.net"
+tour: "Summer 1994"
+setlist:
+  - set: "SET 1"
+    text: "Llama -> NO2 > The Lizards > Tela > Wilson > AC/DC Bag > Colonel Forbin's Ascent > Fly Famous Mockingbird > The Sloth > McGrupp and the Watchful Hosemasters > Divided Sky"
+  - set: "SET 2"
+    text: "Rift > Sample in a Jar, Reba, Yerushalayim Shel Zahav > It's Ice > Stash, You Enjoy Myself -> Frankenstein > You Enjoy Myself, Julius > Golgi Apparatus"
+  - set: "ENCORE"
+    text: "Nellie Kane > Cavern"
 substackUrl: "https://phishcrit.substack.com/p/never-never-going-back-there-2ecf0b08ea63"
 ---
 It’s typically unwise to make predictions about what Phish will or won’t do, but I’m confident in one prognostication: Phish will never play a “Gamehendge set” again. In the over 20 years since this show, the final-to-date appearance of the full saga, most fans have given up hope that Trey’s senior thesis will return to the stage. But every time there’s a Halloween show, a festival, an anniversary, an undersold date in an out-of-the-way venue, or a conspicuous show gap for any of the songs, a little bit of what-if? buzz resurfaces.

@@ -6,6 +6,7 @@ showDate: "1996-12-30"
 showLine: "12/30/96 – Boston, MA – Fleet Center"
 city: "Boston, MA"
 venue: "Fleet Center"
+tour: "New Year’s Run 1996"
 setlist:
   - set: "SET 1"
     text: "Ya Mar, The Sloth, Llama, Gumbo, Reba, Talk, Funky Bitch, Theme From the Bottom > Good Times Bad Times"
@@ -23,7 +24,7 @@ You wouldn’t know that most of that stuff was happening unless you watched the
 
 While the 1996 New Year’s Eve Run may be lacking in many qualities fans look for in the year-end tradition, it isn’t short on moments like the above. This particular show has a second instance in the form of comedian Steven Wright’s cameo appearance in Scent of a Mule, where he rings a desk bell three times over the klezmer section. A few weeks later, he’d return the favor by hyping *Billy Breathes* [on Conan](https://www.youtube.com/watch?v=KaJgsNSXIWg), because his manager told him he “had to promote an album” in his TV appearances (good joke).
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/cf5b6d72-6a7a-4577-8832-f8decb1dd2a2_600x385.jpeg" alt="" width="600" height="385" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/unplugged/722050d5f6.webp" alt="" loading="lazy" width="600" height="385" /></figure>
 
 Earlier in the run, there was Page’s “shredding” in the rotation jam and Tom Marshall’s tiny little sunglasses on 12/29, and 12/28 featured a bit of banter around a Tickle Me Elmo doll thrown onstage — no small donation in the winter of 1996. You can hear all of these moments on the tapes, but they’re missing something without the visual element, which you could also argue for the gospel choir appearance that ends the run. That’s generally the case for 12/31 shows — you can’t really hear the flying hot dog or record-setting balloon drops or elaborate choreography either. But it’s rare for so much of the entire run to be diminished by the audio-only experience. 
 
@@ -33,6 +34,6 @@ It’s something worth pondering in 2021, when these unknowns have been all but 
 
 Yet for the last several years, we’ve been able to experience those visual moments together, nearly in sync with those in the venue if you’re willing to cough up some scratch. There are still intangibles for sure; it’s hard to catch the true vibes of the venue through your computer screen. But all the details of the New Year’s gag each year, and any hijinks in the shows leading up to it, can be instantly shared around the world. 2021 will bring this phenomenon to its extreme — the *only* way to observe whatever the band has planned will be by live stream, and any elements that aren’t shown or heard will be the property of Phish, their crew, and nobody else. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6fa9459d-9147-4c2c-acbc-f5f69d5e68b1_640x225.jpeg" alt="" width="640" height="225" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/unplugged/6037879c2c.webp" alt="" loading="lazy" width="640" height="225" /></figure>
 
 I’m not going to be a grumpy old man and argue that the old un-webcasted days were better; this fully live-streamed year was a blessing for myself and others unwilling to risk in-person attendance, and the NYE stream is a tremendously exciting experiment. But it’s also undeniable that there is a trade-off when every show is available in pro-shot HD for on demand viewing, if you know where to look. The communal experience is larger, but the legends and mysteries get smaller. 1996 may not have the reputation of its NYE Run peers, but at least it has that long-extinct intimacy.

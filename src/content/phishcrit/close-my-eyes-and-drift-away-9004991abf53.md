@@ -6,11 +6,20 @@ showDate: "1994-06-19"
 showLine: "6/19/94 – Kalamazoo, MI – State Theatre"
 city: "Kalamazoo, MI"
 venue: "State Theatre"
+setlistSource: "phish.net"
+tour: "Summer 1994"
+setlist:
+  - set: "SET 1"
+    text: "Suzy Greenberg, Julius, The Lizards, Axilla (Part II) > The Curtain > Fast Enough for You, Scent of a Mule, Stash, Golgi Apparatus"
+  - set: "SET 2"
+    text: "Faht, Run Like an Antelope, If I Could, Reba > Makisupa Policeman, The Squirming Coil, My Sweet One, Highway to Hell"
+  - set: "ENCORE"
+    text: "Free Bird"
 substackUrl: "https://phishcrit.substack.com/p/close-my-eyes-and-drift-away-9004991abf53"
 ---
 To continue the thread from [the last post](https://medium.com/the-phish-from-vermont/b8ac98c54369), evolution happens on multiple time scales. On one level there are the slow, dramatic changes in form and function driven by macroevolution. And then there’s the shorter-term increases and decreases of gene variant frequency that mark microevolution. Sometimes microevolutionary changes accumulate to form macroevolutionary changes, sometimes they fade away as quickly as they arrived. But the mechanism is much the same: environmental factors picking out the characteristics and genes that are best suited to the situation.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b4e31144-a298-4921-b839-587c7251791a_497x450.png" alt="" width="497" height="450" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/close-my-eyes-and-drift-away-9004991abf53/e70ff3c314.webp" alt="" loading="lazy" width="497" height="450" /></figure>
 
 [http://en.wikipedia.org/wiki/Microevolution](http://en.wikipedia.org/wiki/Microevolution)
 

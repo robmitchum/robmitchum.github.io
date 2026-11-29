@@ -4,6 +4,15 @@ subtitle: "6/17/94 — Milwaukee, WI"
 published: "2014-05-10"
 showDate: "1994-06-17"
 showLine: "6/17/94 — Milwaukee – WI"
+setlistSource: "phish.net"
+tour: "Summer 1994"
+setlist:
+  - set: "SET 1"
+    text: "Runaway Jim, Foam, Glide, Split Open and Melt, If I Could, Punch You in the Eye > Bathtub Gin, Scent of a Mule, Cavern"
+  - set: "SET 2"
+    text: "Also Sprach Zarathustra > Sample in a Jar, Poor Heart > Mike's Song -> Simple -> Mike's Song > I Am Hydrogen > Weekapaug Groove, Harpua -> Kung -> Harpua, Sparkle > Big Ball Jam > Julius > Frankenstein"
+  - set: "ENCORE"
+    text: "Sleeping Monkey > Rocky Top"
 substackUrl: "https://phishcrit.substack.com/p/i-thought-they-were-talking-about-the-beverage-d7eea85310d2"
 ---
 Brett Morgen’s ESPN documentary *June 17th, 1994* is a virtuoso editing demonstration, the Avid equivalent of “Freebird.” With no voiceovers or new footage, Morgen zips through the hurricane of events on that crazy day, using OJ Simpson’s famous low-speed chase as the spine of his rapid-fire narrative. The information overload gets so severe by the end that it almost renders the documentary anachronistic — it doesn’t recall the channel-flipping behaviors of 1994 so much as it resembles the breaking news assault of modern-day social media.

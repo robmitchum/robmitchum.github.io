@@ -6,13 +6,22 @@ showDate: "1994-10-27"
 showLine: "10/27/94 – Charlottesville, VA – University Hall, University of Virginia"
 city: "Charlottesville, VA"
 venue: "University Hall, University of Virginia"
+setlistSource: "phish.net"
+tour: "Fall 1994"
+setlist:
+  - set: "SET 1"
+    text: "Wilson, Sparkle, Maze, Colonel Forbin's Ascent > Fly Famous Mockingbird -> The Vibration of Life -> Fly Famous Mockingbird > Divided Sky, The Horse > Silent in the Morning, Poor Heart, Cavern"
+  - set: "SET 2"
+    text: "Julius, Ya Mar, Tweezer > Contact > Big Black Furry Creature from Mars, Down with Disease, Sweet Adeline"
+  - set: "ENCORE"
+    text: "Slave to the Traffic Light -> Icculus, Tweezer Reprise"
 substackUrl: "https://phishcrit.substack.com/p/seven-beats-per-second"
 ---
 If I asked you to name the most-played songs in fall 1994, you’d likely pick the old chestnuts (YEM, Reba, Tweezer) or one of the newer songs getting heavy rotation (Guyute, Simple, the bluegrass Foreplay/Long Time). Without peeking at phish.net — or the title of this blog post — it’d probably take a lot of guesses before you got to Vibration of Life. Barely a song, really, this track appeared an impressive 11 times in the tour’s 46 shows, never disappearing for more than four shows after its tour debut on 10/23. 
 
 Tonight’s Vibration of Life is the second one in as many shows (Phish heresy!) and the third in four nights; it will soon turn up again, memorably, as part of the Halloween Harpua. Its eleven performances in fall 94 are fully half of its appearances to date, all of which fall within the four years between 11/23/92 and 11/19/96. Mostly, it appears in YEM, where the early ambient section is prime territory for a digression about sound waves, but it also serves as one of Trey’s recurring story beats for narrations in Harpua and Forbin’s > Mockingbird.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/81770abf-ce65-43c5-9395-7fdddafb62ab_1500x1000.jpeg" alt="" width="1100" height="733" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/seven-beats-per-second/bfa196c60f.webp" alt="" loading="lazy" width="1360" height="907" /></figure>
 
 The “song” is typically just a drone produced by Trey and Mike, with Trey explaining a mish-mosh of wave physics, psychoacoustics, and the purported physical effects of binaural beats over the top. The vibration of the title is always 7 to 7.5 beats per second, it’s often described as the “universal life force,” and promises benefits such as higher energy, greater connectivity to the surrounding world, and occasionally, when combined with NO2, a lighter nose and heavier eyes.
 
@@ -22,7 +31,7 @@ It’s reasonable to assume that all of these weird songish pieces serve slightl
 
 Scientific veracity aside, Trey often says some variation of “this should recharge you with energy for the rest of the show.” So maybe The Vibration of Life was an inside joke, not unlike playing FEFY after a song that was too high tempo, meant to quite literally raise the energy levels of the band or crowd when needed. Or maybe the drone is a signal that they’re overplaying — any musician as talented as the members of Phish has to constantly fight the urge to play too many notes, so let’s take a breath and just focus on one for a couple minutes.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/faaa821c-be4a-4648-ae67-e8158273cd32_454x263.jpeg" alt="" width="454" height="263" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/seven-beats-per-second/02919d1180.webp" alt="" loading="lazy" width="454" height="263" /></figure>
 
 But why the sudden surge of vibrations, life or otherwise, on this tour? Phish is never going to be Sunn O))), and Trey’s hyperactivity will never let them sit on a drone for more than a couple minutes. But 1994 definitely finds the band starting to explore textures of sound more fully. One of the big leaps between 1993 and 1994 is Trey’s occasional use of a much noisier tone, often constructing Frippian anti-solos in Maze or Antelope or BBFCFM. It’s a trend that will continue through the end of the decade, when they’re playing half-hour versions of Sand with 10 guitar loops running simultaneously over an unchanging bass line. 
 

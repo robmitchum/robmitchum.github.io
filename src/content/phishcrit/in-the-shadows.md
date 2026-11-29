@@ -6,6 +6,7 @@ showDate: "2000-10-06"
 showLine: "10/6/00 – Mountain View, CA – Shoreline Amphitheatre"
 city: "Mountain View, CA"
 venue: "Shoreline Amphitheatre"
+tour: "Fall 2000"
 setlist:
   - set: "SET 1"
     text: "Carini, Stash, Boogie On Reggae Woman, Mellow Mood, Maze, The Moma Dance, Run Like an Antelope"
@@ -24,11 +25,11 @@ I’m talking, of course, about Bob Weir, a guy who knows how hard it is to esca
 
 The fact that he was a year late and second place to give Phish the Dead’s blessing fits with my mixed feelings. When [Phil Lesh dropped by](/phishcrit/friends-and-phil/) last year’s Shoreline run, I wrote “As the most consistently forward-thinking member of the Dead, it makes sense that Phil would be the first to recognize Phish as equals, not disciples.” In the Dead’s on-again, off-again divorce, Phil got custody of the band’s improvisational and experimental spirit, while Bob inherited the songbook – even if he didn’t write the more esteemed half of it. It’s fair to say that Phish was descended more from the first of those elements than the second, and despite the awkwardness of two bass guitars, jamming with Phil would always feel more natural.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/0e77970d-dcac-41b0-a84b-171c0f8a3aba_1480x832.jpeg" alt="" width="1456" height="819" loading="lazy"><figcaption>We really dig your vibe… (Photo by Jay Blakesberg)</figcaption></figure>
+<figure><img src="/phishcrit/images/in-the-shadows/1987945405.webp" alt="" loading="lazy" width="1360" height="765" /><figcaption>We really dig your vibe… (Photo by Jay Blakesberg)</figcaption></figure>
 
 Still, tonight’s encore mini-set is pretty good! If Phish has really been up for 100+ hours straight by this point, they pull it together enough to be professional for Grandpa Bob’s visit. And the 2000 edition of Weir hasn’t fully sunk into the somnambulant tempos and metallic treble guitar sound of today. He’s a good sport, avoiding the obvious Dead cuts and even, like Phil before him, playing along with a Phish original.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/a72d6652-404f-4150-8031-29ea73706b3d_1280x436.jpeg" alt="" width="1280" height="436" loading="lazy"><figcaption>Bob was in his Golf Dad era</figcaption></figure>
+<figure><img src="/phishcrit/images/in-the-shadows/8170cf41be.webp" alt="" loading="lazy" width="1280" height="436" /><figcaption>Bob was in his Golf Dad era</figcaption></figure>
 
 Marty Robbins’ “El Paso” might be the most adventurous choice of the bunch, given how rarely Phish plays straight country instead of its more hyper bluegrass cousin. But Trey’s solos are lovely, with a buttery tone and light touch that’s rare for the era – yet another example of how deftly he can blend Jerry’s singular sound with his own. Throw in Page’s pastel-sunset piano, and it’s the closest the song has sounded to its early 70s sweet spot since [the Wall of Sound](https://us.macmillan.com/books/9781250319678/loudandclear/) was hanging overhead.
 
@@ -36,7 +37,7 @@ Then there’s Chalk Dust, where Bob is, frankly, hanging on for dear life for t
 
 It’s so off its kilter, in fact, that it can’t find its way back to an ending before drifting into another oddball choice: “West LA Fadeaway.” As one of the late-era Dead’s sleaziest songs, it’s a good fit for Fall 2000 and Phish’s polished funk groove chops; as a Jerry-to-Bobby vocal conversion, it’s among the least distracting. The Trey-Bob interplay is more audible in the slinkier mix, and Mike gets more freedom to cosplay Phil’s busy low end without the man himself around.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/2c422ef7-87a1-43c8-b567-5aa29d28202b_447x148.gif" alt="" width="447" height="148" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/in-the-shadows/4b7b9a68c8.webp" alt="" loading="lazy" width="447" height="148" /></figure>
 
 All in all, it’s a successful sit-in, but a strangely routine one after the symbolic significance of the previous year, and one that was superseded by Bob’s more expansive return visit [16 years later](https://phish.net/setlists/phish-october-18-2016-ascend-amphitheater-nashville-tn-usa). It also feels like a needless diversion in the middle of Phish’s last two dates for the foreseeable future, filling out a show that otherwise feels mostly perfunctory, like they’re checking off a list of songs they want to play one last time. With the limited hours remaining, for now, reestablishing their cred as the Grateful Dead’s heir apparent seems pretty unnecessary, relitigating a battle that was already won. Phish had only 48 hours left to be Phish, that should have been enough.
 

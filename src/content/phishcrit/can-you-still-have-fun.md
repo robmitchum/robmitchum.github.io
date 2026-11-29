@@ -6,6 +6,7 @@ showDate: "1999-07-25"
 showLine: "7/25/99 – Noblesville, IN – Deer Creek Music Center"
 city: "Noblesville, IN"
 venue: "Deer Creek Music Center"
+tour: "Summer U.S. 1999"
 setlist:
   - set: "SET 1"
     text: "Meat, My Friend, My Friend -> My Left Toe -> Whipping Post > Makisupa Policeman > Happy Birthday to You, Makisupa Policeman, Saw It Again, Boogie On Reggae Woman, Cavern"
@@ -22,7 +23,7 @@ Six songs later, whatever internal tensions were plaguing Phish at Alpine Valley
 
 There’s the concentrated cowfunk of Meat, complete with cheeky false endings, and the dark prog of MFMF, which slashes its way into the hip new abstract sounds of *The Siket Disc*. Instead of revisiting the heavenly space of Star Lake, My Left Toe builds up aggression until it erupts into Whipping Post, played straight for the first time in almost nine years. And then they spend ten minutes wishing their light director a rasta-style happy birthday, even giving him a minute to do a silent light solo. 
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/b39e1b70-6791-493f-b4e3-248b6495b8c0_1200x812.jpeg" alt="" width="1200" height="812" loading="lazy"><figcaption>Photo by Aaron Hawley</figcaption></figure>
+<figure><img src="/phishcrit/images/can-you-still-have-fun/b133a94e5c.webp" alt="" loading="lazy" width="1200" height="812" /><figcaption>Photo by Aaron Hawley</figcaption></figure>
 
 It’s worth taking a step back and reminding ourselves every once in a while that no other band could pull this off. No band would ever dream of attempting it, never mind in front of 24,000 fans who drove to the middle of Indiana for two nights of music. There is simply no quarter given to any attendee who wasn’t already deeply familiar with the landscape of Phish; if you showed up expecting Bouncin’ or just happy hippie dance music, it would be completely befuddling. It gets dark and intense fast – before the sun even goes down – and just when you think it’s going to be *that* kind of show, they switch gears and play a fierce, triumphant version of the Allman Brothers classic, after years of poking fun at it as a vacuum song[^1].
 
@@ -36,7 +37,7 @@ For one night, the vibes are immaculate. And that’s not just a relief after th
 
 But the set’s indelible moment is another that is singularly Phish – Fishman doing Purple Rain, for the first time in 200-some shows, with apparently no advance notice. Improvising lyrics to fill out a second verse he can’t remember, he happens upon pretzel-phrased wisdom I think about often: “I’m just being honest/as Prince would have me be.” Then he plays his vacuum, runs laps around the stage, and flashes the audience, inspiring the sound of 24,000 people recoiling in horror (it’s at 9:00 on the tape).
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/83b89fb6-dbea-40b5-88c0-1bf7f9896ebb_635x231.jpeg" alt="" width="635" height="231" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/can-you-still-have-fun/0b63f436ea.webp" alt="" loading="lazy" width="635" height="231" /></figure>
 
 “Thank you, you are too…kind,” Fishman concludes in the night’s dozenth drug reference, but the sentiment holds multiple meanings. 7/25/99 is the kind of show where the band is doing whatever the fuck it wants, and the crowd is all too happy to enable them, the energy reflecting back and forth until self-indulgence becomes the sublime. No matter what fissures were starting to form beneath the surface, Phish could still always fall back on being uniquely, utterly themselves.
 

@@ -6,6 +6,7 @@ showDate: "1995-12-31"
 showLine: "12/31/95 – New York, NY – Madison Square Garden"
 city: "New York, NY"
 venue: "Madison Square Garden"
+tour: "New Year’s Run 1995"
 setlist:
   - set: "SET 1"
     text: "Punch You in the Eye, The Sloth > Reba, The Squirming Coil > Maze, Colonel Forbin's Ascent > Fly Famous Mockingbird > Shine > Fly Famous Mockingbird > Sparkle > Chalk Dust Torture"
@@ -28,19 +29,19 @@ What is there left to say about 12/31/95? It’s the reflex answer for the great
 
 You don’t need me to tell you that the Reba/Maze/Drowned/Jim/Mike’s/Weekapaug/YEM were all outstanding versions, that the surprise inclusion of Sea and Sand and Sanity made it all the more special, that the gags of Forbin’s/Mockingbird and the Gamehendge Time Factory killed. You’ve heard it all before, and we’re all gonna watch it together tonight, huddled in our homes instead of mixing germs at MSG once more. So I’ll dial in on the small, sillier stuff, the little pieces of confetti that floated to the floor, supporting the heavy hitters in keeping this particular Phish show as their Platonic ideal for a quarter century. They may sound minor, but even the tiniest details held significance on this momentous date in Phish history.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/40b29a50-de92-41f9-91d7-3759af27bac2_800x607.png" alt="" width="800" height="607" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/confetti-drop/2292f4487d.webp" alt="" loading="lazy" width="800" height="607" /></figure>
 
 ## Selective Coal
 
 In case you needed any more confirmation that Phish was now completely at ease in Madison Square Garden, they not only continue one of their most inside baseball NYE traditions — inviting lyricist Tom Marshall to the stage — but double down on it. In ‘93 and ‘94, Marshall sang some of the first words he ever wrote for a Phish song, the very short stanza for Run Like An Antelope. For the ‘95 edition, Marshall delivered the punchline to Trey’s narration joke about being stuck in 1994 forever, delivering a verse and chorus of Collective Soul’s inescapable alt-rock hit, “Shine.” 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/72655f80-0110-4a2e-84c0-f8d6c2bea6ac_409x576.jpeg" alt="" width="409" height="576" loading="lazy"><figcaption>Poster by Jim Pollock</figcaption></figure>
+<figure><img src="/phishcrit/images/confetti-drop/dce0a69d93.webp" alt="" loading="lazy" width="409" height="576" /><figcaption>Poster by Jim Pollock</figcaption></figure>
 
 If 1994 Phish had their way, Disease or Sample or another track from *Hoist* would’ve been that “same song that is playing over and over again” on the radio. If they were serious about crossing over, they’d probably have spent 1995 sharing bills with bands exactly like Collective Soul, playing three-song acoustic sets for radio showcases called the Holiday Bummer. But even their most fervent attempts to sound “normal” can’t compete with the bland MOR of “Shine,” part of the post-grunge generation that shamelessly sanded off everything interesting about college rock, leaving only the most crass commercial appeal. You can practically hear how bored Phish is recreating the song for 72 seconds; Fishman, especially, who sounds like he could play the drum part in his sleep. (I should say that Marshall, being [my podcast boss](https://www.osirispod.com/) and all, sings it very nicely, aside from his inability to do the grunge yarl “YEAH.”)
 
 Taking a little time out of their big celebration to clown on the song (“whaaaaaat a nightmare!”) is the final nail in the coffin of the band’s attempts at mainstream success. While the next album would make a few half-hearted attempts at producing a radio single, they’ve mostly left that traditional industry path to success behind by this point. They made it to a sold-out NYE MSG just fine without that compromised hit, so why not take a moment to laugh at those who took the easy way up.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/00bebd0a-7164-4a0b-ae87-67e860765809_800x487.png" alt="" width="800" height="487" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/confetti-drop/f35fd9719d.webp" alt="" loading="lazy" width="800" height="487" /></figure>
 
 ## The Band Resigns
 
@@ -52,7 +53,7 @@ That giving spirit is on display in the music of 12/31/95, which for all its lof
 
 Over the course of Fall 95 Phish discovered a way to mine new creative territory for themselves while also keeping the fans happy. Later career peaks would always have their detractors as they remodeled their sound, but you’d be challenged to find any firsthand witnesses in 1995 with the indecency to complain about what was happening in the moment. For the time being, the intellectual combat wasn’t necessary; might as well tip your king.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5cebed3d-9510-4bd7-928b-9ec643d27cd3_800x616.png" alt="" width="800" height="616" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/confetti-drop/7b885861e0.webp" alt="" loading="lazy" width="800" height="616" /></figure>
 
 ## The Contested Tease
 
@@ -62,7 +63,7 @@ For me, the debate is only whether Phish were consciously tipping their cap or i
 
 Like Frank Sinatra, [I believe](https://www.youtube.com/watch?v=MYkZdA3G7G8), even if it was just muscle memory producing a beautiful and deeply symbolic moment: a completely pure and non-contrived tribute to Jerry Garcia in the year of his death, an acknowledgement that the baton had truly been passed from the Dead to Phish, and a callback to a song that Phish had covered in their very first show in a UVM cafeteria, closing the parentheses on this long first phase of Phish history.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/67ecb35a-39c2-4e6d-be90-bb7a46732ef7_800x589.png" alt="" width="800" height="589" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/confetti-drop/a176fb1ab3.webp" alt="" loading="lazy" width="800" height="589" /></figure>
 
 ## The Time Factory
 
@@ -72,7 +73,7 @@ But the Time Factory gimmick is another perfect accident, given that this show w
 
 On the live release, it’s actually a graceful segue out of the Digital Delay Loop Jam that ends Set 2, opening with an extremely slowed-down synth Auld Lang Syne over creaking sound effects and laughs and evolving into digital sirens and steel drums. I can’t tell if they’re playing it all live or it was pre-recorded — maybe the webcast will shed some light — but the ambient music and samples feels beamed in from the Storage or Drive-In jams 20 years from now, with a bit of Thrilling Chilling Halloween mixed in as well. Or more immediately, it’s a sneak preview of a couple stylistic jumps from this high point, the dark atmospheres of 98/99 and the total deconstruction of Japan 2000. More simply, it’s yet another testament to the brilliance of this show, where even the incidental music disguising Fishman’s costume change is worth revisiting a quarter century later.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/907aa3c4-4b42-4124-8f19-cf32d49d4925_1240x442.jpeg" alt="" width="1240" height="442" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/confetti-drop/e405f1728f.webp" alt="" loading="lazy" width="1240" height="442" /></figure>
 
 ## Feeling So High With You Here
 

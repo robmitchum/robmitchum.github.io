@@ -6,6 +6,7 @@ showDate: "1995-10-29"
 showLine: "10/29/95 – Louisville, KY – Louisville Gardens"
 city: "Louisville, KY"
 venue: "Louisville Gardens"
+tour: "Fall 1995"
 setlist:
   - set: "SET 1"
     text: "Buried Alive > Poor Heart > Julius, Punch You in the Eye > Cars Trucks Buses > The Horse > Silent in the Morning, Split Open and Melt, NICU > Gumbo, Slave to the Traffic Light, Sweet Adeline"
@@ -22,7 +23,7 @@ An unexpected effect of this project is that I feel just a sliver of what it’s
 
 On the last show before the tricks-and-treats of the 31st, it’s tempting to phone one in, or get super self-indulgent and ramble about something else distracting me from the hellscape of election season: [Blaseball](http://blaseball.com), or [70s Horror](https://www.criterionchannel.com/70s-horror), or quinoa salad recipes. But just like Phish knows there are many people in the crowd each night for whom it’s the only show of the tour, or year, or ever, I know this might be the only essay somebody reads, or it might be somebody’s favorite show of all time.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2af86f20-e077-4323-8f1e-4fe5f8357797_720x540.jpeg" alt="" width="720" height="540" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/anticipation/2ba9b27af1.webp" alt="" loading="lazy" width="720" height="540" /></figure>
 
 In Louisville, Phish splits the difference and plays one set for us, one set for them. The first half is a solid one-set primer for new arrivals, the kind of sampler they could play as an opening act if they were given a generous 66-minute slot. It’s a healthy mix of old and new, silly and serious, heavy-rotation and semi-rare, and it forms a simple but effective arc: Buried Alive > Poor Heart to burst out of the blocks, Melt providing something meaty for the middle, Slave coming through with the happy ending. One can have no complaints.
 
@@ -32,7 +33,7 @@ There’s a Bowie that’s all business, but then it’s a descent into lunacy. 
 
 Why Shaggy Dog, and why now? Well, based on some [crowdsourced sleuthing](https://twitter.com/ambropel/status/1321190728379338753) about the little ditty Trey sang over the ambient drone in yesterday’s YEM, I’ve got a theory that Trey’s beloved dog [Marley](https://phish.net/people/marley) joined the tour over this weekend, a comfort animal for the high-stakes Halloween. From there, it’s another round of misdirection “Beat It” teases in Possum, the strangely-timed earnestness of Lifeboy, the night’s second a capella set closer, and an encore of Funky Bitch — still a fan-favorite semi-rarity before it became routine filler.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/93762c99-fa54-4104-8d27-06d72c06a8d6_1251x655.jpeg" alt="" width="1251" height="655" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/anticipation/ba7c4233dc.webp" alt="" loading="lazy" width="1251" height="655" /></figure>
 
 There’s no narrative to be sniffed out here, just a grab bag of songs that popped into Trey’s mind on this particular evening, perhaps selected because they offered no risk of accidentally teasing a *Quadrophenia* lick or straining a vocal cord 48 hours before they all have to do their Roger Daltrey impressions. It’s the second half to a show that’s filling the time before the big mid-tour milestone, but doing so without making anyone who made the out-of-the-way trip to Louisville feel slighted. It makes the best of a show that could have been an inconvenient distraction...I hope I’ve done the same.
 

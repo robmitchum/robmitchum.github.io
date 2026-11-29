@@ -6,6 +6,7 @@ showDate: "1998-10-31"
 showLine: "10/31/98 – Las Vegas, NV – Thomas & Mack Center"
 city: "Las Vegas, NV"
 venue: "Thomas & Mack Center"
+tour: "Fall 1998"
 setlist:
   - set: "SET 1"
     text: "Axilla > Punch You in the Eye > Roggae, Birds of a Feather, Sneakin' Sally Through the Alley -> Chalk Dust Torture > Lawn Boy, Mike's Song -> Frankie Says > Weekapaug Groove"
@@ -26,7 +27,7 @@ Thanks to the chat with David Byrne we covered just 11 days ago, it’s customar
 
 Let’s back up by rewinding to 1965 and my all-time favorite rock factoid. Nearly simultaneously on the east and west coast, two groups of musicians decided to call their new band by the same name: The Warlocks. They’d soon both upgrade to much better brands, maybe two of the best rock band names ever: The Grateful Dead and The Velvet Underground. By the time they shared the same bill a couple times in 1969, their paths were already well diverged – by most accounts, the VU [hated the Dead](http://deadessays.blogspot.com/2010/09/velvets-and-dead.html); the Dead made no comment, except to allegedly play an extra long set one night to spite their pretentious New York co-headliners.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/c5361c85-7c4a-4716-b380-de7a792cb436_1389x2210.jpeg" alt="" width="1389" height="2210" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/formerly-the-warlocks/ad7b765d54.webp" alt="" loading="lazy" width="1360" height="2164" /></figure>
 
 But as the two bands moved in opposing directions, they each seeded the musical family trees that would come to dominate rock in the late 20th century. The VU, despite existing in full Lou Reed form for only about five years, could claim ancestry over most of the punk and indie rock that followed. The Dead, of course, were founding fathers of the jamband ecosystem, with a strong hand in siring Americana and the rituals of electronic music as well. And while all these genre boundaries seem pretty compatible and fluid today, they were still mostly walled-off from each other in the 90s.
 
@@ -36,7 +37,7 @@ So when the Phishbill announced that 1998’s selection was *Loaded*, the last o
 
 ## Reclamation Project
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/9458a9d7-02cc-4b21-9f86-f9ddf9f6f162_1000x563.jpeg" alt="" width="1000" height="563" loading="lazy"><figcaption>So wrong.</figcaption></figure>
+<figure><img src="/phishcrit/images/formerly-the-warlocks/5aad127b19.webp" alt="" loading="lazy" width="1000" height="563" /><figcaption>So wrong.</figcaption></figure>
 
 While the first four entries in the Velvet Underground discography are critically infallible, *Loaded* is something of a cursed record. Lou Reed, fed up with being an artist’s artist and ready for stardom, blatantly set out to write a more mainstream record – the thing the album was meant to be loaded with was *hits*. Then he delegated most of the recording to newest member Doug Yule – already recruited for the impossible task of replacing John Cale – who sang half the lead vocals and played almost every instrument. By the time *Loaded* was released in November 1970, Reed had quit both the band he founded and the music industry altogether, moving back to Long Island and working for his dad as a typist. 
 
@@ -44,7 +45,7 @@ Given their author’s commercial intent mixing uneasily with his dark inclinati
 
 The record-buying public apparently sensed the condescension, and rejected *Loaded* just as profoundly as they had the previous three VU records. Critics split on the album’s sincerity– Lenny Kaye loved it, calling it “a celebration of the spirit of rock 'n' roll, all pounded home as straight and true as an arrow” while Robert Christgau (who also loved it) sensed it was “really intellectual and ironic.” Lou Reed bashed the final product as a corruption of his vision, which subsequent anniversary versions have tried to restore[^1].
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/edd9af5d-1bd1-4bd4-815a-01f43901d3eb_517x517.jpeg" alt="" width="517" height="517" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/formerly-the-warlocks/0f63f49149.webp" alt="" loading="lazy" width="517" height="517" /></figure>
 
 With their cover, Phish sliced right through that debate by taking *Loaded* entirely at face value. It was a brilliant decision, and in some way it truly captures Reed’s original vision for the record in a way the VU never could. At the peak of their arena-rock powers, Phish play each song like the widescreen hit-single anthems they were intended to be, in front of a sold out crowd of 20,000 – about 1,000 times the size of Max’s Kansas City. One could argue that their version loses the undercurrent of mockery that the source material may or may not carry, but that crass negativity was never part of Phish’s character anyway. They’re the kind of band that truly believes that your life can be saved by rock and roll. 
 
@@ -56,7 +57,7 @@ And therein lies the broader rock history revelation of Phish playing *Loaded*. 
 
 ## Pink Aftertaste
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/d2a1712e-def0-42a0-ab24-a90f2d0a7c05_2125x1231.jpeg" alt="" width="1456" height="843" loading="lazy"><figcaption>Trey’s out.</figcaption></figure>
+<figure><img src="/phishcrit/images/formerly-the-warlocks/62cfd0a227.webp" alt="" loading="lazy" width="1360" height="788" /><figcaption>Trey’s out.</figcaption></figure>
 
 But covering the Velvet Underground is not without its risks. There’s a cloud surrounding the band and its legend, and like the great album artwork for *Loaded* by Stanislaw Zagorski, that sickly pink cloud is either mind-expanding or poisonous, depending on your perspective. The fraught circumstances of the album’s creation add yet another layer of discontent – regardless of the final result, it’s a document of a band falling apart. Phish may not have taken away any significant lessons from this particular musical costume, but its influence still sticks around for the third set – and possibly even the rest of the fall/decade – in the form of unsettling vibes.
 
@@ -70,7 +71,7 @@ It’s not an unprecedented move – it’s similar to stretches of the Greek Re
 
 Yet with the hindsight of the awkward set ending, it feels like the other three members of Phish aren’t exactly on board with this plan. They follow the mood set by their guitarist – Page plays his electric piano through a particularly malevolent tone and adds Time Factory synth swooshes, Fishman gradually decomposes his beat and eventually switches to a theremin-like vacuum – but there’s a palpable sense of unease. Mike, in particular, seems to make repeated and futile offers of a way back out; the multiple teases this jam is credited with all seem to be the bassist not-so-subtly suggesting a segue to safety[^3].
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/d401b641-05fe-485f-8503-9f296e9c60a7_642x227.jpeg" alt="" width="642" height="227" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/formerly-the-warlocks/22123fcb2e.webp" alt="" loading="lazy" width="642" height="227" /></figure>
 
 Eventually, they settle on a sparse and beautiful but melancholy melody, leading into one of the finest slow-build Pipers in existence – what better way to get back on the same page then to play the same four chords over and over again for 10 minutes. But once they move off the Piper progression, the jam wobbles again and bails out to Ghost, which seems to right the ship, quickly finding a brawny theme in its jam that would have fit right in as a *Loaded* outtake. But the sickly pink fog of entropy soon floats back in, and two minutes later, Trey pulls the plug. 
 

@@ -6,6 +6,7 @@ showDate: "1997-08-13"
 showLine: "8/13/97 – Burgettstown, PA – Star Lake Amphitheatre"
 city: "Burgettstown, PA"
 venue: "Star Lake Amphitheatre"
+tour: "Summer U.S. 1997"
 setlist:
   - set: "SET 1"
     text: "Amoreena > Poor Heart, Stash, Water in the Sky, Gumbo -> The Horse > Silent in the Morning, Beauty of My Dreams, Crosseyed and Painless > Wilson, Sweet Adeline"
@@ -22,7 +23,7 @@ My quick survey of late 90’s Deer Creek moments yesterday got me thinking abou
 
 1997 wasn’t really a year for jukeboxes – the band had plenty of fresh original material to learn and groom, plus a handful of new cover songs debuted in early ‘97 that stayed in the rotation. But tonight outside of Pittsburgh, Phish pulled a ‘98 move by opening with the one-off performance of Elton John’s “Amoreena,” sung sweetly by Mr. Page McConnell. It is a very solid deep cut pick, even if its agricultural setting would’ve made it a better fit for Indiana, and Phish recreates its warm *Tumbleweed Connection* arrangement well. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c69056c8-1841-45a3-806b-08d07337714c_2048x1536.jpeg" alt="" width="1456" height="1092" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/jukebox-hit/8a97dfebf4.webp" alt="" loading="lazy" width="1360" height="1020" /></figure>
 
 And like many of the 1998 cover openers, the pleasant “Amoreena” sets the tone for the rest of the show. In this case, it’s a mood reset, shaking off some of the dark vibes from Deer Creek and finding a more optimistic outlook for the final leg into The Great Went. As much as [I adore 8/10](/phishcrit/children-of-the-corn/), it also feels like it reflected some late-tour tension growing within the band – Fishman’s refusal to rotate followed by Trey’s Bowie intro revenge the clearest sign of irritation flaring up after a couple months in close quarters. 
 
@@ -34,6 +35,6 @@ After some nice piano-rock clears the air, the band settles in for meaty first s
 
 The second set’s covers are less rare for the time, but combine with some teases and almost-teases to create one of those great Phish postmodern classic rock collages. Ghost edges around “Walk This Way” before exploding into Izabella, the first Sleeping Monkey in quite a while (2/17/97, in fact) brings a dash of Beatles into the stew, Deodato soundclashes with James Brown, and the final chord of Golgi slides deftly into Frankenstein. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7a8b781c-300f-4c8b-9ea2-29e3645a86c6_634x226.jpeg" alt="" width="634" height="226" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/jukebox-hit/c36787b05b.webp" alt="" loading="lazy" width="634" height="226" /></figure>
 
 Like all cover-happy Phish shows, it’s half comfort food, half ego-sacrificing exercise. Any time an artist goes through the type of musical reinvention Phish was attempting in 1997, there’s a risk of getting too far inside your own head, or other regions of the body. Phish has been concentrating so hard on their new material and fresh sounds that it’s a useful palette cleanser to get back to where they started – a crowd-pleasing cover band, shapeshifting into a menagerie from a late Boomer’s record collection.

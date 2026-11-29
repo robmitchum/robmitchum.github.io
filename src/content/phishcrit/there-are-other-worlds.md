@@ -14,7 +14,7 @@ Surrender to the Air wasn’t an April Fool’s gag. But for a lot of Phish fans
 
 But from a safe distance, *Surrender to the Air* feels like a skeleton key to some of the pubertal changes that Phish was undergoing. The album, recorded way back in spring of 1995, puts some weight behind Trey’s ambitious early 1995 [“Sun Ra meets Velvet Underground”](/phishcrit/velvet-appalachia/) goal that I often quoted last year. The loose structure and minimal compromise of the music is belated foreshadowing for the dissonant intensity of Summer 95, or the extended ensemble jams with MMW in October. And while it doesn’t feel of a kind with the relatively “safe” year of 1996 that we’re about to explore, it does predict some of the changes that will unfold in 1997 and the years following.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6cd55b6d-5c99-45d3-8942-0be404a6b31d_1652x1209.png" alt="" width="1456" height="1066" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/there-are-other-worlds/d011845eb3.webp" alt="" loading="lazy" width="1360" height="995" /></figure>
 
 To back up, Surrender to the Air is first and foremost Phish — or at least Trey and Fish — spending some hard-earned clout after finally shifting units for Elektra. Arguably, getting the label to put out *Crimes of the Mind* in late 1994 was the first withdrawal the band made, but while that record was paying back favors to an old Vermont friend, *Surrender to the Air* was pure fantasy camp on the record company dime. The lineup was a wishlist of dream collaborators, drawing from Arkestra personnel Marshall Allen, Michael Ray, and Damon Choice, Wetlandsverse compatriots John Medeski and Burbridges Oteil and Kofi, Tom Waits/John Zorn sideman Marc Ribot, and the jazz faculty pedigree of Bob Gullotti and James Harvey. 
 
@@ -24,7 +24,7 @@ The first group of musicians is probably the most significant, given Phish’s w
 
 The tone of the *Surrender to the Air* album is also closer to Sun Ra’s catalog than any of the other contributors, even if it lacks the compositional control of the late bandleader. "It was very loose. Everybody was just set up in the room, and you'd just come and go as you please. Sometimes it broke down to just two people. Most of the session was spent doing free stuff,” Trey recalled. And it sounds like it, with tracks merely marking tonal shifts in an otherwise continuous (though clearly edited) 49-minute suite.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/feace31c-397a-436b-adb5-8653693cb5b6_410x243.jpeg" alt="" width="410" height="243" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/there-are-other-worlds/d91c8a590c.webp" alt="" loading="lazy" width="410" height="243" /></figure>
 
 The shows at the Academy continue that approach, with two setlists that merely read “Set 1: Jam. Set 2: Jam.” on phish.net. There are occasional hints of the themes worked out on the album sessions, but for the most part it’s a blank-slate experiment: get an undecet of talented musicians on stage and see what happens. Personally, I think the live shows have much more to offer than the studio recording, even if they are equally heavy lifting. You can watch night 1 [here](https://www.youtube.com/watch?v=X3rPhF1j2iI) and night 2 [here](https://youtu.be/r_r54FPveiA); they’re both totally unique nights of longform improv.
 
@@ -38,11 +38,11 @@ With no shade intended towards the other members of Phish, perhaps immersing him
 
 "Part of what I thought when I contacted the people I wanted to play is that they're all people who aren't gonna turn this thing into some kind of solo wankfest. Everybody's into the group sound. They say a lot more by being supportive rather than by showing off how good their chops are."
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a2d99f54-7bb6-46f2-9c70-0e87fae88824_500x327.png" alt="" width="500" height="327" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/there-are-other-worlds/d5642e6aa0.webp" alt="" loading="lazy" width="500" height="327" /></figure>
 
 By contrast, Fishman is almost too demure in the two April performances, perhaps humbled by the experienced jazz pro on the kit to his right or thrown off by a rare-for-the-time public appearance wearing pants. Page’s cameo for the second set of the second night is similarly underwhelming, as he sidles about the stage’s spare keyboards for the most noisy and shapeless set of the run. Mike? Well, I guess he had other things to do that week.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/bfbeb928-1da2-492b-99aa-1b45b4543ea1_500x327.png" alt="" width="500" height="327" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/there-are-other-worlds/358902b61b.webp" alt="" loading="lazy" width="500" height="327" /></figure>
 
 In fact, the whole band did — at this point in time, they’re supposed to be upstate in Bearsville recording the next Phish studio album, but April was a halftime break. The first phase of recording *Billy Breathes* traced some of the same steps as Surrender to the Air; instead of concentrating on pre-written material, the band jammed in studio to create “the blob,” a sonic collage of ideas that could later be whittled down into tracks. “We’re trying to keep these open-eared goals in mind,” Trey told [Billboard](https://books.google.com/books?id=TA8EAAAAMBAJ&pg=PA100&lpg=PA100&dq=Surrender+to+the+Air+1996+trey&source=bl&ots=pHaVLN2d3I&sig=ACfU3U2UuTaH5WMfhHQkJ1XkARDQZRzPAg&hl=en&sa=X&ved=2ahUKEwjXqoKcwdXtAhVxAZ0JHUSzAE04WhDoATAJegQICBAC#v=onepage&q=Surrender%20to%20the%20Air%201996%20trey&f=false), “We’re doing a lot of weird, pretty cool things.” That idea was mostly abandoned when the band borrowed Steve Lillywhite from their pals in DMB for the second half of the *Billy Breathes* sessions, but in another delayed payoff, would help make the next batch of songs and the following LP one of Phish’s strongest.
 

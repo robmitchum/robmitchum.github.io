@@ -6,6 +6,7 @@ showDate: "1999-12-11"
 showLine: "12/11/99 – Philadelphia, PA – The Spectrum"
 city: "Philadelphia, PA"
 venue: "The Spectrum"
+tour: "Winter 1999"
 setlist:
   - set: "SET 1"
     text: "Harry Hood > Mike's Song > Simple > I Am Hydrogen > Weekapaug Groove, When the Circus Comes, Scent of a Mule, Cavern"
@@ -22,7 +23,7 @@ I haven’t harped on setlist construction too much this tour because a) it’s 
 
 In fact, the makeup of the first set heavily recalls one of that era’s signature shows, the 11/22/97 instant legend at Hampton Coliseum, [a show I declared](/phishcrit/a-liver-one/) to be no less than the ideal Phish live album. It’s flipped around – Hood > Mike’s Groove instead of Mike’s Groove > Hood – but for a band that doesn’t like to recycle setlist combinations it’s a notable similarity. And a bold choice, for that matter; probably the band wasn’t aware of the historical echo as they were playing it, but I’m guessing more than a few fans in attendance were immediately weighing the nearly like-to-like comparison.
 
-<figure><a href="https://www.reddit.com/r/phish/comments/txqbfk/found_this_old_photo_i_took_any_way_to_determine/"><img src="https://substack-post-media.s3.amazonaws.com/public/images/43924a1d-d74d-45bc-925d-dd1d3225b4ad_2000x1500.webp" alt="" width="1456" height="1092" loading="lazy"></a><figcaption>Photo by moosigny on <a href="https://www.reddit.com/r/phish/comments/txqbfk/found_this_old_photo_i_took_any_way_to_determine/">Reddit</a>.</figcaption></figure>
+<figure><a href="https://www.reddit.com/r/phish/comments/txqbfk/found_this_old_photo_i_took_any_way_to_determine/"><img src="/phishcrit/images/something-old-something-new/5cb42953f2.webp" alt="" loading="lazy" width="1360" height="1020" /></a><figcaption>Photo by moosigny on <a href="https://www.reddit.com/r/phish/comments/txqbfk/found_this_old_photo_i_took_any_way_to_determine/">Reddit</a>.</figcaption></figure>
 
 Given my public stance on discs 3 and 4 of *Hampton/Winston-Salem ‘97*, I don’t think it will shock anyone that I place the 1999 iteration a distant second; it’s always going to be unfair to compare Phish back to their consensus peak era. More interesting are the sonic differences. The ‘99 Hood feels more interested in the intro than the jam; the former is a loopy wonderland, the latter gets trapped in little repetitive rivulets instead of the smooth build on display two years earlier.
 
@@ -34,7 +35,7 @@ They hoard it all for the second set, which creates its own mythology instead of
 
 Because Trey’s already got the keyboard tricks out of his system in the Ghost coda, he spends more time on guitar in this 2001 than is typical for the year. But for the first stretch, he mostly sticks to playing one chord and fractalizing it with effects over a Mike bass pulse hinting at “Once in a Lifetime,” while Fish lets the disco cymbals fly loose in the second half. Disease uncorks the potential energy that’s been shaking under the abstract and mellow jams of the prior 20 minutes, giving the Philly fans a reason to headbang instead of throwing glowsticks at Page’s piano[^1].
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/06aa2ac9-088b-4d6c-81bb-9059e302fd02_633x228.jpeg" alt="" width="633" height="228" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/something-old-something-new/0236e85c38.webp" alt="" loading="lazy" width="633" height="228" /></figure>
 
 Go figure: the sequence that plays to their current strengths works much better than the “classic” sequence of yesteryear. And ain’t that always the way with dream setlists; the fans want to see the show they wish they had seen years ago, while the band has already moved on to a different phase that would usually be better served by different material. That brilliant second set splits the difference – it’s all familiar and seasoned tracks, but presented in unprecedented proximity to show off the lessons drawn from newer songs that don’t make the cut tonight. Feeling classic and new at the same time…that’s how you know when Phish is on fire.
 

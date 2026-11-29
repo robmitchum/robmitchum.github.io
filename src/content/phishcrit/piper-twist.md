@@ -6,6 +6,7 @@ showDate: "1995-10-20"
 showLine: "10/20/95 – Cedar Rapids, IA – Five Seasons Center"
 city: "Cedar Rapids, IA"
 venue: "Five Seasons Center"
+tour: "Fall 1995"
 setlist:
   - set: "SET 1"
     text: "My Friend, My Friend, Ya Mar, Ha Ha Ha > Divided Sky, Fee > Rift > Free, Hello My Baby, Amazing Grace, Amazing Grace Jam"
@@ -22,13 +23,13 @@ So of course, the day after I write about Phish [embracing their inner Classic R
 
 Despite their escalating brawniness, 1995 Phish themselves still often sit at the comedy-music intersection, as this guest appearance and show demonstrates. I can find no explanation online for why Johnston played his pipes with Phish on the first instrumental Amazing Grace since the famous 5/8/93 version, and he is given no introduction by the band during the show. It’s just one of those moments of mid-tour weirdness, sparked by an inside joke on the tour bus or a chance pre-show encounter on the wild streets of Cedar Rapids. Maybe it would’ve been less of a novelty if Johnston had added his pipes to a song that wasn’t a kilt-wearer’s standard, but hearing it over some silky Page Rhodes on a rare Amazing Grace Jam is perfectly fine too.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1696e392-e76c-4745-b9d7-3e3d65e44905_682x420.jpeg" alt="" width="682" height="420" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/piper-twist/55c25f536a.webp" alt="" loading="lazy" width="682" height="420" /></figure>
 
 Whatever the reason, comedy is on their mind in the Five Seasons Center. They open the show with the evil laugh-shrieks of My Friend My Friend, and get to the song literally called Ha Ha Ha two songs later. After setbreak, they mock the audience chess move (and give the fans a mulligan), then play the first ever Double Mule: Timber (aka Jerry The Mule) into Scent of a Mule, with its now full-fledged duel making it the night’s second-longest performance. Later, they encore with Sleeping Monkey, one of their funniest songs...if you’re into dick jokes.
 
 The goofiness is really the only distinguishing feature of this show, which doesn’t move the tour’s ball forward very much; hey, the Midwest magic doesn’t work every time. When they’re not being clever little stinkers, they play through solid versions of Free (getting longer), Maze (getting more evil), and Antelope (getting...a Mule tease). This year’s Halloween prep gets a nod through last year’s album cover standout, While My Guitar Gently Weeps, which has quietly entered every-five-show rotation on this tour. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c6924c82-5691-48e6-99e6-767ad81a9b43_678x398.jpeg" alt="" width="678" height="398" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/piper-twist/45903f0b59.webp" alt="" loading="lazy" width="678" height="398" /></figure>
 
 Unfortunately, the whiplash between the show’s heavier and lighter moments is pretty severe; whatever the opposite of flow is, this show’s got it. Phish’s sense of humor is a dealbreaker for a lot of the uninitiated, and while I’m as snobby as they come with the rest of my tastes, I generally have no quarrel with it (I wouldn’t be doing this if I did). But sometimes those goofball elements co-exist uneasily with the rest of the repertoire. I’m someone who prefers an emotional arc to a random shuffle, and throwing the antics in with the intense theatrics willy-nilly can make for an unsatisfying ride. 
 

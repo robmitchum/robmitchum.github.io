@@ -17,7 +17,7 @@ substackUrl: "https://phishcrit.substack.com/p/my-trey-story"
 
 My plan was to tackle Trey’s inaugural solo tour by covering the first show and the last show, but [some travel](https://phish.net/blog/1713723771/sphere3-recap-squaring-the-sphere.html) and dental issues intruded. The new plan is to listen along with the anniversaries and do a wrap-up at the end. Not even I am crazy enough to write an essay for each and every TAB show, sorry.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/78a51cd9-4351-45bb-80e6-16ceb4d619ac_2400x1597.jpeg" alt="" width="1456" height="969" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/my-trey-story/3c3084db4d.webp" alt="" loading="lazy" width="1360" height="905" /></figure>
 
 As a consolation prize, I’ll tell the story of the time I almost met Trey. As [previously established](/phishcrit/reel-in-a-rollicking-crew/), I spent my late 90s as a student at the University of Michigan, where I quickly fell in with a group of tapers and traders that encouraged all of my worst Phish-going habits. 1999 was the peak of this irresponsibility – if you like when I write about shows that I saw with my own eyes, well get ready, I saw about a quarter of them this year. 
 
@@ -27,7 +27,7 @@ The Michigan spring semester traditionally ends in April, so I had already retur
 
 The two of them, suspecting that Trey was in town early, had decided to go for a stroll along Liberty Street, the near-campus main drag where the Michigan Theater sits. Instead of running into the man himself, they heard the unmistakable sound of his guitar drifting out of the theater, and quickly found they could hear it quite clearly standing in a back alley by the theater’s loading dock. They got there around 6pm, and proceeded to stand there for SIX HOURS listening to Trey and his new band rehearse. That setlist up there is what Reilly wrote down and immediately posted to rec.music.phish when we all got home – it’s mostly best guesses[^2], because none of us had heard the [8 Foot Fluorescent Tubes](/phishcrit/side-piece/) or [2/15/99](https://phish.net/setlists/trey-anastasio-february-15-1999-higher-ground-winooski-vt-usa.html) tapes at that point.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/a286941a-23e7-4e6b-b36e-6700a6180663_1200x1389.jpeg" alt="" width="1200" height="1389" loading="lazy"><figcaption>My somewhat inaccurate setlist from the next night. Look, there were a lot of Tubes.</figcaption></figure>
+<figure><img src="/phishcrit/images/my-trey-story/3a417edf7d.webp" alt="" loading="lazy" width="1200" height="1389" /><figcaption>My somewhat inaccurate setlist from the next night. Look, there were a lot of Tubes.</figcaption></figure>
 
 They called me early in this marathon session, when I unfortunately was still around the Illinois-Indiana border. And despite my best efforts to shave some time off the usual long I-94 drive, I made it there too late to hear any music. But Andrew and Reilly (and one other head we never got the name of) were still there, by the Michigan Theater dumpster, because a security guard had told them Trey would exit out this back door to catch his ride back to the hotel. 
 

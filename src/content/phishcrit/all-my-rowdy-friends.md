@@ -6,6 +6,7 @@ showDate: "1999-07-01"
 showLine: "7/1/99 – Antioch, TN – First American Music Center"
 city: "Antioch, TN"
 venue: "First American Music Center"
+tour: "Summer U.S. 1999"
 setlist:
   - set: "SET 1"
     text: "Punch You in the Eye, Billy Breathes, Guyute, Wolfman's Brother, Beauty of My Dreams, Doin' My Time, Roggae, Water in the Sky, Back on the Train, Poor Heart"
@@ -22,7 +23,7 @@ If you thought that the second show of the tour might provide some clarity after
 
 Phish’s broadening network in the Country Music Capital of the World neatly parallels their 90s trajectory. For their last appearance at this venue, formerly known as the Starwood Amphitheatre, they were booked in “The Veranda,” basically a small stage set up in the concessions concourse. They only made it to the big stage in [May 1994](https://phish.net/setlists/phish-may-03-1994-starwood-amphitheatre-antioch-tn-usa.html) thanks to a storm; once there, they had to borrow gear from Hank Williams Jr., perhaps planting the cosmic seed that eventually made them [football bumper music regulars](https://www.billboard.com/music/rock/fox-sports-jam-bands-grateful-dead-phish-nfl-mlb-1235603442/).
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/821a5b67-0614-4a37-bc07-8d9296e1832a_1996x1128.webp" alt="" width="1456" height="823" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/all-my-rowdy-friends/ff358ce43b.webp" alt="" loading="lazy" width="1360" height="769" /></figure>
 
 1994 was also [the year of Phish Bluegrass](/phishcrit/why-did-i-leave/), with most shows featuring an acoustic mini-set and a brief spell where Rev. Jeff Mosier was brought on board to be their traveling bluegrass tutor. As they learned the genre, Phish was particularly deferential to its history, playing covers of The Dillards, Norman Blake, Bill Monroe, and…okay, Boston – Phish can only be respectful for so long. Even though they had a couple bluegrassy originals such as Poor Heart or My Sweet One, they typically kept those hidden away when guests with genuine Opry credentials dropped in. 
 
@@ -32,7 +33,7 @@ That’s the only old-timey song in tonight’s bluegrass maxi-set; the other co
 
 It makes for a really fun segment – thankfully, since its 52 minutes unexpectedly ends up occupying more than a third of the entire show. Douglas’ contribution to Wolfman’s may surface-resemble Steve Kimock’s heavy-handed slide guitar [at the Warfield](/phishcrit/gunfight-at-the-warfield/), but his dobro is so much more tasteful, restoring a relaxed back-porch saunter the song hasn’t had since *Hoist*. This version of Back on the Train catches the song in mid-transition between Trey’s foreboding solo arrangement and its new stock-funk form; here, like a lot of great country and bluegrass songs about railroads, it sounds like its subject. And Roggae absolutely sparkles, the seven musicians onstage ebbing and flowing around each other like bluegrass at its best.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/702c7604-299a-4784-ad2c-1a96e1e0f3a5_500x172.jpeg" alt="" width="500" height="172" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/all-my-rowdy-friends/7671672a03.webp" alt="" loading="lazy" width="500" height="172" /></figure>
 
 With the hootenanny behind them, Phish could use set 2 to continue establishing the parameters of the 1999 sound. But the radar had other ideas, as a thunderstorm bore down on the Nashville area, leading to an abridged 53-minute set. On the opening Disease, Trey sounds like he’s trying to pack in a show’s worth of notes before the lightning arrives, and there’s no room to breathe until the very end – moments before it’s snuffed out by Caspian. With no time available for a TAB or *Siket Disc* crossover, the most notable innovation of the set comes in the ambient segment of YEM, where Trey briefly taps at his new keyboard.
 

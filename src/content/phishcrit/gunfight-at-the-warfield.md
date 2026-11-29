@@ -24,13 +24,13 @@ Not long after the seal was broken in [Virginia Beach](/phishcrit/inspiration-fl
 
 On the surface, the three-night run was a celebration that Phil was still with us (and, miraculously, still is!) bookended by a getting-dusty-in-here opening of Phil and his kids singing “Hello Old Friend” and the first donor rap in the encore. But between those heart- and liver-warming moments, it’s improvisational, generational warfare. 
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/fc67e478-8a1c-47e3-a177-24b171e20a0d_1661x1216.png" alt="" width="1456" height="1066" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/gunfight-at-the-warfield/793d09ed8a.webp" alt="" loading="lazy" width="1360" height="996" /></figure>
 
 After the kids leave, he leads his crack pick-up band right into a half-hour Viola Lee Blues that sets up all the dynamics of the run. There’s Phil, a bandleader who gives his collaborators ample room to strut their stuff, and Molo and Page, the ego-less steady hands that keep this ramshackle arrangement from falling apart[^1]. And that puts all the focus on the West Coast/East Coast conflict at the heart of this temporary band: Kimock, a Jerry acolyte who was drafted to fill his shoes in The Other Ones, and Trey, perennially avoiding any Garcia comparisons.
 
 I have no inside dirt on the relationship between the two guitarists, just the evidence of my ears and eyes. But it’s only natural that two men used to being the lead guitarist and director of their respective projects would joust when forced to share the same stage. There’s rarely a song all night or all run where only one of them takes a solo, a format that swells track length without offering much in the way of transcendent improvisation. And it doesn’t help that Trey has an onstage ally in Page; immediately from the start of Viola Lee, they resume their decades-long musical conversation while Kimock flits around trying to get a word in.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/2122bd11-d66c-4e6f-97d2-c2f78992c919_1663x1220.png" alt="" width="1456" height="1068" loading="lazy"><figcaption>One guitarist is trying to make eye contact, the other is…not.</figcaption></figure>
+<figure><img src="/phishcrit/images/gunfight-at-the-warfield/77c3a516ab.webp" alt="" loading="lazy" width="1360" height="998" /><figcaption>One guitarist is trying to make eye contact, the other is…not.</figcaption></figure>
 
 As bandleader, Phil seems cool with this arrangement, even assigning the two unorthodox job titles in each night’s band intros: Kimock gets “rocket guitar,” “anti-gravity guitar” and “interstellar, superluminal guitar” while Trey gets “cosmic guitar,” “downright nasty dirty funk guitar,” and “magma-flaming lava volcano guitar” (a pretty accurate trio!). And in ensuing years, Phil & Friends lineups will usually pit two lead guitarists against each other, most famously Haynes and Jimmy Herring in “The Quintet” configuration. Phil might be a cop, but he likes a little domestic drama.
 
@@ -40,7 +40,7 @@ Yet throughout, Kimock and his 27 guitars mostly sounds like Jerry – his solo 
 
 Trey defers to Phil as bandleader, of course, but when he does get to take the wheel – including, literally, in The Wheel – he tends to steer the band in brief detours that would be surprising on a Dead tape. By the end of the night, Trey is attacking Not Fade Away with savage rhythm guitar solos that sound like Lou Reed, an approach that neither Jerry or Bob would ever have thought to take. By contrast, Kimock’s most out-of-the-box contribution tonight is adding slide guitar to Wolfman’s, about which the less said, the better. 
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/0b672697-c790-4376-95e7-fd391c7ef970_1596x1189.png" alt="" width="1456" height="1085" loading="lazy"><figcaption>No! No!!</figcaption></figure>
+<figure><img src="/phishcrit/images/gunfight-at-the-warfield/5df3fb0da3.webp" alt="" loading="lazy" width="1360" height="1013" /><figcaption>No! No!!</figcaption></figure>
 
 The two guitarists’ rapport will get better over the run, but it will never exactly get *good*. And their differences will set up a tension that has clung to post-Dead projects up through the present day: the tug-of-war between the Jerry clones and the innovators. Kimock would seem to win the short-term battle after this run, sticking with Phil’s lineup through most of 1999 and returning to The Other Ones in 2000 (though Trey had other things to do, of course). And the various Dead legacy projects usually couldn’t resist selecting other soundalikes, most shamelessly with the run of Dark Star Orchestra guitarist John Kadlecik in Furthur[^2]. 
 

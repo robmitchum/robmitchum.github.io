@@ -6,6 +6,7 @@ showDate: "1997-11-17"
 showLine: "11/17/97 – Denver, CO – McNichols Arena"
 city: "Denver, CO"
 venue: "McNichols Arena"
+tour: "Fall 1997"
 setlist:
   - set: "SET 1"
     text: "Tweezer, Reba, Train Song, Ghost > Fire"
@@ -22,7 +23,7 @@ Back in the early days of this project, when I was using it to experiment with a
 
 Listening to every Phish show from ‘93 onward and writing about it on various social platforms was a way to map this phenomenon onto my favorite band’s evolutionary process. As I say a lot, the most special thing about Phish was and is their refusal to stand still – for most of their nearly 40 years, they have been restlessly changing. But that change doesn’t happen at the same rate throughout their career, it ebbs and flows. Hearing every show instead of just the consensus highlights allowed me to look for those subtle alterations in the (seeming) stasis eras, the accumulation of new and hidden genetic variants that were ready to explode into view when a dramatic catalyst occurred.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e58905f7-3330-4208-a125-2aa6d7514408_450x350.jpeg" alt="" width="450" height="350" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/evolution-by-jerks/c6edc4d4d5.webp" alt="" loading="lazy" width="450" height="350" /></figure>
 
 It’s hardly controversial to say that 11/17/97 is one such moment of violent punctuation. It’s the 10th-highest rated show on phish.net, the top rank of any performances released in the original Live Phish series. Its neighbors on that list reinforce how important it was – in the weeks following, Phish played the #2, #3, #9, #17, and #20 shows as well. It is, without hyperbole, one of the most pivotal shows not just of 1997, or the 90s, but of Phish’s entire career. You can fairly divide Phish history into pre-11/17/97 and post-11/17/97.
 
@@ -30,7 +31,7 @@ All the evidence suggests that the band liked this show just as much as the fans
 
 “We played the tape of that show almost every night of the tour afterward,” Trey told Richard Gehr in *The Phish Book*. “In a sense we became our own influence, which has never happened before.”
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b9b18d7a-fe2a-455a-b22b-ab50b5200046_500x500.jpeg" alt="" width="500" height="500" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/evolution-by-jerks/8e435de8cd.webp" alt="" loading="lazy" width="500" height="500" /></figure>
 
 I think we can stipulate that this show is excellent. It is known. It’s more interesting to talk about *why* it’s so good, and why it was the tipping point in the late 90s reinvention of Phish. 
 
@@ -40,7 +41,7 @@ Even for a younger, more resilient Phish, you can’t overestimate the effect of
 
 It’s also unlikely that this transformation could have happened outdoors in the summer. The major advances in Europe happened in small, smoky clubs, and Phish audibly struggled with importing that sly, dangerous vibe to the anonymous and enormous outdoor sheds of America. Phish playing outside in the summer, with some notable exceptions, loves to ease in, waiting for the sun to set and the light show to rev up before taking big risks. Arena shows in the fall provide two sets in the dark, and if the rooms were much larger than in Europe, well, the sound Phish had discovered was pretty large too. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/238f58cc-bd0c-4298-8362-e891693a57c8_450x350.jpeg" alt="" width="450" height="350" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/evolution-by-jerks/7cd75916c3.webp" alt="" loading="lazy" width="450" height="350" /></figure>
 
 Cue the Tweezer, which accomplishes nothing less than establishing the song’s new standard jam format up to the current day. No more slowdown broken-clock gimmickry, no more freeform marathons (okay, maybe a few more), now Tweezer has reached its mature but still infinitely flexible form, shifting from funk-rock to cowfunk to arena-rock and occasionally, as in this version, back to cowfunk once again. The final minutes of this one – a special yachtier brand of cowfunk with Page on spacey Rhodes instead of the clavinet – also manage to invent the stop-start jam we’ll hear so often in the coming weeks, just as a nice bonus.
 
@@ -48,7 +49,7 @@ It’s an all-timer, immensely important jam…that is topped two songs later. I
 
 There’s a bed of loops, the first of many wonderfully-catchy spontaneous Trey riffs (it’s incredible how much of this 21-minute, fully improvised jam I can hum from memory), and a shift into a lighter key over a hypnotic Mike and Fish groove. So slowly you don’t even realize it happening, in the space of about four minutes, they’ve switched from a taut, intimate jam into a HUGE wall of sound, somehow sounding both triumphant and melancholic. Then it’s back, over the last seven minutes, to spontaneously writing the 47 flavors of funk Joe Walsh never got around to back-filling, for our dancing *and* listening pleasure. The overall structure might be similar to the Tweezer’s, but they’re *already* revising and improving upon it, evolution so rapid it’s happening within a single set, never mind over the course of shows or tours or years.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/abd69e04-7cec-4660-bf9a-916ec24bb699_550x194.jpeg" alt="" width="550" height="194" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/evolution-by-jerks/a97cd55db4.webp" alt="" loading="lazy" width="550" height="194" /></figure>
 
 Because the most exciting part of 11/17/97 is that it makes a huge leap forward but also leaves room for even more. The material between and around the two towers of this first set is no letdown – a very solid Reba shows their prog muscles are still in shape, Train Song is a necessary breather, Fire is a fitting exclamation point. But it’s not a flawless wall-to-wall statement like some later sets in the tour, and the second set is more direct, a blast of thrilling hard-rock hyperactivity (and a really weird post-JBG jam) lacking the nimble nuance of the opening frame. 
 

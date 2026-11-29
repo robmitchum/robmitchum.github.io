@@ -6,6 +6,7 @@ showDate: "1994-06-26"
 showLine: "6/26/94 – Charleston, WV – Municipal Auditorium"
 city: "Charleston, WV"
 venue: "Municipal Auditorium"
+tour: "Summer 1994"
 setlist:
   - set: "Set"
     text: "“We did a show in… somewhere down south, about a year before that first Halloween show, and because we have this habit of mixing up the set list, we thought it would be kind of a shock to play our own album, which was Hoist, exactly as [it is]… normally we improvise… so we did the whole album top to bottom, exactly as it lay on plastic. And afterwards we were talking to some fans, and we were jokingly boasting, ‘Oh we’ll play any album ever recorded.’ And that gave us the idea, the next Halloween let’s do that as a musical costume.”"

@@ -6,6 +6,7 @@ showDate: "2000-07-06"
 showLine: "7/6/00 – Toronto, CAN – Molson Canadian Amphitheatre"
 city: "Toronto, CAN"
 venue: "Molson Canadian Amphitheatre"
+tour: "Summer U.S. 2000"
 setlist:
   - set: "SET 1"
     text: "Reba, Dogs Stole Things > Taste, Dog Faced Boy, Heavy Things > The Moma Dance, First Tube, I Didn't Know, The Inlaw Josie Wales, Prince Caspian > Golgi Apparatus, You Enjoy Myself"
@@ -22,7 +23,7 @@ By the second half of the summer, Phish had conquered [the early-tour fatigue is
 
 Apart from [the weird KC start to ‘99](/phishcrit/rearranged-but-not-refined/), the overall routing is exactly the same, moving from the southeast up the east coast and then turning left into the upper midwest. With the exception of Walnut Creek and Hartford Meadows, 9 of the 11 venues in Summer ‘00 were visited the year before. And almost in the same order too; this week’s Toronto > Pittsburgh > Alpine run is just missing a Columbus stop from ‘99, though they’ll double back to finish in Ohio’s capital at the end of this summer.
 
-<figure><a href="https://www.reddit.com/r/phish/comments/daxe1z/toronto_on_summer_2000_yem_back_when_film_had_to/"><img src="https://substack-post-media.s3.amazonaws.com/public/images/784ddcc7-b14f-4927-9158-32ae0ed941a3_1080x810.webp" alt="" width="1080" height="810" loading="lazy"></a><figcaption>Photos from Clopex2003 on <a href="https://www.reddit.com/r/phish/comments/daxe1z/toronto_on_summer_2000_yem_back_when_film_had_to/">Reddit</a>.</figcaption></figure>
+<figure><a href="https://www.reddit.com/r/phish/comments/daxe1z/toronto_on_summer_2000_yem_back_when_film_had_to/"><img src="/phishcrit/images/time-loop/bab70de0a2.webp" alt="" loading="lazy" width="1080" height="810" /></a><figcaption>Photos from Clopex2003 on <a href="https://www.reddit.com/r/phish/comments/daxe1z/toronto_on_summer_2000_yem_back_when_film_had_to/">Reddit</a>.</figcaption></figure>
 
 There’s probably an “if it ain’t broke” logic behind this duplication, as well as Phish butting up against their self-imposed venue size limitation. There are only so many 25k-30k capacity sheds in the country, and playing anything smaller at this point risks fan mayhem, while anything larger is in forbidden stadium territory[^1]. So Phish finds themselves looking out every night at the same pavilion-and-lawn setup as last year, with the only variation being that cool ceiling in Holmdel or Alpine’s wooden roof.
 
@@ -36,7 +37,7 @@ The second set starts strong as well with yet another excellent Limb by Limb –
 
 The crowd quickly deflates when it drops into Bug, which I think is unfair – it hits the same spot as the first-set Caspian (two songs I never thought I’d find myself defending, but here we are). I find the Piper that follows far more irritating, once again in a hurry to rage for no purpose, followed by the longest segment of Trey fiddling with his keyboard that we’ve heard in quite some time. Its best trick is somehow landing itself, improbably, in Driver.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/f10b384f-7bf8-44eb-b29f-29d0e18ab7c5_439x151.jpeg" alt="" width="439" height="151" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/time-loop/b72a07273a.webp" alt="" loading="lazy" width="439" height="151" /></figure>
 
 It’s right around this point where the two Toronto shows diverge, as ‘99 featured the Phish debut of Misty Mountain Hop. I considered it a little contrived last year – calling it a “Play Zeppelin In Case of Emergency” situation – but oh what I would give for a fresh cover now. I know it’s a drum I’m beating over and over, but we are now 21 shows into 2000 and have heard exactly one (1) new song: Del McCoury’s rendition of Jimmy Martin’s “Hold Whatcha Got” in [Nashville](/phishcrit/opry-run/). It’s usually second nature for Phish to find at least a new cover to make familiar surroundings feel unique from night to night and year to year. But in 2000, seeing the same sheds all over again, they’re seemingly lacking the motivation to bother.
 

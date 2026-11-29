@@ -6,6 +6,7 @@ showDate: "1996-11-06"
 showLine: "11/6/96 – Knoxville, TN – Knoxville Coliseum"
 city: "Knoxville, TN"
 venue: "Knoxville Coliseum"
+tour: "Fall 1996"
 setlist:
   - set: "SET 1"
     text: "Split Open and Melt, Cars Trucks Buses, Fast Enough for You, Taste, Train Song, Poor Heart, Punch You in the Eye, Billy Breathes, David Bowie"
@@ -19,7 +20,7 @@ After two days off and a relocation to the near-Midwest, we finally get a chance
 
 The results, at least on this first night, are mixed…a phrase I have a feeling I’ll be saying a lot over the last month of this tour. The theme of Fall ‘96 thus far has been indecisiveness, an uncharacteristic hesitance to pick a direction after the successes of late 1995 and the Clifford Ball. After *Remain in Light*, the next step is coming into focus, but how to implement it less so. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8cd73688-8fc6-45c8-b609-be3dd1afdf49_2048x1052.jpeg" alt="" width="1456" height="748" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/trapped-in-time/58c8d9e4ea.webp" alt="" loading="lazy" width="1360" height="699" /></figure>
 
 The bulk of this show feels like a trip back in time to that Midwestern November of yesteryear; apart from a few new songs that give the game away, it’d make for a challenging taste-test of 95 vs. 96. The first set, bookended by Melt and Bowie, is dark and aggressive, though with a cuddly middle — a trio of ballads (FEFY, Train Song, Billy Breathes) sprinkled in to take the edge off. The second set pulls a real Fall 95 move by double-stacking openers, ramping up the energy twofold with Wilson and The Curtain before exploding into a Mike’s that is dense and thorny for the entirety of its first jam.
 
@@ -27,6 +28,6 @@ It’s in the second jam of Mike’s that the calendar finally flips. It starts,
 
 Trey realizing that he can accomplish the same goal as rhythm guitarist that he was aiming for as percussionist is a big development. But while this final segment of Mike’s — unusual enough for the time to be demarcated separately as “Jam” on the phish.in/relisten recording — could fit right in with the Fall ‘97 sound, it’d be a weaker example of it. It’s hard to pinpoint exactly what’s missing; all the ingredients are there, but it doesn’t quite have the thrill that the next year will bring. Maybe it’s still not sparse enough, or lacks progression (it could use a few solo breakdowns), or Fishman’s pattern is still a bit too rock. But it’s a new form of Phish jamming, with plenty of room to grow.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b32b050f-7664-4466-9414-38c19dfcad76_548x276.jpeg" alt="" width="548" height="276" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/trapped-in-time/38bc5bb2e4.webp" alt="" loading="lazy" width="548" height="276" /></figure>
 
 For now, the funk jam is a style that remains walled off into a “once per show” frequency, a new arrow in their quiver instead of the driving force for a broader transformation. In November of 1996, it’s likely not apparent to the band (and certainly not to the fans) that this fresh sound even could sustain such a reinvention — eleven months ago in Albany, Trey using his wah pedal was just setup for the obvious dad joke of “Theme From Shaft” lyrics. While the 1996 ship has steadied post-Halloween, Phish is still keeping one firm foot in what’s worked in the past while only dipping a toe in what might work tomorrow.

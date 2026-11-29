@@ -6,6 +6,7 @@ showDate: "1998-07-31"
 showLine: "7/31/98 – Columbus, OH – Polaris Amphitheater"
 city: "Columbus, OH"
 venue: "Polaris Amphitheater"
+tour: "Summer U.S. 1998"
 setlist:
   - set: "SET 1"
     text: "My Friend, My Friend > Ya Mar, Roggae, Rift, Cities, Water in the Sky, Stash"
@@ -22,7 +23,7 @@ We’ve reached the point in the tour where I’m not sure if Phish’s energy i
 
 At least on this trip to Columbus, they weren’t walloped by a thunderstorm, like they would be the next two years. It’s not even that hot, a pleasant 77 degrees at showtime. But coming off some sweltering runs in the southwest and Texas and a succession of cookie-cutter outdoor amphitheaters, the band’s enthusiasm might be taking a small mid-tour dip before a second wind propels them towards the big finish line in Limestone.
 
-<figure><a href="http://www.detroiturbex.com/content/outside/oh_polaris/index.html"><img src="https://substack-post-media.s3.amazonaws.com/public/images/bedced97-19d4-4892-8305-ec5334b65faf_800x533.jpeg" alt="" width="800" height="533" loading="lazy"></a><figcaption>The abandoned Polaris Amphitheater, from <a href="http://www.detroiturbex.com/content/outside/oh_polaris/index.html">detroiturbex.com</a></figcaption></figure>
+<figure><a href="http://www.detroiturbex.com/content/outside/oh_polaris/index.html"><img src="/phishcrit/images/dog-days/f7bcafa040.webp" alt="" loading="lazy" width="800" height="533" /></a><figcaption>The abandoned Polaris Amphitheater, from <a href="http://www.detroiturbex.com/content/outside/oh_polaris/index.html">detroiturbex.com</a></figcaption></figure>
 
 That’s not entirely a bad thing. The third successive round of 1998 debuts pulls from either the quiet (If I Could, TMWSIY) or intricate (MFMF, Curtain) corners of the catalog, building the setlist around a fairly mellow group of mild bustouts. The first set’s Ya Mar/Roggae combo create a peaceful summer evening daze that the long-awaited return of Rift – one of the last shelved songs from early 1997 – can’t quite shake off, and the second set’s If I Could, TMWSIY/Avenu run threatens to restore it, possibly inspiring Trey’s decision to blow off the traditional reprise of TMWSIY and jump right to Twist.
 
@@ -30,7 +31,7 @@ Featured jams in Cities and Free also feel sluggish and hazy, like the heat expo
 
 For the first and only time, Free gets the coveted lead-out of The Curtain and man, does it sound great to hear the roller-coaster drop of Curtain swoop right into that triumphant riff. But Free is weirdly out-of-favor in 1998, appearing only twice all summer as the band figures out what to do with its open middle section. This version, by defaulting to that humid funk improv mode that Cities initially chose, confirms that the bass-forward jam they’ve been using off-and-on since early last year is the new standard form, a song permanently marked by the 1997 metamorphosis.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/2a519604-879e-44c5-a0d2-2a8dbda843c9_406x142.jpeg" alt="" width="406" height="142" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/dog-days/020a8f3888.webp" alt="" loading="lazy" width="406" height="142" /></figure>
 
 Another song that’s surprisingly seldom-seen is Twist, which mysteriously disappeared after providing one of the earliest signs of the Island Tour’s greatness. Here, 24 shows later, it fails to achieve the same cosmic lift-off – perhaps in part due to Chris Kuroda’s diminished powers in an outdoor setting – and it merely toots along with the chord progression until it’s taken over by a somewhat flimsy Izabella. It’s the last Izabella for 19 years, and the last Twist until 1999, a pretty rough indictment of what little those songs did for them in Columbus.
 

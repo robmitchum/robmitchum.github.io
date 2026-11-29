@@ -6,6 +6,7 @@ showDate: "1997-02-20"
 showLine: "2/20/97 – Milan, ITA – Teatro Smeraldo"
 city: "Milan, ITA"
 venue: "Teatro Smeraldo"
+tour: "Winter Europe 1997"
 setlist:
   - set: "SET 1"
     text: "The Curtain > Tweezer > Soul Shakedown Party > Chalk Dust Torture, Love Me, Taste, Gumbo, When the Circus Comes > David Bowie > Tweezer Reprise"
@@ -22,7 +23,7 @@ There’s another big change in early 1997 that hasn’t come up yet, one that c
 
 But the most surprising demotion to the bench was one of Phish’s most iconic songs: Tweezer. It’s an easy guess that Tweezer remains the most hoped-for song at every Phish concert to this day, as no other song in the catalog comes close to delivering such a high percentage of improvisation and historic moments. And you would think Phish themselves felt similarly fond of the track, having made Tweezer the centerpiece (and a quarter of the runtime) of *A Live One* and using the song to navigate and reflect the stylistic changes of 1994 and 1995. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/58c6cc81-4d04-4da9-9ba5-04d0acf3dbf9_1000x658.jpeg" alt="" width="1000" height="658" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/forced-retirement/5e71271642.webp" alt="" loading="lazy" width="1000" height="658" /></figure>
 
 Back in February, they still hadn’t started the official purge, but the idea may have already occurred to them. Tonight’s Tweezer is the last of the winter Europe tour, which still has eight shows to go. In fact, it’s the last Tweezer until The Gorge in August, a gap of 36 shows, by far the longest absence in the song’s history. For comparison, the 2nd-longest Tweezer gap (17 shows) only happened because of the no-repeat mechanics of the Baker’s Dozen; by appearing on the first night, it was guaranteed to be on the shelf for at least the next 12 shows.
 
@@ -30,6 +31,6 @@ In light of those statistics, you’d expect this final pre-hiatus Tweezer to be
 
 If there’s an indication that Tweezer is falling out of favor, it’s in how relatively inspired other parts of the show sound in comparison. A few songs later, there’s a spectacular Taste, where Trey’s solo is allowed to flourish without the drop back into Disease of a few nights before. For the first of two times in this show, Trey briefly interpolates Dave’s Energy Guide, always a sign that they’re feeling frisky and musically entwined. Another special moment happens in the bridge between Free and Swept Away, a patient two-minute ambient reminder that Phish would record one of the sessions that fed into *The Siket Disc* only three weeks after this show.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/28839d2a-45fd-41af-b6e8-42bc83e7f9e3_448x257.jpeg" alt="" width="448" height="257" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/forced-retirement/79933d4c89.webp" alt="" loading="lazy" width="448" height="257" /></figure>
 
 That these two highlights come in *Billy Breathes* songs rather than the old guard of Tweezer, Bowie, Jim, and Stash, is a clear indicator that the fresher material is what kindles their creativity these days. When they return to Europe, they’ll have a boatload of even newer songs to elbow the veterans out of the setlist. So while Tweezer did nothing to earn its temporary ban, it’s a harsh but useful self-constraint for Phish — let’s redirect the improvisational energies we would normally reserve for the inside of the freezer towards the freshmen instead. Or maybe it was a coded message to the fans that no cow was too sacred to be sacrificed in this year of change. Either way, goodbye to Tweezer for now; when you come back from vacation, it’s going to look a little different around here.

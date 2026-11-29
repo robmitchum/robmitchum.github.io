@@ -6,13 +6,22 @@ showDate: "1995-06-29"
 showLine: "6/29/95 – Wantagh, NY – Jones Beach Amphitheater"
 city: "Wantagh, NY"
 venue: "Jones Beach Amphitheater"
+setlistSource: "phish.net"
+tour: "Summer 1995"
+setlist:
+  - set: "SET 1"
+    text: "Runaway Jim > Taste, The Horse > Silent in the Morning, Divided Sky, Cavern > Rift > Simple > Split Open and Melt, Carolina"
+  - set: "SET 2"
+    text: "Free -> David Bowie, Strange Design, You Enjoy Myself, Acoustic Army, A Day in the Life"
+  - set: "ENCORE"
+    text: "Theme from the Bottom"
 substackUrl: "https://phishcrit.substack.com/p/the-dark-end-of-the-street"
 ---
 Just as the best Phish jams have a narrative, so too do the best Phish tours develop a dramatic arc. In their most celebrated years, the band sounds very different at the end of an itinerary than they did at the outset; not for nothing are the two highest-regarded months in Phish history Decembers. When all the ingredients are in place, going into the test kitchen of the concert stage each night can produce some incredible real-time advances.
 
 As we near the end of Summer 95, I’m still undecided on whether it is one of those tours. Certainly, it is experimental, with the band pushing the boundaries of their improvisation on an almost nightly basis, fan approval be damned. But I’m not hearing a lot of progress from night to night in those big jams, and with the foreknowledge that they’d largely disappear by the band’s next tour, they feel like they’re charting the path towards a dead end. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/83b686e2-d4fd-4f86-9e67-9376e86d2e99_1023x740.jpeg" alt="" width="1023" height="740" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-dark-end-of-the-street/2ad3a8b52e.webp" alt="" loading="lazy" width="1023" height="740" /></figure>
 
 This show’s improv centerpiece is David Bowie, the most frequent vehicle this summer for the band’s explorations of darkness and dissonance. Bowie’s size has swelled gradually over the course of the summer, from a 15:44 version at Red Rocks to tonight’s 28:06 and, later this week, inching past the half-hour mark at Sugarbush. But despite this time inflation, the flavor of these Bowies has stayed pretty consistent — they aren’t trying out new ideas in each jam so much as seeing how far they can stretch one concept.
 
@@ -28,7 +37,7 @@ As a postscript to discussing the influence of *A Live One* on this summer, perh
 
 But the *ALO* Stash is far less sadistic than these Summer 95 Bowies, tantrically toggling back and forth between tension and release until it finally explodes in the final minute. It’s also only 12 minutes, of which the jam is only a little more than half — a much more tolerable length of time for this kind of experiment. Stretching that approach out to more than double the duration and providing fewer breaks asks a lot of the audience, and makes for difficult listens even now, from the comfort of home.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/db1f2281-c5d6-4b42-bb41-3b36e712b9b1_338x200.jpeg" alt="" width="338" height="200" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-dark-end-of-the-street/99846d2868.webp" alt="" loading="lazy" width="338" height="200" /></figure>
 
 The summer’s unrelenting focus on tension and dissonance brings me back to the band’s [pre-tour self-description](/phishcrit/hard-rock-or-elton-john/) as “Sun Ra meets Velvet Underground at a bluegrass festival. In the middle of Appalachia...in the middle of a scene from Deliverance.” Certainly VU were not a band given towards happy endings; you’re not going to find a satisfying release in the half-hour “Sister Ray”s of *The Quine Tapes* either. Sun Ra was once quoted as saying “Anyone can make sense playing in tune. But can you make sense playing *out* of tune?” However, there is a groove to those VU jams and to even the most outré of Sun Ra music, a concession to listenability that Phish, in their Summer 95 extremity, mostly avoided.
 

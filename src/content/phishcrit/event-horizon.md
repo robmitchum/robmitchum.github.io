@@ -6,6 +6,7 @@ showDate: "1999-09-29"
 showLine: "9/29/99 – Memphis, TN – Pyramid Arena"
 city: "Memphis, TN"
 venue: "Pyramid Arena"
+tour: "Fall 1999"
 setlist:
   - set: "SET 1"
     text: "Runaway Jim > Free, Driver, Taste, Dirt, Nellie Kane, Stash -> I Can't Turn You Loose Jam, Theme From the Bottom > Tweezer Reprise"
@@ -22,7 +23,7 @@ We talk a lot about how trying to predict Phish is a fool’s game. But I think 
 
 Because not only did Phish live up to the cosmic weirdness of the venue, they played the jam that is the true apex of the 1999 sound inside its sloping, stainless steel walls. Heard in its full multi-track glory, tonight’s 2001 is the single strongest one-song argument for Trey’s obsession with digital delay loops and miniature keyboards, the full realization of the sound he has been chasing all year. I know I said pretty much the same thing about [Chula Vista](/phishcrit/the-good-lieutenant/), but while that night showed the elasticity of his ‘99 approach across an entire show, this 2001 makes a highly-condensed case in 21-1/2 unfiltered minutes. 
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/8fcf8ad3-4c54-4a0a-a23a-0c33e78227ee_1920x1080.webp" alt="" width="1456" height="819" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/event-horizon/3498bca7c9.webp" alt="" loading="lazy" width="1360" height="765" /></figure>
 
 [Last year](/phishcrit/beyond-the-infinite/), I argued that 2001 was the perfect vessel for the more ambient sounds the band started playing with in 1998, and not just because of the psychedelic-astronaut associations. The Deodato arrangement provides an open playground that can be stretched as far as they want, with only a couple composed peaks (if they remember to play both) that need to be hit. The band didn’t always have the patience to fully realize that space, but when they did it usually resulted in a year-defining jam – three of them across 1998 alone. 
 
@@ -38,7 +39,7 @@ It sounds glorious on another [Altschiller masterpiece](/phishcrit/chairman-of-t
 
 After 12 minutes, Trey makes his guitar sound like a guitar for the first time the whole jam, and cues up the first peak. The interregnum is more sparse at first, letting Mike’s space bass rattle the inner walls of the pyramid for a while before Trey starts a solo with his reverse-delay at its maximum glitchiest, playing all the notes he neglected to play in the jam’s first half. It could go on forever, as far as I’m concerned, deeper and deeper into shoegazey madness, but they eventually steer into Disease where Trey can continue his frenzied geyser blast in more traditional tones.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/4f3428f8-dfbb-4812-bfbd-3b27a7f73de7_800x438.jpeg" alt="" width="800" height="438" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/event-horizon/52d90fff52.webp" alt="" loading="lazy" width="800" height="438" /></figure>
 
 That Disease is pretty great, the Mike’s – with breakdowns filled in by Catapult, Kung, and I Didn’t Know instead of funk solos – is clever, the first set’s key-of-D contest[^2] is fun, I like hearing the fans singing “Happy Birthday” to Trey one night early[^3]. But the gravity of that mammoth 2001 crushes everything in its orbit; I’d be just as happy listening to it on a loop for three hours. That this is the only Phish show in the Pyramid before it became a sporting goods store is a crime; the Sphere, the Pyramid, and the Rock Lititz cube could’ve been the 3-D geometric tour circuit of our dreams.
 

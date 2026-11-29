@@ -6,13 +6,22 @@ showDate: "1994-10-25"
 showLine: "10/25/94 – Atlanta, GA – Atlanta Civic Center"
 city: "Atlanta, GA"
 venue: "Atlanta Civic Center"
+setlistSource: "phish.net"
+tour: "Fall 1994"
+setlist:
+  - set: "SET 1"
+    text: "Fee > Llama, Horn, Julius, The Horse > Silent in the Morning, Split Open and Melt, The Lizards, Sample in a Jar"
+  - set: "SET 2"
+    text: "Mike's Song > Simple > The Mango Song > Weekapaug Groove -> Yerushalayim Shel Zahav -> Glide, Axilla (Part II) -> Jesus Just Left Chicago -> Big Ball Jam, Hold Your Head Up > If I Only Had a Brain > Hold Your Head Up, Possum"
+  - set: "ENCORE"
+    text: "Foreplay/Long Time, Golgi Apparatus"
 substackUrl: "https://phishcrit.substack.com/p/help-me-find-one"
 ---
 Like many of you, probably, I’ve been working my way through Dean Budnick’s new [Long May They Run](https://shows.cadence13.com/long-may-they-run) podcast. Budnick’s 1996 book *The Phishing Manual*, alongside Andy Gadiel and rec.music.phish, is one of the primary sparks for my compulsion to write about Phish, and is certainly the reason why I spell it “jamband,” all one word. Long May They Run is very well produced, full of great interviews with the band and the people around them, and absolutely bonkers in its specificity. I cannot believe that there exists a legit podcast, with advertisers and [New York Times write-ups](https://www.nytimes.com/2019/10/04/arts/podcasts-phish-mob-queens.html) and everything, that spent basically an entire episode on the tour booking practices of Phish in the late 80s and early 90s. 
 
 While it’s interesting, the music biz insider stuff is not the behind-the-scenes info I’m after. I want to hear how the sausage gets made; the sausage, in this case, being the improvisations that have kept me obsessed with Phish since the mid-90s. However, I ingest these details with a mix of fascination and revulsion. A major obstacle for me with a lot of post-Phish jambands is that they are too transparent in their improv process, which ruins the magic for me, like an illusionist who keeps telling you how they do their tricks. Phish has always been good at not revealing too much about their secret formula, typically falling back on some well-worn, vague chestnuts about their rehearsal process and the telepathic intimacy that comes with nearly four decades of playing together. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c549e315-8855-461f-8ac2-b31028fdfed2_2966x1753.jpeg" alt="" width="1100" height="650" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/help-me-find-one/62a5e8a6d5.webp" alt="" loading="lazy" width="1360" height="804" /></figure>
 
 That said, two nuggets about the band’s onstage communication in Long May They Run have jumped out at me so far. Neither of them are some secret master key to understanding how they do what they do, exposing the dull scaffolding behind the spectacle. But both are interesting filters for examining any particular Phish show, such as this Tuesday night in Atlanta.
 

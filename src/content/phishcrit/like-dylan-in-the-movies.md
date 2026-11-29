@@ -6,6 +6,7 @@ showDate: "1996-07-10"
 showLine: "7/10/96 – Paris, FRA – Le Zenith"
 city: "Paris, FRA"
 venue: "Le Zenith"
+tour: "Summer Europe 1996"
 setlist:
   - set: "SET 1"
     text: "Chalk Dust Torture, Ya Mar, Split Open and Melt, Waste > David Bowie, Hello My Baby, Good Times Bad Times"
@@ -22,7 +23,7 @@ While Phish’s stop in Gay Paris doesn’t have a fraction of that middle finge
 
 Now, it’s pretty absurd to compare Phish’s faithful rendition of a vaudeville novelty tune written in 1899 to Dylan sneering out “Ballad of a Thin Man” in 1966. There’s no sacred fan preconception that Phish is violating, akin to Dylan “going electric” and rearranging his old, folky material for a full Band. Most of the people there to see Santana probably had no idea who Phish was going in the doors. It’s likely just the default aggression an audience shows for any opening act that is keeping them from the band it actually paid to see. The escalation of fury over Hello My Baby may just have been the crowd feeling betrayed that Phish wasn’t actually done when Trey and Mike put down their guitars. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c8014cf4-2229-4cc1-b7ac-28b2648e59e3_600x450.jpeg" alt="" width="600" height="450" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/like-dylan-in-the-movies/fd53ce7dab.webp" alt="" loading="lazy" width="600" height="450" /></figure>
 
 But there’s a bit of “[play it fuckin’ loud!](https://www.youtube.com/watch?v=PCGPhzWWgco&t=6s)” to the band’s response: going back to their guitars and playing one more song instead of clearing the stage. Even if that song is, diplomatically, a Led Zeppelin cover that most Santana fans would surely recognize and enjoy, the performance has a little extra oomph, with Trey extending his solo for a few extra rounds before they finally take their bow. Trey’s usual little fist pump as he leaves the stage even seems a little more defiant than friendly this time around. It’s the first time in my entire listening project that I’ve heard them deal with such a hostile audience.
 
@@ -30,6 +31,6 @@ However, that intensity is not just a response to the Hello My Baby abuse, but p
 
 The band doesn’t sleepwalk through either of these jam vehicles either. Melt isn’t really possible to phone-in (even Coventry pulled itself together for the jam), but this one has some extra spice at the end, where Trey plays intentionally clashing chords over the song’s final minute. Bowie, meanwhile, is stuffed full of interesting ideas, the first non-guest-enhanced performance of the summer to earn a jam chart slot (and the last Bowie to do so for all of ‘96!). Trey finds an alternate chord progression pretty early in the jam, maybe a hint of slow-motion “25 to 6 to 4,” and the whole band follows for a couple minutes before they howl back into Bowie *classique*. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/29ec906e-a9a7-4391-91df-fa2603e20b0c_640x480.jpeg" alt="" width="640" height="480" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/like-dylan-in-the-movies/fbd707a781.webp" alt="" loading="lazy" width="640" height="480" /></figure>
 
 It’s not nearly as transformative as the half-hour Bowies of the previous summer, but it still tinkers with the formula in a way that 95% of the Zenith audience wouldn’t notice, even if they weren’t too busy whistling. Despite all the new-market outreach this month is supposed to accomplish, Phish are still doing things, whether it’s off-model Bowies or nightly barbershop routines, to entertain themselves and the handful of people who followed them abroad, no matter who it annoys. Like Dylan in Europe 30 years earlier, they’re not afraid to come off as confrontational — or maybe more, in Phish’s case, dorky — and let everyone else play catch up.

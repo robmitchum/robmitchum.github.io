@@ -6,13 +6,22 @@ showDate: "1994-10-08"
 showLine: "10/8/94 – Fairfax, VA – Patriot Center"
 city: "Fairfax, VA"
 venue: "Patriot Center"
+setlistSource: "phish.net"
+tour: "Fall 1994"
+setlist:
+  - set: "SET 1"
+    text: "Chalk Dust Torture, Horn > Sparkle > Down with Disease, Guyute, Fee > It's Ice, Lawn Boy > Run Like an Antelope"
+  - set: "SET 2"
+    text: "Also Sprach Zarathustra > Sample in a Jar, Rift > Mike's Song -> Simple -> Mike's Song > I Am Hydrogen > Weekapaug Groove, Fluffhead > Purple Rain > Hold Your Head Up, Harry Hood, Suzy Greenberg"
+  - set: "ENCORE"
+    text: "Foreplay/Long Time, Rocky Top"
 substackUrl: "https://phishcrit.substack.com/p/gaps-in-the-record-6df83fde87fe"
 ---
 In the course of live-tweeting this show, I made an embarrassing gaffe. Full disclosure: I typically stream shows off of PhishTracks or the PhishOD app, making a conscious sacrifice of quality for convenience. Usually, it works just fine — the point of this project is the music, not the fidelity. But for 10/8/94, I hit a snag when what I thought was a tape flip in the middle of Mike’s Song turned out to be a noteworthy edit, slicing out the one unique show note from the date: a mid-song “chant from a girls soccer team.”
 
 According to the feedback, [I didn’t miss much](https://twitter.com/neddyo/status/661677159937941504). But it was still a reminder that the historical record of Phish is incomplete. Part of why I started this project — aside from the fact that I like listening to Phish a lot — is that their career is documented with unusually high granularity for a musical artist, allowing for closer analysis of their evolution. To track the history of most bands, you’re stuck with their studio discography and perhaps a few notable tours or shows. With Phish, we have 1764 shows (and counting), almost-daily status updates covering large chunks of the last 32 years. It’s musical “big data,” to get obnoxiously buzzwordy.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0f9e7e25-3c50-49d7-80f5-7a4c4240505d_1200x946.jpeg" alt="" width="1100" height="867" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/gaps-in-the-record-6df83fde87fe/98f9fd7bfe.webp" alt="" loading="lazy" width="1200" height="946" /></figure>
 
 And as with big data in the business or science world, it’s all too tempting to equate “big” with “complete.” The size of a dataset doesn’t have anything to do with its reliability; bias and errors can slip in just as easily and distort any conclusions hastily drawn. Missing out on a couple minutes of shrill teenager yelling might seem inconsequential, but if one of my working theories about what changed in 1994 is a more “serious” approach from the band, I could easily have chalked 10/8 up as hijinks-free supporting evidence, had I not peeked at Phish.net.
 

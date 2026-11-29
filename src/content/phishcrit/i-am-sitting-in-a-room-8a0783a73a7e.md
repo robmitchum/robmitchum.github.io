@@ -6,6 +6,15 @@ showDate: "1994-07-02"
 showLine: "7/2/94 – Holmdel, NJ – Garden State Arts Center"
 city: "Holmdel, NJ"
 venue: "Garden State Arts Center"
+setlistSource: "phish.net"
+tour: "Summer 1994"
+setlist:
+  - set: "SET 1"
+    text: "Golgi Apparatus > Divided Sky, Guelah Papyrus, Fast Enough for You > Scent of a Mule, Tweezer > Lifeboy > Sparkle > Tweezer Reprise"
+  - set: "SET 2"
+    text: "Also Sprach Zarathustra > Mike's Song -> Simple -> Mike's Song -> Yerushalayim Shel Zahav > I Am Hydrogen > Weekapaug Groove, McGrupp and the Watchful Hosemasters, Maze, Sample in a Jar > Slave to the Traffic Light, Highway to Hell"
+  - set: "ENCORE"
+    text: "Rift"
 substackUrl: "https://phishcrit.substack.com/p/i-am-sitting-in-a-room-8a0783a73a7e"
 ---
 My takeaway from this show was that it felt very “modern,” relative to the three months of shows that preceded it. Modern, in the sense that it sounds like the era of Phish that I first encountered in the days of tape-trading by mail, the mid-to-late nineties. Part of that feeling is from the setlist, where we get our first proper (6/22’s is a little too raw to count) 2001 > Mike’s > Simple combo to open the second set. Part of it is the venue, which remains in rotation to this day under its new bank-ad name. But the most important factor that gives it that old familiar feeling is more subtle: the sound of the “tape,” and how that influences the listening experience.

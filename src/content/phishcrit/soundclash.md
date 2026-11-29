@@ -6,6 +6,7 @@ showDate: "1996-11-30"
 showLine: "11/30/96 – Sacramento, CA – Arco Arena"
 city: "Sacramento, CA"
 venue: "Arco Arena"
+tour: "Fall 1996"
 setlist:
   - set: "SET 1"
     text: "Runaway Jim > Punch You in the Eye, All Things Reconsidered, Bouncing Around the Room, Stash, Fluffhead, The Old Home Place, Uncle Pen, Prince Caspian > Chalk Dust Torture"
@@ -19,7 +20,7 @@ As the tour winds down and the members of Phish maybe start to get a little sick
 
 But the band’s last visit to Sacramento for 25 years is unique in that it throws together two multi-instrumentalists from very different backgrounds. In one corner, you have John McEuen, founding member of the Nitty Gritty Dirt Band, the aptly-named country-rock perennials. In the other corner, Peter Apfelbaum, a member of the aforementioned Cosmic Country Horns lineup as well as his own Hieroglyphics Ensemble and jazz lineups recorded for edgy labels such as Tzadik and ESP Disk.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1934a5b3-2d0c-4da0-bd78-ff379ffae037_1200x800.jpeg" alt="" width="1200" height="800" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/soundclash/426e3a3ab1.webp" alt="" loading="lazy" width="1200" height="800" /></figure>
 
 It’s hard to imagine too many other bands that would be comfortable with both of their guest’s specialties, and would choose to combine them in a single show. But after all, this is Phish, genre fluidity is what they do. McEuen’s first set sit-in, on banjo for a couple of their usual bluegrass standards, is a bit predictable. Apfelbaum’s appearance brings more excitement, freed from his prescribed role in the Country Horns and given juicy material such as Timber and Taste for his tenor sax. He proves a versatile participant, adding Surrender to the Air skronk to Timber, a smooth tone to Taste — the two-minute intro jam might be the closest Phish ever came to ECM — and bloozy faux-baritone to Funky Bitch.
 
@@ -27,6 +28,6 @@ But the spiciest stretch comes when Phish mashes up both guests and their respec
 
 The only drawback to this experiment in musical cross-pollination is that it doesn’t leave much time for a Phish show. Perhaps sensing this, Phish is extra-Phishy when the bands aren’t on stage, with a wild It’s Ice > Glide (available in SBD on the latest Live Bait), Brother, Contact sequence in the first half of the second set. The It’s Ice breakdown is a tsunami of noise, reprised later as the intro to 2001, which does not stretch as long as the last two versions but still tells its own fortune with repeated “Super Bad” teases and Fish’s hilariously abysmal James Brown impression.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c25d151e-181a-48de-a7f4-8b5614a0ef5d_2519x1443.jpeg" alt="" width="1456" height="834" loading="lazy"><figcaption>Stub from @zakyfarms</figcaption></figure>
+<figure><img src="/phishcrit/images/soundclash/fbe8eb5334.webp" alt="" loading="lazy" width="1360" height="779" /><figcaption>Stub from @zakyfarms</figcaption></figure>
 
 If there’s a danger in being adaptable to any musical genre, it’s that you risk losing your own identity. The preponderance of guests in Fall 1996 isn’t dissimilar to *Hoist*, where the band indulged their chameleonic side and borrowed authenticity from scores of ringer musicians, with lukewarm results. Guests can help nudge you in new artistic directions — as with the Karl Perazzo run earlier this tour — but they can also help you procrastinate from finding those directions yourself. Phish’s talent as a flexible host can make for memorable nights like this one, but also backfire when overused.

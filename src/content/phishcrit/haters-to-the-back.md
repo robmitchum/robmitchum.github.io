@@ -6,6 +6,7 @@ showDate: "1999-07-08"
 showLine: "7/8/99 – Virginia Beach, VA – Virginia Beach Amphitheater"
 city: "Virginia Beach, VA"
 venue: "Virginia Beach Amphitheater"
+tour: "Summer U.S. 1999"
 setlist:
   - set: "SET 1"
     text: "Julius, Fee -> Jam, Guyute, Dirt, Nellie Kane, Stash, Cavern"
@@ -22,7 +23,7 @@ BREAKING NEWS (at time of this writing): [Trey hates Fee](https://www.vulture.co
 
 But I’m not a huge Fee stan myself, and I can see where Trey is coming from. When people reach for the “Phish is just Raffi for adults” insult online, Fee is one of the reasons that snark stings just a little bit. Apart from the nipple violence, it’s basically a funny-animal nursery rhyme, with a cloying chorus that rhymes “Fee” and “free.” Live, Trey used a megaphone to sing the verses and add a little extra quirkiness, but it was generally a filler song that saw less and less play as Phish graduated from clubs to large venues.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/664e6609-1a73-4e6e-819b-312d2f80fe25_1920x1080.jpeg" alt="" width="1456" height="819" loading="lazy"><figcaption>New photo, apologies for the original inaccurate one.</figcaption></figure>
+<figure><img src="/phishcrit/images/haters-to-the-back/ee8b17e2f5.webp" alt="" loading="lazy" width="1360" height="765" /><figcaption>New photo, apologies for the original inaccurate one.</figcaption></figure>
 
 And yet, Fee has frequently offered glimpses of promise. After Floyd gets his final comeuppance, the outro has provided space for some fascinating micro-jams all the way back to the early 90s. While usually only a minute or two in length, these jams were often quiet and delicate at a time when that wasn’t really Phish’s M.O., and in 1997 and 1998, Fees in [Champaign](/phishcrit/break-it-down-break-it-down/) and [Prague](/phishcrit/manic-episode/) showed early glimpses of the ambient obsession to come.
 
@@ -36,6 +37,6 @@ Later in the show, Phish resuscitates what was one of my least favorite songs at
 
 There’s nothing ambient about this jam, it’s played at maximal wall-of-sound intensity for several minutes. An internal battle appears to play out within Trey between the standard, studio-informed guitar solo of most Fall 98 versions and weirder territory, and it’s not until the 11th minute that he backs off to, curiously, start playing “If I Only Had a Brain.” But crucially, Fish and Mike show no inclination to slow down, keeping up a torrid rhythm behind Trey’s slow, whimsical melody. This slow/fast tension ends up being a dry run for a jam two nights later that will rank among Phish’s finest.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/49f665af-cf34-4b58-806b-e696e6771a2d_550x198.jpeg" alt="" width="550" height="198" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/haters-to-the-back/8bc7e6ce6f.webp" alt="" loading="lazy" width="550" height="198" /></figure>
 
 So two songs nobody would have expected to make a significant mark end up providing big early strides for Phish’s evolution in the year ahead. And there’s still plenty of time left for cracking each other up, despite Trey’s 2024 implication that those days were left back in Nectar’s. Later in the show, they teach the crowd the Meatstick dance (“Be the first ones on your block to know the Meastick”) and after dropping Saw It Again as a clue in the second set, they pay tribute to [last year’s emotional Virginia Beach encore](/phishcrit/inspiration-flow/) with…Syd Barrett’s Terrapin. The lesson: never trust Trey – or maybe more accurately, never write off the songs that seem silly and/or overplayed, to him or us.

@@ -6,13 +6,17 @@ showDate: "1995-07-13"
 showLine: "7/13/95 – New York, NY – Ed Sullivan Theater"
 city: "New York, NY"
 venue: "Ed Sullivan Theater"
+setlistSource: "phish.net"
+setlist:
+  - set: "SET 1"
+    text: "Julius"
 substackUrl: "https://phishcrit.substack.com/p/one-for-the-stay-at-home-types"
 ---
 Phish’s second appearance on The Late Show with David Letterman came less than 7 months after their first, a rapid encore by national TV standards. The circumstances of this return visit were much less hectic — [last time around](/phishcrit/fake-it-make-it/), Phish squeezed in their appearance between soundcheck and showtime of their Madison Square Garden debut, while this time they had 10 days off the road to prepare, and the whole day free to hang out in the green room with fellow guests Kevin Bacon and Pete Sampras. 
 
 But they still made time for a Phishy twist. In their first visit to Letterman, while nominally promoting *Hoist*, they played Chalk Dust Torture, a song from two albums prior that would later appear on *A Live One*. This time around, after Dave holds up a copy of the live double-disc collection, they play Julius, a song from *Hoist* that doesn’t appear on the new set. My sympathies to the poor consumer trying to explain to a record store clerk about that song they heard on Letterman last night.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/baae8383-0de5-490f-86b3-d6935f9421cb_1418x988.png" alt="" width="1418" height="988" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/one-for-the-stay-at-home-types/e28ea463b3.webp" alt="" loading="lazy" width="1360" height="948" /></figure>
 
 Likely due to the tight schedule on 12/30/94, Phish’s Letterman debut provided viewers with a fairly unvarnished experience. Trey is wearing the same clothes he wore for most of Fall 94 (and [some of 1995 as well](/phishcrit/primary-sources/)), Chalk Dust is abridged but otherwise typical for the era, and the only interaction with “the World’s Most Dangerous Band” is letting Paul handle the organ part. The one concession to their first time on national television is Fishman wearing a shirt under his dress.
 
@@ -26,7 +30,7 @@ Maybe, like Chalk Dust, Julius was played at Dave’s request. Or maybe, Phish s
 
 The same week Phish returned to the Ed Sullivan Theater, Blues Traveler cracked the Billboard top 10 with “Run-Around,” and DMB was sitting at #25 on the album chart with *Under The Table and Dreaming*. For a brief moment this week, Phish joined their old buddies in that neighborhood, with *A Live One* debuting at #18 and splitting the difference between *Under the Table* and *four* at #12. But despite being their best-selling album to date (and to this day, I believe), *A Live One* would sink down the charts rapidly while the others stuck like barnacles — *Under The Table* didn’t even reach its peak position until early 1997.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a7a7b691-236d-4a7a-9dc0-f801d9e6c336_1418x1016.png" alt="" width="1418" height="1016" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/one-for-the-stay-at-home-types/0f7f2d1ba1.webp" alt="" loading="lazy" width="1360" height="974" /></figure>
 
 But if Phish really were playing the industry game momentarily, they could’ve just kept it Cheap Trick and played the first song from their new album. Bouncing Around the Room actually was released as a promo single for *A Live One*, and it would attract more radio play than any of the *Hoist* singles, to my memory. Because of that, the song gained some notoriety on tour, with Phish fans prematurely (and, it turns out, unnecessarily) worried about a “Touch of Grey”-like effect. That was the situation when I entered Phish fandom, and it has taken me decades to realize that Bouncin’ is actually a pretty great song, the best possible version of Pop Phish. It’s both catchy and unusual, whereas Julius is...kinda catchy, and very usual.
 

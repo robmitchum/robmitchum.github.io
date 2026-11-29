@@ -6,13 +6,22 @@ showDate: "1995-06-28"
 showLine: "6/28/95 – Wantagh, NY – Jones Beach Amphitheater"
 city: "Wantagh, NY"
 venue: "Jones Beach Amphitheater"
+setlistSource: "phish.net"
+tour: "Summer 1995"
+setlist:
+  - set: "SET 1"
+    text: "Axilla (Part II) > Foam, Fast Enough for You, Reba, Punch You in the Eye, Stash, Fluffhead > Chalk Dust Torture"
+  - set: "SET 2"
+    text: "Sample in a Jar, Poor Heart > Tweezer -> Dave's Energy Guide -> Tweezer > Gumbo > Sparkle > Suzy Greenberg, Harry Hood, Tweezer Reprise"
+  - set: "ENCORE"
+    text: "Sweet Adeline, While My Guitar Gently Weeps"
 substackUrl: "https://phishcrit.substack.com/p/now-in-stock"
 ---
 Phish has never been very good at the whole “touring in support of a new album” thing. In theory, this summer swing was scheduled to promote the release of *A Live One*, their first official live recording. But *A Live One* didn’t come out until June 27th, at which point almost three-quarters of the tour was already in the books. Only six shows remain to feature the album at a time when their fans could actually hear and purchase it, if “featuring the album” was actually a useful live strategy for Phish.
 
 Of course, live albums are different from studio albums; one could argue that just the act of playing concerts at all was sufficient advertisement for the loyal and the curious to patronize their local record shop. And it’s not like *A Live One* contained any “new material,” at least for Phish fans into tape trading — Montana would have been the only mystery track for their core audience, even if half the songs hadn’t appeared on a studio album. Still, you’d expect the extensive curation that went into choosing 1994 highlights for *A Live One* to influence the band’s priorities on the subsequent tour, leading to an almost subliminal promotion effort.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/73e79936-d678-4195-963c-ded9f807b486_600x432.png" alt="" width="600" height="432" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/now-in-stock/4d18c34984.webp" alt="" loading="lazy" width="600" height="432" /></figure>
 
 The first of two nights at Jones Beach is about as close to a “record release party” setlist as you’ll get from Phish. The band plays 5 of the dozen songs included on *A Live One*, a concordance that seems too improbable to be mere coincidence. For further evidence, those five tracks also include the least-common song to appear on the new collection, Gumbo, and an extremely difficult half-hour Tweezer, just like the one on the record. (A Tweezer, by the way, that is the most forced of the summer’s marathon versions, though one with a pretty prominent Free jam in the middle, the final phish.net-approved Dave’s Energy Guide, and a strong “Cannonball” tease.)
 
@@ -26,7 +35,7 @@ However, the influence of *A Live One* went beyond individual songs. The faux �
 
 The multiple-show compilation format of *A Live One* also means it’s heavy on standalone tracks rather than segues or song suites — the only real transition is the manufactured run of Gumbo > Montana > YEM. Coincidentally or not, segues are also rare in the Summer 95 tour, with the band concentrating more on the improvisational opportunities within songs, rather than between them. Sets sometimes play out like recording sessions, with clean space before and after each song for future editing...at the occasional cost of overall set flow. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/55c9499d-ca3e-4829-a227-06ad4380ceae_500x292.jpeg" alt="" width="500" height="292" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/now-in-stock/a846f68ec6.webp" alt="" loading="lazy" width="500" height="292" /></figure>
 
 But it’s the decision to include the hefty Bangor Tweezer on *A Live One* that seems to have left the deepest impression on the subsequent tour. As I wrote back on [that show’s 25th birthday](/phishcrit/the-long-game/), it was an odd choice, not just for the risk of alienating the new fans they were trying to attract, but because that performance was such an anomaly for Phish at the time. But tapping that big Tweezer for the official release turned a rare event into a regular one, as almost every show in Summer 95 got a jam of similar length and often comparable complexity. 
 

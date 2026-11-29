@@ -6,6 +6,14 @@ showDate: "1994-06-18"
 showLine: "6/18/94 – Chicago, IL – UIC Pavilion"
 city: "Chicago, IL"
 venue: "UIC Pavilion"
+setlistSource: "phish.net"
+setlist:
+  - set: "SET 1"
+    text: "Wilson > Sweet Adeline, Dog Faced Boy, Rift, AC/DC Bag > Maze, The Mango Song > Down with Disease, It's Ice, Dog Faced Boy, Divided Sky, Sample in a Jar"
+  - set: "SET 2"
+    text: "Peaches en Regalia > David Bowie -> Mind Left Body Jam -> David Bowie, Horn > McGrupp and the Watchful Hosemasters > Tweezer > Lifeboy > You Enjoy Myself, Chalk Dust Torture"
+  - set: "ENCORE"
+    text: "Bouncing Around the Room > Tweezer Reprise"
 substackUrl: "https://phishcrit.substack.com/p/survival-of-the-fittest-b8ac98c54369"
 ---
 Last week, as occasionally happens, the online Phish conversation turned to one of my favorite topics: [evolution](http://phishthoughts.com/2014/05/08/perspectives-on-phish/). As a former biologist, I’m usually conflicted about when the E-word is applied to Phish. On one hand, it’s my preferred metaphor for describing and analyzing their history as a band. On the other, the way evolution is commonly applied to that history in these conversations is not entirely sound from a biological perspective, which tends to jab at the pedantic side of my brain.

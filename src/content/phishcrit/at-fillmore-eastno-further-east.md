@@ -6,6 +6,7 @@ showDate: "1997-02-23"
 showLine: "2/23/97 – Cortemaggiore, ITA – Fillmore"
 city: "Cortemaggiore, ITA"
 venue: "Fillmore"
+tour: "Winter Europe 1997"
 setlist:
   - set: "SET 1"
     text: "Carini, Axilla > All Things Reconsidered, The Sloth, Love Me, Rift > Fluffhead, Frankenstein, David Bowie"
@@ -22,7 +23,7 @@ If I had the time and budget, this entire essay would be a deeply-researched inv
 
 All in all, it sounds like a challenge thrown down to the backpacker contingent following Phish around Europe. Between never miss a Sunday show and the remote location, all those who successfully made it to Cortemaggiore and its familiarly-named movie theater/music venue could rightly expect a special show. And as for getting home afterwards, the band had the fans’ (or maybe the town’s) backs: “The band had made arrangements for a bus to take everyone back to Piacenza because the town of Cortemaggiore did not want the Phish-heads hanging out all night waiting for the public shuttle to start again in the morning.”
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fff248be-bc80-4aa0-a2da-abf7d92043e7_800x540.png" alt="" width="800" height="540" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/at-fillmore-eastno-further-east/1003be0d65.webp" alt="" loading="lazy" width="800" height="540" /></figure>
 
 Rarity-chasers who passed the trial did indeed get some rewards. There’s the first Daniel Saw The Stone since 1993, the first Why Don’t We Do It In The Road? since 1995, and the last All Things Reconsidered ever. For the only time all tour, Fishman wore his standard attire, prompting Trey to shout out “the rebirth of Henrietta,” begging the question: is he only Henrietta when he’s in the dress? There’s also the only Fluffhead of the European tour, and the last until The Gorge in August, another victim of the band’s song diet. 
 
@@ -30,6 +31,6 @@ But the night’s most intriguing moment is its first, and it’s not even perfo
 
 I haven’t the foggiest idea why they’d set up this recorded-to-live handoff gag — a neat premonition of Big Cypress — but the existence of the canned jam testifies to the band’s lesser-known obsession in 1997 with recording everything and everywhere. It actually dates back a little into 1996, when they booked a Seattle studio in November for some impromptu sessions, playing music that was “much more high energy, kind of party,” Trey told [Addicted to Noise](http://web.archive.org/web/20001203122600/http://www.addict.com/issues/3.01/html/lofi/Cover_Story/Phish-Trey/page_04.html). Right after this tour, they’ll go back to Bearsville and lay down mostly freeform tapes, later sculpted into *The Siket Disc* and *The Story of the Ghost*. It’s a continuation of “The Blob” experiment from early *Billy Breathes* sessions, a new approach to making an album or even just an embrace of playing together for the hell of it and for nobody but themselves.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a4e0de6e-1ba8-41f1-b180-6fb087491f38_780x451.jpeg" alt="" width="780" height="451" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/at-fillmore-eastno-further-east/2b01c8d7d4.webp" alt="" loading="lazy" width="780" height="451" /></figure>
 
 It’s also a sign of just how far ahead private Phish is versus public Phish. The real-life Carini jam fizzles out quickly compared to Amsterdam, with Trey futzing around on mini-kit and his sampler toy. The rest of the show is perhaps the most hard-rocking night of Winter ‘97, with big windmilling jams in Fluffhead, Bowie, Maze, and GTBT. The latter even interpolates Tweeprise — no small thing with Tweezer now on the shelf. The fans who journeyed to Cortemaggiore got a slightly wacky and very high energy show, but they didn’t get a sneak peek of the future, beyond the first 45 seconds.

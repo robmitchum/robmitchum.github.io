@@ -6,6 +6,7 @@ showDate: "1997-11-29"
 showLine: "11/29/97 – Worcester, MA – Worcester Centrum"
 city: "Worcester, MA"
 venue: "Worcester Centrum"
+tour: "Fall 1997"
 setlist:
   - set: "SET 1"
     text: "The Wedge, Foam, Simple -> The Man Who Stepped Into Yesterday > Avenu Malkenu > The Man Who Stepped Into Yesterday, The Sloth, Ginseng Sullivan, Saw It Again, Horn, Water in the Sky, David Bowie"
@@ -22,7 +23,7 @@ Phish fans are a pretty predictable breed, especially after you’ve spent a cou
 
 But after that initial wave of attention, the marathon jams don’t always hold their reputation. Case in point: tonight’s Jim, still the longest live Phish performance of a single song 25 years later, still a hefty 8 minutes clear of second place and 12 minutes longer than anything that came after. One would think that Phish fans never shut up about this jam, and that it would be a measuring stick for more than just the passage of time. One would be wrong: apart from its service as a trivia answer, the Worcester Jim hardly ever comes up, even with a SBD version in circulation since Live Bait 3. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/73792293-18ca-4ee1-9969-0cab23e5b281_800x599.png" alt="" width="800" height="599" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/go-long/4b6e4722fe.webp" alt="" loading="lazy" width="800" height="599" /></figure>
 
 How does nearly an hour of pure Phish improvisation in the middle of their most beloved tour go so undiscussed? I think part of it is the era dislocation I talked about [yesterday](/phishcrit/worcester-weirdos/) – the Bozeman, Mud Island, and Finger Lakes Tweezers, the Albany and Rosemont YEMs, the Minneapolis and Providence Bowies, they all feel of a piece with the trends of 1994 and 1995. Even the recent cluster of that Soul Planet and 2019’s Tweezer and Ruby Waves landmarks made sense for Phish’s pre- and post-pandemic attitude of letting jams ride when the mood strikes them. The Worcester Jim, by contrast, is almost double the length of any other jam in Fall 97, where the highlights mostly sit in a 20-25 minute sweet spot.
 
@@ -32,7 +33,7 @@ It’s pretty close to a survey of all the prevalent jamming styles of the tour,
 
 While there’s plenty of patience, there’s less of the intensity of other Fall 97 classics. The key transition is from the first section of the jam, which follows the James Brown to Jimi Hendrix transformation steps of many others this month, into a long, sparse sequence, almost 8 minutes at the same pace and volume, unheard of for practically any era of Phish. It strikes me as a reasonable recreation of what those late-night Bearsville sessions were like, an unhurried late-night exploration of musical ideas, except in front of 15,000 people instead of an audience of just John Siket.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4ac9a0e3-f780-492c-afee-81257803ef72_800x600.png" alt="" width="800" height="600" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/go-long/71fad558b4.webp" alt="" loading="lazy" width="800" height="600" /></figure>
 
 “When I listened to it afterwards,” Trey says of the Jim in *The Phish Book*, “it sounded as though we were in our living room, just jamming with no concern whatsoever for entertaining people. The concept of playing well or poorly never crossed my mind, it was just playing. What you get when you go down that road is oscillations back and forth between cringe-worthy moments of directionless plodding followed by five minutes of really amazing stuff. And that’s what you get when you let go.”
 
@@ -40,6 +41,6 @@ Still, there’s a reason why *The Siket Disc* is a collage of excerpts instead 
 
 The flow of the jam also feels inorganic – there are no abrupt shifts a la the Champaign Wolfman’s, but each decision to switch tones feels forced instead of natural. There’s a palpable insistence to keep pushing, particularly in that late-stage moment where it almost dies completely, instead of being pulled along passively by a wave of spontaneous creativity. It’s illustrative of the audible difference between deciding to jam for a long time versus stumbling into it, being swept up in the moment until it’s suddenly 20, 30, 40 minutes later. The Jim feels all of its 58:49.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a1c2a799-b3ba-48e0-8afd-8f0824582a14_642x225.jpeg" alt="" width="642" height="225" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/go-long/b4c00d5bea.webp" alt="" loading="lazy" width="642" height="225" /></figure>
 
 Don’t get me wrong, it’s an impressive feat, and I’m glad that they took one night of this tour to stretch and probe the outer limits of the rapidly-evolving Fall 97 sound. The effort required to assemble this Jim is apparent; they are more exhausted afterwards than they’ve sounded all tour, with a sleepy trio of Strange Design, Hood, and Caspian then a thoroughly bungled Suzy that Fish is bullied over in the encore. On a tour where everything can blend together into a euphoric goo, this experiment definitely makes 11/29 stand out as a unique experience. But I’m happy it’s the anomaly that it is, a parable that you can have too much of a good thing, and that going long isn’t always the right choice.

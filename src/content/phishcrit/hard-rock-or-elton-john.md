@@ -6,17 +6,26 @@ showDate: "1995-06-07"
 showLine: "6/7/95 – Boise, ID – Boise State University Pavilion"
 city: "Boise, ID"
 venue: "Boise State University Pavilion"
+setlistSource: "phish.net"
+tour: "Summer 1995"
+setlist:
+  - set: "SET 1"
+    text: "Possum, Weigh, Taste, Strange Design, Stash, If I Could > Scent of a Mule, The Wedge, Funky Bitch, Slave to the Traffic Light"
+  - set: "SET 2"
+    text: "Ha Ha Ha > Maze, Spock's Brain, Theme from the Bottom, Hold Your Head Up > Lonesome Cowboy Bill > Hold Your Head Up, Acoustic Army, Sample in a Jar, Harry Hood, Suzy Greenberg"
+  - set: "ENCORE"
+    text: "While My Guitar Gently Weeps"
 substackUrl: "https://phishcrit.substack.com/p/hard-rock-or-elton-john"
 ---
 Three weeks after a sneak preview in Massachusetts, Phish unveiled the full release of Phish 95, its operating system for the next year and then some, on the other side of the country. In the remote environs of Idaho, Phish carried over five new songs debuted at [the Voters for Choice benefit](/phishcrit/you-cant-hide-from-yourself/) and added two more: Taste and Acoustic Army. Unless you had a fast tape hook-up or were [lucky/nuts enough](https://twitter.com/neddyo/status/1255190661109895170) to travel thousands of miles between Phish shows, this show was a similarly bewildering avalanche of unfamiliar material. 
 
 But the new songs only tell half the story on this night. As the first “normal” show of the year — two sets, a properly-sized venue, no opening acts or political messaging — it’s our first honest chance to hear how the band has changed in the 5+ months since they closed out 1994 on a flying hot dog in Boston.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9d377177-f031-408f-9021-402903b07618_980x556.png" alt="" width="980" height="556" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/hard-rock-or-elton-john/741f6fa70a.webp" alt="" loading="lazy" width="980" height="556" /></figure>
 
 It’s not clear what the members of Phish were up to for the first third of 1995; this is the last year without a significant side project, and the recording of their next studio record is still a year away. It’s such a slow offseason that the official [This Month in Phish History post](https://phish.com/band/may-1995/) lists a Mike photo shoot for his alumni magazine as a notable activity. But the one thing we do know they were doing was compiling *A Live One*, listening to hundreds of candidates for the record and condensing it down to the dozen tracks they’d release in late June. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0fa630bc-81fc-4a9b-9fdf-ae31b392b60e_350x450.jpeg" alt="" width="350" height="450" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/hard-rock-or-elton-john/b2d53c2473.webp" alt="" loading="lazy" width="350" height="450" /></figure>
 
 This review process takes place at a time when the band would still listen back to their shows on a regular basis, as they (well, Trey, mostly) relentlessly fine-tuned setlists, songs, and improvisational approaches. But this was surely a deeper listening exercise than usual, with several quiet months to sort through tapes at home instead of on a tour bus, attempting to identify the moments from Fall 94 that best represented their strengths for a mainstream audience. It’s easy to imagine this deep self-analysis provoking some serious re-think of what the whole Phish project should be — or shouldn’t be. 
 
@@ -68,7 +77,7 @@ But the other two pieces of the puzzle are equally important. Citing Sun Ra and 
 
 The “Hey Hole” exercise is far from new for the Phish practice room, but intriguingly Puterbaugh describes its usage here in the context of developing a new song, not just generally sharpening their improvisational ears. So while more democratic jams will quickly become a storyline over this tour and year — Trey’s mini percussion kit debuted at this show, though I don’t hear it used at any point — there also seems to be a push for a more equal distribution in the songs themselves. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/cd350b15-6f89-45d6-a1c7-4c7fc7688b82_600x320.jpeg" alt="" width="600" height="320" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/hard-rock-or-elton-john/2eccd3a70c.webp" alt="" loading="lazy" width="600" height="320" /></figure>
 
 This objective reveals itself through the first night, in songs both old and new. Four of the new batch played on this night — Taste, Spock’s Brain, Acoustic Army and Theme From The Bottom — are full-band compositions. The first set has three songs with lead vocals by Mike, including a moderate 89-show bustout of Weigh, and a new one so explicitly written for Page to sing that Fish introduced it on 5/16 as “Ahh, Page Sing.” Acoustic Army might be the most literal example of leveling out the Phish playing field, as the instrumental puts all four members on the same exact instrument, a trick they’d repeat in the fall with its sister song Keyboard Army/Cavalry. 
 

@@ -6,6 +6,7 @@ showDate: "1997-08-06"
 showLine: "8/6/97 – Maryland Heights, MO – Riverport Amphitheatre"
 city: "Maryland Heights, MO"
 venue: "Riverport Amphitheatre"
+tour: "Summer U.S. 1997"
 setlist:
   - set: "SET 1"
     text: "NICU > Stash, Beauty of My Dreams, Twist -> Also Sprach Zarathustra > AC/DC Bag, Ya Mar, You Enjoy Myself"
@@ -22,7 +23,7 @@ substackUrl: "https://phishcrit.substack.com/p/saw-it-again"
 
 This rapid churn is well within their rights, given the *2,000-mile* drive from George, WA to Maryland Heights, MO. Surely there were no fans, however dedicated, that would’ve been crazy enough to attend both The Gorge run and this show (editor’s note: there definitely were). St. Louis is also over 500 miles away from Atlanta, the nearest show thus far on the U.S. Summer Tour. In Europe, the band played several different nations with vastly different languages and cultures inside the range between these shows. This country’s big, man; they can repeat some songs.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0f5f9deb-5c73-4f76-9e1c-d869830f65a1_1080x570.jpeg" alt="" width="1080" height="570" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/saw-it-again/a95857886c.webp" alt="" loading="lazy" width="1080" height="570" /></figure>
 
 In general, I don’t mind, even if the juxtaposition mostly doesn’t flatter Riverport. The YEM and Jim don’t pop like they did in Mountain View; the YEM is about as standard as they come in Summer ‘97, the Jim spins its wheels until Blueshammering the last couple minutes and dropping, appropriately, into My Soul. The Ghost is a pleasantly percolating 18 minutes, solidly middle tier for its debut season, but it’s cruelly chased with a Caspian/CTB/Sample trio that does the set no favors. After that run, even a rip-roaring Antelope with a Makisupa jam and a theremin solo in the final third can’t reclaim the momentum. 
 
@@ -36,7 +37,7 @@ Tonight, it solves the lack of resolution by dissolving into a song with a much 
 
 It seemed to reach that stage with exquisite timing for Phish’s transformation in 1997 – thanks to the proto-disco of Eumir Deodato, it’s a song with cowfunk already built in. And yet the band was stingy with it, playing only a handful of versions in Europe, none of which built on the late ‘96 advances until 7/10 in Marseilles. Then it took another dozen shows for it to show up here, at Riverport, in what may have still been daylight…so much for the lights demo. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/34a10c7a-5d79-4a0e-8f29-5bca316bb43f_638x220.jpeg" alt="" width="638" height="220" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/saw-it-again/99feeb3f81.webp" alt="" loading="lazy" width="638" height="220" /></figure>
 
 It’s worth the wait, even if I’m mad at them for waiting so long. A theme of the summer is how the ‘97 sound isn’t just cowfunk, it’s jamming “sideways,” not falling into the usual jamband route of building to a big peak or Phish’s mid-90s ADD, but just riding a groove or a melodic pattern for as long as possible, subtly modifying it along the way. This 2001 is a perfect example, with Fishman staying on the same drum pattern with subtle variations, Trey weaving in “Superbad” teases, and Page layering on neon synthesizer drones. They could go for much longer than 10 minutes in this fashion, and they soon will, but it’s already a fascinating sonic treadmill; no chord changes in sight, just living in the moment.
 

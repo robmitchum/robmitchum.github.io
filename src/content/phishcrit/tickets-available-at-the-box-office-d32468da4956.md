@@ -4,6 +4,15 @@ subtitle: "6/29/94 — Raleigh, NC, Walnut Creek Amphitheater"
 published: "2014-12-01"
 showDate: "1994-06-29"
 showLine: "6/29/94 — Raleigh – NC, Walnut Creek Amphitheater"
+setlistSource: "phish.net"
+tour: "Summer 1994"
+setlist:
+  - set: "SET 1"
+    text: "The Curtain > Sample in a Jar, Reba, Mound, Julius, The Horse > Silent in the Morning, David Bowie -> Catapult -> David Bowie, I Didn't Know, Golgi Apparatus"
+  - set: "SET 2"
+    text: "The Landlady, Poor Heart > Tweezer > It's Ice > Lifeboy > Divided Sky, Suzy Greenberg > Cavern"
+  - set: "ENCORE"
+    text: "Ya Mar, Tweezer Reprise"
 substackUrl: "https://phishcrit.substack.com/p/tickets-available-at-the-box-office-d32468da4956"
 ---
 <blockquote class="tweet"><p>@phishcrit Despite the size of the venue, the lawn was closed due to heavy rain and the reserved seating was not very full either.</p><p class="tweet-by">— WolfGuitar (@WolfGuitar) · <a href="https://twitter.com/WolfGuitar/status/537635130169638914">November 26, 2014</a></p></blockquote>

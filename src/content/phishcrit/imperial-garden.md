@@ -6,6 +6,7 @@ showDate: "1998-12-31"
 showLine: "12/31/98 – New York, NY – Madison Square Garden"
 city: "New York, NY"
 venue: "Madison Square Garden"
+tour: "New Year’s Run 1998"
 setlist:
   - set: "SET 1"
     text: "1999 > Mike's Song > I Am Hydrogen > Weekapaug Groove, Ghost -> Ha Ha Ha > Cavern"
@@ -26,7 +27,7 @@ New Year’s Day is a time for resolutions, New Year’s Eve is a time for apolo
 
 To explain, I’ll dig up a term that shows up occasionally in arts criticism: “imperial phase.” It’s a description I learned from one of this essay project’s most direct inspirations, Elizabeth Sandifer’s Doctor Who blog [TARDIS Eruditorum](https://www.eruditorumpress.com/tardis-eruditorum), which often applied it to the David Tennant/Russell Davies era of immense critical and popular success. But as Tom Ewing wrote in [a 2010 column on Pitchfork](https://pitchfork.com/features/poptimist/7811-poptimist-29/), it originated with another Tennant – the Pet Shop Boys’ Neil, who self-applied it to describe his pop group’s commercial and artistic peak.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/0f9a4adb-0f20-4083-b027-33093800833e_393x713.jpeg" alt="" width="393" height="713" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/imperial-garden/ea5c979125.webp" alt="" loading="lazy" width="393" height="713" /></figure>
 
 Ewing writes, “you need three things for an imperial phase: command, permission, and self-definition.” It’s the point where an artist’s creative vision and years of hard work suddenly connect with popular approval, with combustible results. The artist, brimming with confidence, can seemingly do no wrong; their audience is expanding and uncritically adoring, showering attention and dollars. Today’s obvious imperial phase example is Taylor Swift, before her it was Beyoncé, Ewing writes about Lady Gaga, Madonna, and – germane to today’s show – Prince.
 
@@ -34,7 +35,7 @@ It’s sort of absurd to put Phish in this company, as Ewing is talking about ma
 
 All of the ingredients I described back in April contribute to this iconic status. There’s the structural details: the European tour, the full summer and fall itineraries, the summer festival and the Halloween costume. Then there’s the new album and its accompanying promotional machinery, plus the invitations to play with Neil Young and a slew of other notable names, drawing them into an industry mainstream they’d largely skirted. And of course, there’s the music, expanding upon the innovations of 1997 but still attentive to the details of their early material, while also stretching the catalog with a bounty of interesting new covers and original compositions. The band and its audience never had it so good, and never would again.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/da42300a-2a2e-4d6b-82df-a002bbf61490_1643x1115.png" alt="" width="1456" height="988" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/imperial-garden/bafc390d03.webp" alt="" loading="lazy" width="1360" height="923" /></figure>
 
 ## Life is Just a Party
 
@@ -48,7 +49,7 @@ The rest of the show loses some of that firm command, but still distributes intr
 
 And after midnight, both Simple and Hood (a 7-½ minute intro!) return to that dreamy mood, pushing back against the crossfire percussion of popping balloons and glowring smacks. Just under the wire, they’ve found a balance between the two opposing poles of 1998, weaving together the ambient and the ambush.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/c876e484-33cd-4872-b0f1-1070d21c1230_1646x1235.png" alt="" width="1456" height="1092" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/imperial-garden/35c27ca83a.webp" alt="" loading="lazy" width="1360" height="1020" /></figure>
 
 ## Parties Weren’t Meant to Last
 
@@ -64,7 +65,7 @@ Along the way, the tension between quiet textures and loudness wars that started
 
 Which leaves 1998 as the high water mark, Hunter S. Thompson’s place where the wave finally broke. Ewing wrote, “an imperial phase sustains a career but also freezes it: Empires decline and the memory of former glories dies hard.” So it’s doubly appropriate the final show of the year opened with “1999,” a song about coping with apocalyptic anxiety by partying hard that has aged into nostalgia for the misremembered innocence of the pre-9/11 world. Phish’s imperial phase was riding that current of millennial dread, scoring a party at the end of the world that couldn’t be sustained forever. But it will always look like a golden age from afar.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/7cec706e-da13-4b9a-8f72-6b44666d0e51_1031x510.jpeg" alt="" width="1031" height="510" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/imperial-garden/410f047fbb.webp" alt="" loading="lazy" width="1031" height="510" /></figure>
 
 \=====
 

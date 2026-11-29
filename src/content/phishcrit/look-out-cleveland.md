@@ -6,6 +6,7 @@ showDate: "1997-12-05"
 showLine: "12/5/97 – Cleveland, OH – CSU Convocation Center"
 city: "Cleveland, OH"
 venue: "CSU Convocation Center"
+tour: "Fall 1997"
 setlist:
   - set: "SET 1"
     text: "Ghost > Wilson > Funky Bitch > Black-Eyed Katy, Sparkle > Runaway Jim -> My Friend, My Friend, Ginseng Sullivan, Limb By Limb > Character Zero"
@@ -22,7 +23,7 @@ After an impressive and unprecedented 11-show winning streak, the Phish dynasty 
 
 Because as I mentioned a few days back, this tour’s floor starts near the observation deck of the skyscraper. Tonight in Cleveland features at least two excellent extended jams, two very unique versions of songs that don’t traditionally change much, and several songs that they just casually play the hell out of. If this was your only show of the tour, I can understand being disappointed that you missed the legendary dates that surround it, but you have to dance with the one what brung ya, and this is still an extremely satisfying night of Phish for any era.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d4a11f45-f0aa-4489-af2c-c2cbfba41029_1350x759.webp" alt="" width="1350" height="759" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/look-out-cleveland/28d8f16028.webp" alt="" loading="lazy" width="1350" height="759" /></figure>
 
 Still, the relatively tarnished reputation of this show is worth examining. It’s easy to glance at the setlist and track times and conclude that Phish just played too many songs, and never found the inspiration to take one out for a long stroll. But as I said [last time](/phishcrit/november-december-bromance/), December 1997 doesn’t need a four-song set or a twenty-minute jam to find genius, and the contours of this show aren’t too different from those in the Nutter Center two nights later. What went “wrong” – to use those loaded scare quotes again – with this one?
 
@@ -36,6 +37,6 @@ In the second set, Stash, another song that has been reliably open-ended of late
 
 They finally bail out for Slave, one of the tour’s most reliable contributors in its traditional slow-climb form. But this one is anything but routine, led by Fishman down a dark alley in the 7th minute with a jazzy drum part that somehow triggers Trey’s PTSD from the Worcester Wolfman’s, leading to the darkest Slave jam ever – never mind the traffic lights, it’s an expressway to yr skull. Half of me loves the naughtiness of subverting fan’s expectations for a straightforward, religious Slave experience, half of me thinks its a violation of trust. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/05018d7b-a0e5-41c8-9af5-15bed9809764_301x167.jpeg" alt="" width="301" height="167" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/look-out-cleveland/8bd8a82dc2.webp" alt="" loading="lazy" width="301" height="167" /></figure>
 
 Neither of these jams are an unqualified “success” – the scare quotes again – but they’re certainly fascinating examples of Phish pushing hard against its standard operating procedures. Only a band at the height of its cockiness would even attempt these experiments in songs that are so resistant to reinvention, and the unorthodoxy speaks to their persistence. It’s telling that this show is one of the longest performances of the tour, nearly three hours when the mean is closer to 2-½, as though they kept searching for the spark that came so easily to them in the weeks before. If it falls short of the incredibly high standards of the tour, it’s not for lack of trying – even the runt of the litter is taking chances that were seldom seen in Phish’s past.

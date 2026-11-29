@@ -6,13 +6,22 @@ showDate: "1995-06-23"
 showLine: "6/23/95 – Stanhope, NJ – Waterloo Village Music Center"
 city: "Stanhope, NJ"
 venue: "Waterloo Village Music Center"
+setlistSource: "phish.net"
+tour: "Summer 1995"
+setlist:
+  - set: "SET 1"
+    text: "Simple > Chalk Dust Torture, Prince Caspian, Reba, Ginseng Sullivan > Free > Taste, You Enjoy Myself"
+  - set: "SET 2"
+    text: "Runaway Jim -> The Lizards, The Wedge, Run Like an Antelope, Harpua -> Jam -> Llama, Good Times Bad Times"
+  - set: "ENCORE"
+    text: "A Day in the Life"
 substackUrl: "https://phishcrit.substack.com/p/facing-a-waterloo"
 ---
 Four years before Big Cypress, nine years before Coventry, there was Waterloo. Pretty much every attendee’s account of the day spends as much time on the shitshow getting in as the music itself...what little of it they got to see. The venue, “an extremely dusty fenced-in outdoor field” according to Kevin Shapiro, was on the grounds of [a restored 19th-century village](https://jamfammusicfestival.com/waterloo-village/) with no on-site parking, necessitating a complicated shuttle bus situation that completely collapsed under the crush of Phish fans with and without tickets. The results were grim.
 
 From the phish.net comments:
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b0b962de-8f52-4e02-aed3-6590194fba52_891x598.jpeg" alt="" width="891" height="598" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/facing-a-waterloo/034f67830c.webp" alt="" loading="lazy" width="891" height="598" /></figure>
 
 *My first show, and sadly I missed the opener. The venue and lot were about a mile apart, and the shuttle buses they were operating stopped running at some point when the boarding process got out of hand. I'll never forget seeing a state trooper standing on top of one of the buses with a megaphone trying to quell the masses. Most of us just decided to walk, breaking into a sprint as we got closer to the venue and realized the show had already started.*
 
@@ -36,7 +45,7 @@ The second set starts strong too, and by opening with Jim, teases a return to th
 
 Instead, the set is anchored by a now-rare Phish event: narration. You could count on a Forbin’s or Harpua every 3 or 4 shows before this year, but the Harpua here is the first and only storytelling opportunity for all of Summer 95, and it’s an unsatisfying representative at that. Trey flips through some of the usual references: the Rhombus (which is nearby), Gamehendge, and a tame take on the Harpua story, which gets up to Jimmy’s record choice: ABBA’s “Waterloo”...get it?
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c0977675-6a69-480c-90d9-75b01592526d_500x285.jpeg" alt="" width="500" height="285" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/facing-a-waterloo/9cd5e224c7.webp" alt="" loading="lazy" width="500" height="285" /></figure>
 
 Pitchy vocals aside, I love the idea of Phish covering ABBA, sarcastically or otherwise. But Jimmy/Trey ruins the moment with some rude ABBA slander (“this is really shitty music, ABBA. I hate ABBA!”) and then doubles down by bringing out John Popper. Whatever your opinion on Popper and Blues Traveler, it’s a regressive move for 1995, and it means they never work their way back to the end of Harpua, instead charging through versions of Llama and Good Times Bad Times with a frankly criminal amount of harmonica soloing. It also brings the set to an early close after a paltry 63 minutes, perhaps due to curfew after delaying the start for traffic reasons.
 

@@ -6,6 +6,7 @@ showDate: "2000-07-04"
 showLine: "7/4/00 – Camden, NJ – E Centre"
 city: "Camden, NJ"
 venue: "E Centre"
+tour: "Summer U.S. 2000"
 setlist:
   - set: "SET 1"
     text: "The Star-Spangled Banner, Farmhouse, Rift > It's Ice > Bouncing Around the Room, Stash, The Lizards, The Man Who Stepped Into Yesterday > Avenu Malkenu > The Man Who Stepped Into Yesterday > Julius"
@@ -24,11 +25,11 @@ The band kept it similarly simple for the follow-up, checking off The Star Spang
 
 After a first set full of vintage favorites, it’s what passes for a “new” song in 2000 that anchors the excellent second half. Gotta Jibboo has always been the runt of the TAB litter, still maturing even as Sand became the MVP of Winter 99 and First Tube has found its reliable role as an explosive opener/closer. To remedy this lagging development, Phish has been playing the bejesus out Jibboo in 2000. Counting the radio shows, it’s already racked up 13 performances in this still young year, never going away for more than 3 shows – no wonder they play Saw It Again after it tonight. But all the practice built up to this breakthrough, a nearly half-hour version that still stands as the song’s high water mark.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/ea9e617a-1bbf-43c6-9494-4a97febe8888_1603x1201.png" alt="" width="1456" height="1091" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/holiday-spirit/01a66bf61e.webp" alt="" loading="lazy" width="1360" height="1019" /></figure>
 
 It’s curious that Jibboo took so long to break out, given all that playtime and the focus since Fall 99 on the TAB crossovers. It’s closer than the others to the classical Phish silliness, with a jovial bounce reinforced by the crowd-favorite “keep on drinking too-ooooo” line. So maybe it was a poor fit for the era’s heavy sound, without a timely gimmick, where Sand was frequently elongated by Trey’s new keys and First Tube offered him a platform to indulge his loop pedal layers. Jibboo, by contrast, is content to just burble along, sometimes stretching into The Zone but not through any dramatic tangents.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/7e11817f-e47c-4e6f-aa7d-c72b2fe90200_682x900.jpeg" alt="" width="682" height="900" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/holiday-spirit/58194baa46.webp" alt="" loading="lazy" width="682" height="900" /></figure>
 
 Tonight, that’s what it does at the outset, riding a bweeoooo and the rhythm section’s more elastic update on TAB’s original groove. One reason I have a soft spot for Jibboo versus its siblings is that it always leaves more room for Page – the best versions of the song don’t necessarily break Type I, but feature thoughtful dialogue between piano and guitar instead of being The Trey Show. That’s in evidence here, and if it had ended at a more typical 10-15 minutes, nobody would’ve complained.
 
@@ -36,7 +37,7 @@ But it doesn’t settle, and where it might be headed for the closing chords in 
 
 After two excellent deep cuts, the final two-song suite brings the balance to this set that a lot of other top-heavy Summer 2000 sets have lacked. Twist has excelled this year through entropic decay, but an assertive Mike – he’s also the one who musically suggests Saw It Again, two songs earlier – pushes it in an entirely different direction here. It fakes at going into Boogie On in the 7th minute, but then takes a nastier turn, mustering itself into a headbanging second half where Mike lets his Lemmy flag fly. You won’t hear me say this often, but it’s better on the AUD than the SBD, where you can fully bask in some good old fashioned dirtbag American raw.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/76c947f3-fedb-4d35-9061-7c01d1fd6101_550x186.jpeg" alt="" width="550" height="186" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/holiday-spirit/1f3dda0ccd.webp" alt="" loading="lazy" width="550" height="186" /></figure>
 
 Lest the show spiral into Woodstock 99 territory, Slave offers a precautionary chillout break, redeeming itself after [its previous dud](/phishcrit/quittin-time/) with a sparkling version. It completes a set-long narrative arc that has been far too lacking in this disjointed year, a mood rollercoaster that passes through party time euphoria, a dark night of the soul, and pseudo-religious redemption. Along the way, it captures the elusive essence of festival/holiday Phish on the one night of the 2000 calendar where it was called for.
 

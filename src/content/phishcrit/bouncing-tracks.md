@@ -6,6 +6,7 @@ showDate: "1999-07-13"
 showLine: "7/13/99 – Mansfield, MA – Tweeter Center"
 city: "Mansfield, MA"
 venue: "Tweeter Center"
+tour: "Summer U.S. 1999"
 setlist:
   - set: "SET 1"
     text: "NICU, The Curtain > Halley's Comet -> Roses Are Free -> NO2, Lawn Boy, Reba > Carini > Funky Bitch"
@@ -24,7 +25,7 @@ The funny thing about *The White Tape*, as an origin story for Phish, is that th
 
 But though *The Siket Disc* and *The White Tape* are separated by a decade where Phish grew from dormitory weirdos to one of the country’s most successful touring acts, they’re siblings. The silly song sketches, noise collages, and lo-fi aesthetic of *The White Tape* suggest an alternate trajectory for Phish’s career, a world where they became something closer to Elektra labelmate eccentrics Ween and They Might Be Giants. That version of the band would never have racked up the same achievements as Phish did over the course of the 90s – conquering America’s largest music venues and inheriting the crown of the Grateful Dead – but they very likely would have been the kind of group that made Quadrophonic Toppling.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/3d863365-fccb-46b7-b00c-466d137bea91_633x916.jpeg" alt="" width="633" height="916" loading="lazy"><figcaption>Posters have come a long way.</figcaption></figure>
+<figure><img src="/phishcrit/images/bouncing-tracks/ebd457daa0.webp" alt="" loading="lazy" width="633" height="916" /><figcaption>Posters have come a long way.</figcaption></figure>
 
 So it’s apropos that the *Siket Disc* tour brings us the first NO2 in over 350 shows, and the very first full version of the song as released on *The White Tape* (where it is, improbably, the longest track). That means it’s more than just Mike’s deadpan dentist impression over siren loops and vacuum, but also includes the acoustic outro from the original recording, the diegetic music our dental victim hears on the headphones. It provides a moment of quiet serenity after a torrid Curtain > Halley’s > Roses sequence, and while it’s more TMWSIY than My Left Toe, it works as an excavated ancestor to the post-rock chillout zone role that the *Siket* songs have been playing this summer.
 
@@ -34,7 +35,7 @@ Later, the second set opens with a Wolfman’s that I would kill to hear via the
 
 Eventually they subtract the funk itself, revealing a chorus of Trey loops that a soundboard would likely reveal have been there the whole time. The final segment snuggles into this bed of noise, again refusing to build to a traditional peak or the arena-rock release that would’ve punctuated a stretch of cowfunk a year ago. It seems to indicate an approaching 2001, but chooses the slow build of Piper instead, a good choice for a show that is in no hurry to switch things up.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/5184901a-0772-422b-8cdf-09435d3a6ec2_1226x443.jpeg" alt="" width="1226" height="443" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/bouncing-tracks/4b32f9aedd.webp" alt="" loading="lazy" width="1226" height="443" /></figure>
 
 For some fans, that patient inertia was a new, frustrating development. Back when they were last playing NO2 in 1994, Phish was still following it’s “hey” game rule of switching up every couple minutes, meaning a 21-minute jam like this Wolfman’s could hold maybe a dozen distinct parts. But the more deliberate *Siket*\-y approach goes back to the very beginnings of Phish; after all, four-track recordings are made layer-by-layer, and Trey multiplying himself through digital loops isn’t too far off from how he made White Tape versions of YEM and Letter to Jimmy Page. The one-off revival of NO2 makes this connection clear, and pulls out the noise-experiment thread that’s always hidden deep within Phish’s sound, like one of Trey’s more subtle drones.
 

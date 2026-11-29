@@ -6,6 +6,7 @@ showDate: "1998-12-28"
 showLine: "12/28/98 – New York, NY – Madison Square Garden"
 city: "New York, NY"
 venue: "Madison Square Garden"
+tour: "New Year’s Run 1998"
 setlist:
   - set: "SET 1"
     text: "Axilla > Stash, Farmhouse, Taste, Sleep, Albuquerque, Driver, Tube > Golgi Apparatus > Good Times Bad Times"
@@ -24,7 +25,7 @@ Tonight, in the year 2023, Phish embarks upon their *eleventh* four-night New Ye
 
 That status pushes past the point of career peaks and milestones to pure cockiness. It’s a completely justified arrogance, earned through selling out the famous room anytime from weeknights in October to the year’s biggest party night, on the back of not much more than word of mouth and their fans’ enthusiasm for attending multiple shows. But it’s hubris all the same, building off last year’s [curfew-flaunting](/phishcrit/overtime/), [dominance-asserting](/phishcrit/signing-the-deed/) trilogy, and flipping once and for all what used to be an annual year-end Northeast victory tour into a destination event where everyone had to come *to* them to celebrate.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/abb687bb-c442-4667-a62a-96561cc8dce2_1642x1230.png" alt="" width="1456" height="1091" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/big-shots/aa0c29996c.webp" alt="" loading="lazy" width="1360" height="1019" /></figure>
 
 The swagger is realized in rolling out a full production, complete with stage decorations and costumed dancers, on the very first night of the run instead of saving it for the grand finale. And it’s further enlarged by the decision to *scrap* those special features after tonight; stripping back the rumored seasonal theme to just the occasional dance troupe stage invasion[^1]. Instead, they wisely chose to let the music provide the spectacle, successfully bringing all the highlights and innovations of the preceding year’s touring to their Garden party.
 
@@ -32,13 +33,13 @@ On 12/28, that’s represented by some particularly fine entropy jamming. I spen
 
 That is, until the final set of the fall, when an excellent Simple reminded them of their earlier persuasions. And happily, 12/28 picks right up where they left off a month prior, with the centerpiece Carini > Wolfman’s exploring entropy with exquisite control. Carini, making its triumphant return to the MSG stage, could be little more than a metal-stomp appetizer, but it starts to degrade nine minutes in and, importantly, doesn’t rush to morph into another song. Instead, it whips up a storm of harsh drones and synths over an ominous Mike bassline while a person or persons in a worm costume starts wriggling around the back of the stage. That’s one way to get your holiday party off to an unsettling start.  
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/2d5b0a8c-fc0b-495a-b2b6-b1f1fb32b842_1660x1220.png" alt="" width="1456" height="1070" loading="lazy"><figcaption>Do you know where you are? You’re in a worm costume at the back of the stage!</figcaption></figure>
+<figure><img src="/phishcrit/images/big-shots/14dee94372.webp" alt="" loading="lazy" width="1360" height="1000" /><figcaption>Do you know where you are? You’re in a worm costume at the back of the stage!</figcaption></figure>
 
 Wolfman’s feels like a return to safety, at first. But after a stretch of rich cowfunk – with a dab of No Quarter in Trey’s turnaround riff – it steers back into the same territory the song explored with controversial results on Halloween. This time around, the vote is unanimous, and the differences are obvious. Instead of Trey making weird noises while the rest of the band flounders for footing, here he picks a theme and picks it apart, providing a runway for the band to stay on when he eventually switches to mimicking power drills and missile screeches. When Trey’s ideas fade out, the other three have his back; Mike and Fish playing hell jazz while Page takes over the industrial soundscapes on his synth. It’s terrifying and shapeless but still purposeful, a fruitful revision of the Vegas Wolfman’s slow-mo collapse.
 
 That level of experimentation brings to mind another milestone of four years prior, one that just missed MSG: the Providence Bowie. Carini > Wolfman’s isn’t anywhere near the horror show of that performance, instead showing how Phish has refined that boundary-pushing sound to deploy in more responsible dosages. But it’s also another cocky strut to bring that level of weirdness out of rundown New England civic centers and into midtown Manhattan, a sign of their comfort in making a big city crowd on a high-expectations date feel uncomfortable. It’s the first strike in a decadent New York extended-stay, one where they’ve earned the right to get away with anything.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/18b20215-89ed-41f3-937d-1cf1f08ed72e_779x297.jpeg" alt="" width="779" height="297" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/big-shots/996ac50f84.webp" alt="" loading="lazy" width="779" height="297" /></figure>
 
 \====
 

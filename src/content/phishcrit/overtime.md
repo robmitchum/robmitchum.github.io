@@ -6,6 +6,7 @@ showDate: "1997-12-30"
 showLine: "12/30/97 – New York, NY – Madison Square Garden"
 city: "New York, NY"
 venue: "Madison Square Garden"
+tour: "New Year’s Run 1997"
 setlist:
   - set: "SET 1"
     text: "Sneakin' Sally Through the Alley -> Taste, Water in the Sky > Punch You in the Eye > Stash, Chalk Dust Torture, A Day in the Life"
@@ -24,13 +25,13 @@ Spare a moment’s thought for the MSG staff. They’ve spent the last six hours
 
 The ushers’ nightmare is the fans’ delight. Phish drop-kicking the clock, ignoring the side-stage glares of Brad Sands and John Paluska, and just playing until they have nothing left in the tank is the ultimate dream, venue logistics be damned. It’s the logical next step after Phish asserted its dominance over MSG [the previous night](/phishcrit/signing-the-deed/), and a thumb in the eye of any folks just planning to show up for NYE. For those people, their 27% ticket price markup purchased them…9 extra minutes, compared to the quasi-three-setter of 12/30.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/060e07a9-2013-4bfb-af62-3190a7e886e8_3482x2284.jpeg" alt="" width="1456" height="955" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/overtime/6ea778766b.webp" alt="" loading="lazy" width="1360" height="892" /></figure>
 
 The marathon is necessary because 12/30/97, better than any other show at the end of any Phish year, provides a full recap of what the band has been up to over the past 12 months. And they’ve been up to a lot – anything under three hours wasn’t going to cut it. It plays like the “last season on” montage at the start of a prestige TV dramedy, covering all the developments in the clubs of Europe, the sheds and arenas of the USA, and the farmhouses of New England. If ever there was a year where Phish deserved a victory lap, it was 1997 – for one or two or three nights, evolution could wait. 
 
 Ironically, it’s (nearly) bookended by a song that they hadn’t played the entire year, or in the seven before it for that matter. Sneakin’ Sally completes [the triumvirate of December 97 debuts/revivals](/phishcrit/the-band-that-brings-you-roses/) that immediately felt like they’d been present the whole time. The song’s groove – written by Allen Toussaint, originated by Lee Dorsey, refined by The Meters and Lowell George and Robert Palmer – is the exact kind of funk transfiguration Phish has been chasing and perfecting and making their own all year. It’s no wonder that, once they excavated it from their 80’s songbook, they just had to play it twice, and that it’s already a fan favorite by the second time around.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/157b42a1-e085-49b5-b8e6-19181819b646_2305x3509.jpeg" alt="" width="1456" height="2217" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/overtime/9f392f80ed.webp" alt="" loading="lazy" width="1360" height="2070" /></figure>
 
 The rest of the first set celebrates the steady hands that filled out many a 1997 setlist, with Taste, Stash, and Chalk Dust all punching out for the year with excellent inside-the-box versions. None of this trio fits the leaner, meaner, and funkier narratives of 1997, but they represent how the rest of the catalog experienced beneficial side effects from Phish’s main focus all the same. Trey deservedly gets accolades for this Taste solo, but lord, listen to Page and Mike comp him in real time, and how Fish gradually layers up by playing everything but the snare, until his guitarist erupts. 
 
@@ -38,7 +39,7 @@ Despite the recap theme, there’s no Wolfman’s, Ghost, or Tweezer – the thr
 
 There’s rarely a moment where you can easily identify who is lead and who is support – even the rhythm section responsibilities float across the stage without dropping the beat. Trey only briefly switches into Guitar Hero mode twice, in the 16th and 20th minutes; for the most part he’s content to share the spotlight by playing repeated staccato lines and chords. It balances on the fulcrum of free and groove for 25 minutes, a sound that few musical ensembles have ever mastered, never mind in front of 20,000 paying customers.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c62626fb-c5b2-4941-b44c-82d30598f29a_3480x2311.jpeg" alt="" width="1456" height="967" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/overtime/00599e02e3.webp" alt="" loading="lazy" width="1360" height="903" /></figure>
 
 Harpua is the one segment of the night that isn’t obviously of 1997 vintage. Yet for all the serious business of 1997, Phish made it through their transformation with their sense of humor intact, and those hijinks must be represented in this State of Phish Address. The year’s only full version still draws upon the era’s overall vibe of unsettling fun: there’s no Poster Nutbag at all, just a creepypasta about getting subliminal messages from Lost in Space and building a pentagram of scavenged lunch items and udder balls. It feels more like a Halloween narration than an NYE story, completed by Trey and Tom sneaking “Hannibal Lecter” into the syllabic call and response at the end of “500 Miles.” “It happened in Trey’s head the same way a lot of things happen there,” Ernie Anastasio says in *The Phish Book*. “Which is to say every element of the story was true except one: We never ate steak.”
 
@@ -46,7 +47,7 @@ Then there’s Hood, the equivalent of the previous night’s Disease > Bowie, j
 
 For that illicit encore, they shrink Madison Square Garden to the size of the Paradiso or the Markthalle, finally importing the chaotic, grimy quality of the best European shows to home shores. The first Carini since March verifies it as a “real song,” and melting it into the theme song of the Fall connects the continuity threads across the entire year and both sides of the Atlantic. Reprising Sally in full brings the recap fully up to date – like, to literally a few hours ago – and letting Frankenstein space out and suck in for several extra minutes with the overage fees mounting doubles down on the 12/29 swagger: “we can do whatever we want here now…go ahead and fine us.”
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/42637c8e-ea36-4d77-a908-cf5d0a9ceb28_631x225.jpeg" alt="" width="631" height="225" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/overtime/4c2468fb24.webp" alt="" loading="lazy" width="631" height="225" /></figure>
 
 Spontaneously pulling off this kind of retrospective survey without it sounding like reruns is a triumph. It’s no wonder that this night achieves consensus as [the 2nd-highest-rated of all time](https://phish.net/music/ratings) on phish.net – everyone might have a different favorite Fall 97 show, but if you need a three-hour primer on all the greatness that occurred in 1997, without sacrificing any depth or variety, this is absolutely the tape you should reach for. Looking back isn’t something Phish likes to do often, and that’s as it should be. But the penultimate night of 1997 is a well-earned and -executed indulgence, and hopefully the MSG employees didn’t mind the overtime pay.
 

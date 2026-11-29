@@ -6,6 +6,7 @@ showDate: "1998-07-21"
 showLine: "7/21/98 – Phoenix, AZ – Desert Sky Pavilion"
 city: "Phoenix, AZ"
 venue: "Desert Sky Pavilion"
+tour: "Summer U.S. 1998"
 setlist:
   - set: "SET 1"
     text: "AC/DC Bag > Fluffhead, Roggae, Tube > Sparkle > Cavern > Frankie Says > Run Like an Antelope"
@@ -22,7 +23,7 @@ One of the defining moments of Fall ‘97 came late in the monumental first set 
 
 After that breakthrough, Tube settled into semi-regular rotation, fitting the cowfunk style like it was poured into it. But oddly enough, the Nutter Center Tube’s false ending has become sort of a regular feature of the song in Summer 1998, although not always in the exact same fashion. The song’s lone appearance in Europe on 6/30 got cut weirdly short, coming in at a 4-½ minute length that’s closer to its early 90s appearances; it’s even built around a Page piano solo instead of the modern-style clav and wah. Then the opposite happens in the wonderfully slow and humid version at The Gorge on 7/16, where Fishman starts playing the “wrap it up” drum signal at 5:49, but is ignored and/or overruled. Trey bigfoots it into a solo breakdown, and they squeeze three extra minutes of jam out afterwards.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/f38a4584-4d9d-4a89-b40f-f00adc79860b_1499x1129.jpeg" alt="" width="1456" height="1097" loading="lazy"><figcaption>Nothing says “desert sky” like sitting under a pavilion roof.</figcaption></figure>
+<figure><img src="/phishcrit/images/bonus-material/5f95d58d6a.webp" alt="" loading="lazy" width="1360" height="1024" /><figcaption>Nothing says “desert sky” like sitting under a pavilion roof.</figcaption></figure>
 
 Tonight it doesn’t stop completely after the final verse, a la Dayton, but after reaching the final verse they add on a coda that fast forwards through the 97 to 98 evolution. In just a couple minutes, it starts in standard cowfunk, falls through a bweeoooo portal, and comes out the other side to a creepy little riff over Fish’s bed of cymbals as Page fires synth lasers at Trey’s looping asteroids. It’s leading somewhere fantastic, only four songs into the show…but alas, Trey pulls the plug and diverts to Sparkle.
 
@@ -30,7 +31,7 @@ The extra innings are a fun quirk of this era’s Tubes, but also symbolic of a 
 
 And you can hear this ending weirdness earlier in the tour as well, even in the humorous moments, such as last night’s Poor Heart or the fakeouts built into Meat. There’s also the strange postscript jams in 7/15’s Horn and 7/19’s McGrupp, both cases where the song reaches its natural conclusion but the band tacks on several minutes more in the same general vein. 7/17’s masterful second set is the exception to these indecisions, but even in that suite there was audible disagreement about whether to keep Weekapaug going before Trey stormed into Zero.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/579c06eb-a032-4ba5-af1a-a876bd8decdb_550x197.jpeg" alt="" width="550" height="197" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/bonus-material/372764cd3a.webp" alt="" loading="lazy" width="550" height="197" /></figure>
 
 At a time when the intra-band communication seems mostly pretty dialed in, these are odd hiccups. It’s not the same as the ripcords of 3.0, because sometimes Trey (or the others, but really, mostly Trey) insist that the song goes *longer*, the inverse of TreyDHD. But it certainly contributes to the inconsistent flow I’ve been stuck on for the last couple shows – these coda jams and mixed-up signals are typically obstacles to a naturally-developing set.
 

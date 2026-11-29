@@ -6,13 +6,22 @@ showDate: "1994-12-28"
 showLine: "12/28/94 – Philadelphia, PA – Philadelphia Civic Center"
 city: "Philadelphia, PA"
 venue: "Philadelphia Civic Center"
+setlistSource: "phish.net"
+tour: "New Year’s Run 1994"
+setlist:
+  - set: "SET 1"
+    text: "Mound > Simple, Julius, Bathtub Gin, Bouncing Around the Room, Axilla (Part II), Reba, Dog Faced Boy, It's Ice > Run Like an Antelope"
+  - set: "SET 2"
+    text: "Suzy Greenberg > NICU > Mike's Song -> The Mango Song > Weekapaug Groove, Contact, Llama, Hold Your Head Up > Love You > Hold Your Head Up, The Squirming Coil"
+  - set: "ENCORE"
+    text: "Bold As Love"
 substackUrl: "https://phishcrit.substack.com/p/the-fog-that-surrounds"
 ---
 The holiday run of 1994 would be punctuated with perhaps the most famous Phish gag in their entire lore: the flying hot dog. But the arena shows leading up to that historical moment also reportedly had something special. Where the NYE Run of 1993 had the aquarium stage, the 1994 run allegedly had a much more subtle tweak to the Phish technical setup. In fact, it’s so little known, it’s literally a footnote to Phish history, as basically the only documentation of it is a sentence in [Kevin Shapiro’s show notes](https://phish.com/tours/dates/wed-1994-12-28-philadelphia-civic-center/): 
 
 *This was the first known Phish show to employ quadraphonic sound, with speaker stacks at each of the four corners of the venue.*
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f451e8f9-e5da-4eda-9b8d-280d85b3f07f_590x307.jpeg" alt="" width="590" height="307" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-fog-that-surrounds/2a4efc859e.webp" alt="" loading="lazy" width="590" height="307" /></figure>
 
 A similar note appears on all four shows of this run. But even that small piece of information is in dispute. For one thing, multiple people have sworn to me that the Halloween show in Glens Falls deployed a quadraphonic setup two months earlier, and [this rec.music.phish post from a few days later](https://groups.google.com/forum/#!searchin/rec.music.phish/quadraphonic%7Csort:date/rec.music.phish/ieO-C5Iuwps/bDI9pK73M0oJ) appears to agree. For December, there aren’t many contemporaneous posts discussing its usage, and it turns out Phish fans’ memory of shows they attended 25 years ago are somewhat hazy...go figure. Here’s one from Phil Nazarro on January 2, 1995:
 
@@ -38,7 +47,7 @@ Happily, 1994 saw Phish transforming themselves into a band that could take adva
 
 That experimentation carried over to the holiday run, whether it was enhanced with extra speakers or not. On this night, there’s a stretch of Mike’s Song starting around 6:00 when Trey’s doing his siren-drone schtick and, quadraphonically enhanced or no, the crowd goes nuts for it. A bonkers 17-minute Weekapaug gets even stranger: there are some high-pitched loops flying around the background in the sixth minute that sound almost 98/99 vintage, some odd, sparse sections that recall the Bangor Tweezer, the first “Auld Lang Syne” tease of many this week, and the most triumphant/deranged version of “Little Drummer Boy” ever played. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/000379ef-de2c-49a8-b0dc-4962297401f5_528x296.jpeg" alt="" width="528" height="296" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-fog-that-surrounds/9c189fccb0.webp" alt="" loading="lazy" width="528" height="296" /></figure>
 
 The rest of the run contains additional moments that would have benefitted from the quadraphonic system, if it truly existed. There’s the Providence Bowie, of course, but also one last far-ranging 1994 Tweezer and a leisurely YEM on 12/30, and a loop-riddled Maze on 12/31 (not to mention the offstage conversation that set up the gag). That said, if quadraphonic sound did exist for the NYE run of 1994, it’s a little weird that it didn’t come back. OK, the next tour would be in outdoor venues, where the effect likely wouldn’t have translated as well. But then reviving it for the cover of *Quadrophenia* made sense for both thematic and musical reasons, so why not use it the rest of the fall tour? As far as I’m aware, the closest thing to a “surround sound” PA they’ve used in recent times was the bespoke setup for the “Storage Jam” at 2011’s Superball. 
 

@@ -6,6 +6,7 @@ showDate: "2000-09-22"
 showLine: "9/22/00 – Rosemont, IL – Allstate Arena"
 city: "Rosemont, IL"
 venue: "Allstate Arena"
+tour: "Fall 2000"
 setlist:
   - set: "SET 1"
     text: "Down with Disease, Meat > Poor Heart > Wilson > Slave to the Traffic Light, Dogs Stole Things > Bathtub Gin, Heavy Things, You Enjoy Myself"
@@ -24,11 +25,11 @@ You can see this media arc in the pages of my local paper – and for a couple w
 
 *While Phish's performance boasted some fine moments, it also confirmed the band's artistic irrelevance. Phish basically treads in the footsteps of previous bands rather than staking out its own stylistic turf. What made the Dead great was that it carved out an unprecedented and unique sound in the rock landscape. Phish, however, like some tidal effluvium, simply has rushed in to fill the niche the Dead left behind.*
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/79284c3b-3dd9-4693-89f8-37fc399889ef_477x943.jpeg" alt="" width="477" height="943" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/ink-stained-wretches/074b1ee4d6.webp" alt="" loading="lazy" width="477" height="943" /></figure>
 
 But Phish turned a corner with the Trib in 1998. Another freelancer covered the first night of the UIC Pavilion run, and while Jay Hedblade was lukewarm on the show, he passed the “do not mention the Dead” challenge. Yet the big breakthrough came a few weeks later, when a 2000-word feature ran in the Sunday paper under the byline of Greg Kot.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/f4e8a0ee-a05b-4a4f-8e5a-993479f99fd6_2478x965.jpeg" alt="" width="1456" height="567" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/ink-stained-wretches/bdf9e97d22.webp" alt="" loading="lazy" width="1360" height="530" /></figure>
 
 For those of you unfamiliar with the Chicago music critic hierarchy, Kot was at the top of the heap, the Siskel analogue to Jim DeRogatis’ Ebert on the long-running (and still active!) *[Sound Opinions](https://www.soundopinions.org/)* radio show. As the Tribune’s lead rock critic, he got first pick of the artists he deemed worthy of coverage, delegating the rest (like Phish before this point) to the stringers. The 1998 profile marked the band’s promotion to warranting Kot’s attention, and he treats them with respect, not mentioning the Dead until the ninth paragraph after he’s already name-dropped Cole Porter, Jane’s Addiction, George Gershwin, and Lynyrd Skynyrd (the setlist on [11/9/98](/phishcrit/go-round-in-circles/) helped); later, he compares them to My Bloody Valentine, Pavement, and Ornette Coleman. This is a pretty good summation of their whole thing!:
 
@@ -36,7 +37,7 @@ For those of you unfamiliar with the Chicago music critic hierarchy, Kot was at 
 
 Over the next couple years, Kot was very active on the Phish beat, interviewing Trey on his solo tour, reviewing *Bittersweet Motel* when it played the Music Box, giving *Farmhouse* faint praise (“finds Phish once again making a jam-band album for people who hate jam bands”). And for this show in the venue formerly and betterly known as Rosemont Horizon, he files his first proper live review of the band. I’ll admit that I first tracked the article down with the intention of doing an old-fashioned *Fire Joe Morgan* fisking, but shame on me – Kot actually nailed it:
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/bc9839b2-941a-4bfd-a497-10bc64274519_2444x2320.jpeg" alt="" width="1456" height="1382" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/ink-stained-wretches/5e9838337a.webp" alt="" loading="lazy" width="1360" height="1291" /></figure>
 
 *For most of Friday’s show, however, Phish slouched into trancy interludes that cried out for one of the boys to step forward and kick his bandmates into a higher gear. The quartet seemed almost too comfortable with itself, in contrast to its finest performances.*
 
@@ -48,7 +49,7 @@ Yep, no arguments here – and kudos for shouting out Page, the sign of a true P
 
 *By the time the band urged the audience to “run like an antelope, out of control” on the evening’s penultimate song, it was too little too late. If anything, Phish had stayed too much in control, the monochrome mellowness of this set no substitute for the quartet’s usual kaleidoscopic merriment.*
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/43a48717-b08b-4276-bb96-c7738f82f446_1067x523.jpeg" alt="" width="1067" height="523" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/ink-stained-wretches/74538db8b5.webp" alt="" loading="lazy" width="1067" height="523" /></figure>
 
 It’s easy to feel like a jaded vet going back through this tour, or to worry that I’m letting the bad times soon to come color my perception of 2000’s wind-down. So reading a major newspaper critic mostly agree with my assessment in the moment is a welcome sanity check. Greg Kot was definitely not trading tapes and tracking the band’s every move, but he was perceptive enough to notice that the band was creatively spinning its wheels in late 2000 – just in time for them to finally get the proper media respect they never had before.
 

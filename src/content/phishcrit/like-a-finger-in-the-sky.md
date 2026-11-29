@@ -6,6 +6,7 @@ showDate: "1995-09-29"
 showLine: "9/29/95 – Los Angeles, CA – Greek Theatre"
 city: "Los Angeles, CA"
 venue: "Greek Theatre"
+tour: "Fall 1995"
 setlist:
   - set: "SET 1"
     text: "AC/DC Bag > Sparkle > Divided Sky, Strange Design, Cars Trucks Buses, You Enjoy Myself, Sweet Adeline, Suzy Greenberg"
@@ -26,7 +27,7 @@ But what I really want to talk about with this show is this footage:
 
 Actual show footage is surprisingly plentiful from the 90s, but lot footage is a rarer find. What jumps out immediately is how similar the 1995 scene looks to today’s: Hacky-sack and whatever you call swinging some balls around on strings, fingers in the air, open containers, longboards, an alarming number of pets about to be left in a car for several hours, veggie burritos, and so forth. Apart from the low-def video and the clothes being about 300% baggier, it could be an Instagram Live feed from the lot outside Dick’s or Alpine.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7cb051be-3a71-4d79-98b8-03e34aec3200_1010x673.jpeg" alt="" width="1010" height="673" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/like-a-finger-in-the-sky/f266c09c20.webp" alt="" loading="lazy" width="1010" height="673" /></figure>
 
 However, there’s one more noticeable difference: many, many more Grateful Dead shirts than Phish shirts. But that could be journalistic bias. The raw footage comes from syndicated entertainment news magazine Extra, which sent former VJ John Norris and crew to Griffith Park to cover the show. But more accurately, they sent Norris to ask the question (over and over and over again), “Now that the Dead’s future is up in question, will we see a mass migration of Deadheads to the Phish camp?” 
 
@@ -34,7 +35,7 @@ Long before this tour was enshrined in the Phish Hall of Fame, that was the main
 
 Certainly the hippies got the message. The fans that Extra interviews on lot all seem pretty new to the Phish scene, and there’s a lot of vague talk about the vibe and the “family” being the same, without much said about the music. Hockey Jersey Guy ominously says something about how “you don’t have to worry about people jumping you” at Phish shows, hinting at how dark the Dead scene got towards the end (and the darkness that will later creep into Phish’s world). A 16-year-old girl waving around a Sammy Smith sagely observes “The people are the same, the family, but the shows aren’t going to be the same.”
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/395d87cc-195e-446c-9269-a4b215079c15_1026x596.jpeg" alt="" width="1026" height="596" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/like-a-finger-in-the-sky/012c0ba2d3.webp" alt="" loading="lazy" width="1026" height="596" /></figure>
 
 With all that Dead talk in the lot, it’s amusing that the Extra crew also captured the night’s opening song, AC/DC Bag. Despite what I’m sure were common expectations, Phish has made zero reference to Jerry’s death in these opening three shows of the tour, unless you count a disputed tease of “Slipknot!” in the 9/27 David Bowie. There’s no Dead cover in the repertoire for John Norris to use in his segment, there aren’t really even any songs that *sound* like the Dead yet. Instead, Phish gives them…a pop-era Aerosmith cover, and a godawful one at that.
 

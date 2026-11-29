@@ -6,6 +6,15 @@ showDate: "1994-12-10"
 showLine: "12/10/94 – Santa Monica, CA – Civic Auditorium"
 city: "Santa Monica, CA"
 venue: "Civic Auditorium"
+setlistSource: "phish.net"
+tour: "Fall 1994"
+setlist:
+  - set: "SET 1"
+    text: "Fee > Rift, Stash, The Lizards, Sample in a Jar, Divided Sky, Lawn Boy > Chalk Dust Torture"
+  - set: "SET 2"
+    text: "Simple, Maze, Guyute, Also Sprach Zarathustra > Mike's Song > I Am Hydrogen > Weekapaug Groove -> Hold Your Head Up > Why Don't We Do It in the Road? > Hold Your Head Up, Poor Heart > Slave to the Traffic Light > Cavern"
+  - set: "ENCORE"
+    text: "Chalk Dust Torture Reprise, Good Times Bad Times"
 substackUrl: "https://phishcrit.substack.com/p/after-scenes"
 ---
 As I said [yesterday](/phishcrit/enjoy-the-sky/), the 12/9/94 show would have provided a perfect capstone to all the themes that have been swirling around the Fall 1994 tour. But alas, they played one more show, and it’s about as vanilla as they come, aside from the presence of the *A Live One* Simple and the debut of Chalk Dust Torture Reprise. The tour closer, played at the site of [one of the great rock concert films](https://en.wikipedia.org/wiki/T.A.M.I._Show), was another team-up with the Dave Matthews Band, and while there’s no horn section to crimp their creativity, both sets are short, safe, and songy.
@@ -16,7 +25,7 @@ In lieu of a big tour recap, which I’m definitely not prepared to write after 
 
 Going back to that first night in Pennsylvania, this long tour started with a pretty appropriate song: My Friend My Friend. While very much an old-school, proggy Phish composition, MFMF carries a darker edge than most early Phish, with an outro that enabled dark, textural wanderings, however tantalizingly brief. Those spooky vibes escaped to haunt many different songs in Fall 94, bolstered by the Halloween-centered calendar, Trey’s new, noisier approach to guitar, and the tendency of half-hour jams to find themselves in terrifying landscapes.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/26b69570-95ce-490b-9b30-58903caa7a27_1200x630.jpeg" alt="" width="1100" height="578" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/after-scenes/59bbb61f84.webp" alt="" loading="lazy" width="1200" height="630" /></figure>
 
 In sunny Santa Monica, these moments may be rare, but still flare up in the ghostly invasion of the last two minutes of Stash and the new, almost-final horror-movie arrangement of Guyute’s second verse. Guyute also ends in a dark ambient drone which eventually resolves into 2001, but the fact that it could have easily drifted into several other Phish songs (Disease, Bowie, Maze) at this point in time demonstrates that these new atmospheric interludes were becoming new, important tools in Phish show construction.
 
@@ -34,7 +43,7 @@ On paper, the difference that jumps out most between 10/7 and 12/10 is the Chalk
 
 For most of 1994, Phish remained all too eager to please, especially the farther they got from their New England comfort zone. But that tightness started to slip in the Fall, which found them peppering Vibration of Life lectures and secret language cues from coast to coast. Allowing their in-jokes and inherent quirkiness to spill out more regularly, even in front of unfamiliar audiences, goes a long way toward saving shows like these from anonymity and making every night feel special.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fea19059-401b-42af-b477-5493d0a7fc7f_320x320.jpeg" alt="" width="320" height="320" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/after-scenes/05fea24cfb.webp" alt="" loading="lazy" width="320" height="320" /></figure>
 
 ## Simplified Songwriting
 

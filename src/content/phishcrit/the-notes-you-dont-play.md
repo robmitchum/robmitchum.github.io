@@ -6,6 +6,7 @@ showDate: "2000-09-09"
 showLine: "9/9/00 – Albany, NY – Knickerbocker Arena"
 city: "Albany, NY"
 venue: "Knickerbocker Arena"
+tour: "Fall 2000"
 setlist:
   - set: "SET 1"
     text: "Possum, My Friend, My Friend -> Jam > Gumbo -> Maze, Boogie On Reggae Woman, Roggae, Guyute, Run Like an Antelope"
@@ -22,11 +23,11 @@ Night two picks up all the promising threads from the previous show, providing a
 
 Then, in the first of three loaded Fall 2000 guest appearances, it all goes off the rails.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/1a4feaa5-89ec-4318-804a-c2ef78e0141e_450x350.jpeg" alt="" width="450" height="350" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-notes-you-dont-play/3e6fe46d7e.webp" alt="" loading="lazy" width="450" height="350" /></figure>
 
 Michael Ray has an unimpeachable track record, featuring decades-long, simultaneous runs with both Kool & The Gang and the Sun Ra Arkestra, two significant – and wildly different – institutions of American Black music. In the 90s, he rode the jamband wave with his own Cosmic Krewe and found himself frequently intersecting with Phish, playing in the Cosmic Country Horns and Trey’s Surrender to the Air troupe. But tonight is his last of seven appearances with the band, and it’s not hard to see and hear why.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/e86a8745-e453-44ee-83b3-d8f50317dab8_1802x1194.jpeg" alt="" width="1456" height="965" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-notes-you-dont-play/3966dfe57e.webp" alt="" loading="lazy" width="1360" height="901" /></figure>
 
 Things are already a little unstable even before Ray comes out; Jibboo is a little too hopped up, The Curtain is sloppy and reverts back to its [Without form](/phishcrit/width-of-with/) for the last time for a decade. Sand starts out in double time – or maybe it’s supposed to be a First Tube tease, as [phish.net](http://phish.net) claims – and doesn’t quite crank down to its normal prowling speed before the vocals come in (watch Trey tell Fish to chill out at [18:33](https://youtu.be/0G2Bgo5EEcE?si=z-DzsDxBBxTpQGFP&t=1113)). I don’t know if it was always the plan to bring Ray out during Sand, but it takes 14 minutes for it to happen, and in the interim the band is mostly spinning its wheels with Trey at the keyboard; like all the most frustrating 1.0 Sands, everyone is waiting for something to happen.
 
@@ -38,7 +39,7 @@ Makisupa was a good call for Ray’s dubby trumpet tone, but it’s again played
 
 Yet when the band returns for the encore, Ray is *still there*, kicking balloons and sitting on the drum riser for the complicated bits of Harry Hood, then pulling fans onstage when he gets bored during the quiet part of the jam. It’s a needless distraction, and the band is demonstrably affected across the entire (eventually, literal) sit-in; there’s many moments where Trey, Mike, and Fish are all looking at Ray instead of attending to their own business, and Trey spends a big chunk in the middle of some songs whispering in his ear. At the end, Trey thanks the crowd members for hanging with Ray “when he couldn’t find his horn,” and I’m sure he’s joking, but it’s got a little sting to it.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/fca71537-2d2d-4963-8481-deb0c3b546d9_550x178.jpeg" alt="" width="550" height="178" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/the-notes-you-dont-play/ccca049a04.webp" alt="" loading="lazy" width="550" height="178" /></figure>
 
 As just one third of one show, the chaos isn’t a big deal, and it’s not even the most embarrassing guest appearance at a Phish show this month. But coming early in such an important tour, after three sets where the band sounded pretty dialed in, it’s a foreboding sign. If the tension of the past year was between the revels backstage and the quality onstage, Ray bringing more party than performance sets a bad example for a band that was struggling to focus. Space would’ve been an ideal place to end the band’s first era, but instead, it spaces out.
 

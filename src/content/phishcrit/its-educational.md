@@ -6,13 +6,22 @@ showDate: "1994-11-03"
 showLine: "11/3/94 – Amherst, MA – Mullins Center, University of Massachusetts"
 city: "Amherst, MA"
 venue: "Mullins Center, University of Massachusetts"
+setlistSource: "phish.net"
+tour: "Fall 1994"
+setlist:
+  - set: "SET 1"
+    text: "Fee > Divided Sky, Wilson, Peaches en Regalia > Glide, Split Open and Melt, Dog Faced Boy, Sparkle, Down with Disease"
+  - set: "SET 2"
+    text: "Also Sprach Zarathustra > Simple > Poor Heart > Julius, You Enjoy Myself -> The Vibration of Life -> You Enjoy Myself -> Big Black Furry Creature from Mars, Harry Hood, Cavern"
+  - set: "ENCORE"
+    text: "My Sweet One, Nellie Kane, Amazing Grace, Highway to Hell"
 substackUrl: "https://phishcrit.substack.com/p/its-educational"
 ---
 Tonight’s show affords the same opportunity as 10/22 in Orlando: the chance to compare two non-consecutive shows in the same calendar year at the same venue. In this case, it’s the Mullins Center, the home court for UMass basketball and hockey, a roughly 9,500-capacity arena squarely within the New England homebase of Phish. In fact, Amherst had been a frequent stop ever since the late 80s, when they would frequently play either The Zoo, the Student Union Ballroom, or the glamorously named Campus Pond.
 
 Making the leap from a literal pond (as recently as 1992!) to the biggest room on campus must have been quite the head trip in early 1994. As a result, the April show is played pretty safe, notable primarily for the live debut of the updated lyrics to Axilla, a cheerier-than-usual Stash, and the first appearance in almost a year of The Vibration of Life, nestled in its primary home within the You Enjoy Myself ambient section. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/04952ae8-0f3d-44c2-a79c-bc8c563bb2ab_1024x768.jpeg" alt="" width="1024" height="768" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/its-educational/483284e59b.webp" alt="" loading="lazy" width="1024" height="768" /></figure>
 
 Six-and-a-half months and 85 (!) shows later, there’s another YEM > Vibration of Life > YEM in Amherst, a pretty rare repeat alongside the less notable UMass back-to-backs of Fee, Julius, and Nellie Kane (which gets played electric in April, and acoustic in November). Honestly, given the last three shows, November’s Amherst stop is pretty much a return to safe shores. The setlist is a little more challenging, with Peaches, Glide and Melt providing some first-set prog and BBFCFM bringing the Phishy weirdness to the second. There’s also a couple nifty segues, including an unfinished Wilson where Trey scats the drum intro to Peaches instead of his usual “blap-boom” business, a tidy little song suite of 2001 > Simple > Poor Heart > Julius, and a rare YEM vocal jam segue — a particularly unhinged one — into the aforementioned hirsute martians. 
 
@@ -24,7 +33,7 @@ November’s version clocks in at only twenty seconds longer and isn’t dramati
 
 The structure of the jam might be the same as April, but it’s played with much more swagger. The quiet beginning is broken down all the way to silence, inspiring a spirited clap-along from a Mullins Center crowd that was a bit restless during the first YEM. Trey’s licks are considerably funkier and simpler, which Page and Mike seize upon — Page using his clavinet, which was a rarity earlier in the year. Trey retreats momentarily and returns as a rhythm guitarist, establishing a variation on the usual YEM jam chord progression that carries the band to the finish line. Trey even tosses one more post-peak idea out to set the tone askew for the bass-and-drums segment, and he doesn’t fully sit it out (or dance along; did he do that back then?), adding scratchy chords and wah pedal deep in the background. Overall, it’s a small step on the long arc towards the Albany YEM in a year and change, but less of a cookie-cutter YEM than April’s version.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7ed8997e-ec3e-4244-a1c3-9c7178c0c200_448x259.jpeg" alt="" width="448" height="259" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/its-educational/15004a4de6.webp" alt="" loading="lazy" width="448" height="259" /></figure>
 
 If you need another data point, we can even reach into the future and cue up 12/4/95, the third consecutive Mullins Center show with a YEM. It’s the shortest of the three, but that’s likely down to the composed section getting dosed with the December 1995 energy; it is absolutely blazing, with no time to spare for The Vibration of Life. It’s the last version before Albany, and you can hear some foreshadowing — Trey spends a little time on his drum kit, there’s a solo guitar breakdown, Page has some new synth tones, everything’s basically dripping with funk. All it lacks is the patience of its more famous December peers.
 

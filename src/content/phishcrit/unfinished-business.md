@@ -6,6 +6,7 @@ showDate: "2000-06-15"
 showLine: "6/15/00 – Osaka, JPN – Big Cat"
 city: "Osaka, JPN"
 venue: "Big Cat"
+tour: "Summer Japan 2000"
 setlist:
   - set: "SET 1"
     text: "NICU > Chalk Dust Torture, AC/DC Bag > Uncle Pen, Ghost, Frankie Says, Divided Sky, Farmhouse"
@@ -22,7 +23,7 @@ If doing this newsletter has taught me – and maybe you, the reader – anythin
 
 That’s a time delay that’s extra significant for [6/14/00](/phishcrit/the-hipster-option/), a breakthrough without a follow-through. The hourglass is running out – there’s only two more dates in the irreplicable environment of Japan, and in one week they’ll be back in front of tens of thousands of rowdies in a big boomy amphitheater. And in 3-½ months, even that will be gone, as Phish takes its first prolonged break since they formed. So whatever promising sparks they harvested from Fukuoka have only a limited time to develop into full-on fires, putting a lot of pressure on this show and the closing night that follows.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/a29594e6-4656-40ef-a009-bb3f7c46260e_224x320.jpeg" alt="" width="224" height="320" loading="lazy"><figcaption>BIG WELCOME PARTY</figcaption></figure>
+<figure><img src="/phishcrit/images/unfinished-business/7913cd1c0c.webp" alt="" loading="lazy" width="224" height="320" /><figcaption>BIG WELCOME PARTY</figcaption></figure>
 
 So while I should know better, I can’t help but be tough on this show. It’s an excellent performance by any reasonable standard, with a big centerpiece Disease, very solid versions of Ghost and YEM, and a fun setlist (Fish loves playing Bike in Japan!). But if you’re scouring the show for signs that the deep space of Drum Logos carried over, the evidence is pretty scarce and subtle.
 
@@ -36,7 +37,7 @@ Once the show proper begins, you have to work a little harder to detect any carr
 
 That puts all the pressure on the giant-size Disease to open set two. But Disease is never a song that’s going to go quiet and atmospheric without a fight, and it takes 12 minutes to burn off its launch energy. After that, it still doesn’t have much to say for the next several minutes, leaning on bweeoooos and static funk chords. Finally, in the 19th minute, it breaks out with a seasick melody that’s akin to the soundcheck’s Happy Whip and Dung revival. That inspires a final section that certainly isn’t as astral as the night before, but still pretty unusual – with stop-starts, kooky drumming, Mike teasing Weather Report, and some truly demented Trey tones that blur the line between guitar and synth.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/ce07c58e-599e-4a37-a6a6-6c67fcf7a884_385x217.jpeg" alt="" width="385" height="217" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/unfinished-business/42bf2980ba.webp" alt="" loading="lazy" width="385" height="217" /></figure>
 
 It’s experimental for sure, but only the last few minutes sound like they could have fit seamlessly into a “Fukuoka Jam.” Which would seemingly relegate 6/14/00 to anomaly status instead of developmental milestone. But as I said up top, the evidence is inconclusive – the Bomb Factory Tweezer[^1] didn’t inspire a succession of mega-Tweezers until the following fall and subsequent summer, and a year separated the *Remain in Light* from the full flowering of cowfunk. One year from now, Phish will be an inactive operation; maybe later there’s some Japanese flavor hiding in my 2.0 blindspot, but I doubt it. So that leaves 6/14/00 as the breakthrough show that’s forever unresolved, a plot thread left to dangle in the Land of the Rising Sun.
 

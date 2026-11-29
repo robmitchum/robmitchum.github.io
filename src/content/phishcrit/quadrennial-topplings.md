@@ -6,6 +6,7 @@ showDate: "2000-07-01"
 showLine: "7/1/00 – Hartford, CT – Hartford Meadows"
 city: "Hartford, CT"
 venue: "Hartford Meadows"
+tour: "Summer U.S. 2000"
 setlist:
   - set: "SET 1"
     text: "Buried Alive, Wolfman's Brother > Axilla > Poor Heart > Sample in a Jar, Tube, Beauty of My Dreams, Roggae, Vultures, Dirt, Split Open and Melt"
@@ -22,7 +23,7 @@ substackUrl: "https://phishcrit.substack.com/p/quadrennial-topplings"
 
 In 1996, Phish was coming off a landmark concert played on New Year’s Eve. They spent part of the spring in the studio, finishing up an album that would come out later that year. Before their traditional U.S. summer tour, they journeyed abroad to play clubs and build out a new foreign audience. While there, they played some weird music, including [a very unusual and jammy show](/phishcrit/folks-i-think-phish-did-the-marijuana/) that *just might* have been under the influence of an intoxicating substance. But when they came back to America, they didn’t really have much in the way of original material, and they spent most of the year searching for a new direction while also promoting an album that felt, to many fans, like old news before it even hit stores. Also, Trey had a non-guitar instrument that often distracted him.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/d10e6fa6-e665-4b08-a9ac-a137634cb71f_1200x1600.webp" alt="" width="1200" height="1600" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/quadrennial-topplings/c0ce9b2071.webp" alt="" loading="lazy" width="1200" height="1600" /></figure>
 
 I’d put money down that absolutely nobody considers 1996 to be their favorite Phish year, but it does have its moments. There’s the [Clifford Ball](/phishcrit/you-had-to-be-there/), for one, a twin to MSG ‘95 for “look ma, we made it” milestones. There’s [Halloween](/phishcrit/the-great-weave/), for two, which laid down the creative blueprint for the rest of Phish’s wild 90’s. And there are very good shows sprinkled across [Noblesville](/phishcrit/honest-representative/), [Omaha](/phishcrit/drone-delivery/), [Seattle](/phishcrit/the-triple-jimi/), and [Las Vegas](/phishcrit/what-doesnt-stay/). But there’s nothing really connecting that latter group, no unified sense of purpose that stretches across those highlights, and none of them are really start-to-finish jaw-droppers. They stand out based on one or two great jams on older material, a few clever setlist choices, or several dancing Elvii.
 
@@ -32,7 +33,7 @@ The Swept Away > Steep duo popping up here, for the first time in a year, put me
 
 It’s a moderately exciting bustout in a moderately exciting show. In the first set, Vultures creeps into The Zone with a particularly headbanging rendition, while Melt has a bizarrely optimistic jam, like one of those “[songs in a minor key flipped major](https://www.youtube.com/watch?v=HDJGwepPzCw)” memes. The second set opens with an unusual Jibboo where Trey plays mostly rhythm guitar, bucking the usual TAB trend, and then Weekapaug gets abruptly steered into Nellie Kane, a tease that refuses to let go.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/ee69248e-eb7a-4fcc-8445-36d5cb350534_441x149.jpeg" alt="" width="441" height="149" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/quadrennial-topplings/1145a79f45.webp" alt="" loading="lazy" width="441" height="149" /></figure>
 
 But the night’s most characteristically 2000 performance is Ghost, a late jammer that raises the tempo until it goes plaid. In [earlier times](/phishcrit/devil-horns/), Trey and Fish would’ve kept it under control while they egged each other on. Here, it flies off the rails and can’t get back, even after Trey bids everyone good night. It brings up another parallel to 1996, one that requires a little more stretching.
 

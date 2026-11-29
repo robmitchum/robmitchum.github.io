@@ -6,6 +6,7 @@ showDate: "2000-10-07"
 showLine: "10/7/00 – Mountain View, CA – Shoreline Amphitheatre"
 city: "Mountain View, CA"
 venue: "Shoreline Amphitheatre"
+tour: "Fall 2000"
 setlist:
   - set: "SET 1"
     text: "First Tube > Mike’s Song > I Am Hydrogen > Weekapaug Groove, Fee, Bathtub Gin, Glide, My Soul"
@@ -22,7 +23,7 @@ I’ve been writing semi-professionally about music for almost [a quarter-centur
 
 And if I’ve learned one thing from the last six(!) years of doing this newsletter, it’s that this shit is *hard*. On one hand, it’s ridiculous to compare typing on a laptop in my home to virtuosically performing for three hours in front of tens of thousands. But ever since I started the 25th anniversary publishing schedule, I’ve at least had a window into the performing cadence of what it’s like being in Phish. Doing the same thing 70ish times a year – 4 or 5 times a week during busy seasons – while staying creative and maintaining professional standards…it beats mining coal, but it ain’t easy either.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/0b0b96f6-b89a-4e95-bdc1-1f210a23e3f4_402x302.jpeg" alt="" width="402" height="302" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/grind-grind-grind/6db27a14c9.webp" alt="" loading="lazy" width="402" height="302" /></figure>
 
 I hold Phish to a high standard, but it’s out of respect. They built one of the most remarkable American rock band careers out of taking risks, and risks aren’t risks unless they produce some flops. It’s unfair and unserious to lambast them for every show not being as good as \[insert favorite show here\], but it’s also boring to just credit them with putting on an entertaining performance night in and night out. In order to sufficiently praise the times where everything is working, you also have to point out when they don’t.
 
@@ -36,7 +37,7 @@ Instead, it was pretty much precisely when they achieved that financial security
 
 But constant evolution is exhausting, and by the time the calendar flipped over to 2000, the boys were burnt out. It’s tempting to speculate about stock *Behind the Music* reasons for why they needed a hiatus: Artistic differences! Substance abuse! The creativity-extinguishing curse of financial success! But it’s Occam’s razor that they were just running on fumes, unable to match the furious pace of work and regeneration that they could maintain in their twenties.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/3e0ceff9-16fe-4287-9ed0-e85a8aa9154d_1320x1068.png" alt="" width="1320" height="1068" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/grind-grind-grind/bb686fd208.webp" alt="" loading="lazy" width="1320" height="1068" /></figure>
 
 So 2000 doesn’t end in catastrophe, like 2004 does – it ends with a wheeze. This tracks; in 2004, they had to stop or someone would die, while in 2000, they just really, really needed a rest. Post-Japan, the whole year feels like an all-nighter that has gone on a little too long, occasionally throwing up second winds and useful delirium, but with lower and lower frequency. It ends with a four-night run that is mostly a squib, a heavy-lidded final mile before collapsing into bed.
 
@@ -46,12 +47,12 @@ The YEM encore tries a half-hearted reggae swerve near the end, but all it does 
 
 But I feel for them, because I’m exhausted too! This year has been a slog to cover, without the annual delivery of fresh ingredients that typically keep me going. There were barely any new songs or covers, the improvisational style essentially just extended what was happening in 1999, they played mostly the same cities and venues, they skipped the summer festival and their holiday traditions. I can only write so many times about how they’re tired – this essay is at least the third time this year – before it starts to get stale, even if it’s pretty undeniably the prevailing narrative of the year.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/f9133e49-6ac5-4842-91be-5958721c056c_1272x1033.png" alt="" width="1272" height="1033" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/grind-grind-grind/22f9aabcac.webp" alt="" loading="lazy" width="1272" height="1033" /></figure>
 
 I love this project and I’m still happy I started it – as I often tell people, I was going to have these thoughts anyway, so it’s nice to write them down somewhere, and if people want to read them that’s just icing. But I do sometimes wonder if the full immersion has been a good thing overall for my personal fandom. I absolutely get tired of listening to Phish so much, particularly while covering a mostly static tour like this one. I worry that it creeps into my writing too often, and that my takes get too cynical as the shows pile up. This time around, I’ve felt stuck covering a low ebb of Phish’s past and jealous of everyone enjoying Phish’s vibrant present; though that there even *is* a Phish present, never mind a spectacularly successful one, is a great problem to have. I want to listen to Page’s surprise ambient release, not this dull-ass show!
 
 Then again, that may have been the right frame of mind to cover Phish’s 2000. After fatigue, frustration is the other buzzword that describes that year; frustration about not being able to find the next phase, about being stuck in the same old formulas, about breakthroughs and euphoric moments not coming as easily as they used to. It’s an artist’s first instinct to try to push through that resistance; for Phish, the strategy had worked for years, until it suddenly didn’t. And I think it’s kind of poetic that we both arrived at the same conclusion at the same time: we need a break.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/63f648ab-9935-4010-8a8b-1337e73a59cb_456x200.jpeg" alt="" width="456" height="200" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/grind-grind-grind/eef0d4f5a0.webp" alt="" loading="lazy" width="456" height="200" /></figure>
 
 But like Phish, I won’t be going away completely. I’ll do a little coverage of the side projects that occupied them during the hiatus, just not comprehensively; sorry, I’m not listening to every Oysterhead or Vida Blue or Pork Tornado show. I also want to break from the 25th anniversary schedule and go back – *way* back – to an era of Phish that’s always been a blind spot. And I can’t help but be excited to eventually cover 2.0, a stretch that I’ve always been a little scared of, the time when the Phish experiment was at its most combustible. This isn’t the end, it’s only a pause. As I try to say every time a year ends – and it ends a little early this year – thank you for riding along on this obsessive journey, for what’s now a grand total of 2,179 days. Be safe, be kind. See you soon.

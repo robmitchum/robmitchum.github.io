@@ -6,17 +6,28 @@ showDate: "1994-12-31"
 showLine: "12/31/94 – Boston, MA – Boston Garden"
 city: "Boston, MA"
 venue: "Boston Garden"
+setlistSource: "phish.net"
+tour: "New Year’s Run 1994"
+setlist:
+  - set: "SET 1"
+    text: "Golgi Apparatus > NICU > Run Like an Antelope, Glide, Mound, Peaches en Regalia, Divided Sky, Funky Bitch"
+  - set: "SET 2"
+    text: "The Old Home Place > Maze, Bouncing Around the Room > Mike's Song -> Buffalo Bill -> Mike's Song > Yerushalayim Shel Zahav, Weekapaug Groove, Amazing Grace"
+  - set: "SET 3"
+    text: "My Sweet One, Also Sprach Zarathustra > Auld Lang Syne > Chalk Dust Torture > The Horse > Silent in the Morning, Suzy Greenberg > Slave to the Traffic Light"
+  - set: "ENCORE"
+    text: "Simple -> Auld Lang Syne"
 substackUrl: "https://phishcrit.substack.com/p/playing-to-the-back-row"
 ---
 The flying hot dog has become such an iconic symbol for Phish that, like most icons, a lot of the nuance behind it has been lost. It’s a quintessentially Phish image, so silly that you either accept it as a fan of the band and its inherent sense of humor or it makes you reject them entirely as corny nerd shit. Recall that 1994 is the turf of late grunge and gangsta rap, the year of *The Downward Spiral* and *Ready to Die*, Kurt Cobain’s suicide, the mud and commercialism of Woodstock ‘94, and The Eagles’ “Hell Freezes Over” reunion. Dark times! And here’s Phish, flying around the Boston Garden inside encased meat to a Captain Beefheart song.
 
 But the hot dog stunt wasn’t just Phish being musical contrarians in the over-serious musical culture of 1994. As both the *Long May They Run* and *After Midnight* podcasts touched on, the gag was built as a solution to the band’s greatest anxiety at this stage of their career: how to preserve the intimacy of the Phish live experience while playing the country’s largest venues. The starting point, as Trey told both podcasts, was finding a way to give the fans with the worst seats in the arena a close-up view of the band, if only for a few seconds. Several layers of absurdity later, they ended up in the hot dog, throwing ping pong balls to people in the rafters. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fbb39d33-da46-4ee3-a845-e5762bf1e04d_450x302.jpeg" alt="" width="450" height="302" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/playing-to-the-back-row/97266408c8.webp" alt="" loading="lazy" width="450" height="302" /></figure>
 
 Obviously, repeating that maneuver every night wasn’t a sustainable option, for both technical and musical reasons — I’m sure it was fun in person, but on tape, the lengthy pauses to get the band safely in and out of the dog are a real momentum killer. Instead, the band needed to find other ways to make basketball and hockey arenas feel like a Burlington bar. Somewhere between the band’s first Madison Square Garden appearance and its 61st, they succeeded. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9c1786c0-a9ea-4bca-a83e-9f83990340c8_900x696.jpeg" alt="" width="900" height="696" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/playing-to-the-back-row/10fb4d6360.webp" alt="" loading="lazy" width="900" height="696" /></figure>
 
 “The relationship that we have with Madison Square Garden has exceeded the relationship that we had with Nectar’s, which is pretty incredible,” Trey recently said [on their satellite radio channel](https://www.youtube.com/watch?v=DqzkdP2q4qY). “I feel like I’m at home, I could put a bed in that place at this point...it’s the most comfortable room that we play in at this point in time.”
 
@@ -30,7 +41,7 @@ There are other tricks the band could’ve used to preserve that connection; in 
 
 By next fall, they’ll have concocted the nightly Chess Move as a way to keep the band and fans in contact via friendly competition. Much later on, they’d flip the seating chart on New Year’s Eve again with the Flatbed Truck and Hourglass sets (not to mention the hot dog’s 2010 return) at Madison Square Garden. But mostly, they’d let the music do the work of maintaining intimacy, trusting their fans to be close listeners and fluent with the most obscure corners of their catalog, so that even the most esoteric onstage decisions would be followed by at least some of the fans in the crowd. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b00f2f08-abfb-4a9f-81cc-b3a5c7f2cfc9_772x576.jpeg" alt="" width="772" height="576" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/playing-to-the-back-row/9616955a6a.webp" alt="" loading="lazy" width="772" height="576" /></figure>
 
 In this sense, rewarding the small percentage of people who knew Buffalo Bill on only its third performance ever is another, more abstract method of giving a group of fans the “best seat in the house” momentarily, one that requires a lot less safety equipment. And like most NYE shows, there’s not a lot of deep improvisation on this night. But there is some extra credit work throughout, most notably on a long, loopy Maze, but also in how the third set’s Chalkdust and Suzy charge right past their normal ending point, moments which are duly noticed and celebrated by the sold-out Garden crowd. 
 

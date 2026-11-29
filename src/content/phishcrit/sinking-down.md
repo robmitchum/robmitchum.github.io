@@ -6,6 +6,7 @@ showDate: "2000-09-18"
 showLine: "9/18/00 – Cuyahoga Falls, OH – Blossom Music Center"
 city: "Cuyahoga Falls, OH"
 venue: "Blossom Music Center"
+tour: "Fall 2000"
 setlist:
   - set: "SET 1"
     text: "Carini > Sparkle > The Sloth, Maze, Guelah Papyrus, My Mind's Got a Mind of its Own > Sample in a Jar > Rift, Sleep > Prince Caspian"
@@ -22,7 +23,7 @@ The main challenge of writing about Phish in 2000 is that it is *so* easy to giv
 
 For the first time this fall, I can be my own primary source on this point – I attended this show and the following three, darting out from my Ann Arbor homebase on some irresponsible round-trip drives. The whole run didn’t sit well with me, and this show contained the most bummer moment of them all: Trey putting down his guitar and [leaving the stage](https://youtu.be/WaKjngaC5yg?si=GWM8LJDO63gMWFRj&t=7020) in the middle of a promising Halley’s jam, leaving the other three members, without warning, to wrap it up.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/fb89c4f5-f747-42e1-8667-88fd4ced9ae4_1359x989.png" alt="" width="1359" height="989" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/sinking-down/91bb444c61.webp" alt="" loading="lazy" width="1359" height="989" /></figure>
 
 It’s hard to put that memory aside, or to ignore that it left this show as one of the shortest two-setters on record, barely getting past two hours but for a generous encore. Given that I drove three hours each way to get there, it wasn’t a great value. And seeing the band so out of sync that they couldn’t even bow and leave the stage together left a bad taste in my mouth for the ride back. My sudden onset of Phish apathy in summer 2000 was starting to curdle into something more distressing.
 
@@ -38,6 +39,6 @@ McGrupp would seem to be a more airtight vehicle, but even here there’s room f
 
 After a pretty quiet half hour, Halley’s attempts to bring the energy back up, and it rages thus for the first seven minutes after the vocals. Here, Trey seems to be resisting the set’s decay pattern; it starts to fray at the 12-minute mark, until he grabs the reins and drags it back to machine gun mode. But the gravity is too strong, and just before his walkout, Mike and Fish are gathering for another dip into the entropic waters as Trey hammers a single chord over and over.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/c98505a5-63fa-4288-9fd4-39034cfd63c4_1065x564.jpeg" alt="" width="1065" height="564" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/sinking-down/4468b93ba0.webp" alt="" loading="lazy" width="1065" height="564" /></figure>
 
 Maybe Trey’s hissy fit was frustration over not being able to divert them from this path. Maybe it was built-up, boiling-over frustration at Phish not being able to find a new stylistic channel all year, or about how backstage struggles were playing out onstage. Yet maybe, like me, he was overreacting to the vibes. It’s never pleasant to go through an artistic break-up, but plenty of great art has been made from such circumstances – *Abbey Road*, Big Star’s *Third*, *Shoot Out The Lights*, basically every Fleetwood Mac record. On a chilly night in Cleveland, that tension produced some special moments…before it produced one that was memorable for all the wrong reasons.

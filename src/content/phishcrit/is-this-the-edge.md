@@ -6,13 +6,22 @@ showDate: "1995-06-10"
 showLine: "6/10/95 – Morrison, CO – Red Rocks Amphitheatre"
 city: "Morrison, CO"
 venue: "Red Rocks Amphitheatre"
+setlistSource: "phish.net"
+tour: "Summer 1995"
+setlist:
+  - set: "SET 1"
+    text: "Makisupa Policeman -> Llama, Prince Caspian > It's Ice > Free > Rift, You Enjoy Myself -> Hold Your Head Up > Lonesome Cowboy Bill > Hold Your Head Up, Suzy Greenberg"
+  - set: "SET 2"
+    text: "Maze, Fee > Uncle Pen, Mike's Song > I Am Hydrogen > Weekapaug Groove, Amazing Grace, Sample in a Jar"
+  - set: "ENCORE"
+    text: "A Day in the Life"
 substackUrl: "https://phishcrit.substack.com/p/is-this-the-edge"
 ---
 Now that’s more like it. 17 days before *A Live One* was released, Phish blessed Red Rocks with a massive improvisational sequence that already put the 1994 highlights on that record out-of-date. Through the vehicle of their oldest song suite, Mike’s Song > I Am Hydrogen > Weekapaug Groove, Phish assembles 36 minutes of dark, intense, multi-varied, narrative, experimental, and anthemic jamming that firmly establishes the tone for the rest of 1995, five shows in.
 
 In my mental conception of 1995 Phish, the giants of the year are Mike’s and YEM, an impression no doubt biased by the legendary versions that await in December. So it’s fitting to hear the former provide the year’s first big highlight, in a performance that obliterated the song’s runtime record at just a click over 20 minutes (according to the [jam chart](https://phish.net/jamcharts/song/mikes-song), no prior version was longer than 13:17). But it’s even more heartening to hear both sides of the Hydrogen sandwich firing at the same time — typically in Phish history, either Mike’s or Weekapaug is ascendant, and the times when both peak simultaneously provide an eclipse that’s worth ritual celebration.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e573360e-7a8e-427b-833b-de53959f74da_900x663.png" alt="" width="900" height="663" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/is-this-the-edge/c3b84bf9fa.webp" alt="" loading="lazy" width="900" height="663" /></figure>
 
 The full sequence is on Live Bait 6, if you have those mp3s or a LivePhish+ subscription handy. There’s even video evidence available, if you can handle the disorienting combination of strobe lights and VHS pixelation. 
 
@@ -32,7 +41,7 @@ When they get back to the second round of jam-closing chords, it completes almos
 
 The more standard getdown comes in the third part of the trilogy, a Weekapaug that is far less revolutionary, but nevertheless superb. By this point, all four members are flying, able to navigate the song’s aggressive bpm with deceptive ease, trading lead responsibilities almost imperceptibly. From 4:00 - 8:30, Trey’s mostly comfortable dropping back to play rhythm guitar — the original mini-kit — as Page burbles along on his clavinet, another newish piece of gear that will only reach full bloom later in the decade. There are whiffs of the manic mode-shifting of 93 Weekapaugs, even some flashes of Phish jazz, but it doesn’t lean on the tease parade of that era. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/42186b1b-c5f9-4d6b-aa7b-e834245f0fbc_260x148.jpeg" alt="" width="260" height="148" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/is-this-the-edge/3c3c84c0ff.webp" alt="" loading="lazy" width="260" height="148" /></figure>
 
 All told, it’s a sequence so good it requires me to light the fuse on a narrative I was planning to save for later in the year: The Democratization of Phish. This was a theme that I thought I’d build up to over the course of 1995; that it happened before the end of the year’s first four-show run is a listener’s miracle and a writer’s (minor) annoyance. This process didn’t start in 1995, but I argue it’s the year where Phish made the pivot from “Trey’s band” to a more egalitarian approach, which would go on to bear more fruit over the rest of the decade.
 

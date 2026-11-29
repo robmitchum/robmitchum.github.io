@@ -13,7 +13,7 @@ For the first time in my life, I have a co-worker who is on the same level of un
 
 I’m fully aware that this complete lack of enthusiasm for solo Trey a half-hour drive from home is a strange stance, given that I already have two vacations planned around Phish in 2024. Despite ample opportunities, I’ve seen him in solo mode only twice: that very first non-Vermont show [in Ann Arbor](/phishcrit/my-trey-story/) and once [at the Riviera](https://phish.net/setlists/trey-anastasio-february-19-2010-riviera-theatre-chicago-il-usa.html) in 2010, when I was relapsing hard into Phish obsession. Sitting out the Wilderness Years helped, as I never felt desperate to scratch that itch during the break-up. And with the real thing touring consistently, why settle for Diet Phish? 
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/1ace8e26-b2bd-44c7-9003-7c66f8c2fd68_1640x1235.png" alt="" width="1456" height="1096" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/locked-groove/7611ecdff2.webp" alt="" loading="lazy" width="1360" height="1024" /></figure>
 
 That’s a cruel label, but the ever more convergent threads of Trey’s main and side gig beg the comparison. In that TAB show I blew off [earlier this month](https://phish.net/setlists/trey-anastasio-band-may-09-2024-the-salt-shed-chicago-il-usa.html), he played a dozen songs he normally plays with Phish, and the proportion will be even higher if any of the new debuts make the expected crossover later this year. And the familiar material didn’t get the solo acoustic treatment, they were all played by a four-piece electric lineup exactly mirroring the instrumental lineup of Phish. To quote a song I’m going to mention a whole lot this year…what’s the use?
 
@@ -23,7 +23,7 @@ But at least in May, Trey treated TAB like its own separate thing. And it was an
 
 In theory, the Jimi Hendrix Experience was a band, but nobody was mistaken about who was first among equals. Noel Redding and Mitch Mitchell were recruited by Hendrix for their rhythm and blues chops (and cool clothes), and they understood their mission – stay out of the way and provide a stable foundation while the frontman unleashes his talent and reinvents the electric guitar. Only after the Experience dissolved did Hendrix try a more Phish-like collaboration with Band of Gypsys; it only lasted five shows. 
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/4e653b54-5eaa-4d98-be3e-13fed6566c8b_1630x1231.png" alt="" width="1456" height="1100" loading="lazy"><figcaption>There was a lot of this.</figcaption></figure>
+<figure><img src="/phishcrit/images/locked-groove/ac732b6784.webp" alt="" loading="lazy" width="1360" height="1027" /><figcaption>There was a lot of this.</figcaption></figure>
 
 When it came to recruiting his alternative to Phish, Trey went the opposite direction. Instead of looking for an alternative set of active collaborators, he went for a different power balance with Tony Markellis and Russ Lawton, road dogs from assorted Burlington blues and afrobeat bands. On the [Alive Again podcast](https://www.osirispod.com/podcasts/alive-again/) in 2021, Trey lays out what made him so excited about playing with this duo:
 
@@ -35,7 +35,7 @@ It’s not an inferior way to make music – it’s how most bands do it! – bu
 
 That approach is so different from the context we’re accustomed to that it’s fascinating…for a while. It worked quite well for the [8 Foot Fluorescent Tubes](/phishcrit/side-piece/) one-off, and I certainly enjoyed my single dip into this tour at the time. But stretched out over a dozen shows with a limited repertoire, it gets a little tiresome. I confess; I did not listen to every note of every show on this tour, just dabbled here and there, and I don’t think I missed much. The stasis of these early TAB compositions repeats on a longer time scale – the trio and its songs sound pretty much the same at the end of the tour as they did at the start. 
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/48ea04be-ef23-4cc7-9ff3-9273d7155efe_1629x1220.png" alt="" width="1456" height="1090" loading="lazy"><figcaption>Watch out, Trey keys!</figcaption></figure>
+<figure><img src="/phishcrit/images/locked-groove/49da3ac622.webp" alt="" loading="lazy" width="1360" height="1019" /><figcaption>Watch out, Trey keys!</figcaption></figure>
 
 The exception is Sand, though it doesn’t so much evolve as stretch, going from 15 minutes at the start of the tour to touching 23-25 by the end. On Alive Again, Trey also describes his trio as “hypnotic, almost like trance music or electronica” and while that’s a stretch when they’re playing (ugh) “Bell Bottom Blues,” you can definitely hear it with Sand, which takes the *Remain in Light* tutelage to an envelope-pushing extreme. The unchanging groove starts doing weird things to a listener’s mind, and Trey is in his happy place spinning up multiple loops and making his guitar moan digital whalesong – it’s no shocker that he’d continue that exercise for even longer periods of time with Phish later in the year.
 
@@ -43,7 +43,7 @@ Elsewhere, he fills out the set with a selection of covers that don’t offer mu
 
 Trey also, amusingly, builds in segments to hop around instruments like he’s Prince, doing weird, blippy synthesizer solos at a few shows (foreshadowing another divisive 1999 Phish element) and playing interminable drum duets with Russ at all but one. Solo tours are always going to flirt dangerously with self-indulgence, and these are the moments where it froths over; we already know Trey is a good drummer, we don’t really need 12 minutes of evidence each night. 
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/3ca0bc02-787b-4f80-898a-ca9d30a29894_778x841.jpeg" alt="" width="778" height="841" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/locked-groove/bd2311f9de.webp" alt="" loading="lazy" width="778" height="841" /></figure>
 
 And it’s that touch of ego that leaves me with an uneasy feeling about this tour, knowing with hindsight how the year will unfold. Trey living out his Hendrix-style frontman fantasies on a side tour is one thing, but it doesn’t take long for the lines between his two projects to blur. 
 

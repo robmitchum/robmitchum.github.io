@@ -4,13 +4,22 @@ subtitle: "11/30/94, Olympia WA, Campus Recreation Center, Evergreen State Colle
 published: "2019-11-30"
 showDate: "1994-11-30"
 showLine: "11/30/94 – Olympia WA, Campus Recreation Center, Evergreen State College"
+setlistSource: "phish.net"
+tour: "Fall 1994"
+setlist:
+  - set: "SET 1"
+    text: "Frankenstein, Poor Heart > My Friend, My Friend > Reba, Colonel Forbin's Ascent > Fly Famous Mockingbird -> The Vibration of Life -> Fly Famous Mockingbird, Down with Disease > Bouncing Around the Room, I'm Blue, I'm Lonesome, My Long Journey Home"
+  - set: "SET 2"
+    text: "Halley's Comet > Run Like an Antelope -> My Sweet One -> Run Like an Antelope -> Fixin' to Die -> Ya Mar -> Mike's Song -> Catapult -> McGrupp and the Watchful Hosemasters > Cavern"
+  - set: "ENCORE"
+    text: "The Horse > Silent in the Morning, Amazing Grace"
 substackUrl: "https://phishcrit.substack.com/p/confidence-art"
 ---
 The Fall 94 tour can be fairly neatly sliced into three parts. It almost perfectly lines up with the calendar and the map: Part 1 consisting of October’s run through the South and up the East Coast, actually ending November 4th in Syracuse; Part 2 tracing a [Family Circus dotted line](https://twitter.com/phishcrit/status/1198363288591048704) around the Midwest for the bulk of November; and Part 3, starting right here in the Pacific Northwest. For the final 11 nights and 10 shows of the tour, Phish will zip down the West Coast, and a new stylistic chapter will unfold. 
 
 If October was about Phish outgrowing its past and November was about the band probing aggressively for its future, December 1994 is the Ghost of Phish Present. It’s meaningful that 5 of 12 *A Live One* tracks were drawn from shows this month. They’re not the most exploratory tracks on the record, but when the band wanted to show the world what the could do best at the end of 1994, they pulled from December more than any other page on the calendar. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/bbbdb440-a713-471f-bfa2-c194d9f9b8ea_1440x960.jpeg" alt="" width="1100" height="733" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/confidence-art/e333cdd219.webp" alt="" loading="lazy" width="1360" height="907" /></figure>
 
 Small wonder, since this is the final stretch of an insane touring year that found Phish playing 124 shows in 111 different venues; the most, in both categories, than any other year for which we have full access. By the end of this packed touring schedule, they were as well-oiled and razor-sharp as they’d ever be, a mutant lifeform of four brains and sixteen limbs capable of operating in astonishing synchrony. In November, they perversely tried to undercut this peak condition by intensively studying a new genre and pushing their improvisational boundaries. But for the year’s final month, they eased off the homework and just let it fly. 
 

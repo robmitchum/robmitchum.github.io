@@ -6,6 +6,7 @@ showDate: "1995-12-02"
 showLine: "12/2/95 – New Haven, CT – New Haven Veterans Memorial Coliseum"
 city: "New Haven, CT"
 venue: "New Haven Veterans Memorial Coliseum"
+tour: "Fall 1995"
 setlist:
   - set: "SET 1"
     text: "Prince Caspian, Runaway Jim, Mound > Guelah Papyrus, Reba, My Sweet One, Free, Taste That Surrounds, Bouncing Around the Room, Possum"
@@ -22,9 +23,9 @@ If you knew nothing of Phish and saw the above photo of the band, or [this one](
 
 Zeppelin is more proto-metal than metal-metal, of course, and I can’t find any references to Phish repping Iron Maiden or Dokken or the NWOBHM. But I have a hunch that Trey and Fish and maybe Mike did dabble a little in the devil horns. For one, by the early 80s, their beloved prog-rock had mostly retreated to the metal scene, the only genre that could handle, without irony, rock operas and albums with overtures and songs with multiple movements and time signatures. For two, Phish liked to play *fast*, and you could imagine Trey at least admiring the lightning riffage of Motörhead or Judas Priest.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/97951924-5945-4fb0-92a1-9d12301323e1_1600x872.jpeg" alt="" width="1456" height="794" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/devil-horns/b27a8a9c45.webp" alt="" loading="lazy" width="1360" height="741" /></figure>
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9dee6568-e9e8-45e9-87c8-afbef666b83a_600x518.jpeg" alt="" width="600" height="518" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/devil-horns/55e3c34fee.webp" alt="" loading="lazy" width="600" height="518" /></figure>
 
 If a metal influence exists, it doesn’t seep into too many Phish songs, Big Black Furry Creatures From Mars and Fuck Your Face — both Gordo compositions  — being the exceptions. But as 1995 progressed, the room got heavier and heavier, no doubt a symptom of studying another primary ancestor of hard rock and metal, The Who. The band’s Zeppelin obsession also crept back in to feed the flames further, as barely a show has gone by in the last month without a tease of “The Rover” or “No Quarter” somewhere in the setlist notes. 
 
@@ -36,7 +37,7 @@ There, the extra kick drum pattern added by Fishman nudges Trey into an evil tra
 
 Finally, at 12:35 it lets up by almost teasing “The Rover,” then, in a weird trance state, takes [another swing at “Take Me To The River,”](/phishcrit/drop-me-in-the-water/) a premonition that beyond the limits of Phish’s current peak, the Talking Heads offer a new path forward. It’s an absolutely absurd 15 minutes of Phish, teed up by, of all things, the final performance of Faht, Fishman’s solo acoustic guitar and sound effects rumination, and landing in The Beatles’ exploration of crescendo, A Day In The Life. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/af128421-facd-4fb7-8225-ef84312f6610_300x188.jpeg" alt="" width="300" height="188" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/devil-horns/11cc7b0a31.webp" alt="" loading="lazy" width="300" height="188" /></figure>
 
 To be frank, this show does not have the overall consistency of the last two nights, probably why it breaks our two-show LivePhish SBD streak. But the Tweezer alone is enough to keep this show from being a letdown in the December 95 lineup, occupying as it does one of the primary destinations of the band’s evolution over the course of this year, if not career, so far. There will never be a time, to my admittedly incomplete knowledge, when they will rock harder, or will sound more like a band that wears leather, puts backwards messages on their records, and brings a giant demon puppet on tour. That might not be the main point of Phish, but it’s a Satanic streak that, in 1995 especially, should be ignored at your peril.
 

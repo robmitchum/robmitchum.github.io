@@ -6,6 +6,15 @@ showDate: "1994-06-24"
 showLine: "6/24/94 – Indianapolis, IN – Murat Theatre"
 city: "Indianapolis, IN"
 venue: "Murat Theatre"
+setlistSource: "phish.net"
+tour: "Summer 1994"
+setlist:
+  - set: "SET 1"
+    text: "Divided Sky, Wilson, It's Ice > Fee > All Things Reconsidered, The Sloth > Paul and Silas > Horn > Reba, Sweet Adeline, Sample in a Jar"
+  - set: "SET 2"
+    text: "Demand > Run Like an Antelope, Halley's Comet > The Curtain > McGrupp and the Watchful Hosemasters > Simple -> Sanity > Llama, Dog Faced Boy, Poor Heart, Cavern, Carolina, Down with Disease"
+  - set: "ENCORE"
+    text: "Rocky Top"
 substackUrl: "https://phishcrit.substack.com/p/enjoy-the-silence-379b671dfc19"
 ---
 The hot music gimmick of the early-to-mid 90's was MTV Unplugged, the intermittent concert series that challenged musicians to play in a (more or less) acoustic format. From Eric Clapton’s massively successful set in early 1992 to the airing of Nirvana’s pre-emptive funeral in December 1993, the show was a mandatory stop for the biggest artists of the time, across genre; from Bruce Springsteen to Neil Young, from Pearl Jam to Stone Temple Pilots, from Mariah Carey to Arrested Development. By 1994, it was already on the decline, with rather pointless performances by already acoustic-friendly people such as Tony Bennett and Bob Dylan and comeback cash-grabs from The Eagles and Page/Plant.

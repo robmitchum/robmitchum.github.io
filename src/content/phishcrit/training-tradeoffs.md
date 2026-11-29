@@ -6,6 +6,7 @@ showDate: "1999-12-08"
 showLine: "12/8/99 – Portland, ME – Cumberland County Civic Center"
 city: "Portland, ME"
 venue: "Cumberland County Civic Center"
+tour: "Winter 1999"
 setlist:
   - set: "SET 1"
     text: "Limb By Limb, Back on the Train, Down with Disease > Fast Enough for You, Ya Mar, The Horse > Silent in the Morning, Run Like an Antelope"
@@ -22,7 +23,7 @@ Near the end of this show, Phish pulls off a nifty trick I would’ve sworn had 
 
 Not so in Portland, where someone starts singing Mike’s Tweeprise bassline at 19:45 and the other three quickly lock in to approximating instrumental parts Bobby McFerrin-style. Eventually they work their way up to the vocals, pause for an encore break, play Golgi, and then go right back into Tweeprise proper. So two Tweeprises in three songs on a night where they didn’t even play Tweezer – though, pardon the spoiler, it was pretty easy to guess what they’d open the next show with.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/5a53583b-22c5-4a9c-b4bb-83f57b7a108d_1170x1133.webp" alt="" width="1170" height="1133" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/training-tradeoffs/6cbb516d99.webp" alt="" loading="lazy" width="1170" height="1133" /></figure>
 
 That’s the kind of mischief and setlist creativity that’s essential to the full Phish experience. Yet it’s an element that’s relatively lacking in this concentrated December run, for all its high esteem in the Phish history books. Over the first six shows of the tour, it’s the first real moment of good ol’ Phish goofery since…another YEM vocal jam segue, the Little Drummer Boy on [opening night](/phishcrit/destination-bound/).
 
@@ -32,6 +33,6 @@ If you’re feeling deja vu, I am too – I griped about this shift [just a few 
 
 Neither of those second set features do it for me like the previous night’s Halley’s. The Sand is noisier and less nuanced than its Cincy predecessor, the Piper is split between rager and chin-stroker with neither segment transcending the stock form of each. Disease and Ya Mar in the first set are stretched out but meandering, showing that the extension exercises still need some practice – the focus is there, if not the execution.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/9264c3e8-2505-4f61-ac0b-dcbf83da8316_638x229.jpeg" alt="" width="638" height="229" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/training-tradeoffs/69bd917591.webp" alt="" loading="lazy" width="638" height="229" /></figure>
 
 And sometimes focus comes at the cost of flexibility. In the face of that frustration, past iterations of Phish might’ve switched modes from heavy jammers to charming goofballs earlier in the evening. But Phish has a record of tightening up and playing it straight around big shows – it’s part of what I found unsatisfying about the music at Clifford Ball, and I [wrote years ago](/phishcrit/bag-of-nerves/) about how shows after Halloweens were looser and more engaging than the nervous shows before. If you consider December ‘99 to be a month-long rehearsal for Big Cypress, you can hear that high-pressure tension at play. At least until the end, when the essential Phish weirdness sneaks in through the cracks of training camp determination.

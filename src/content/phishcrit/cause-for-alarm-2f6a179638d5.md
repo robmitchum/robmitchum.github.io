@@ -6,6 +6,15 @@ showDate: "1994-06-21"
 showLine: "6/21/94 – Cincinnati, OH – Cincinnati Music Hall"
 city: "Cincinnati, OH"
 venue: "Cincinnati Music Hall"
+setlistSource: "phish.net"
+tour: "Summer 1994"
+setlist:
+  - set: "SET 1"
+    text: "Runaway Jim, Mound > Sample in a Jar, It's Ice > The Horse"
+  - set: "SET 2"
+    text: "Fire, Poor Heart > Down with Disease > My Friend, My Friend, Split Open and Melt, Esther > Chalk Dust Torture, Big Black Furry Creature from Mars, Ginseng Sullivan, Big Black Furry Creature from Mars, Dog Faced Boy, Sweet Adeline, Julius, Sparkle > Harry Hood, Suzy Greenberg"
+  - set: "ENCORE"
+    text: "Amazing Grace"
 substackUrl: "https://phishcrit.substack.com/p/cause-for-alarm-2f6a179638d5"
 ---
 Phish’s long career started with an interruption — the possibly apocryphal story of ROTC Halloween Dance attendees preemptively ending their first show ever by drowning them out with Michael Jackson’s *Thriller*. Throughout their first 30 years, the band repeatedly demonstrated the ability to keep their cool when things go pear-shaped, from floods (3/28/92) to storms (7/14/00, 7/19/13 & 7/21/13) to aerial trick screw-ups (8/16/96). Some of these acts of nature caused long delays, some were enough to bring the show to a halt. But in nearly every case, Phish at least attempted to make it up to disenfranchised fans, playing an extra set the next night, completing an aborted song the next year, or giving a show a little extra throttle — or at least an amusing narration-song — the next time through town.

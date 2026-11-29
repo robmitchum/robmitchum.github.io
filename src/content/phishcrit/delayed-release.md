@@ -6,6 +6,7 @@ showDate: "1996-08-05"
 showLine: "8/5/96 – Morrison, CO – Red Rocks Amphitheatre"
 city: "Morrison, CO"
 venue: "Red Rocks Amphitheatre"
+tour: "Summer U.S. 1996"
 setlist:
   - set: "SET 1"
     text: "Wilson > Poor Heart > Guelah Papyrus, Divided Sky, Wolfman's Brother, Foam, If I Could, Julius, The Squirming Coil"
@@ -24,13 +25,13 @@ The night after a somewhat uninspiring rerun, Phish made some tentative moves to
 
 For the second time already this year, Down With Disease provides the rare opportunity for open jamming, here with a nearly 17-minute version that picks up where [the impressive Hamburg version](/phishcrit/a-burst-of-firsts/) left off. As on 7/23, the jam is notable for Trey’s insistence on playing more of a rhythmic role after moving off of the riff at the end of the song proper. He toys around with a fairly simple repeating melody (reminiscent of Os Mutantes’ ”Bat Macumba”) at the outset, but around 8:30 he switches to chording, sustains, and the occasional quick fill that challenges the rest of the band to step up.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4bdbb8d3-cef6-4d2c-a628-912aebd4b577_502x318.jpeg" alt="" width="502" height="318" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/delayed-release/efeaf7504b.webp" alt="" loading="lazy" width="502" height="318" /></figure>
 
 They edge around the idea of closing the song, but opt to quiet it down instead, and at 12:00 there is a very prophetic minute of cowfunk, complete with an extremely Weymouth-esque bassline. But just as they seem so tantalizingly close to making the breakthrough to the next year’s defining sound, Trey switches to his mini-kit, now a fixture of the band’s stage gear for over a year, where he spends the rest of the song before leading the band into It’s Ice. 
 
 It’s frustrating, yeah, but it’s also a logical progression; the whole point of Trey’s mini-kit, when first introduced, was to release him from the responsibility of conducting the band, giving his bandmates the opportunity to steer the ship. In 1995 it mostly turned up in the usual places — the middle of Free, Page’s solo in Suzy — but in 1996 it’s starting to show up less predictably, at stages of jams where Trey wants to hand over the reins. Seven months or so from now, they’ll figure out that the minute before that switch to percussion is a much more effective strategy for encouraging band democracy, rendering the mini-kit unnecessary.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ea768806-6759-4867-a82a-6b9a165414d7_600x491.png" alt="" width="600" height="491" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/delayed-release/ca5380d49a.webp" alt="" loading="lazy" width="600" height="491" /></figure>
 
 ## Handwaving
 
@@ -40,7 +41,7 @@ But tonight, that howling drone pops up in a proper jam: the last minute of a di
 
 More immediately, this noisy stretch joins another promising moment at Set 2’s opening, when after Fish sneers “we’re louder than you,” the band pulls out all their noisy tricks, sans Theremin, in a 2-minute long intro to 2001. It’s an indication that we are so close, *so close*, to the once-gimmicky set opener stretching out into a far more interesting launchpad, but it also foreshadows the spacier excursions of 97 and beyond. You can’t credit it all to the Theremin, but the sound of the USS Enterprise surely couldn’t have hurt.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d5b35ed3-a0c5-464e-a07f-1faf2d849617_600x413.png" alt="" width="600" height="413" loading="lazy"><figcaption>The mini-stage at The Clifford Ball.</figcaption></figure>
+<figure><img src="/phishcrit/images/delayed-release/baf8811757.webp" alt="" loading="lazy" width="600" height="413" /><figcaption>The mini-stage at The Clifford Ball.</figcaption></figure>
 
 ## Acoustic Armistice
 
@@ -50,6 +51,6 @@ Perhaps even more jarring is the material played in this unusual setup, includin
 
 It’s a jarring leap from last year’s perennial Acoustic Army, which appeared to satirize the very acoustic-guitars-and-stools format they were now embracing without irony. And it would set the tone for a lot of Phish songwriting over the next 25 years, accelerating into Trey’s current obsession with souls and global togetherness or whatever. While Phish Unplugged didn’t really stick after 96 (apart from the Bridge Benefit sets in 98, a random mini-stage revival on 12/28/98, and the pleasant afternoon set at Festival 8), this group of songs added a new stripe to the emotional rainbow of the Phish experience; I can’t imagine crying at a pre-96 Phish show except out of disbelief, while I have definitely sobbed my ass off at shows in 3.0. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3b959dc8-5aaf-45d8-bb7f-b50bb9fea448_707x259.jpeg" alt="" width="707" height="259" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/delayed-release/8626f33ffb.webp" alt="" loading="lazy" width="707" height="259" /></figure>
 
 By the end of the year, all three of these elements would be mostly gone and forgotten. Trey retired the mini-kit, the acoustic stage proved too much fuss and mid-set disruption to set up and breakdown, and Page would only bring out his Theremin for special occasions. But they all broke ground that Phish would continue to explore, using newer gear and more direct songwriting. For a year marked so far by indecision, they’re promising, if shaky, first steps in a couple new directions.

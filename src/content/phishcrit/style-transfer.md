@@ -6,6 +6,7 @@ showDate: "1995-10-14"
 showLine: "10/14/95 – Austin, TX – Austin Music Hall"
 city: "Austin, TX"
 venue: "Austin Music Hall"
+tour: "Fall 1995"
 setlist:
   - set: "SET 1"
     text: "AC/DC Bag, Cars Trucks Buses, Kung > Free, Sparkle > Stash -> Catapult, Acoustic Army, It's Ice > Tela, Runaway Jim"
@@ -22,7 +23,7 @@ By 1995, Phish was already pretty aloof from the jamband scene. They’d always 
 
 Instead they looked outside of the jamband world to the New York City jazz scene for inspiration and collaboration. In 1995, Medeski, Martin & Wood were still primarily denizens of Lower East Side clubs like Village Gate and The Knitting Factory, with three albums under their belt but still a year away from their breakthrough, *Shack-man*. When Phish and MMW crossed paths in Austin, Phish played two sold-out nights at the 2600-capacity Austin Music Hall while MMW played the White Rabbit and Emo’s clubs in Austin’s music district. At that point, you were more likely to read about them in *Downbeat* than *Relix*.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5408be06-8820-4386-99ee-14d2f851fe0d_600x338.jpeg" alt="" width="600" height="338" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/style-transfer/266c5514a2.webp" alt="" loading="lazy" width="600" height="338" /></figure>
 
 Ironically, Phish themselves may be responsible for the assimilation of MMW into the jammy ranks. Trey endorsed them in the [early fall 95 Schvice](https://phishbytheyears.files.wordpress.com/2018/09/1995-4-fall.pdf) (“Music that makes me want to drive too fast”), and though they had done a few HORDE dates that summer, this week’s intersections — a sit-in tonight, and a very rare opening slot in New Orleans — were massive in boosting their profile. Tapes spread fast of both this YEMMW and Trey’s [three-song guest spot](https://soundcloud.com/mmwshackproject/open-improv-34) later that night at Emo’s, a popular tape filler that gave the trio invaluable blanks-and-postage word-of-mouth. 
 
@@ -32,7 +33,7 @@ However, Trey, if not the whole band, were likely fascinated by MMW building out
 
 But at this stage, MMW was hardly a traditional jazz group; in fact, they sounded more like The Meters than the Bill Evans Trio. Just before “Chubb Sub,” Trey’s final song at Emo’s, Billy Martin raps that the crowd should “make room for the dancers up front,” not the sort of command you usually hear at the jazz club. Their focus on groove and funk-style collective improvisation, with the occasional spiral off into heavy dissonance and free playing, sets the template for Phish’s 1997 reinvention and even some specific features, with Medeski’s raunchy clavinet tone soon to be a crucial part of Page’s arsenal and the “lead bass” role of Chris Wood predicting the Louder Mike the People demanded. And even without a guitarist, MMW somehow manages to influence Trey — the skronky, rhythm-focused approach he takes during his Emo’s sit-in is totally unlike his 95 sound, and much closer to the tone he would develop from 97-2000 and into 2.0. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f243fb28-a3d8-4ca8-ac35-dcdff56aa50c_500x314.jpeg" alt="" width="500" height="314" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/style-transfer/22816cfa26.webp" alt="" loading="lazy" width="500" height="314" /></figure>
 
 A 1995 You Enjoy Myself is the ideal meeting ground for these bands and styles. After the trampolines are removed, MMW takes their place: Medeski joining Page at his rig, Wood playing Mike’s weird one-string upright bass last seen in Fall 94, and Martin knocking Fishman off his drum kit. Fish takes up the vacuum and plays some very theremin-style parts before switching to trombone, and, most oddly, Phish bus driver Dominic Placco joins in with very passable trumpet. From the starting point of the standard YEM groove, it builds in intensity, constantly threatening to succumb to chaos a la the almost-unlistenable You Enjoy Myself with Aquarium Rescue Unit on 5/5/93. 
 

@@ -6,6 +6,7 @@ showDate: "2000-06-30"
 showLine: "6/30/00 – Hartford, CT – Hartford Meadows"
 city: "Hartford, CT"
 venue: "Hartford Meadows"
+tour: "Summer U.S. 2000"
 setlist:
   - set: "SET 1"
     text: "Ha Ha Ha, AC/DC Bag > Tweezer > Runaway Jim, Sneakin' Sally Through the Alley > Ginseng Sullivan > Guyute, Golgi Apparatus > Tweezer Reprise > Possum"
@@ -22,7 +23,7 @@ I always feel like a bit of a coward ordering a medium-size drink, like I should
 
 So what to do with a show like this one, which specializes in that most underappreciated form of Phish improv, the midsize jam? I’m firmly in the “length isn’t everything” camp when it comes to jamming, and have [evangelized in the past](/phishcrit/time-zone/) about the pleasures to be found in a solid 10-to-14-minute range.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/e676ef8e-16b5-4e7a-be11-e919f00abe55_2000x1230.jpeg" alt="" width="1456" height="895" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/stuck-in-the-middle/701e9bfd87.webp" alt="" loading="lazy" width="1360" height="836" /></figure>
 
 In that post – funnily enough, also for a Hartford show – I talked about how the jams that fall in this range are those that *just* push past the standard structure, finding one interesting idea to explore briefly before moving on to the next song. That abridged process may not create the marathons that usually go straight into the band’s hall of fame, but it reliably produces a lot of hidden gems. And when multiple occurrences arise in a single show, it can create a pleasant variety pack of improvisational flavors that set a show apart from the rest.
 
@@ -36,6 +37,6 @@ Happily, you get the opposite effect at the top of set two. A glance at [its jam
 
 It’s a jam that’s sleek like a shark, and it winds unpredictably into Mango Song, the rarity that has somehow already gotten three airings in 2000. Here too, there’s an extra sprinkle of creativity that stretches the song into The Zone as they unhurriedly extend the usual outro before taking a dark ambient turn. Twist is a great choice to keep that feeling going, but it never fully unwinds into Fukuoka territory, and once again we veer in a songward direction for the remainder of the show.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/d7af105a-e058-41c1-8e36-ce9c9b2c7624_1328x588.jpeg" alt="" width="1328" height="588" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/stuck-in-the-middle/4f002222a1.webp" alt="" loading="lazy" width="1328" height="588" /></figure>
 
 It all adds up to a show without a signature jam, but a quorum of compelling moments. And given the context of the year, it’s a real glass half-full/half-empty challenge. The Zone works better in eras where the band is both nimble and brimming with ideas, and that’s not exactly what’s going on in 2000 – this version of the band is like a big freighter ship, where it often takes several minutes of jamming on one theme to change course. Amidst that inertia, the moments of unexpected flair that briefly distract an otherwise typical jam can sometimes feel like squandered opportunities – a non-committal, medium portion.

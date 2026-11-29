@@ -6,6 +6,7 @@ showDate: "1995-10-13"
 showLine: "10/13/95 – Fort Worth, TX – Will Rogers Auditorium"
 city: "Fort Worth, TX"
 venue: "Will Rogers Auditorium"
+tour: "Fall 1995"
 setlist:
   - set: "SET 1"
     text: "Ya Mar, Also Sprach Zarathustra > Maze, Billy Breathes, I'm Blue, I'm Lonesome, Prince Caspian, Split Open and Melt, Fluffhead, Life on Mars?"
@@ -22,7 +23,7 @@ For a band with a song called “David Bowie,” Phish never really had much in 
 
 Strange then that I consider “Life on Mars?” — the band’s first Bowie cover — to be a definitive song for this era of Phish. It was only in regular rotation for a brief stretch, and it wasn’t worn out either: played only 8 times on this long tour, 10 times across 1996, and rarely taken off the shelf thereafter. It was also a late addition to the new Fall 95 crop, making its debut here in the city of Trey’s birth, a dozen shows in, perhaps learned during the week’s second thousand-mile trek. But something about the show-stopping, literally cinematic song feels just right for the curtain calls that are about to ensue as Phish moves east.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f1dea329-85a4-4840-83aa-9cd6a7a3ea56_978x651.jpeg" alt="" width="978" height="651" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/in-the-best-selling-show/d1c293b2f3.webp" alt="" loading="lazy" width="978" height="651" /></figure>
 
 Most everything I know about Life on Mars? comes from Chris O’Leary’s masterful [Pushing Ahead of the Dame](https://bowiesongs.wordpress.com/) blog and his books, *[Rebel Rebel](https://bowiesongs.wordpress.com/book/)* and *[Ashes To Ashes](https://www.penguinrandomhouse.com/books/599842/ashes-to-ashes-by-chris-oleary/)*, which methodically dissect every song in the Bowie catalog (no small inspiration on this project). O’Leary calls it “the Citizen Kane of Bowie songs,” as much a commentary on its youthful ambition as an assertion of its greatness. 
 

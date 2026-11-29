@@ -6,13 +6,22 @@ showDate: "1994-07-15"
 showLine: "7/15/94 – Wantagh, NY – Jones Beach Amphitheater"
 city: "Wantagh, NY"
 venue: "Jones Beach Amphitheater"
+setlistSource: "phish.net"
+tour: "Summer 1994"
+setlist:
+  - set: "SET 1"
+    text: "Rift > Sample in a Jar, Divided Sky, Gumbo > Foam, Fee > Split Open and Melt, Golgi Apparatus"
+  - set: "SET 2"
+    text: "Letter to Jimmy Page > David Bowie, Bouncing Around the Room > Reba, It's Ice > Yerushalayim Shel Zahav > Dog Faced Boy > Julius, Hold Your Head Up > Setting Sail > Hold Your Head Up, Runaway Jim"
+  - set: "ENCORE"
+    text: "Sleeping Monkey > Rocky Top"
 substackUrl: "https://phishcrit.substack.com/p/battle-of-the-narratives-50d00051980"
 ---
 There’s a very human tendency to force a narrative on to the world around us. It’s evolutionary psychology; some ancient, pattern-recognizing part of our mind once used for finding nuts and berries attempting to make sense of the random stimulus overload of modern times. It’s tempting — and fun, and occasionally profitable — to apply this narrativizing effect to inherently messy enterprises such as art, financial markets, and sports. But the curve doesn’t always fit the data, and it’s dangerous when one starts confusing their mind’s distortive storytelling with the truth, or in the case of art, the artist’s intent.
 
 I make this warning self-aware that forcing the square peg of Phish tours into the round hole of a narrative is pretty much exactly what I’ve been doing with this project. And that’s fine — it’s an inherent right of the listener to project whatever feelings, theories, and opinions they want onto a piece of music, once it’s been released from the musician’s grasp. But every so often, in documenting Phish’s long march to their musical peak (itself a subjective location), it’s worth checking myself to see where reality doesn’t quite play nice with theory.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/bfaa307d-54bf-442a-8281-51e6b9e87df0_736x421.jpeg" alt="" width="736" height="421" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/battle-of-the-narratives-50d00051980/0ca63b5706.webp" alt="" loading="lazy" width="736" height="421" /></figure>
 
 7/15/94 feels like one of those shows. As the second-to-last show of the long spring/summer tour, it would be gratifying to see the band reaching a tidy conclusion, a definitive statement of how they’ve changed over the previous 3–½ months. For this specific era, the agreed-upon storyline is the gradual rejection of the more refined, accessible sound the band attempted with Hoist, moving instead towards the profoundly inaccessible material chosen for A Live One. But this date at Jones Beach is an outlier to that path, and outliers are tricky things — you can choose to either dismiss them outright and hold fast to your original hypothesis, or include them and grapple with how it alters your perception of the truth.
 

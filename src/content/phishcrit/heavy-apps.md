@@ -6,6 +6,7 @@ showDate: "2000-06-29"
 showLine: "6/29/00 – Holmdel, NJ – PNC Bank Arts Center"
 city: "Holmdel, NJ"
 venue: "PNC Bank Arts Center"
+tour: "Summer U.S. 2000"
 setlist:
   - set: "SET 1"
     text: "Funky Bitch > Wilson, Limb By Limb, Drowned -> Rock and Roll"
@@ -22,13 +23,13 @@ Phish saw my concern over a six-song, 59-minute first set [yesterday](/phishcrit
 
 It’s widely assumed, and probably correct, that Phish swiped this structure from the Grateful Dead. And why wouldn’t they – playing two sets and an encore every night proved to be a durable agenda for the Dead across most of their three-decade career. So for another band that likes to play for a long time without an opening act, it provides a practical intermission for both the musicians and the fans to tend to their business, bathroom and otherwise.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/12de6d83-6f32-4e6c-acd0-f9c6b98d9911_1597x1193.png" alt="" width="1456" height="1088" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/heavy-apps/31f64e75c0.webp" alt="" loading="lazy" width="1360" height="1016" /></figure>
 
 But the Dead’s two-act structure enabled them to present two pretty different versions of themselves every night. By the late 70’s, the first set was often shorter and songier, featuring the Americana Dead via Bobby’s blues and country segments and Jerry’s folkier material. Set two was for the Psychedelic Dead, where the majority of the jams happened and the Drums/Space segment offered each evening’s most experimental adventures. It was a formula, but it worked, reliably showcasing the multiple personalities of a Sybilesque band.
 
 Phish is just as uncategorizable, but their two-set format never sorted as cleanly. Even in the audience-building days of the early 90s, their two sets didn’t really differentiate themselves, usually running around the same duration and with a similar overall (frenzied) energy. There was an overarching structure to early Phish shows, with jam vehicles usually placed in the middle of the first set and the beginning of the second, but if anything it got sillier as it went, with the usual Fish song/Big Ball Jam/bluegrass mini-set/Acoustic Army hijinks popping up in most fourth quarters.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/76605eda-5b94-4657-b77f-76df8f73d4db_1607x1201.png" alt="" width="1456" height="1088" loading="lazy"><figcaption>Now they only do serious stuff, like the Meatstick (with interloper)</figcaption></figure>
+<figure><img src="/phishcrit/images/heavy-apps/e00c2c5fe5.webp" alt="" loading="lazy" width="1360" height="1016" /><figcaption>Now they only do serious stuff, like the Meatstick (with interloper)</figcaption></figure>
 
 There may have been some songs that Phish tended to call for earlier versus later, but there wasn’t a clear demarcation between those categories. It’s not like Phish eased in casual audiences with less challenging material, they were just as, if not more, likely to drop a Fluffhead or a Divided Sky into the first set instead of relying on a string of accessible Sparkles and Bouncin’s to not scare off the noobs. And after they became big enough to not worry about those beginners, the boundaries between sets got even cloudier, with first sets sometimes veering songier, but still throwing in [a big jam](/phishcrit/early-riser/) whenever fans got too comfortable showing up late.
 
@@ -42,6 +43,6 @@ Would the set have been improved by a Farmhouse, Julius to get it up to a more t
 
 To their credit, they do try to make it up with an extra-long and very inside-jokey second set. It’s the first American show to explicitly reference Japan, including a banter-heavy Meatstick with the translated lyrics and a Drum Logos reprise of Cities and Walk Away. But it’s telling that those rare-ish covers are the references they choose instead of playing a Fukuoka-style jam, or even a weird, slow Gumbo or Twist. The deeper lessons of the Japanese run have fallen by the wayside, they’re back to the familiar turf of long, repetitive Sands and Carini jokes.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/e59f5075-f70c-44cf-af30-1f32398876f3_438x127.jpeg" alt="" width="438" height="127" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/heavy-apps/83c70a4803.webp" alt="" loading="lazy" width="438" height="127" /></figure>
 
 The lopsided sets don’t really cause that problem, they just elevate the sense of unease around this tour. In a way, it’s surprising that Phish didn’t lean into a more song-based, perhaps even partially acoustic opening set at this stage in their career – *Farmhouse* sent at least some signals suggesting a rootsy, “Workingman’s Beauty” phase for the band, and even if it would’ve pissed off a lot of fans, doing [a Bridge School thing](/phishcrit/stool-test/) for an hour every night would at least be an ethos, dude. Instead, Phish’s essential unpredictability is starting to feel a bit like uncertainty.

@@ -6,6 +6,7 @@ showDate: "1997-06-13"
 showLine: "6/13/97 – Dublin, IRL – SFX Centre"
 city: "Dublin, IRL"
 venue: "SFX Centre"
+tour: "Summer Europe 1997"
 setlist:
   - set: "SET 1"
     text: "Theme From the Bottom, Dogs Stole Things, Beauty of My Dreams > Billy Breathes, Limb By Limb, Wolfman's Brother > Wading in the Velvet Sea > Taste"
@@ -22,7 +23,7 @@ On Phish’s third trip to Europe in less than a year, they didn’t come to see
 
 “We have about 15 or 16 new tunes over the last 8 weeks and we’re going to be debuting a lot of them tonight,” Trey says after Dogs Stole Things, the first of those debuts. “We’re pretty excited about it.”
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/804636b4-e91a-46ea-bad2-4a0081a90e1f_4032x3024.jpeg" alt="" width="1456" height="1092" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/business-trip/dd875933b8.webp" alt="" loading="lazy" width="1360" height="1020" /></figure>
 
 But he doesn’t sound excited, he sounds determined. Seven of Phish’s new originals and two new covers get their official, stats-eligible debuts in this show, and there’s never a stretch of more than two familiar songs before the Dublin crowd is placed back on unfamiliar footing. There’s no more “Intro to Phish” on-ramping for new audiences, no trampolines or vacuum solos or instrument-switching gimmicks. It’s Phish playing for Phish, and if you were an Irishperson checking them out for the first time or an American that had dipped into your trust fund to “study abroad,” you just had to go along for the ride.
 
@@ -32,6 +33,6 @@ But the sneakiest thing about 6/13/97 is that the most prophetic segments happen
 
 It’s contagious too, as shown when Chalk Dust diverts into funk territory in the second set, eschewing the usual guitar solo for a leering stroll adorned with synthy squiggles and someone toasting on mic. It turns out to be a sort of preemptive Ghost jam, announcing that song right away as the One To Watch for the summer, even if its actual jam is more aggressive and traditional Phish dynamics. But the cascade of 1997 is already established: the new, simpler songs and the desire for more textured, democratic jams infecting the older tunes and nudging them out of their auto-pilot zone. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e5c550f1-3abc-422c-99f1-7210f9d4fc63_642x488.jpeg" alt="" width="642" height="488" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/business-trip/86a9df6283.webp" alt="" loading="lazy" width="642" height="488" /></figure>
 
 In a show with a lot of new Phish, the Chalk Dust is the best evidence of a New Phish, the sound of the seven months to come. Those following via setlist back home would be fixated on all the unfamiliar titles, unaware that the more meaningful clues were dropping in songs taken for granted. But the renovation project that Phish came to do in Europe spared nothing in the repertoire and nobody in the audience; it was time to roll up their sleeves and work.

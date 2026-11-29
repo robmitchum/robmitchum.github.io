@@ -6,6 +6,17 @@ showDate: "1994-10-16"
 showLine: "10/16/94 – Chattanooga, TN – Soldiers and Sailors Memorial Auditorium"
 city: "Chattanooga, TN"
 venue: "Soldiers and Sailors Memorial Auditorium"
+setlistSource: "phish.net"
+tour: "Fall 1994"
+setlist:
+  - set: "SET 1"
+    text: "Rift, Horn, Foam, Fee > Split Open and Melt, The Man Who Stepped Into Yesterday > Avenu Malkenu > The Man Who Stepped Into Yesterday, Axilla > Possum"
+  - set: "SET 2"
+    text: "The Landlady > Poor Heart, Julius, Fluffhead > Big Ball Jam, Run Like an Antelope, Dog Faced Boy, Sweet Adeline, Sample in a Jar"
+  - set: "ENCORE"
+    text: "Highway to Hell"
+  - set: "ENCORE 2"
+    text: "Harpua"
 substackUrl: "https://phishcrit.substack.com/p/put-away-childish-things-92cd2fbcc51"
 ---
 Imagine you’re writing the blurb for an upcoming Phish concert in a newspaper, circa 1994. Drawn as music critics are towards the easy narrative, you’d probably foreground Phish’s reputation for goofiness: the vacuum cleaner, the giant beach balls, a capella songs and trampolines. Since it was too early for the “Grateful Dead’s heir” cliche, if your local music hack even got to the music, it would focus on Phish’s genre shapeshifting, plentiful covers, and maybe their proggy Zappa genetics.

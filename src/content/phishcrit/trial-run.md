@@ -6,6 +6,7 @@ showDate: "1999-12-07"
 showLine: "12/7/99 – Portland, ME – Cumberland County Civic Center"
 city: "Portland, ME"
 venue: "Cumberland County Civic Center"
+tour: "Winter 1999"
 setlist:
   - set: "SET 1"
     text: "Farmhouse, First Tube, NICU > Funky Bitch > Punch You in the Eye, Nellie Kane, Halley's Comet > The Squirming Coil"
@@ -22,7 +23,7 @@ I’ve never run a marathon and never will; running is not the sport for me, man
 
 Phish headed into December knowing that they would be playing a set roughly five times its usual length at the end of the month. And while the normal venues of the Northeast weren’t going to accommodate them extending their continuous music-playing capacity up to 3, 4, 5, and 6 hours in the run-up to New Year’s Eve, there were some things they could work on. While fans argued over whether they’d fill a midnight-to-sunrise set with pure improvisation or just five times the songs, Phish had likely already settled on the middle path they’d use: allowing each song the curfew-free luxury to jam exactly as long as it needed to.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/0ec67402-f7da-45b9-9056-1216d08df368_1200x928.png" alt="" width="1200" height="928" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/trial-run/5ad223b4b8.webp" alt="" loading="lazy" width="1200" height="928" /></figure>
 
 But jamming in what style, precisely? The twisted Phish fan mind likely imagined the band playing 7 or 8 [Mud Island Tweezers](/phishcrit/audiobook/) in a row, but that kind of idea-stuffed density sounds exhausting for musician and listener alike. The funk jams of 97 can’t really sustain an all-nighter, though it’s funny to imagine them doing a couple hundred breakdown solos. More recent space ambient trends risk putting even a jacked-up NYE crowd to sleep in the wee hours of the night. Instead, it was necessary to pull ingredients from of all those 90s trends and recombine them into an improv approach that was well-paced, sustainable, and kept the energy up over the long run.
 
@@ -38,6 +39,6 @@ When it finally starts to change course in the back half with a darker section f
 
 The band is still getting its sea legs with this approach though – I think the Wolfman’s that opens set 2 is going for something similar, but it’s kinda soggy, and its euthanasia results in the nightmare sequence of Jennifer Dances/Heavy Things/Bug. Much better is the Gin, which goes the opposite direction from its thick-bodied predecessor in [Michigan](/phishcrit/destination-bound/) to explore quiet, Siket-y spaces where Page gets to be the synth wizard for once.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/49e8f9b9-dfe2-4b32-915f-4207ae468a01_634x229.jpeg" alt="" width="634" height="229" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/trial-run/27a952046c.webp" alt="" loading="lazy" width="634" height="229" /></figure>
 
 But while the subtlety plays well in a small arena in Portland, it might not work in a swampy field in Florida. That’s why the Halley’s feels like the true trial run for Big Cypress; it’s broad and dynamic enough for a festival crowd but still nuanced, doling out fresh ideas just frequently enough to hold the interest of anyone sober enough to be listening closely. The band has identified the muscles it needs to build up for the unprecedented distance on the horizon, now it’s just about putting in the work.

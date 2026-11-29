@@ -6,6 +6,7 @@ showDate: "1998-07-06"
 showLine: "7/6/98 – Prague, CZE – Lucerna Theatre"
 city: "Prague, CZE"
 venue: "Lucerna Theatre"
+tour: "Summer Europe 1998"
 setlist:
   - set: "SET 1"
     text: "Buried Alive > AC/DC Bag -> Ghost -> Cities, Limb By Limb, Train Song, Roggae, Maze, Golgi Apparatus"
@@ -26,7 +27,7 @@ But wait, did Rob just damn The Prague Ghost with the faint praise of “satisfy
 
 All I know is I love the extended intro, when it’s trapped in the quantum zone between AC/DC Bag and Ghost, and the way the ending dives headfirst into Cities at a pace that’s initially closer to the Talking Heads original. I can appreciate the stuff in between, naturally, but it’s all a bit too aggro and Trey-centric for my taste (but just the right amount of [Trey-face](https://youtu.be/Q6cR7PEyzW4?t=590)). I’m *almost* inclined to be a contrarian and take the second set Piper over the jam that’s famous enough to get the definite article and the city name attached, just because it finds some room to breathe around the full-throttle peaks. 
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/27bdd8ac-f5f7-43f5-ad70-c5b80c2f317c_1587x958.png" alt="" width="1456" height="879" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/phishcrit-reacts-to-guitar-teacher/e1a10db395.webp" alt="" loading="lazy" width="1360" height="821" /></figure>
 
 I feel guilty about this opinion. And in an effort to change my mind, I finally clicked on a video that YouTube has been recommending me for about a year straight: Michael Palmisano’s [Guitar Teacher REACTS: Phish "Ghost" | LIVE Prague 98](https://youtu.be/jyLBzLeJD-k). The trend of “musical reaction” videos has always baffled me, and Phish seems to be a favorite subject of them, usually with a screenshot of a guy mugging like his pants just fell down at center court of an NBA game. But Palmisano seems legit, and he has 250x the subscribers I do, so whatever he has to say about Phish carries some cultural weight.
 
@@ -40,7 +41,7 @@ There’s plenty of this technique and musicology stuff throughout, and it all k
 
 And while he’s clearly got a very different way of listening to music than I do, we arrive at the same thing that’s special about Phish, particularly in 1998: restraint. Restraint is not the first word that comes to my mind when I listen to The Prague Ghost, but Palmisano gets delightfully fooled by several points in the jam’s build where Trey could go full guitar hero but doesn’t. “Restraint over long periods of time is a super important discipline,” he lectures to his YouTube students, and while he’s occasionally (perhaps artificially) gobsmacked by pretty routine Phish tension/release tricks, it did make me reconsider this jam as more cerebral than show-offy. 
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/3ce7c3ab-e1c8-4826-80dd-6829215721c1_828x300.jpeg" alt="" width="828" height="300" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/phishcrit-reacts-to-guitar-teacher/97bf09b632.webp" alt="" loading="lazy" width="828" height="300" /></figure>
 
 But it’s his last observation, 39:30 into the video, that gave me an a-ha moment. “The key takeaway is Mike,” Palmisano says, highlighting his circular playing and how it defines the space for the rest of the band to layer in and poke holes in the jam’s fabric. It’s much easier to hear in those first three minutes then it is in the hurricane of Trey’s solo, but Mike’s contributions are why The Prague Ghost isn’t simply a ‘95 Machine Gun Trey throwback. Go back and listen to just what he plays over the course of the song; it rarely strays dramatically from the Ghost bassline and progression, but he finds a thousand variations within those constraints, always subtly changing the tone of Trey’s fireworks show. 
 

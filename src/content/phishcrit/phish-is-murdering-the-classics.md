@@ -6,6 +6,7 @@ showDate: "1997-07-06"
 showLine: "7/6/97 – Desenzano, ITA – Spiaggia Di Rivoltella"
 city: "Desenzano, ITA"
 venue: "Spiaggia Di Rivoltella"
+tour: "Summer Europe 1997"
 setlist:
   - set: "SOUNDCHECK"
     text: "Samson Variation -> Olivia’s Pool, Beauty of My Dreams, Hell’s Bells, You Shook Me All Night Long, MMMBop, Another One Bites the Dust, And It Stoned Me, Only Shallow, The Banana Boat Song (aka Day-O)"
@@ -26,7 +27,7 @@ As mentioned [yesterday](/phishcrit/stage-whispers/), European tours have a way 
 
 For the second day in the row, the openness of the venue – in this case, a graffitied platform on a public beach on Lake Garda – meant that the soundcheck was essentially a free, early bonus set for anyone who got to Desenzano early. The footage shows there was no attempt to keep listeners at a distance; everyone’s just crowded around the lip of the stage (and behind it) like it’s the actual show. So after some actual tuning up, Phish diverts into silly covers, then holds a combination mic-stand limbo contest/live band karaoke party. In 40 days, they’ll draw 70,000 fans to the very northern tip of Maine, but today in northern Italy, they’ll play for 70 or so, and let them hop on stage and make requests.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/bb316191-e688-4c42-9de8-f9e37c871842_1538x876.png" alt="" width="1456" height="829" loading="lazy"><figcaption>Photo by Larry James.</figcaption></figure>
+<figure><img src="/phishcrit/images/phish-is-murdering-the-classics/6220cb127e.webp" alt="" loading="lazy" width="1360" height="775" /><figcaption>Photo by Larry James.</figcaption></figure>
 
 The format means that Phish didn’t pick all of the soundcheck’s covers themselves, though they certainly played an editorial role in approving whatever karaoke choices their fans selected. The unintentional result is a very diverse menu of songs that somehow ends up surveying the landscape of Phish’s sound in Summer 1997 and the years beyond. It’s a sort of Tarot card reading, with the randomness introduced by the audience choices.
 
@@ -40,7 +41,7 @@ The tolling of a distant church bell sets Phish down their jukebox path, though 
 
 I [started this tour out](/phishcrit/business-trip/) by observing Phish were all business, no silly stuff – no trampolines, no rock opera songs about lizard people, no drummer in a dress. But here’s a nice reminder that they’re still funny as hell. There are multiple lines that always make me laugh in this performance, “like an 11-year-old sex machine” chief among them. It’s also a good sign that they don’t take their new funk persona too seriously; the goal of “James Brown on his worst night” may still be a month away, but Fishman’s horrible James Brown impression (which sounds suspiciously like his Brian Johnson impression) conveys the message just as well.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4e6240f7-afe8-41c8-9092-4a3aca8b5216_450x350.jpeg" alt="" width="450" height="350" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/phish-is-murdering-the-classics/26423b3311.webp" alt="" loading="lazy" width="450" height="350" /></figure>
 
 ***Another One Bites The Dust/Another One Rides The Bus***
 
@@ -56,7 +57,7 @@ Here’s the dream moment for a certain type of Phish fan (e.g. me). An ambitiou
 
 Rumor has it the duo were gung-ho to do *Loveless* for Halloween 1998, but couldn’t convince Mike and Page. Alas. In the end, Trey will get the last laugh, as his increasing use of loop pedals running in and out of sync will give the rest of the decade’s jams a shoegaze feel, even if they’ll come in Down with Disease instead of “Soon.” But Trey’s indie cred has arguably never been higher than the afternoon of 7/6/97, when he’s wearing a Residents shirt, plays an MBV song, and then sings a couple lines of Stereolab’s “The Noise of Carpet.” What a hipster.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1077a275-cd39-4503-9f76-7bdaf2d193e4_716x420.jpeg" alt="" width="716" height="420" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/phish-is-murdering-the-classics/3febbfe80c.webp" alt="" loading="lazy" width="716" height="420" /></figure>
 
 ***The Banana Boat Song (aka Day-O)***
 

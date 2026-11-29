@@ -6,6 +6,7 @@ showDate: "1998-08-12"
 showLine: "8/12/98 – Vernon, NY – Vernon Downs"
 city: "Vernon, NY"
 venue: "Vernon Downs"
+tour: "Summer U.S. 1998"
 setlist:
   - set: "SET 1"
     text: "La Grange > Makisupa Policeman > Funky Bitch, Possum, Roggae, Character Zero, Ramble On -> Slave to the Traffic Light"
@@ -22,11 +23,11 @@ In 1998, Phish were a band that could sell out basically any venue they wanted i
 
 It’s not like Phish was in denial about this essential dorkiness, and most of this show near Fishman’s hometown of Syracuse is spent razzing the drummer over his high school days. Even his childhood claim to coolness – seeing Led Zeppelin as an 11-year-old – gets mocked away by Trey: “Fish tells us *all* the time,” he says. Witnessing Zeppelin is indeed cool; seeing them with, presumably, his parents, much less so. Given that one of my favorite descriptions of Phish’s sound is “desexualized Zeppelin,” it’s all too perfect that a prepubescent member of the band went to see them.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/3585923b-2fdd-44c5-9c14-4ae7c4ef7a1a_300x555.jpeg" alt="" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/freaks-and-geeks/26799277e8.webp" alt="" loading="lazy" width="300" height="555" /></figure>
 
 Beyond the banter, 8/12/98 finds Phish reenacting the rock n’ roll fantasies of that classic-rock obsessed pre-teen. The setlist is a hand-drawn notebook cover of famous band logos: ZZ Top, Zeppelin, The Stones, a little Clapton, a bit of Beatles. It’s a retreat to comfort food after the eclectic covers of the last two weeks, a regression they’ve earned after painstakingly documenting that their taste has broadened since they were pimply little twerps.
 
-<figure><a href="https://www.phantasytour.com/bands/phish/threads/4660448/8-12-1998-vernon-downs-ny-22-years-ago"><img src="https://substack-post-media.s3.amazonaws.com/public/images/0ba0032e-a7e5-40e1-86d6-e3910b3f5e2a_2048x1377.jpeg" alt="" width="1456" height="979" loading="lazy"></a><figcaption>Pic by prabmode on <a href="https://www.phantasytour.com/bands/phish/threads/4660448/8-12-1998-vernon-downs-ny-22-years-ago">Phantasy Tour</a></figcaption></figure>
+<figure><a href="https://www.phantasytour.com/bands/phish/threads/4660448/8-12-1998-vernon-downs-ny-22-years-ago"><img src="/phishcrit/images/freaks-and-geeks/32c01677f7.webp" alt="" loading="lazy" width="1360" height="914" /></a><figcaption>Pic by prabmode on <a href="https://www.phantasytour.com/bands/phish/threads/4660448/8-12-1998-vernon-downs-ny-22-years-ago">Phantasy Tour</a></figcaption></figure>
 
 The show is nostalgic in other ways too, with a bunch of material that dates back to the 80s and only one song (Roggae) from the current crop of heavy rotation originals. But the band still sounds mature and regal on the early stuff, like someone coming back to their high school reunion all glowed up. It’s particularly apparent in the half hour of Mike’s > Simple, a 1985 vintage and its 1994 offspring made into a determined hard-funk strut followed by a delicate, unhurried, four-way conversation. 
 
@@ -34,6 +35,6 @@ The night’s other highlight, Ramble On > Slave, sutures the two show threads o
 
 Because elsewhere in this show, Phish lets its dork flag fly. It’s a show with *two* different puns about Vernon Downs/burning down, a setlist where the “ballad” of the second set is Sleeping Monkey, a night that ends with the band fighting through laughter as they riff on the phrase “Who’s your daddy?” in the YEM vocal jam. The parade of covers reaches an appropriate terminus in the Talking Heads, perhaps the greatest dork-rock band of them all, another band that took hyper-masculine influences and alchemized them into music for weirdos, outcasts, and dweebs.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/57695091-a045-4379-ba1d-34776e15479b_541x200.jpeg" alt="" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/freaks-and-geeks/1180163770.webp" alt="" loading="lazy" width="541" height="200" /></figure>
 
 It’s all pretty adorable, and as unrepentant a display of Phish’s polymath influence and weirdness as 8/1/98. Over the last two summers, we’ve talked about how the final show before the festival can be extra edgy in ways both good and bad, processing their nerves through [a large cast of guests](/phishcrit/senior-moment/) or a [loose and jam-heavy](/phishcrit/sugar-high/) performance. The last show before Lemonwheel takes a third path, sinking into nostalgia and lovingly teasing their past selves before their present ones play the big gig.

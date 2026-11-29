@@ -6,6 +6,7 @@ showDate: "1997-02-16"
 showLine: "2/16/97 – Cologne, GER – Alter Wartesaal"
 city: "Cologne, GER"
 venue: "Alter Wartesaal"
+tour: "Winter Europe 1997"
 setlist:
   - set: "SET 1"
     text: "Beauty of My Dreams, Split Open and Melt, Bouncing Around the Room, Crosseyed and Painless > Guelah Papyrus, Ginseng Sullivan > Tweezer, Waste > Cavern > Chalk Dust Torture"
@@ -26,16 +27,16 @@ Tonight’s show, only the third of the year, is both the first of those SBDs an
 
 The video establishes that, as small as these shows sound on tape, they were even smaller than I imagined. The venue is supposedly 1,000 capacity, but it looks tinier than rooms where I’ve seen indie bands that notched one 7.3 on Pitchfork and disappeared forever. Phish are crammed into a tiny stage, with Trey and Mike standing almost shoulder to shoulder and threatening their neighbors with impalement by headstock. I think the crew had to assemble Page’s rig around him.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4cfd720f-ef70-4df0-88f7-c353398a11c6_1649x1199.png" alt="" width="1456" height="1059" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/westdeutscher-rundfunk/ee0291f783.webp" alt="" loading="lazy" width="1360" height="989" /></figure>
 
 My second impression is, hey, the boys are looking pretty snazzy! It seemed like Trey owned precisely two different shirts for the last three years of Phish: an XXXL black t-shirt and a fuzzy gold velour number. But here in Cologne is our first sighting of the Marvin the Martian shirt, a charter member of the Trey t-shirt canon. Meanwhile, Page’s button-down is looking a little less blousey, and Mike isn’t dressed like a human highlighter. But most shocking of all is Fishman, who for the first time in Phish history (apart from one night in a g-string) has traded his dress for the exotic choice of a shirt, and pants. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/67631784-337b-4c23-8f44-9b252d42d718_800x580.png" alt="" width="800" height="580" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/westdeutscher-rundfunk/42a6da3abe.webp" alt="" loading="lazy" width="800" height="580" /></figure>
 
 I never tire of taking cheap shots at Phish couture, but these glow-ups actually feel significant. For most of the 90s, the band dressed the same every night, almost in their own individual uniforms — Trey’s baggy busker, Page’s Gap wardrobe, and Mike’s neon were no less of a costume than Fish’s dress. Now they’re dressing somewhat more normally, no longer like 8-year-olds that chose their own clothes but more like…13-year-olds dressing up to walk around the mall. It’s a little bit of growing up, and a subtle bit of mold-breaking in a year notable for reinvention.
 
 Musically, the footage has less to offer. It’s the most 1996 show of 1997 so far, down to the setlist: lots of *Billy Breathes*, the shorter and poppier part of the catalog, brief jams in Tweezer and Simple. The video confirms that some of that precious stage real estate is still occupied by Trey’s mini-kit, which he turns to a handful of times after mostly ignoring it on the first two nights of the tour. And in front of a national television audience, Phish resists the urge to play Walfredo and Rock A William, denying German home viewers their rotational splendor.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fc1d19d4-de73-481a-a571-37757efb2c60_544x448.jpeg" alt="" width="544" height="448" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/westdeutscher-rundfunk/813c6a0294.webp" alt="" loading="lazy" width="544" height="448" /></figure>
 
 The one big risk in front of the camera crew is also the show’s highlight. Early in the first set, they dust off Crosseyed & Painless for its first performance sans Karl Perazzo, and it is Not Ready for Rockpalast — Fish stumbles over the lyrics, Trey rushes the backing vocals, and for the first couple minutes it feels somewhat insulting to a song that you can hear [its originators perform far superiorly on the very same TV show](https://youtu.be/Pf-fTv1pCgs?t=1613) 17 years prior. Then they hit the jam, Trey galivants traditionally for a while over the song’s polyrhythms, fusses with some pedals and, BAM, it’s another “holy shit, we’re in 1997” moment, a tornado of whistling guitar loops, a sound we’ve never heard before. Then, he breaks the spell by moving to his mini-kit. Whatever, it’s history, happening for one night before our eyes instead of just our ears.

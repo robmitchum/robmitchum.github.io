@@ -6,6 +6,15 @@ showDate: "1994-06-23"
 showLine: "6/23/94 – Pontiac, MI – Phoenix Plaza Amphitheater"
 city: "Pontiac, MI"
 venue: "Phoenix Plaza Amphitheater"
+setlistSource: "phish.net"
+tour: "Summer 1994"
+setlist:
+  - set: "SET 1"
+    text: "Buried Alive > Poor Heart > Split Open and Melt, NICU > Foam, Bouncing Around the Room, Down with Disease > Silent in the Morning > Punch You in the Eye > Julius"
+  - set: "SET 2"
+    text: "Frankenstein, David Bowie, The Mango Song > Axilla (Part II) > Uncle Pen, Tweezer > Lifeboy > Slave to the Traffic Light"
+  - set: "ENCORE"
+    text: "Sparkle > Tweezer Reprise"
 substackUrl: "https://phishcrit.substack.com/p/been-waiting-so-long-d4da1d5ef4d2"
 ---
 There’s no such thing as a discrete turning point. Evolutionary changes happen over long stretches of time, with subtle alterations accumulating until you look back and find yourself completely changed. In hindsight, you can squeeze the progression from point A to point B into a nice tidy, straightforward channel, but while the evolution is happening, it’s zigs, it’s zags, it’s inches forward and backwards slides.

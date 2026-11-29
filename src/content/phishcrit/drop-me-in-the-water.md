@@ -6,6 +6,7 @@ showDate: "1995-11-21"
 showLine: "11/21/95 – Winston-Salem, NC – Lawrence Joel Veterans Memorial Coliseum"
 city: "Winston-Salem, NC"
 venue: "Lawrence Joel Veterans Memorial Coliseum"
+tour: "Fall 1995"
 setlist:
   - set: "SET 1"
     text: "Fee > Chalk Dust Torture, Prince Caspian, Divided Sky, My Long Journey Home, I'm Blue, I'm Lonesome, Guyute, My Friend, My Friend -> Dog Faced Boy > Runaway Jim"
@@ -22,7 +23,7 @@ The Talking Heads loom large in Phish evolutionary history. One could make a cas
 
 The *Remain in Light* set came at the perfect time for Phish, a period when they were floundering a bit creatively having reached what felt like the summit of their career thus far. The Talking Heads’ most experimental record gave them the way out, a musical approach that realized the band’s desire for a more collective and textured sound. Those campaigns were already underway in 1995, represented in the noisier pedal jams of summer and the mini-kit of fall, so it creates an interesting thought experiment: if the band had tackled *Remain in Light* earlier, say on Halloween ‘95, would it have had the same impact?
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/696cedd3-984e-4979-992b-902d2dbfe344_620x279.jpeg" alt="" width="620" height="279" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/drop-me-in-the-water/b64c165226.webp" alt="" loading="lazy" width="620" height="279" /></figure>
 
 Tonight’s Talking Heads moment suggests: no. It’s definitely unfair to compare this seemingly spontaneous and incomplete rendition of “Take Me To The River” to the well-rehearsed and deliberate *Remain in Light* set. But even so, they present versions of Phish that are worlds apart despite only 11 months of calendar. For 83 seconds, 1995 Phish barrels through River with all the joyous bluster and lack of subtlety of the year, a fun passage in a torrid Bowie, but not exactly faithful to the source material.
 
@@ -34,7 +35,7 @@ Phish doesn’t need to do that; they’ve got an organ player right over there!
 
 Funnily enough, there’s an earlier Phish version that gets closer to the spirit of the Talking Heads’ cover, a [soundcheck from 4/9/93](http://thedailysoundcheck.com/2018/04/30/ep28/) that somehow seamlessly puts a jam on the song between two Stones tracks, “Miss You” and “Can’t You Hear Me Knocking.” Maybe it’s the relaxed soundcheck vibe, or Phish’s cleaner, more sparse early 90s sound, but it gets closer to the trebly nerves and laid-back tempo of the *More Songs About Buildings and Food* edition. The other “official” Take Me To The River comes after *Remain in Light* Halloween on [7/10/97](http://phish.in/1997-07-10), but also pushes too hard and fast...at least until they pump the brakes back to Ghost tempo and jam somewhere between the two songs for several more minutes. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/69c4d647-de86-4d7e-90ac-51d15fbeab9a_1441x756.jpeg" alt="" width="1441" height="756" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/drop-me-in-the-water/1bb19a3b81.webp" alt="" loading="lazy" width="1360" height="714" /></figure>
 
 That spooled-out improvisation does a great job demonstrating the lessons of *Remain In Light*: everyone in Phish is given the space to contribute to the overall tapestry, with the lead role swapping frequently, or even existing in quantum superposition somewhere between the four members. You can trace it back to the very first bars of the *Remain In Light* set where “Born Under Punches (The Heat Goes On)” gives Page’s organ, Trey’s rhythm, Mike’s bassline equal billing over the percussive backdrop of Fish and Karl Perazzo. 
 

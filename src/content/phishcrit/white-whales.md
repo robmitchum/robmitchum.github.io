@@ -6,6 +6,7 @@ showDate: "2000-07-11"
 showLine: "7/11/00 – Noblesville, IN – Deer Creek Music Center"
 city: "Noblesville, IN"
 venue: "Deer Creek Music Center"
+tour: "Summer U.S. 2000"
 setlist:
   - set: "SET 1"
     text: "Ya Mar, The Moma Dance, Uncle Pen, Drowned, Chalk Dust Torture Reprise > Chalk Dust Torture, Theme From the Bottom > Cavern"
@@ -22,7 +23,7 @@ There are many reasons why Phish occasionally goes cuckoo. Back in their road do
 
 But all these motivations can be traced back to a common source: the need to release a build-up of pressure, whether externally or internally generated…or both. Summer 2000 isn’t a particularly long tour – only 18 shows over 3-1/2 weeks – but with the *Farmhouse* promo and Japan preludes it’s been a long year already. So with only four dates left in summer (plus one more television recording), Phish were due for a night of lunacy.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/060f050c-d5b1-428a-9a37-019b81a63570_1600x1205.png" alt="" width="1456" height="1097" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/white-whales/4ba1c8fe38.webp" alt="" loading="lazy" width="1360" height="1024" /></figure>
 
 The middle of a three-show run and a Tuesday in the Indiana cornfields was the right place for it too, keeping the number of potentially confused casual observers low. But Phish takes their time getting started, deking the crowd with a very normie first quarter. Even Drowned is less of a surprise, reporting back for early-shift jam duty after the instant classic hard-rock Halloween pairing in [Holmdel](/phishcrit/heavy-apps/). This one harkens back to the Drowned before that, maneuvering after the initial firestorm into a jaunty jam that recalls the wee hours of Cypress. But instead of bringing back After Midnight, it lands in something even more unlikely.
 
@@ -34,13 +35,13 @@ Still, CDTR would only be a brief blip of goofiness in this show were it not for
 
 Zeppelin’s “Moby Dick” is something of a throwaway instrumental near the end of their second album, a gnarly blues riff that clears out after a minute for drummer John Bonham to solo for three. It was better known for its live performances, where Bonzo would stretch out his spotlight segment into the [double digits](https://youtu.be/IOb8otk7Y0U?si=yb-g2IOLIb1c-ODQ). That made the song – and Robert Plant’s iconic echo-y intro – classic rock shorthand for the drum solo, whether you consider it a cliche or a sacred ritual.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/4f223dcb-d131-4a8e-a5a7-c6dba05f290f_1495x1202.png" alt="" width="1456" height="1171" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/white-whales/5c90d87ac4.webp" alt="" loading="lazy" width="1360" height="1093" /></figure>
 
 Phish, in their postmodern way, is toying with this reference, paying tribute while simultaneously taking the piss. And they’re also trolling one of their own: Fishman, who adores John Bonham but abhors drum solos[^1]. So the joke, as it was in previous appearances in 1993 and [1997](/phishcrit/go-long/), is that they tee up the solo and Fish plays a really short, bad one; in the case of [The Roxy](https://www.youtube.com/watch?v=kCD0fkHOZS8), it’s even on the vacuum instead of the drums.
 
 But when you do the joke six times, does it turn into bullying? They all seem to be ganging up on poor Fish – Mike suggests the riff for the first time in Disease, even Page gets in on the fun, deadpanning “You guys like Moby Dick?” after the third round. At least they get to turn the tables on Trey while Fish, playing the role of “Russell Crowe,” is out front for Terrapin. The gag eventually overwhelms any other purpose for the set, as each song becomes a puzzle to figure out how to navigate the jam into “Moby Dick” and, sometimes, back out again.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/7f3d7801-6f61-4424-a41e-9824611ccc32_550x183.jpeg" alt="" width="550" height="183" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/white-whales/752c2c3dbf.webp" alt="" loading="lazy" width="550" height="183" /></figure>
 
 It is undeniably fun, especially when they tie it all back together with a Chalk Dust Torture Reprise Reprise in the encore. But with the shadow hanging over 2000, maybe somewhat retroactively, it’s got a mean streak too. Instead of the anything-goes delirium of other bonkers Phish shows, it keeps circling back to poke at the same ticklish spot, directed at a particular member. Maybe Fish took it in stride, maybe he was seething by the end like when they play HYHU a few too many rounds. Regardless, if the purpose of the occasional silly show is relieving pressure, this one doesn’t seem to quite clear the air.
 

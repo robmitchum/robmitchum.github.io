@@ -6,6 +6,7 @@ showDate: "2000-09-12"
 showLine: "9/12/00 – Mansfield, MA – Tweeter Center"
 city: "Mansfield, MA"
 venue: "Tweeter Center"
+tour: "Fall 2000"
 setlist:
   - set: "SET 1"
     text: "Wolfman's Brother, Scent of a Mule, My Soul, Ginseng Sullivan, First Tube > Divided Sky, Wilson"
@@ -22,7 +23,7 @@ By the time the fall tour started, it was all but confirmed that Phish was about
 
 In the summer, I called out the warning signs when I heard them, most notably when the band performed like they were [absolutely gassed](/phishcrit/quittin-time/). But Phish, even in this diminished state, rarely ever played an obvious clunker like that night in Raleigh. Instead, the fatigue, interpersonal conflict, and substance issues that were causing issues under the hood manifested in a much more subtle symptom: disconnection. The four-way hivemind that had powered the band through the last decade of stylistic evolution was starting to fray, not completely absent but also not as strong or consistent as it had been just a year or two prior.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/195a0804-9bd3-4f45-9f21-bab0c9ea2e81_900x667.jpeg" alt="" width="900" height="667" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/discord-and-rhyme/a1f3d989cf.webp" alt="" loading="lazy" width="900" height="667" /></figure>
 
 One tiny way you can hear this decay is when the band forms internal factions. Basically any group of people larger than two is going to occasionally fall prey to team dynamics, familiar to anyone who has played sports, worked in an office, or existed in a family. When things are going right, the team feels like it’s sharing a collective brain, moving the same direction with no friction at all. But when circumstances are less ideal, that cohesion is lost – people take sides, gang up, and generally waste energy on squabbling instead of progressing towards their goal.
 

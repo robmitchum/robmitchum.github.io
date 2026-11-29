@@ -6,13 +6,22 @@ showDate: "1994-12-29"
 showLine: "12/29/94 – Providence, RI – Providence Civic Center"
 city: "Providence, RI"
 venue: "Providence Civic Center"
+setlistSource: "phish.net"
+tour: "New Year’s Run 1994"
+setlist:
+  - set: "SET 1"
+    text: "Runaway Jim -> Foam, If I Could, Split Open and Melt, The Horse > Silent in the Morning, Uncle Pen, I Didn't Know, Possum"
+  - set: "SET 2"
+    text: "Guyute, Digital Delay Loop Jam -> David Bowie, Halley's Comet > The Lizards, Hold Your Head Up > Cracklin' Rosie > Hold Your Head Up, Good Times Bad Times"
+  - set: "ENCORE"
+    text: "My Long Journey Home, Sleeping Monkey"
 substackUrl: "https://phishcrit.substack.com/p/lassies-pedigree"
 ---
 Musically, the Providence Bowie is the punctuation mark on Phish’s long 1994. There are still two more shows to be played, and they’re big ones, but they’re significant for reasons that are largely peripheral to the music played on stage. December 30th and 31st are an epilogue, while this night’s centerpiece jam is the end of a year-long arc that truly launched way back in early May in north Texas. The Bomb Factory was the first step towards longform Phish jamming, but there was still work to be done to carve it into the shape we know today. This Bowie is the next big milestone.
 
 While it’s impressive, the Providence Bowie isn’t anomalous. The 12/29 version of the song was preceded by some equally ambitious versions in the fall, including a nearly 26-minute portrayal in Grand Rapids on 11/14 and my treasured Minneapolis Bowie from 11/26, which outlasts Providence by five minutes and change. But both of these jams are quintessentially Fall 1994 — they have moments of transcendent invention, and moments of tedious indecision, often in close proximity.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3fa85ab7-b06c-4cd7-aa2f-d92bd3c86619_1122x500.jpeg" alt="" width="1100" height="490" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/lassies-pedigree/091d204a99.webp" alt="" loading="lazy" width="1122" height="500" /></figure>
 
 What makes the 12/29 Bowie special is that it gives you all of the former with none of the latter, a 31-minute high-wire act of sustained improvisation that they had not achieved previously. And this version accomplishes that feat by stitching together the best parts of its hit-and-miss ancestors into a breathtaking half-hour that never spins its wheels. 
 
@@ -26,7 +35,7 @@ In Providence, to paraphrase the meme, they got them a jam that could do both. L
 
 But where this version does more than just recombine its ancestral DNA is at 25:25. There might be musical reasons why they can’t just go into Bowie’s natural conclusion here, given that they’ve changed the usual keys. But the ambient section that follows, and its subsequent dissolve into the Lassie/whistling/whispering nightmare, is a brilliant, counter-intuitive choice. It reminds me, structurally, of the tantric move near the end of the *A Live One* Hood, where everything points to a logical climax and then the band, collectively, pulls out the rug. It’s an emotional tension/release, worked into the broader structure of a marathon jam instead of between bars. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/206eab5e-5e1e-479d-af9a-46a06d372115_448x258.jpeg" alt="" width="448" height="258" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/lassies-pedigree/d78c0762e0.webp" alt="" loading="lazy" width="448" height="258" /></figure>
 
 It’s stupendously good. It’s also an act of psychological terrorism on Phish’s fans. My favorite story from the show is [Scott Bernstein’s](https://twitter.com/YEMblog/status/1207350094925832192), who says his neighbor was literally hiding underneath his seat by the end of the jam — a completely understandable response. That uplifting sunny patch in the middle just makes the ensuing horror even more mind-cracking; it’s the cruel, false assurance of safety before the killer comes back for the final reel. I don’t care what drug, or lack thereof, was in your system that night, the barely audible schizophrenic whispers followed by the band screaming “Do it NOW! Do it NOW NOW NOW!” could send the sanest fan into a psychotic break. 
 

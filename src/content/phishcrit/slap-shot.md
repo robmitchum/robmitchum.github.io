@@ -6,6 +6,7 @@ showDate: "1995-12-15"
 showLine: "12/15/95 – Philadelphia, PA – The Spectrum"
 city: "Philadelphia, PA"
 venue: "The Spectrum"
+tour: "Fall 1995"
 setlist:
   - set: "SET 1"
     text: "Chalk Dust Torture > Harry Hood > Wilson > Maze > Ha Ha Ha > Suspicious Minds > Hold Your Head Up > Cars Trucks Buses, Bouncing Around the Room, Free > Possum"
@@ -22,7 +23,7 @@ Of all the famous venues where Phish made their debut in 1995, you just know tha
 
 So this show roars out of the gate like no other on this tour, which is really saying something given the last month. Trey front-loads all the big anthems like he’s afraid the venue might pull the plug on them, playing Chalk Dust, an exceptionally early and yet still very solid Hood, Wilson, and Maze before the show is a half-hour old. His solos in CDT and Wilson sound he’s being electrocuted, and his segment in Maze sounds like engineers testing a jet engine — the dude is jazzed! So much so that they almost sheepishly play Ha Ha Ha after that blistering opening run.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6ff4aa9f-f0b4-404a-8a5c-b8bddd1e1ace_450x306.jpeg" alt="" width="450" height="306" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/slap-shot/81d8455fdf.webp" alt="" loading="lazy" width="450" height="306" /></figure>
 
 Yet the entire show pivots on the laughing song. From there, they call Fish to the front for his Elvis act (again, are they worried they’re going to get the hook, vaudeville-style?) and ease off the gas, apart from a Possum that deploys practically every secret language cue in its intro. The second set opens with the missing Tweeprise from Binghamton and just gets weirder from there, culminating inside of Bathtub Gin in the tour’s second rotation jam and the sole appearance of Fishman’s seemingly impromptu piano ballad Mallory. By the time they get to a 2001 > Bowie and a rerun of the killer GTBT -> Tweeprise move from 10/21, they’ve probably lost more than a few curious onlookers to the Flyers bars outside. 
 
@@ -30,7 +31,7 @@ It’s Phish in a nutshell. Last night, they played a top-to-bottom perfectly-pa
 
 I was a bit critical of the approach in Hampton, but for the rerun I’m almost impressed at how perverse and confrontational this night’s second set is. All the way [back on 9/30](/phishcrit/the-portuguese-opening/) I talked about how the tour’s chess match was a good metaphor for the bait-and-switch Phish has always played with their audience, and even here, in one of their most revered months, the game remains afoot. It’s further evidence that even at the apex of their initial musical development, they’re constantly looking for the next move. It’s just that...tonight ain’t it.
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/173f7640-7b66-4fa0-b9da-ed9864d33737_448x183.jpeg" alt="" width="448" height="183" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/slap-shot/9e04ec276f.webp" alt="" loading="lazy" width="448" height="183" /></figure>
 
 I mean, this Rotation Jam...it makes Hampton’s Rotation Jam sound like “Clair de lune.” It’s a little bit shorter than the previous attempt (unless you count Mallory), but it’s far less cohesive, if the word even applies here — it basically sounds like each member of the band taking a turn on an unfamiliar instrument, be it Page’s poor keyboards or one of the Acoustic Army guitars, until Fishman does a vacuum solo and ends up at the piano for his solo tune. There’s really only a couple minutes of everyone rotated and playing what sounds like a School of Rock attempt at “Us and Them.” Overall, it’s hard to tell what’s happening on stage, and there’s certainly plenty of cheering, but on tape it’s not a novelty, it’s just boring. 
 

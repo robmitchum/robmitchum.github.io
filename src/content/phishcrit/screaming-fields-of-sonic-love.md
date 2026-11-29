@@ -6,13 +6,22 @@ showDate: "1994-11-17"
 showLine: "11/17/94 – Dayton, OH – Hara Arena"
 city: "Dayton, OH"
 venue: "Hara Arena"
+setlistSource: "phish.net"
+tour: "Fall 1994"
+setlist:
+  - set: "SET 1"
+    text: "Helter Skelter, Scent of a Mule, Maze, Bouncing Around the Room, Wilson > Divided Sky, Dog Faced Boy, Colonel Forbin's Ascent > Fly Famous Mockingbird -> The Vibration of Life -> Fly Famous Mockingbird > Down with Disease"
+  - set: "SET 2"
+    text: "Also Sprach Zarathustra > David Bowie, Sleeping Monkey > Sparkle > You Enjoy Myself -> Hold Your Head Up -> Love You > Hold Your Head Up > Slave to the Traffic Light, Golgi Apparatus"
+  - set: "ENCORE"
+    text: "I'm Blue, I'm Lonesome, Nellie Kane, My Long Journey Home, To France -> Fixin' to Die"
 substackUrl: "https://phishcrit.substack.com/p/screaming-fields-of-sonic-love"
 ---
 If any bookkeepers were taking odds on which songs from The White Album set would reappear after Halloween, the easy odds-on favorite would have been While My Guitar Gently Weeps, probably paying out about 5 cents per dollar wagered. With its heavy piano and ample room for guitar heroics, it fit Phish too perfectly to be a one-off performance, and sure enough it got its second play precisely one show later, on its way to 34 appearances total. But the second song to return from Halloween 1994 would’ve been a much longer shot on the board, and a far more unorthodox match for Phish’s traditional strengths.
 
 Helter Skelter is the heaviest song in the Beatles catalog, for reasons both musical and otherwise. Paul’s competitive answer to reading a Pete Townshend quote about creating the “loudest, rawest, dirtiest song,” it was recorded by the band in a famously punishing session; “I got blisters on me fingers” and all that. Beatles lore also speaks of a slower version from an earlier session that runs over 27 minutes — the kind of endurance test 1994 Phish could definitely get behind. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6dbf2efe-deee-44ae-aec4-70ae5033827f_640x480.jpeg" alt="" width="640" height="480" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/screaming-fields-of-sonic-love/80aad37449.webp" alt="" loading="lazy" width="640" height="480" /></figure>
 
 While Phish’s Halloween version stuck to the runtime of the White Album version, it was one of the few songs they rearranged instead of mimicked. It’s subtle, but the band chose to push the song even further into dissonance, hammering away at just one chord for the verses and singing the backing vocals with intentionally out-of-tune lunacy. It makes an already deranged song tightly associated with a series of famous, grisly murders that much more disturbing, perfectly appropriate for a Halloween performance. 
 
@@ -26,7 +35,7 @@ It’s not totally outlandish though; it’s a very short walk from MBV to Sonic
 
 Oh, and it’s worth mentioning that Sonic Youth also once attempted, possibly as a joke, to cover...The White Album, an aborted process that instead produced their masterpiece *Daydream Nation* and the deeply strange samples-and-Madonna-covers experiment *The Whitey Album*. If they had gotten around to Helter Skelter, a Sonic Youth version of the song would probably sound something like what Phish worked up, though likely even more extreme. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1d2aa13b-e780-4c98-bfca-84a391579395_1067x600.jpeg" alt="" width="1067" height="600" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/screaming-fields-of-sonic-love/09831e4b8a.webp" alt="" loading="lazy" width="1067" height="600" /></figure>
 
 Because Phish were never going to be confrontational enough to fully commit to Sonic Youth-like levels of dissonance. To wit, this nightmarish reprise of Helter Skelter ends with a barbershop arrangement of Ringo’s complaint, followed up by the very not-scary Scent of a Mule, and a subsequent second blast of Noise Phish in Maze is chased with Bouncin’. But brief seasonings of noise continue to crop up throughout the show; it’s there in the Vibration of Life narration between Forbin’s and Mockingbird, in the Doppler effect megaphone siren intro to 2001, and all over the Bowie, which doesn’t go as mental as the previous version in Grand Rapids, but still torments the crowd with dissonant tension for several minutes.
 

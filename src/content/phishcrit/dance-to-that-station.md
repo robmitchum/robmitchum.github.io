@@ -6,6 +6,7 @@ showDate: "1999-07-12"
 showLine: "7/12/99 – Mansfield, MA – Tweeter Center"
 city: "Mansfield, MA"
 venue: "Tweeter Center"
+tour: "Summer U.S. 1999"
 setlist:
   - set: "SET 1"
     text: "Foreplay/Long Time > Down with Disease, Back on the Train, What's the Use?, Split Open and Melt, Water in the Sky > Character Zero"
@@ -22,7 +23,7 @@ Tonight’s show feels like a callback to the jukebox summer of 1998, with the b
 
 If you add in the soundcheck, Phish was clearly in a local FM radio mood. They [apparently](https://phish.net/setlists/phish-july-12-1999-tweeter-center-mansfield-ma-usa.html) worked through hits by The Cars, J. Geils Band, and Aerosmith before settling on the band so Boston that they bear the city’s name. Perhaps they could have used that time to finesse their ultimate choice – it kills me that Trey has the wrong tone on for that first “Long Time” breakdown – but the only things missing from their comprehensive musicological survey of Massachusetts were House of Pain, “Dirty Water,” and “Sweet Caroline.” 
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/92940a08-19c8-414b-8f6d-59d3db3a700e_640x480.jpeg" alt="" width="640" height="480" loading="lazy"><figcaption>Photo by Dave Goldstein. Hookahville! Now that takes me back.</figcaption></figure>
+<figure><img src="/phishcrit/images/dance-to-that-station/77a723df7a.webp" alt="" loading="lazy" width="640" height="480" /><figcaption>Photo by Dave Goldstein. Hookahville! Now that takes me back.</figcaption></figure>
 
 As the first new cover of the year, Boston in Boston sets a comfort food trend for the rest of the summer. Tomorrow, they’ll play Skynyrd, and Springsteen, Zeppelin, Deep Purple, Ted Nugent, and Joni Mitchell/CSNY are all right around the corner before July ends. With the exception of Pavement – and boy, get ready to hear a lot more about that surprise – these choices are safe as can be, whether played straight, tongue-in-cheek or mercifully aborted after a verse and a chorus. 
 
@@ -32,7 +33,7 @@ By contrast, the Summer ‘99 covers stand out for how disconnected they feel fr
 
 Instead, this summer’s Time-Life classics tracklist feels a bit like the sugar coating helping the band’s more experimental developments go down smoother. Phish aren’t exactly coming out and playing *Metal Machine Music* every night, but they have put a couple *Siket Disc* abstractions into heavy rotation (four What’s The Use?s in six shows!). The jamming style, as we have discussed over the past week, is trending towards slow and subtle, a potentially alienating move when used in large quantities in front of large crowds. So balancing those confrontational moments out with a dumb, catchy song everyone knows from the radio is smart policy. 
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/e095ef21-02d1-4d09-9407-cb81dab34c24_525x187.jpeg" alt="" width="525" height="187" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/dance-to-that-station/1488ce3dd8.webp" alt="" loading="lazy" width="525" height="187" /></figure>
 
 The covers also contribute to an emerging characteristic of Summer 1999 – the polarization within shows between loud rockers and quiet textures. Foreplay/Long Time joins tonight’s Disease, Zero, and Rock & Roll in the former group, while Water in the Sky gets an elongated and pretty jam and Makisupa lets them apply the ‘99 sonics to some slow, spacious dub. There’s always been a wide dynamic range in a Phish show, but now all the interesting stuff is happening at the extremes, without much business in the middle. Songs that fall in between come out unsatisfying: tonight’s Disease finds a frisky second wind once Trey tires himself out, but Melt, Twist, and Bowie spend a lot of time doing very little.
 

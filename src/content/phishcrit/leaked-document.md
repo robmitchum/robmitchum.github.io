@@ -6,6 +6,7 @@ showDate: "1998-08-08"
 showLine: "8/8/98 – Columbia, MD – Merriweather Post Pavilion"
 city: "Columbia, MD"
 venue: "Merriweather Post Pavilion"
+tour: "Summer U.S. 1998"
 setlist:
   - set: "SET 1"
     text: "The Wedge, NICU, Sneakin' Sally Through the Alley -> Guyute, Fikus, Farmhouse, Possum > Sweet Jane"
@@ -22,13 +23,13 @@ A significant contributor to the reputation of Summer ‘98 might just be the si
 
 8/8/98 is a particularly interesting one, as it’s basically the last “regular” show of the pre-LivePhish era to hit the tape-trading circuit in SBD. There are a [bunch of others](https://phish.in/tags/sbd) still to come from Fall 1998 through 2000, but these are largely ripped from radio or TV broadcasts, promotional shows, or Japanese festival appearances. Unless I’m missing some back story, Merriweather wasn’t simulcast anywhere, it just leaked out, which usually meant *something* in the years since Paul stopped letting tapers patch in.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/1938b077-0487-43fb-84f9-0ef048ddb846_1930x1425.jpeg" alt="" width="1456" height="1075" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/leaked-document/d9ba22bf08.webp" alt="" loading="lazy" width="1360" height="1004" /></figure>
 
 But with 25 years of perspective, it’s hard to see what that special feature was, exactly. It is definitely a better show than the previous night in Walnut Creek, with some unique setlist choices and a couple unpredictable jams. It also has two very fun cover debuts, but neither are anywhere near as momentous as the next night’s stunner. It’s a very short show, one that fit tidily onto two CD-Rs back in the day. But unless Phish had cut an under-the-table deal with a CD burner company, Ad-Rock requested a copy from Dionysian Productions, or the band wanted to seed a very early clue about the Halloween album[^1], it’s a weird show to fall off the truck.
 
 It may be as simple as 8/8 just being a good median representative of the tour as a whole. It’s not the worst show or the best show, and the setlist is a Goldilocks mix of old stuff, new stuff, covers, and bustouts. It’s got one of the summer’s best jam vehicles in 2001 – even if it’s far from the strongest version they’d play all year – and it captures a couple songs just growing into their jam potential in Sally and Piper. It’s got a few oldies, such as Hood and Possum, [played extremely well](/phishcrit/gorges-and-peaks/), and a couple rarities in Tela and Fikus. And there’s all those wildly unexpected covers: a VU classic that Phish was born to play in summer sheds, the Beastie Boys’ rock crossover enabling some LOUD Mike distorted bass, and Bob Weaver’s wobbly second attempt at Sexual Healing.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/0b57ad91-bdbb-4161-81e8-e9c5750349f7_650x224.jpeg" alt="" width="650" height="224" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/leaked-document/59844b7706.webp" alt="" loading="lazy" width="650" height="224" /></figure>
 
 The Merriweather show also accurately portrays the laid-back and feel-good sound of Summer 1998. There’s the restrained post-funk of Sally and 2001, with the SBD bringing out textures that might be lost on an AUD. The Piper jam, the first to break out since Europe after a series of album-version performances, travels further afield, with a blazing peak followed by an anxious groove and a short, teasing return to 2001-style loopage before Fish and Trey switch places to make Marvin Gaye twirl in his grave. It’s the kind of jam that would sound less impressive without a higher level of fidelity to help appreciate it. But it’s still not quite the revelation of 1999 and 2000 soundboards, when the band’s dense sound was truly best suited for headphones listening.
 

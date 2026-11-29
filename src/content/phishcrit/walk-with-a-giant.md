@@ -15,7 +15,7 @@ There’s a famous televised live performance in the 90s where Neil Young shows 
 
 That performance was [September 2nd, 1993 at the MTV Video Music Awards](https://www.youtube.com/watch?v=pWRwD886m90); the band was Pearl Jam, the song was “Rockin’ in the Free World.” Young Phishcrit was tuned in to see all his favorite alternative rock bands of the day, with Pearl Jam ranking high among them. When Neil Young appeared and Eddie Vedder presumptively proclaimed “you know this guy,” I was only vaguely familiar with him as a singer with a couple soft-country songs on the classic rock station, possibly even conflating him with his fellow Neil, Diamond. But by the end of those 7 minutes, I was over Pearl Jam and grunge and fully invested in the deep songbook of Neil Young. 
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/861c1d61-c765-4388-88e3-68e39bd5235f_1792x1212.png" alt="" width="1456" height="985" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/walk-with-a-giant/260e0a960e.webp" alt="" loading="lazy" width="1360" height="920" /></figure>
 
 Fast forward five years, and, to quote a much earlier case of Young invading a band and taking it over: deja vu. Now I’m in college, watching Country Music Television for the first and only time in my life to see my new favorite band take the stage as the unlikely final act on the all-star Farm Aid bill[^1]. I now know very well who Neil Young is, as he’s assumed his permanent place as my favorite solo artist of all time, so I get pretty damn excited when I see him stroll on stage and pick up a backup Languedoc (!) in the middle of a Runaway Jim jam.
 
@@ -29,13 +29,13 @@ Though he’s a serial collaborator with a long trail of backing bands, Young ha
 
 However, with Phish, the effect is bidirectional. Neil choosing one of his heaviest cuts signifies a certain level of trust in what Phish can do as his backing band, but it still only requires a simple two-chord vamp. Crazy Horse delivers the song with more crunch than creativity; their job – and they do it incredibly well – is to provide the bedrock platform upon which Neil can unleash acidic guitar geysers. 
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/38926b2c-fab0-46e7-990f-a9a797c029f7_1648x1233.png" alt="" width="1456" height="1089" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/walk-with-a-giant/4461971f42.webp" alt="" loading="lazy" width="1360" height="1018" /></figure>
 
 Crazy Horse is just about the best at what they do, and what they do…ain’t what Phish does. First, there’s Trey, who offers – dare I say it – the most constructive guitar partnership Neil had experienced since the days of Danny Whitten, who is practically Neil’s co-frontman on *Everybody Knows This is Nowhere*. Frank Sampedro, Whitten’s successor in Crazy Horse, is a rhythm guitar metronome; Stephen Stills, Young’s eternal foil, is always ready for a guitar solo battle. But Trey gives you equal measures of both, and more importantly, the instinct and wisdom to flip between the two modes at just the right time – a talent this jam exemplifies. 
 
 But playing off another guitarist, no matter how skilled, is still familiar territory for Neil, and that’s where Down By the River goes at first, chasing the first chorus with a high volume salvo of dueling solos. Then Phish welcomes Neil into the fold, instead of the expected vice versa, starting a four-way conversation that invites him in as a fifth voice. First, there’s Fish dropping down the intensity at 3:30 by switching to wood blocks, placing the song back in its moody fever-dream origins instead of reflexive amphitheater pyrotechnics. Neil responds with a characteristically slow and understated riff, saying more in a repeated 8-note phrase than most guitarists can articulate in an entire night of solos.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/0bec3402-1cf6-4be2-954d-98e89229e913_665x392.jpeg" alt="" width="665" height="392" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/walk-with-a-giant/60993d9959.webp" alt="" loading="lazy" width="665" height="392" /></figure>
 
 It’s a test, and by the time Neil has played the melody four times through, Phish has reshaped itself around this new base, listening deeply and offering thoughtful complement as he escalates and iterates (he edits it down to a mere five notes by the end) and loses his hat. After the second round of vocals, there’s no more small talk necessary and they can dive straight into the deep end. Neil starts to play a rapid shuffling point/counterpoint with Trey, the kind of telepathic volley he used to have with Whitten. Who’s playing lead? Who’s playing rhythm? Who cares? What’s important is that Neil is not the undisputed bandleader, and Phish are not playing with deferential awe, but nudging him from all sides into promising new directions. 
 
@@ -43,7 +43,7 @@ Over this stretch, Trey is still very much being his 1998 self, playing a long e
 
 It’s transcendent enough to lend some credibility to the rumor that Neil asked them to be his backing band on a future tour – a story I’ve never seen officially confirmed, but one I often like to daydream about. The logistics don’t line up, with Phish having a new album to promote and Neil about to enter another acoustic phase with a year of performing alone and recording *Silver & Gold*. But this isn’t just a momentous Phish jam, it’s also one of the best things Neil played in the 90s…and he had a hell of a 90s. It’s noisy, weird and nuanced, playing to Neil’s strengths and also pushing him out of his comfort zone; for a guy who has never liked to stand still musically, it would’ve been a welcome mid-career challenge.
 
-<figure><img src="https://substack-post-media.s3.amazonaws.com/public/images/0666c44d-064e-4f49-bdc0-86df3f804c52_1805x1229.png" alt="" width="1456" height="991" loading="lazy"></figure>
+<figure><img src="/phishcrit/images/walk-with-a-giant/521e7f262a.webp" alt="" loading="lazy" width="1360" height="926" /></figure>
 
 The subsequent songs with Willie Nelson are a bit of an anticlimax and much more typical of a guest appearance: polite and awkward. They also explain why Phish got the “headliner” slot over more esteemed artists on the bill – they were the best candidates to play house band for the grand finale. They’re joined on organ by Paul Schaffer, who is attracted to superjams like a moth to a flame, and an awkward family of Native Americans.
 

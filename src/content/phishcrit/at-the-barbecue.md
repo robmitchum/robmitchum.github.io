@@ -20,7 +20,7 @@ As Phish got bigger, the “sneak preview” show grew more exclusive. 1994’s 
 
 The rising privacy of these shows paralleled their importance in fans’ minds, as the semi-secret shows became decoding keys for the years they prologued. There were, of course, the song debuts: the first chance to hear most of *Hoist* live, the bumper crop of new oddities in Lowell, the brief glimpses of The Bearsville Blob at Joyous Lake. But there was also plenty of foreshadowing in these special nights: the slick, horn-supplemented sound of early 1994, the confrontational attitude of 1995, the streamlined rock-and-roll of 1996. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/946dc9ef-4a6c-4fb4-bd28-575cc9ee8232_500x300.jpeg" alt="" width="500" height="300" loading="lazy"><figcaption>Not Brad and Pete’s house, but Charlotte, VT nonetheless. Looks nice!</figcaption></figure>
+<figure><img src="/phishcrit/images/at-the-barbecue/e0c305c140.webp" alt="" loading="lazy" width="500" height="300" /><figcaption>Not Brad and Pete’s house, but Charlotte, VT nonetheless. Looks nice!</figcaption></figure>
 
 “Bradstock” is the paragon of this show type, not a mere teaser trailer but a warning shot across the bow of the Phish fanbase. Likely because of the casual, invite-only environment, the band offers no olive branches in the form of old songs. The setlist consists of 15 new originals and 3 new covers, with many of the first group performed twice. Such an overwhelming new song dump had never happened before, and wouldn’t again until the rejiggered Halloween tradition in 3.0 — and even those debut-a-thons would be sandwiched between two traditional sets.
 
@@ -28,7 +28,7 @@ When the Bradstock tapes mysteriously circulated in early summer as the band cri
 
 It’s tough to hear with today’s ears, since this set contains several songs that would rapidly join the Phish canon. But these songs, at the time, were not your mother’s Phish. Besides Samson Variation — a throwback/tribute to Trey’s tutor Ernie Stiles — and the paint-by-numbers blues-rock of Dog Stole Things, it’s hard to imagine the Phish of 1993 or 1995 or even six months ago performing this material. Half the songs are dark, severe, and simple (if deceptively so), built around a single repeated chord progression or culminating in angry repetition instead of release. In contrast to the musical directness, almost every track contains ornate vocal arrangements, with all four members singing interlocking parts. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c9e47e73-3b84-4c33-93e2-8e079c4d608c_400x300.jpeg" alt="" width="400" height="300" loading="lazy"><figcaption>The other thing Charlotte is known for.</figcaption></figure>
+<figure><img src="/phishcrit/images/at-the-barbecue/2dc1c9f70d.webp" alt="" loading="lazy" width="400" height="300" /><figcaption>The other thing Charlotte is known for.</figcaption></figure>
 
 The combination, even if all of these songs were written by one band member and their auxiliary lyricist, finally unlocks the egalitarianism the band has pursued since Trey added his percussion kit two years earlier. If, as Trey will say on camera later in the year, nobody comes to see Phish hit the changes, then you might as well strip back those changes to the bare minimum, shifting the focus from complicated melodic figures to groove and cohesion. There’s no lead instrument, and even the lead vocalist is doubled or chased by responders or an ever-present backing chorus. 
 
@@ -36,7 +36,7 @@ In another prophetic note, the crowd of insiders gets a little feisty the second
 
 The backyard setup contributes to that disorientation. Their stage gear was already on its way to Europe, so the stripped-down sound mixes with the raw material to make it all sound very demo-ish. Even in full-band arrangements, the new songs haven’t progressed much from the *actual* demos heard on *Trampled by Lambs and Pecked By The Dove*, Trey and Tom’s Guided By Voices cosplay “get in and get out” home recordings. Many of the songs sound unfinished at first blush, with Saw It Again, Vultures, Twist, and Piper all ending in a locked-groove repetition. 
 
-<figure><img src="https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/dac7878c-e048-4380-8f8a-9164be0440cd_1024x683.jpeg" alt="" width="1024" height="683" loading="lazy"><figcaption>Mountain View Farm, the site of Trey and Tom’s Spring 1997 songwriting sessions.</figcaption></figure>
+<figure><img src="/phishcrit/images/at-the-barbecue/188dd5e977.webp" alt="" loading="lazy" width="1024" height="683" /><figcaption>Mountain View Farm, the site of Trey and Tom’s Spring 1997 songwriting sessions.</figcaption></figure>
 
 It wouldn’t become apparent until later that the work-in-progressness was the point. Previous song drops only happened after the debuted material had been well fussed over, if not in the studio then in the rehearsal room or soundcheck. This batch of songs had only been written a month or two earlier, and while they’re not sloppy at Bradstock, the band is definitely kicking them out of the nest earlier than usual. As a result, some aren’t long for this world: Samson Variation, I Don’t Care, and Waking Up, RIP, we hardly knew ye. 
 
