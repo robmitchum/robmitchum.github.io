@@ -26,7 +26,9 @@ function frontSets(src) {
 
 async function relisten(date) {
   for (let i = 0; i < 3; i++) {
-    const res = await fetch(`https://api.relisten.net/api/v2/artists/phish/shows/${date}`);
+    const res = await fetch(`https://api.relisten.net/api/v2/artists/phish/shows/${date}`, {
+      headers: { 'User-Agent': 'robmitchum.com PhishCrit archive (setlist check; https://robmitchum.com/phishcrit/)', Accept: 'application/json' },
+    });
     if (res.status === 404) return null;
     if (res.status === 429 || res.status >= 500) { await sleep(2000 * (i + 1)); continue; }
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -50,7 +52,11 @@ for (const f of fs.readdirSync(DIR).filter((x) => x.endsWith('.md')).sort()) {
   const sets = frontSets(src);
   if (!date || !sets.length) { skipped.push(`${slug} (no show date or setlist)`); continue; }
   let tracks;
-  try { tracks = await relisten(date); } catch (e) { none.push(`${slug} (${date}): ${e.message}`); continue; }
+  try { tracks = await relisten(date); } catch (e) {
+    none.push(`${slug} (${date}): ${e.message}`);
+    if (none.length >= 5 && !perfect.length && !partial.length) { none.push('(stopped: Relisten refused the first requests)'); break; }
+    continue;
+  }
   await sleep(200);
   const n = sets.flat().length;
   total += n;
