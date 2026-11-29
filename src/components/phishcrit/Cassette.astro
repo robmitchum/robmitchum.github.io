@@ -149,7 +149,8 @@ const spokes = [0, 60, 120, 180, 240, 300];
   const roman = (label: string) => { const n = label.match(/^Set (\d)$/)?.[1]; return n ? `Set ${ROMAN[+n]}` : label; };
 
   // Relisten's API: one show → sources → sets → tracks with mp3_url + duration (seconds).
-  async function loadTracks(date: string): Promise<Track[]> {
+  // If Relisten doesn't answer, phish.in (same recordings) is asked instead.
+  async function relistenTracks(date: string): Promise<Track[]> {
     const res = await fetch(`https://api.relisten.net/api/v2/artists/phish/shows/${date}`);
     if (!res.ok) throw new Error(`Relisten ${res.status}`);
     const show = await res.json();
@@ -163,6 +164,24 @@ const spokes = [0, 60, 120, 180, 240, 300];
     if (!out.length) throw new Error('no tracks');
     return out;
   }
+  async function phishinTracks(date: string): Promise<Track[]> {
+    const res = await fetch(`https://phish.in/api/v2/shows/${date}`);
+    if (!res.ok) throw new Error(`phish.in ${res.status}`);
+    const show = await res.json();
+    const order: string[] = [];
+    const out: Track[] = [];
+    for (const t of (show.tracks ?? []) as any[]) {
+      const url = t.mp3_url ?? t.mp3;
+      if (!url) continue;
+      const name = t.set_name ?? t.set ?? '';
+      if (!order.includes(name)) order.push(name);
+      const ms = Number(t.duration) || 0;
+      out.push({ title: t.title, set: setName(name, order.indexOf(name)), setIndex: order.indexOf(name), url, dur: ms > 20000 ? ms / 1000 : ms });
+    }
+    if (!out.length) throw new Error('no tracks');
+    return out;
+  }
+  const loadTracks = (date: string) => relistenTracks(date).catch(() => phishinTracks(date));
 
   for (const root of document.querySelectorAll<HTMLElement>('[data-cassette]')) {
     const mini = root.nextElementSibling as HTMLElement;
@@ -269,7 +288,7 @@ const spokes = [0, 60, 120, 180, 240, 300];
         paintTrack();
       })
       .catch(() => {
-        one('[data-status]').textContent = 'The player couldn’t reach Relisten. Use the link above to listen there.';
+        one('[data-status]').textContent = 'The player couldn’t load this show. Use the link above to listen on Relisten.';
       });
   }
 </script>

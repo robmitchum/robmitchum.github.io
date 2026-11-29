@@ -59,7 +59,7 @@ export function matchSongs(sets, tracks) {
   const setIdx = [...bySet.keys()].sort((a, b) => a - b);
   const sameShape = setIdx.length === sets.length;
   let globalNext = 0;
-  return sets.map((songs, si) => {
+  const result = sets.map((songs, si) => {
     const pool = sameShape ? bySet.get(setIdx[si]) : tracks.map((_t, i) => i).filter((i) => i >= globalNext);
     let p = 0;
     return songs.map((song) => {
@@ -70,4 +70,16 @@ export function matchSongs(sets, tracks) {
       return -1;
     });
   });
+  // Sandwiches: "Hold Your Head Up > Bike > Hold Your Head Up" is often one or two tracks,
+  // with Bike inside. A song left unmatched between two matched songs that sit on the same
+  // or consecutive tracks plays the track it's inside.
+  for (const row of result) {
+    row.forEach((ti, k) => {
+      if (ti >= 0) return;
+      let p = k - 1; while (p >= 0 && row[p] < 0) p--;
+      let n = k + 1; while (n < row.length && row[n] < 0) n++;
+      if (p >= 0 && n < row.length && row[n] - row[p] <= 1 && row[n] >= row[p]) row[k] = row[p];
+    });
+  }
+  return result;
 }
