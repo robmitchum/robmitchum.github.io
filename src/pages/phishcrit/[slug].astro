@@ -21,9 +21,10 @@ const html = post.rendered?.html && !post.rendered.metadata?.imagePaths?.length 
 const p = post.data;
 const { artist, line } = showInfo(p);
 const relisten = relistenUrl(p);
-// The margin is 150px: long tour tags ("New Year's Run '98", "Side Projects") get smaller handwriting
-// instead of wrapping.
-const tagSize = (t: string) => (t.length > 14 ? 17 : t.length > 10 ? 19 : 24);
+// The margin is at least 150px and widens for long tour tags ("Summer Europe '97",
+// "New Year's Run '98"), which also get slightly smaller handwriting; a fixed gap keeps
+// them off the headline.
+const tagSize = (t: string) => (t.length > 14 ? 20 : t.length > 10 ? 22 : 24);
 ---
 <PhishCritLayout title={p.title} description={p.summary ?? p.subtitle ?? line} dateline={longDate(p.published)}>
   <article>
@@ -54,7 +55,7 @@ const tagSize = (t: string) => (t.length > 14 ? 17 : t.length > 10 ? 19 : 24);
 
 <style>
   .sheet { max-width: 980px; margin: 8px auto 0; transform: rotate(-0.4deg); }
-  .rows { position: relative; display: grid; grid-template-columns: 150px minmax(0, 1fr); padding: 80px 56px 0; }
+  .rows { position: relative; display: grid; grid-template-columns: minmax(150px, max-content) minmax(0, 1fr); column-gap: 28px; padding: 80px 56px 0; }
   .gut-tour { align-self: baseline; }
   .head-tag { padding: 12px 10px 0 2px; line-height: 30px; font-size: 24px; white-space: nowrap; }
   h1 { margin: 0; align-self: baseline; font-family: var(--pc-hand); font-weight: 400; font-variant-caps: small-caps; font-size: clamp(40px, 5vw, 64px); line-height: 80px; letter-spacing: 0.01em; }
