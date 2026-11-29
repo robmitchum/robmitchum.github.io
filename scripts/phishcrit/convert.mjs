@@ -340,7 +340,7 @@ for (const row of posts) {
     tour: (OVR.sideProjects?.length && SIDE.test(row.subtitle)) ? 'Side Projects' : undefined, // else filled by enrich.mjs (phish.net)
     setlist: res.setlist,
     listen: res.listen,
-    relisten: show.showDate ? undefined : undefined,
+    relisten: undefined, // set per post in overrides.json when Relisten files the show under another date
     substackUrl: `https://phishcrit.substack.com/p/${row.slug}`,
   };
   Object.assign(fm, OVR.posts?.[row.slug] ?? {});

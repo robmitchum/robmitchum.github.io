@@ -1,8 +1,51 @@
 {
   "_about": "Hand-made decisions for the PhishCrit migration, applied by convert.mjs. skip: Substack slugs not migrated (announcements). posts: frontmatter values that win over what the converter or phish.net would set. sideProjects: subtitle words that mark a side-project post (tour = Side Projects).",
-  "skip": ["coming-soon", "please-stand-by", "fall-94-essays-direct-links"],
+  "skip": [
+    "coming-soon",
+    "please-stand-by",
+    "fall-94-essays-direct-links"
+  ],
   "posts": {
-    "stool-test": { "tour": "Fall 1998" }
+    "stool-test": {
+      "tour": "Fall 1998"
+    },
+    "elimination-rounds": {
+      "tour": "Big Cypress 1999"
+    },
+    "too-big-to-notice": {
+      "tour": "Big Cypress 1999"
+    },
+    "the-long-gig": {
+      "tour": "Big Cypress 1999",
+      "relisten": "https://relisten.net/phish/1999/12/31"
+    },
+    "gunfight-at-the-warfield": {
+      "tour": "Side Projects",
+      "artist": "Phil Lesh & Friends",
+      "showLine": "Phil Lesh & Friends: 4/15/99 – San Francisco, CA – Warfield Theater"
+    },
+    "role-players": {
+      "tour": "Side Projects",
+      "artist": "Phil Lesh & Friends",
+      "showLine": "Phil Lesh & Friends: 4/16/99 – San Francisco, CA – Warfield Theater"
+    },
+    "a-short-time-to-be-there": {
+      "tour": "Side Projects",
+      "artist": "Phil Lesh & Friends",
+      "showLine": "Phil Lesh & Friends: 4/17/99 – San Francisco, CA – Warfield Theater"
+    }
   },
-  "sideProjects": ["Trey Anastasio", "Oysterhead", "Surrender to the Air", "8 Foot Fluorescent Tubes", "Vida Blue", "Pork Tornado", "Jazz Mandolin Project", "Mike Gordon", "Page McConnell", "Fishman", "Phil Lesh"]
+  "sideProjects": [
+    "Trey Anastasio",
+    "Oysterhead",
+    "Surrender to the Air",
+    "8 Foot Fluorescent Tubes",
+    "Vida Blue",
+    "Pork Tornado",
+    "Jazz Mandolin Project",
+    "Mike Gordon",
+    "Page McConnell",
+    "Fishman",
+    "Phil Lesh"
+  ]
 }

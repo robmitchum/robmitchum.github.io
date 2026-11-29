@@ -6,6 +6,7 @@ showDate: "1999-12-30"
 showLine: "12/30/99 – Big Cypress, FL – Big Cypress Seminole Indian Reservation"
 city: "Big Cypress, FL"
 venue: "Big Cypress Seminole Indian Reservation"
+tour: "Big Cypress 1999"
 setlist:
   - set: "SET 1"
     text: "Water in the Sky, Light Up Or Leave Me Alone > Suzy Greenberg, Corinna, Limb By Limb, Che Hun Ta Mo, Big Alligator, Possum, Farmhouse, Ghost, Ya Mar, Character Zero"

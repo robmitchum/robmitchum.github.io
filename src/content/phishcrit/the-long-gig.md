@@ -6,6 +6,8 @@ showDate: "2000-01-01"
 showLine: "1/1/00 – Big Cypress, FL – Big Cypress Seminole Indian Reservation"
 city: "Big Cypress, FL"
 venue: "Big Cypress Seminole Indian Reservation"
+tour: "Big Cypress 1999"
+relisten: "https://relisten.net/phish/1999/12/31"
 setlist:
   - set: "Set"
     text: "Meatstick -> Auld Lang Syne > Down with Disease -> Llama, Bathtub Gin, Heavy Things, Twist -> Prince Caspian > Rock and Roll, You Enjoy Myself, Crosseyed and Painless, The Inlaw Josie Wales, Sand -> Quadrophonic Toppling, Slave to the Traffic Light, Albuquerque, Reba, Axilla, Uncle Pen, David Bowie, My Soul, Drowned -> After Midnight Reprise, The Horse > Silent in the Morning > Bittersweet Motel, Piper -> Free, Lawn Boy, Hold Your Head Up > Love You > Hold Your Head Up, Roses Are Free, Bug, Also Sprach Zarathustra > Wading in the Velvet Sea > Meatstick"

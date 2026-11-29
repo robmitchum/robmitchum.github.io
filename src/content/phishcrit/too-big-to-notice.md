@@ -6,6 +6,7 @@ showDate: "1999-12-31"
 showLine: "12/31/99 – Big Cypress, FL – Big Cypress Seminole Indian Reservation"
 city: "Big Cypress, FL"
 venue: "Big Cypress Seminole Indian Reservation"
+tour: "Big Cypress 1999"
 setlist:
   - set: "Set"
     text: "Runaway Jim, Funky Bitch, Tube, I Didn't Know, Punch You in the Eye, Bouncing Around the Room, Poor Heart, Roggae, Split Open and Melt -> Catapult, Back on the Train, Horn, Guyute, After Midnight"
