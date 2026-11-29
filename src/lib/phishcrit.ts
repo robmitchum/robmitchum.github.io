@@ -27,6 +27,16 @@ export const shortDate = (d: Date) =>
 export const showLine = (p: Post['data']) =>
   p.showLine ?? [p.showDate && shortDate(p.showDate), p.city, p.venue].filter(Boolean).join(' – ');
 
+/** Side projects: the project name and the show info, for separate lines.
+ *  { artist: "Oysterhead", line: "5/4/00 – New Orleans, LA – Saenger Theatre" } */
+export const showInfo = (p: Post['data']) => {
+  const line = showLine(p);
+  const artist = p.artist;
+  return artist && line.startsWith(`${artist}: `) ? { artist, line: line.slice(artist.length + 2) } : { artist: undefined, line };
+};
+/** Non-Phish "tours" that sit outside the run of Phish tours. */
+export const NON_TOURS = ['Side Projects', 'Essays'];
+
 export const longDate = (d: Date) =>
   d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 
@@ -77,7 +87,8 @@ export function setSongs(s: SetEntry): string[] {
 export const postSummary = (p: Post) => ({
   href: `/phishcrit/${p.id}/`,
   title: p.data.title,
-  line: showLine(p.data),
+  line: showInfo(p.data).line,
+  artist: showInfo(p.data).artist ?? null,
   date: p.data.showDate ? isoDay(p.data.showDate) : null,
   tour: p.data.tour ?? null,
   tag: p.data.tour ? tourTag(p.data.tour) : null,
@@ -103,3 +114,5 @@ export function toursByYear(posts: Post[]) {
 
 /** Ordered list of all tours (show order), for prev/next on tour pages. */
 export const tourOrder = (posts: Post[]) => [...new Set(posts.map((p) => p.data.tour).filter(Boolean))] as string[];
+/** Phish tours only, in show order — for prev/next links between tour pages. */
+export const phishTourOrder = (posts: Post[]) => tourOrder(posts).filter((t) => !NON_TOURS.includes(t));

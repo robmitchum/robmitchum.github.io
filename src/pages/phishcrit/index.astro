@@ -9,7 +9,7 @@ import Entry from '../../components/phishcrit/Entry.astro';
 import TourBoxes from '../../components/phishcrit/TourBoxes.astro';
 import DatePicker from '../../components/phishcrit/DatePicker.astro';
 import { phishcritPosts } from '../../lib/content';
-import { showLine, tourTag, tourHref, toursByYear, postSummary, shortDate } from '../../lib/phishcrit';
+import { showInfo, tourTag, tourHref, toursByYear, postSummary, shortDate } from '../../lib/phishcrit';
 import mostReadSlugs from '../../data/phishcrit/most-read.json';
 
 const posts = await phishcritPosts();
@@ -36,7 +36,8 @@ const cityVenue = (p: (typeof posts)[number]) => [p.data.city, p.data.venue].fil
           <div class="nb-in feat-in">
             <span class="feat-top"><span class="hw feat-kicker">Newest essay</span>{featured.data.tour && <a class="tourtag" href={tourHref(featured.data.tour)}>{tourTag(featured.data.tour)}</a>}</span>
             <h2 class="feat-title"><a class="stretch" href={`/phishcrit/${featured.id}/`}>{featured.data.title}</a></h2>
-            {showLine(featured.data) && <ShowLine text={showLine(featured.data)} />}
+            {showInfo(featured.data).artist && <p class="hw feat-artist">{showInfo(featured.data).artist}</p>}
+            {showInfo(featured.data).line && <ShowLine text={showInfo(featured.data).line} />}
             {featured.data.setlist && featured.data.setlist.length > 0 && <div class="feat-set"><Setlist setlist={featured.data.setlist} /></div>}
           </div>
         </article>
@@ -125,6 +126,7 @@ const cityVenue = (p: (typeof posts)[number]) => [p.data.city, p.data.venue].fil
   .stretch { text-decoration: none; }
   .stretch::after { content: ''; position: absolute; inset: 0; z-index: 1; }
   .feat:hover .stretch { color: var(--pc-purple); }
+  .feat-artist { margin: 0; line-height: 40px; font-size: clamp(19px, 2.2vw, 24px); }
   .feat-set { margin-top: 40px; }
 
   .more { display: inline-block; margin-top: 12px; font-size: 20px; }

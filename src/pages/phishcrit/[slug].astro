@@ -9,7 +9,7 @@ import Subscribe from '../../components/phishcrit/Subscribe.astro';
 import { render } from 'astro:content';
 import { inlineFootnotes } from '../../lib/footnotes';
 import { phishcritPosts } from '../../lib/content';
-import { showLine, tourTag, tourHref, relistenUrl, longDate, setLabel, songLine } from '../../lib/phishcrit';
+import { showInfo, tourTag, tourHref, relistenUrl, longDate, setLabel, songLine } from '../../lib/phishcrit';
 export async function getStaticPaths() {
   return (await phishcritPosts()).map((post) => ({ params: { slug: post.id }, props: { post } }));
 }
@@ -19,16 +19,20 @@ const { Content } = await render(post);
 // the loader didn't keep the HTML (e.g. a post with imported local images).
 const html = post.rendered?.html && !post.rendered.metadata?.imagePaths?.length ? inlineFootnotes(post.rendered.html) : null;
 const p = post.data;
-const line = showLine(p);
+const { artist, line } = showInfo(p);
 const relisten = relistenUrl(p);
+// The margin is 150px: long tour tags ("New Year's Run '98", "Side Projects") get smaller handwriting
+// instead of wrapping.
+const tagSize = (t: string) => (t.length > 14 ? 17 : t.length > 10 ? 19 : 24);
 ---
 <PhishCritLayout title={p.title} description={p.summary ?? p.subtitle ?? line} dateline={longDate(p.published)}>
   <article>
     <header id="setlist" class="nb-sheet sheet">
       <div class="nb-top"></div><div class="nb-perf"></div><div class="nb-hole"></div>
       <div class="rows">
-        <div class="gut gut-tour">{p.tour && <a class="tourtag head-tag" href={tourHref(p.tour)} title={`All posts from ${tourTag(p.tour)}`}>{tourTag(p.tour)}</a>}</div>
+        <div class="gut gut-tour">{p.tour && <a class="tourtag head-tag" href={tourHref(p.tour)} title={`All posts from ${tourTag(p.tour)}`} style={`font-size: ${tagSize(tourTag(p.tour))}px`}>{tourTag(p.tour)}</a>}</div>
         <h1>{p.title}</h1>
+        {artist && <><div class="gut"></div><p class="hw artist">{artist}</p></>}
         {line && <><div class="gut"></div><ShowLine text={line} size="clamp(20px, 2.4vw, 28px)" /></>}
         {p.setlist && p.setlist.length > 0 && <>
           <div class="spacer"></div>
@@ -52,8 +56,9 @@ const relisten = relistenUrl(p);
   .sheet { max-width: 980px; margin: 8px auto 0; transform: rotate(-0.4deg); }
   .rows { position: relative; display: grid; grid-template-columns: 150px minmax(0, 1fr); padding: 80px 56px 0; }
   .gut-tour { align-self: baseline; }
-  .head-tag { padding: 12px 10px 0 2px; line-height: 30px; font-size: 24px; }
+  .head-tag { padding: 12px 10px 0 2px; line-height: 30px; font-size: 24px; white-space: nowrap; }
   h1 { margin: 0; align-self: baseline; font-family: var(--pc-hand); font-weight: 400; font-variant-caps: small-caps; font-size: clamp(40px, 5vw, 64px); line-height: 80px; letter-spacing: 0.01em; }
+  .artist { margin: 0; line-height: 40px; font-size: clamp(20px, 2.4vw, 28px); }
   .spacer { grid-column: 1 / -1; height: 40px; }
   .setmark { font-size: 24px; height: 30px; }
   .songs { margin: 0 0 40px; line-height: 40px; font-size: 24px; letter-spacing: 0.02em; }

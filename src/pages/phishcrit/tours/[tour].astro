@@ -7,15 +7,18 @@ import PhishCritLayout from '../../../layouts/PhishCritLayout.astro';
 import ShowLine from '../../../components/phishcrit/ShowLine.astro';
 import Subscribe from '../../../components/phishcrit/Subscribe.astro';
 import { phishcritPosts, slugify } from '../../../lib/content';
-import { showLine, tourTag, tourHref, tourOrder, shortDate } from '../../../lib/phishcrit';
+import { showInfo, tourTag, tourHref, tourOrder, phishTourOrder, shortDate, NON_TOURS } from '../../../lib/phishcrit';
 
 export async function getStaticPaths() {
   const posts = await phishcritPosts();
-  const order = tourOrder(posts);
-  return order.map((tour, i) => ({
-    params: { tour: slugify(tour) },
-    props: { tour, prev: order[i - 1] ?? null, next: order[i + 1] ?? null, posts: posts.filter((p) => p.data.tour === tour) },
-  }));
+  const chain = phishTourOrder(posts);
+  return tourOrder(posts).map((tour) => {
+    const i = chain.indexOf(tour); // Side Projects / Essays aren't in the chain: no prev/next
+    return {
+      params: { tour: slugify(tour) },
+      props: { tour, prev: i > 0 ? chain[i - 1] : null, next: i >= 0 ? chain[i + 1] ?? null : null, posts: posts.filter((p) => p.data.tour === tour) },
+    };
+  });
 }
 const { tour, prev, next, posts } = Astro.props;
 const intros = import.meta.glob<{ compiledContent: () => string }>('../../../data/phishcrit/tours/*.md', { eager: true });
@@ -39,7 +42,7 @@ const name = tourTag(tour);
       {intro && <div class="intro" set:html={intro} />}
       <ol class="tour-list">
         {posts.map((p) => (
-          <li><span class="hw">{showLine(p.data)}</span><a href={`/phishcrit/${p.id}/`} class="ttl">{p.data.title} →</a></li>
+          <li><span class="show">{(() => { const s = showInfo(p.data); return <>{s.artist && <span class="hw">{s.artist}</span>}<span class="hw">{s.line}</span></>; })()}</span><a href={`/phishcrit/${p.id}/`} class="ttl">{p.data.title} →</a></li>
         ))}
       </ol>
     </div>
@@ -56,6 +59,7 @@ const name = tourTag(tour);
   .tour-list { margin: 40px 0 0; padding: 0; list-style: none; }
   .tour-list li { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 0 32px; align-items: baseline; }
   .tour-list .hw, .tour-list .ttl { font-size: 20px; line-height: 40px; }
+  .tour-list .show { display: flex; flex-direction: column; }
   .tour-list .ttl { text-decoration: none; }
   .tour-list .ttl:hover { color: var(--pc-purple); }
   .sub-wrap { max-width: 980px; margin: 40px auto 0; }

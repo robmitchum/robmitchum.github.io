@@ -35,8 +35,8 @@ const span = first && last ? `Every show essay, ${first} through ${last}.` : 'Ev
     </div>
     <p class="empty" data-empty hidden>No essays match.</p>
     {rows.map((r) => (
-      <div class="entry" data-row data-date={r.date ?? ''} data-tour={r.tour ?? ''} data-q={`${r.title} | ${r.tour ?? ''} | ${r.line} | ${r.songs}`.toLowerCase()}>
-        <a href={r.href}><span class="hw">{r.line}</span><span class="ttl">{r.title}</span></a>
+      <div class="entry" data-row data-date={r.date ?? ''} data-tour={r.tour ?? ''} data-q={`${r.title} | ${r.tour ?? ''} | ${r.artist ?? ''} | ${r.line} | ${r.songs}`.toLowerCase()}>
+        <a href={r.href}>{r.artist && <span class="hw">{r.artist}</span>}<span class="hw">{r.line}</span><span class="ttl">{r.title}</span></a>
         {r.tour && <span><button type="button" class="tourtag tourtag--sm" data-tour={r.tour}>{r.tag}</button></span>}
       </div>
     ))}
