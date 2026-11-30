@@ -20,7 +20,7 @@ const bylines = allBylines().slice(0, latest.length ? 3 : 5);
 
   <section class="wrap latest">
     <div class="cols">
-      <div>
+      <div class="col">
         <h2 class="section-head" style="--section: var(--bylines)">Recent bylines</h2>
         {bylines.map((b) => (
           <a class="entry" href={b.url ?? `/bylines/${b.section}/`}>
@@ -30,7 +30,7 @@ const bylines = allBylines().slice(0, latest.length ? 3 : 5);
         ))}
         <a class="more" href="/bylines/">All bylines →</a>
       </div>
-      {latest.length > 0 && <div>
+      {latest.length > 0 && <div class="col">
         <h2 class="section-head" style="--section: var(--blog)">Blog posts</h2>
         {latest.map((p) => (
           <a class="entry" href={p.href}>
@@ -71,6 +71,8 @@ const bylines = allBylines().slice(0, latest.length ? 3 : 5);
   .pod-science { background: var(--science); color: var(--ink); }
   .pod-news { background: var(--news); }
   .pod-podcasts { background: var(--podcasts); color: var(--ink); }
-  .more { display: inline-block; margin-top: 16px; font-weight: 800; color: var(--bylines-text); }
+  /* Each column stacks vertically so its "more" link sits at the bottom, lined up across columns. */
+  .col { display: flex; flex-direction: column; }
+  .more { align-self: flex-start; margin-top: auto; padding-top: 16px; font-weight: 800; color: var(--bylines-text); }
   .more-pc { color: #C41E16; } /* PhishCrit red, darkened for text contrast */
 </style>
