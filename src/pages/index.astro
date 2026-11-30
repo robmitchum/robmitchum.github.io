@@ -38,6 +38,7 @@ const bylines = allBylines().slice(0, latest.length ? 3 : 5);
             <span class="body"><span class="title">{p.title}</span>{p.dek && <span>{p.dek}</span>}</span>
           </a>
         ))}
+        <a class="more more-pc" href="/phishcrit/">PhishCrit →</a>
       </div>}
     </div>
   </section>
@@ -71,4 +72,5 @@ const bylines = allBylines().slice(0, latest.length ? 3 : 5);
   .pod-news { background: var(--news); }
   .pod-podcasts { background: var(--podcasts); color: var(--ink); }
   .more { display: inline-block; margin-top: 16px; font-weight: 800; color: var(--bylines-text); }
+  .more-pc { color: #C41E16; } /* PhishCrit red, darkened for text contrast */
 </style>
