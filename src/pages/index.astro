@@ -9,7 +9,7 @@ import { allBylines, sectionInfo, fmtIso } from '../lib/bylines';
 const pc = (await phishcritPosts()).map((p) => ({ date: p.data.published, kind: 'PhishCrit', cls: 'pc', title: p.data.title, dek: p.data.summary ?? p.data.subtitle, href: `/phishcrit/${p.id}/` }));
 const bl = (await blogPosts()).map((p) => ({ date: p.data.published, kind: 'Blog', cls: 'blog', title: p.data.title, dek: p.data.summary, href: `/blog/${p.id}/` }));
 const latest = [...pc, ...bl].sort((a, b) => +b.date - +a.date).slice(0, 3);
-// The blogs column shows only once PhishCrit (Phase 6) or the blog (Phase 7) has posts on this site.
+// The Blog posts column shows only once PhishCrit (Phase 6) or the blog (Phase 7) has posts on this site.
 const bylines = allBylines().slice(0, latest.length ? 3 : 5);
 ---
 <BaseLayout section="var(--phishcrit)">
@@ -20,18 +20,8 @@ const bylines = allBylines().slice(0, latest.length ? 3 : 5);
 
   <section class="wrap latest">
     <div class="cols">
-      {latest.length > 0 && <div>
-        <h2 class="section-head" style="--section: var(--blog)">
-          From the blogs
-        </h2>
-        {latest.map((p) => (
-          <a class="entry" href={p.href}>
-            <span class="meta"><span>{fmtDate(p.date)}</span><span class={`pod pod-${p.cls}`}>{p.kind}</span></span>
-            <span class="body"><span class="title">{p.title}</span>{p.dek && <span>{p.dek}</span>}</span>
-          </a>
-        ))}
-      </div>}
-      <div aria-label="Recent bylines">
+      <div>
+        <h2 class="section-head" style="--section: var(--bylines)">Recent bylines</h2>
         {bylines.map((b) => (
           <a class="entry" href={b.url ?? `/bylines/${b.section}/`}>
             <span class="meta"><span>{fmtIso(b.date)}</span><span class={`pod pod-${b.section}`}>{sectionInfo(b.section).label}</span></span>
@@ -40,6 +30,15 @@ const bylines = allBylines().slice(0, latest.length ? 3 : 5);
         ))}
         <a class="more" href="/bylines/">All bylines →</a>
       </div>
+      {latest.length > 0 && <div>
+        <h2 class="section-head" style="--section: var(--blog)">Blog posts</h2>
+        {latest.map((p) => (
+          <a class="entry" href={p.href}>
+            <span class="meta"><span>{fmtDate(p.date)}</span><span class={`pod pod-${p.cls}`}>{p.kind}</span></span>
+            <span class="body"><span class="title">{p.title}</span>{p.dek && <span>{p.dek}</span>}</span>
+          </a>
+        ))}
+      </div>}
     </div>
   </section>
 
@@ -57,7 +56,7 @@ const bylines = allBylines().slice(0, latest.length ? 3 : 5);
   .hero { padding-top: 56px; padding-bottom: 48px; }
   .hero h1 { margin: 40px 0 0; font-size: var(--fs-title); line-height: 1.05; letter-spacing: -0.02em; max-width: 24ch; }
   .latest { padding-top: 8px; padding-bottom: 64px; }
-  .latest .section-head { margin-bottom: 8px; }
+  .latest .section-head { margin-bottom: 8px; padding-top: 32px; font-size: clamp(28px, 3.5vw, 36px); }
   .divider { height: 8px; margin: 0 0 48px; border: 0; background: var(--music); }
   .lately { padding-top: 32px; padding-bottom: 72px; }
   .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 480px), 1fr)); gap: 48px; }
