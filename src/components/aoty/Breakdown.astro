@@ -7,7 +7,7 @@ const n = year.pubs.length;
 const sorted = [...album.placements].sort((a, b) => a.rank - b.rank || a.pub - b.pub);
 ---
 <div class="breakdown" id={id} hidden>
-  <span class="kick">On {album.lists} of {n} lists{album.lists < n && ` · missed by ${n - album.lists}`}</span>
+  <span class="kick">On {album.lists} of {n} lists</span>
   <span class="chips">
     {sorted.map((p) => {
       const pub = year.pubs[p.pub];

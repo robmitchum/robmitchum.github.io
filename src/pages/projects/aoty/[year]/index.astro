@@ -1,5 +1,6 @@
 ---
 import AotyLayout from '../../../../layouts/AotyLayout.astro';
+import { cardPath, cardAlt } from '../../../../lib/aoty-card';
 import ChartHead from '../../../../components/aoty/ChartHead.astro';
 import ChartRow from '../../../../components/aoty/ChartRow.astro';
 import PickOne from '../../../../components/aoty/PickOne.astro';
@@ -17,7 +18,7 @@ const showPrev = year.prevLabel !== null;
 const PAGE = 50;
 const live = meta.status === 'live';
 ---
-<AotyLayout title={`The Consensus 200: ${meta.year}`} description={`The Consensus 200 for ${meta.year}: ${year.pubs.length} publications' year-end album lists compiled into one chart. No. 1: ${year.albums[0].title} by ${year.albums[0].artist}.`}>
+<AotyLayout image={cardPath(year)} imageAlt={cardAlt(year)} title={`The Consensus 200: ${meta.year}`} description={`The Consensus 200 for ${meta.year}: ${year.pubs.length} publications' year-end album lists compiled into one chart. No. 1: ${year.albums[0].title} by ${year.albums[0].artist}.`}>
   <div class="aoty-page">
     <header class="mast">
       <div style="display:flex;flex-direction:column;gap:4px">

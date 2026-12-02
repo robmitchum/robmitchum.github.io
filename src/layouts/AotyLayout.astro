@@ -6,8 +6,14 @@ import '../styles/aoty.css';
 import Monogram from '../components/Monogram.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 
-interface Props { title: string; description?: string }
-const { title, description = 'The Consensus 200: year-end album lists from dozens of publications, compiled into one chart.' } = Astro.props;
+interface Props { title: string; description?: string; image?: string; imageAlt?: string }
+const {
+  title,
+  description = 'The Consensus 200: year-end album lists from dozens of publications, compiled into one chart.',
+  // Chart pages pass their year's top-5 card (lib/aoty-card.ts); og-aoty.png is the fallback.
+  image = '/og-aoty.png',
+  imageAlt = 'The Consensus 200: Albums of the Year, year-end album lists compiled into one chart',
+} = Astro.props;
 const fullTitle = `${title} · Rob Mitchum`;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 ---
@@ -22,10 +28,10 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Rob Mitchum" />
-    <meta property="og:image" content="https://robmitchum.com/og-aoty.png" />
+    <meta property="og:image" content={new URL(image, Astro.site).href} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="The Consensus 200: Albums of the Year, year-end album lists compiled into one chart" />
+    <meta property="og:image:alt" content={imageAlt} />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <meta property="og:title" content={fullTitle} />

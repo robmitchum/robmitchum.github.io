@@ -1,6 +1,7 @@
 ---
 // Every album that made any list, in Consensus order.
 import AotyLayout from '../../../../layouts/AotyLayout.astro';
+import { cardPath, cardAlt } from '../../../../lib/aoty-card';
 import ChartHead from '../../../../components/aoty/ChartHead.astro';
 import ChartRow from '../../../../components/aoty/ChartRow.astro';
 import { MISS, years, hasChart, loadYear, sheetUrl } from '../../../../lib/aoty';
@@ -12,7 +13,7 @@ const year = loadYear(Number(Astro.params.year));
 const { meta } = year;
 const showPrev = year.prevLabel !== null;
 ---
-<AotyLayout title={`Every album: ${meta.year}`} description={`All ${year.albums.length} albums on ${year.pubs.length} year-end lists for ${meta.year}, in Consensus order.`}>
+<AotyLayout image={cardPath(year)} imageAlt={cardAlt(year)} title={`Every album: ${meta.year}`} description={`All ${year.albums.length} albums on ${year.pubs.length} year-end lists for ${meta.year}, in Consensus order.`}>
   <div class="aoty-page">
     <header class="mast">
       <div style="display:flex;flex-direction:column;gap:4px">
