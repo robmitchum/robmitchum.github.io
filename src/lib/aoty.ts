@@ -11,8 +11,11 @@ import yearsIndex from '../data/aoty/years.json';
 
 export const MISS = 75;
 export const CHART_SIZE = 200;
-export const SLEEPER_MIN = 3;
-export const SLEEPER_MAX = 8;
+export const SLEEPER_MIN = 2;
+// A sleeper is on fewer than this share of the year's lists (so the band widens as lists come in).
+export const SLEEPER_SHARE = 1 / 3;
+/** Most lists a sleeper can be on: the largest whole number below SLEEPER_SHARE of n. */
+export const sleeperMax = (n: number) => Math.ceil(n * SLEEPER_SHARE) - 1;
 export const SLEEPERS_SHOWN = 25;
 export const SLEEPER_TAGGED = 10;
 // Sleepers stay empty ("coming soon") until this many lists are in.
@@ -186,7 +189,7 @@ export function loadYear(year: number): Year {
     .sort((a, b) => (b.prev! - b.pos) - (a.prev! - a.pos) || a.pos - b.pos)[0] ?? null;
 
   const sleepers = n < SLEEPER_LISTS ? [] : albums
-    .filter((a) => a.lists >= SLEEPER_MIN && a.lists <= SLEEPER_MAX)
+    .filter((a) => a.lists >= SLEEPER_MIN && a.lists <= sleeperMax(n))
     .sort((a, b) => a.avg - b.avg || b.lists - a.lists || a.pos - b.pos)
     .slice(0, SLEEPERS_SHOWN);
   sleepers.forEach((a, i) => { a.sleeper = i + 1; });
