@@ -11,8 +11,7 @@ const { year } = Astro.props;
   {year.sleepers.length === 0 ? (
     <p class="side-note">Albums that appear on fewer lists, but are usually highly ranked. Will start populating after {SLEEPER_LISTS} lists have been added.</p>
   ) : (<>
-  <p class="side-note">Albums on {SLEEPER_MIN} to {sleeperMax(year.pubs.length)} of the {year.pubs.length} lists (fewer than a third), ranked by their average position on the lists that picked them. Click one to see its lists.</p>
-  <div class="mini" role="table" aria-label={`Sleepers, ${year.meta.year}`}>
+  <p class="side-note">Albums on fewer than a third of the lists (but more than 1), ranked by their average position on those lists.</p>  <div class="mini" role="table" aria-label={`Sleepers, ${year.meta.year}`}>
     <div class="hd" role="row">
       <span role="columnheader" style="text-align:center">No.</span>
       <span role="columnheader">Title · Artist</span>
