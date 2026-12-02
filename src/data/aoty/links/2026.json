@@ -1,7 +1,31 @@
 {
+  "[ahmed] - play monk": {
+    "cover": "/aoty/covers/2026/ahmed-play-monk.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/c2/51/f4c251e3-864c-c09b-c701-6100beb7d9a1/16500.jpg/300x300bb.jpg"
+  },
+  "@ - autosmile": {
+    "cover": "/aoty/covers/2026/autosmile.jpg",
+    "coverFrom": "https://music.apple.com/us/album/autosmile/6776384289"
+  },
+  "2hollis - pirouette": {
+    "cover": "/aoty/covers/2026/2hollis-pirouette.jpg",
+    "coverFrom": "https://e-cdns-images.dzcdn.net/images/cover/1db231b0d24bcf4cc483dd4d0919eb37/300x300-000000-80-0-0.jpg"
+  },
+  "300skullsandcounting & jenny sparks - this is spa town!": {
+    "cover": "/aoty/covers/2026/300skullsandcounting-and-jenny-sparks-this-is-spa-town.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6f/f6/4e/6ff64ee8-f694-a3aa-d97a-e1d37f7011e4/191404172377.png/300x300bb.jpg"
+  },
+  "a.a. williams - solstice": {
+    "cover": "/aoty/covers/2026/a-a-williams-solstice.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/95/32/ac/9532acb9-bee6-9145-ad77-b20ec90d2fc2/4251981714929.jpg/300x300bb.jpg"
+  },
   "a$ap rocky - don't be dumb": {
     "cover": "/aoty/covers/2026/a-ap-rocky-don-t-be-dumb.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/57/bc/b1/57bcb101-d03a-f94d-16f2-b3b0a8f12728/196874042922.jpg/300x300bb.jpg"
+  },
+  "abbey blackwell - dream a day": {
+    "cover": "/aoty/covers/2026/abbey-blackwell-dream-a-day.jpg",
+    "coverFrom": "https://abbeyblackwell.bandcamp.com/album/dream-a-day"
   },
   "alabama shakes - i must be dreaming": {
     "cover": "/aoty/covers/2026/alabama-shakes-i-must-be-dreaming.jpg",
@@ -11,17 +35,117 @@
     "cover": "/aoty/covers/2026/aldous-harding-train-on-the-island.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/71/87/11/7187119a-dca7-bc82-6bd8-e369a982bad0/191400087378.png/300x300bb.jpg"
   },
+  "alewya - zero": {
+    "cover": "/aoty/covers/2026/alewya-zero.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/13/08/af13084a-0ba7-ed48-abfa-755ed5867cac/5056556175346_cover.jpg/300x300bb.jpg"
+  },
+  "allison russell - in the hour of chaos": {
+    "cover": "/aoty/covers/2026/allison-russell-in-the-hour-of-chaos.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/07/46/87/074687e3-37ec-91e7-4979-36da494e1d7d/25CRGIM52707.rgb.jpg/300x300bb.jpg"
+  },
+  "amanda bergman - embraced for a second as we die": {
+    "cover": "/aoty/covers/2026/amanda-bergman-embraced-for-a-second-as-we-die.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7a/3a/c8/7a3ac803-1768-c429-6b87-66991f7e777d/8721416316043.png/300x300bb.jpg"
+  },
+  "american football - american football (lp4)": {
+    "cover": "/aoty/covers/2026/american-football-american-football-lp4.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/37/4d/30/374d3053-9c23-44a0-ff3c-fbd1a1dd3c3b/644110051592.png/300x300bb.jpg"
+  },
+  "amil raja - ephemera": {
+    "cover": "/aoty/covers/2026/amil-raja-ephemera.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/38/6a/8e/386a8ee7-704a-dc83-7639-08e7c0125fdd/artwork.jpg/300x300bb.jpg"
+  },
+  "ana roxanne - poem 1": {
+    "cover": "/aoty/covers/2026/ana-roxanne-poem-1.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4c/ff/61/4cff61c5-8f6b-e0f8-c25d-6b57f39593c5/796441825226.jpg/300x300bb.jpg"
+  },
+  "andrew sa - american rough": {
+    "cover": "/aoty/covers/2026/andrew-sa-american-rough.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b3/2c/29/b32c297b-2e89-3398-0beb-8f9c326befd0/123723.jpg/300x300bb.jpg"
+  },
+  "andy boay - doomed": {
+    "cover": "/aoty/covers/2026/andy-boay-doomed.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5a/51/94/5a51944d-77be-9812-d28b-d73e4e62a324/888193079818-copy-4f2b764f.png/300x300bb.jpg"
+  },
+  "andy stott - late loop": {
+    "cover": "/aoty/covers/2026/andy-stott-late-loop.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/32/aa/f832aa4d-f909-daac-947c-0ceae0c369ad/5060165488810.jpg/300x300bb.jpg"
+  },
+  "ane brun - i thought we were the same": {
+    "cover": "/aoty/covers/2026/ane-brun-i-thought-we-were-the-same.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/64/86/ec/6486ec5b-4ab6-bd0b-9d58-68d753317623/4099964267051.jpg/300x300bb.jpg"
+  },
+  "angel du$t - cold 2 the touch": {
+    "cover": "/aoty/covers/2026/angel-du-t-cold-2-the-touch.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/cf/75/69cf7540-e24a-1e21-3faf-822b19ae761e/59154.jpg/300x300bb.jpg"
+  },
   "angine de poitrine - vol. ii": {
     "cover": "/aoty/covers/2026/angine-de-poitrine-vol-ii.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/54/91/db/5491db35-84a9-b4e5-83cc-b52fdf678bb2/11115.jpg/300x300bb.jpg"
+  },
+  "annea lockwood - world rhythms": {
+    "cover": "/aoty/covers/2026/annea-lockwood-world-rhythms.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4d/48/36/4d483625-b2fe-97ad-5559-3bc0fb7d9776/820200920041.jpg/300x300bb.jpg"
+  },
+  "anthony calonico - spacious heart": {
+    "cover": "/aoty/covers/2026/anthony-calonico-spacious-heart.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/60/dd/ed/60dded9c-226e-413b-7e58-704a720d8c17/764656549411_cover.jpg/300x300bb.jpg"
+  },
+  "aquakultre - 1783": {
+    "cover": "/aoty/covers/2026/aquakultre-1783.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b6/42/c8/b642c8e0-367e-2027-9b6e-5241435e2842/117271.jpg/300x300bb.jpg"
   },
   "arab strap - half-told tales": {
     "cover": "/aoty/covers/2026/arab-strap-half-told-tales.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/90/02/bf900220-b536-b78c-965b-01c3cdcc89cb/126796.jpg/300x300bb.jpg"
   },
+  "arca - xxxxx": {
+    "cover": "/aoty/covers/2026/arca-xxxxx.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e8/d9/a5/e8d9a50a-70a4-fdd4-3994-0bc8d4435389/191404166277.png/300x300bb.jpg"
+  },
+  "ariana grande - petal": {
+    "cover": "/aoty/covers/2026/ariana-grande-petal.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/f4/96/56f49612-02dd-83f4-44fe-d2118cc70707/26UMGIM51129.rgb.jpg/300x300bb.jpg"
+  },
+  "arielle soucy - passages": {
+    "cover": "/aoty/covers/2026/arielle-soucy-passages.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a5/b3/c9/a5b3c96d-5f30-366e-28c3-f7867f55aaf5/820200080806.jpg/300x300bb.jpg"
+  },
+  "arima ederra - a rush to nowhere": {
+    "cover": "/aoty/covers/2026/arima-ederra-a-rush-to-nowhere.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/88/f7/2788f74a-ce46-091a-42ca-9908e79decea/196873679044.jpg/300x300bb.jpg"
+  },
+  "armand hammer - snakes & ladders": {
+    "cover": "/aoty/covers/2026/armand-hammer-snakes-and-ladders.jpg",
+    "coverFrom": "https://music.apple.com/us/album/snakes-ladders/6826321007"
+  },
+  "asher white - love aggregates": {
+    "cover": "/aoty/covers/2026/asher-white-love-aggregates.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/71/72/4c/71724cb6-b882-fe44-e99b-581abd79c508/65683.jpg/300x300bb.jpg"
+  },
+  "atlas sound - thanatos": {
+    "cover": "/aoty/covers/2026/atlas-sound-thanatos.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4e/2a/b5/4e2ab59b-9d81-50a7-8f61-87d825ab0a2b/191400100077.png/300x300bb.jpg"
+  },
+  "avalon emerson & the charm - written into changes": {
+    "cover": "/aoty/covers/2026/avalon-emerson-and-the-charm-written-into-changes.jpg",
+    "coverFrom": "https://music.apple.com/us/album/written-into-changes/1861954566"
+  },
+  "b0yg1rl & novagang - exit 2b": {
+    "cover": "/aoty/covers/2026/b0yg1rl-and-novagang-exit-2b.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7a/89/22/7a892272-1bfd-cdb7-7416-9f505260c96b/4520.jpg/300x300bb.jpg"
+  },
   "basement - wired": {
     "cover": "/aoty/covers/2026/basement-wired.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/61/46/24/614624ba-e75f-3dd7-9620-79d24e5c0c71/62232.jpg/300x300bb.jpg"
+  },
+  "basma & temir alcy - nad": {
+    "cover": "/aoty/covers/2026/basma-and-temir-alcy-nad.jpg",
+    "coverFrom": "https://stroomtv.bandcamp.com/album/nad"
+  },
+  "beatrice m. - sinking": {
+    "cover": "/aoty/covers/2026/beatrice-m-sinking.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/b4/bf/35b4bf91-7246-6c50-6ba7-defa14cc2b09/5065002108784_cover.jpg/300x300bb.jpg"
   },
   "beck - ride lonesome": {
     "cover": "/aoty/covers/2026/beck-ride-lonesome.jpg",
@@ -31,9 +155,21 @@
     "cover": "/aoty/covers/2026/beth-orton-the-ground-above.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/cf/b9/28cfb920-8fb0-1cce-2316-22bf8d3b9e97/0720841306696_Cover.jpg/300x300bb.jpg"
   },
+  "bftt - loving (pullman close)": {
+    "cover": "/aoty/covers/2026/bftt-loving-pullman-close.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d8/be/cf/d8becf78-d253-24a0-2ca1-bfc456286ec9/3663729469106_cover.jpg/300x300bb.jpg"
+  },
+  "bibi club - amaro": {
+    "cover": "/aoty/covers/2026/bibi-club-amaro.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bd/d2/dd/bdd2dd4e-2cdb-a1a5-c711-d7e735910832/938.jpg/300x300bb.jpg"
+  },
   "bill callahan - my days of 58": {
     "cover": "/aoty/covers/2026/bill-callahan-my-days-of-58.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1d/8e/7a/1d8e7ab4-364a-b86d-0c23-c920c25ee502/781484096429.png/300x300bb.jpg"
+  },
+  "bill orcutt - music in continuous motion": {
+    "cover": "/aoty/covers/2026/bill-orcutt-music-in-continuous-motion.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/44/91/28/44912816-3eca-cc2a-676f-031591866db7/840526502929.jpg/300x300bb.jpg"
   },
   "bill orcutt & mabe fratti - almost waking": {
     "cover": "/aoty/covers/2026/bill-orcutt-and-mabe-fratti-almost-waking.jpg",
@@ -43,13 +179,33 @@
     "cover": "/aoty/covers/2026/billy-strings-so-much-for-goodbyes.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/b7/cd/ccb7cdec-a44c-c7db-6e3d-924ed8a47d54/093624821106.jpg/300x300bb.jpg"
   },
+  "blackhaine - saints in the wethouse": {
+    "cover": "/aoty/covers/2026/blackhaine-saints-in-the-wethouse.jpg",
+    "coverFrom": "https://e-cdns-images.dzcdn.net/images/cover/9594957d8ff78687134031d8a0907b28/300x300-000000-80-0-0.jpg"
+  },
   "blondshell - violins": {
     "cover": "/aoty/covers/2026/blondshell-violins.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cb/68/f5/cb68f55a-cafb-0ba4-b9c4-e230638179e4/0720841307006_Cover.jpg/300x300bb.jpg"
   },
   "boards of canada - inferno": {
     "cover": "/aoty/covers/2026/boards-of-canada-inferno.jpg",
-    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/18/f7/ee/18f7ee40-b891-3d7f-e0b3-e4e2470cbdac/5056818808906.png/300x300bb.jpg"
+    "coverFrom": "https://e-cdns-images.dzcdn.net/images/cover/1db231b0d24bcf4cc483dd4d0919eb37/300x300-000000-80-0-0.jpg"
+  },
+  "born at midnite - eternal bam nation": {
+    "cover": "/aoty/covers/2026/born-at-midnite-eternal-bam-nation.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b9/36/8d/b9368d5f-341e-604c-5e6b-861e505273f8/63958.jpg/300x300bb.jpg"
+  },
+  "boyhood - i'll dream instead": {
+    "cover": "/aoty/covers/2026/boyhood-i-ll-dream-instead.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/55/41/6e/55416e23-a8ec-f273-550c-5ea9ac3aaa68/820233835008.jpg/300x300bb.jpg"
+  },
+  "brat star - souther ontario gothic": {
+    "cover": "/aoty/covers/2026/brat-star-souther-ontario-gothic.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/38/55/20/38552031-7887-841e-a563-2ab1a130a877/artwork.jpg/300x300bb.jpg"
+  },
+  "brennan wedl - brennan wedl": {
+    "cover": "/aoty/covers/2026/brennan-wedl-brennan-wedl.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4d/a5/a7/4da5a7fa-64f5-6bb5-6146-0d81bc1fd75c/0045778818464.png/300x300bb.jpg"
   },
   "broken social scene - remember the humans": {
     "cover": "/aoty/covers/2026/broken-social-scene-remember-the-humans.jpg",
@@ -59,37 +215,181 @@
     "cover": "/aoty/covers/2026/brown-horse-total-dive.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8f/16/69/8f166906-5ce8-9e44-0b32-8ca8b350ae6d/5029432029439.jpg/300x300bb.jpg"
   },
+  "buzzy lee - shoulder to shoulder": {
+    "cover": "/aoty/covers/2026/buzzy-lee-shoulder-to-shoulder.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a5/51/64/a55164e3-f95b-bf28-6be7-dc6b60001871/198704972294_Cover.jpg/300x300bb.jpg"
+  },
+  "cadence weapon - forager": {
+    "cover": "/aoty/covers/2026/cadence-weapon-forager.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a0/60/78/a06078f4-edbb-2b7a-094e-dd84ed61c49c/199538718812.jpg/300x300bb.jpg"
+  },
+  "cain culto - culto": {
+    "cover": "/aoty/covers/2026/cain-culto-culto.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/25/b3/4825b354-3ac0-4dd1-19e5-58a6f8e3ee75/199316765069_cover.jpg/300x300bb.jpg"
+  },
+  "cameron winter - live at carnegie hall": {
+    "cover": "/aoty/covers/2026/cameron-winter-live-at-carnegie-hall.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9b/53/32/9b5332d5-2153-6fc5-56f1-d8d982d84f50/5400863199760_Cover.jpg/300x300bb.jpg"
+  },
+  "carla dal forno - confession": {
+    "cover": "/aoty/covers/2026/carla-dal-forno-confession.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/9f/f4/a79ff47e-7cf6-e2da-be12-6079c1895d66/16130.jpg/300x300bb.jpg"
+  },
+  "carly rae jepsen - day and night": {
+    "cover": "/aoty/covers/2026/carly-rae-jepsen-day-and-night.jpg",
+    "coverFrom": "https://e-cdns-images.dzcdn.net/images/cover/ffc51e77ef28ebe82e602eda8117803d/300x300-000000-80-0-0.jpg"
+  },
+  "cate kennan - shadows": {
+    "cover": "/aoty/covers/2026/cate-kennan-shadows.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/27/f9/bf27f933-ebb0-6711-d56e-a66d9b55de5b/796441825325.jpg/300x300bb.jpg"
+  },
+  "ceebo - bloccstar": {
+    "cover": "/aoty/covers/2026/ceebo-bloccstar.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cd/7b/24/cd7b2460-3231-52ac-6e0e-a26279db8c06/885288089905.jpg/300x300bb.jpg"
+  },
+  "chanel beads - your day will come": {
+    "cover": "/aoty/covers/2026/chanel-beads-your-day-will-come.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/35/38/18353889-575d-896a-59a3-2f65e6871c2a/65123.jpg/300x300bb.jpg"
+  },
   "charli xcx - music, fashion, film": {
     "cover": "/aoty/covers/2026/charli-xcx-music-fashion-film.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/34/bd/5c/34bd5c11-fc93-a067-f495-12293a4bb9c1/075679573865.jpg/300x300bb.jpg"
+  },
+  "charli xcx - wuthering heights": {
+    "cover": "/aoty/covers/2026/charli-xcx-wuthering-heights.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a8/e6/66/a8e6669b-9028-900c-adb9-05d4ddee4625/075679591906.jpg/300x300bb.jpg"
   },
   "charlotte cornfield - hurts like hell": {
     "cover": "/aoty/covers/2026/charlotte-cornfield-hurts-like-hell.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c0/40/39/c0403919-8990-733a-8f51-c82e13fb0da6/60984.jpg/300x300bb.jpg"
   },
+  "chat pile - who loves the sun": {
+    "cover": "/aoty/covers/2026/chat-pile-who-loves-the-sun.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/c1/3b/abc13b6a-c178-5652-b755-da7115b1b4ea/769152437705.jpg/300x300bb.jpg"
+  },
+  "cola - cost of living adjustment": {
+    "cover": "/aoty/covers/2026/cola-cost-of-living-adjustment.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/10/c9/96/10c9963f-b891-bb36-371a-8d2c2ca1f8cc/123608.jpg/300x300bb.jpg"
+  },
+  "converge - hum of hurt": {
+    "cover": "/aoty/covers/2026/converge-hum-of-hurt.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/63/89/78/63897801-6c41-a362-9137-52f5da56fd5c/0045778815661.png/300x300bb.jpg"
+  },
+  "converge - love is not enough": {
+    "cover": "/aoty/covers/2026/converge-love-is-not-enough.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/30/c0/d2/30c0d2e8-c0b8-ee61-bcc4-b29809b67fd2/0045778813568.png/300x300bb.jpg"
+  },
+  "cop tears - the rules of the game": {
+    "cover": "/aoty/covers/2026/cop-tears-the-rules-of-the-game.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b6/86/d6/b686d6ed-f7e2-0e39-19ca-334c58d2cacf/5050580877207.png/300x300bb.jpg"
+  },
   "courtney barnett - creature of habit": {
     "cover": "/aoty/covers/2026/courtney-barnett-creature-of-habit.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b9/64/30/b9643013-9966-3584-f606-893462ec614e/810090098302_Cover.jpg/300x300bb.jpg"
+  },
+  "cowboy builder - cold": {
+    "cover": "/aoty/covers/2026/cowboy-builder-cold.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/db/63/0a/db630aa0-b98d-1445-b17e-38404c3dd905/16827.jpg/300x300bb.jpg"
+  },
+  "daine - in endless awe & agony": {
+    "cover": "/aoty/covers/2026/daine-in-endless-awe-and-agony.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/37/69/3b376905-c78e-bd5e-2025-7489989b2443/612891028300.jpg/300x300bb.jpg"
+  },
+  "dawuna - african family laptop musick": {
+    "cover": "/aoty/covers/2026/dawuna-african-family-laptop-musick.jpg",
+    "coverFrom": "https://dawuna.bandcamp.com/album/african-family-laptop-musick"
+  },
+  "dev lemons - hunting what we already killed": {
+    "cover": "/aoty/covers/2026/dev-lemons-hunting-what-we-already-killed.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2e/39/a5/2e39a572-8a63-b520-ae20-db1cd24fc9ba/0.jpg/300x300bb.jpg"
+  },
+  "dewa alit & gamelan salukat - baur bentur": {
+    "cover": "/aoty/covers/2026/dewa-alit-and-gamelan-salukat-baur-bentur.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/67/f2/73/67f2735f-c18e-0148-64ef-d8515368d1a5/4250101496998_cover.jpg/300x300bb.jpg"
   },
   "dexys midnight runners - love": {
     "cover": "/aoty/covers/2026/dexys-midnight-runners-love.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a7/47/1f/a7471f00-aee1-0f5f-de72-14f30900444d/5400863206697_cover.jpg/300x300bb.jpg"
   },
+  "diiv - zirp!": {
+    "cover": "/aoty/covers/2026/diiv-zirp.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/54/31/87/54318724-e4d1-7254-a7d4-d2e671dff8ea/26CRGIM55137.rgb.jpg/300x300bb.jpg"
+  },
   "dinosaur jr. - there near": {
     "cover": "/aoty/covers/2026/dinosaur-jr-there-near.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c1/85/b5/c185b583-1c72-c5b0-da34-fca0fc395f9b/66481.jpg/300x300bb.jpg"
+  },
+  "dis fig - what to make of these mortal hands": {
+    "cover": "/aoty/covers/2026/dis-fig-what-to-make-of-these-mortal-hands.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d1/a9/bd/d1a9bdf1-9b48-871d-f466-91f43a697b76/790377066166.png/300x300bb.jpg"
+  },
+  "dj plead - please": {
+    "cover": "/aoty/covers/2026/dj-plead-please.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/62/0b/ac/620bacdd-a46b-1cd5-a76d-203e79550bb9/65598.jpg/300x300bb.jpg"
+  },
+  "dj ramon sucesso - sexta dos crias 2.0": {
+    "cover": "/aoty/covers/2026/dj-ramon-sucesso-sexta-dos-crias-2-0.jpg",
+    "coverFrom": "https://djramonsucesso.bandcamp.com/album/sexta-dos-crias-20"
+  },
+  "dj seinfeld - if this is it": {
+    "cover": "/aoty/covers/2026/dj-seinfeld-if-this-is-it.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ff/50/3d/ff503d8b-e982-c2a7-4ef0-d347d86fc84d/5054429206265.png/300x300bb.jpg"
+  },
+  "djrum - dj-kicks": {
+    "cover": "/aoty/covers/2026/djrum-dj-kicks.jpg",
+    "coverFrom": "https://e-cdns-images.dzcdn.net/images/cover/5a9556233447737611306f9d21f4bf22/300x300-000000-80-0-0.jpg"
+  },
+  "dngdngdng - vestigio": {
+    "cover": "/aoty/covers/2026/dngdngdng-vestigio.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/8e/73/818e733b-14b2-2b11-7623-47e13d67ded0/4975.jpg/300x300bb.jpg"
   },
   "dry cleaning - secret love": {
     "cover": "/aoty/covers/2026/dry-cleaning-secret-love.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ef/da/6a/efda6aac-62d2-6bef-fbeb-3179f8d916cb/191400096172.png/300x300bb.jpg"
   },
+  "dua saleh - of earth & wires": {
+    "cover": "/aoty/covers/2026/dua-saleh-of-earth-and-wires.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/10/7f/8e/107f8e00-bf5c-30a0-4666-37a02b2826a6/61520.jpg/300x300bb.jpg"
+  },
+  "dummy - do you love the color of the sky?": {
+    "cover": "/aoty/covers/2026/dummy-do-you-love-the-color-of-the-sky.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4f/5a/d9/4f5ad9df-8992-47a8-c539-12dc26a558b2/644110053695.png/300x300bb.jpg"
+  },
   "ear - rumspringa": {
     "cover": "/aoty/covers/2026/ear-rumspringa.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2d/87/d5/2d87d5a5-dc66-bce1-19b4-05e12a524095/823375164661_Cover.jpg/300x300bb.jpg"
   },
+  "ebbb - shallow hits": {
+    "cover": "/aoty/covers/2026/ebbb-shallow-hits.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/d5/4a/f0d54a74-a504-b02d-01b0-be3fbf52d946/5054429210842.png/300x300bb.jpg"
+  },
+  "ecco2k - echo": {
+    "cover": "/aoty/covers/2026/ecco2k-echo.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e7/30/4f/e7304ff9-cd88-d9a4-20fc-18c6b88467a3/5158.jpg/300x300bb.jpg"
+  },
   "echo & the bunnymen - apples for isaac": {
     "cover": "/aoty/covers/2026/echo-and-the-bunnymen-apples-for-isaac.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cd/80/44/cd804458-1a0b-37a3-1d95-1dbdeb572cd1/4099964180633.jpg/300x300bb.jpg"
+  },
+  "ela minus & nick león - qué les pasó a mis amigos?": {
+    "cover": "/aoty/covers/2026/ela-minus-and-nick-leon-que-les-paso-a-mis-amigos.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/31/2c/25312ccd-0599-e79d-1a49-0ae9c40a5857/192152051297.png/300x300bb.jpg"
+  },
+  "éliane radigue - occam xiii, occam river xi, occam v": {
+    "cover": "/aoty/covers/2026/eliane-radigue-occam-xiii-occam-river-xi-occam-v.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7e/a8/24/7ea82441-a84f-5f61-9840-365a6676ad2c/66751.jpg/300x300bb.jpg"
+  },
+  "elucid & sebb bash - i guess u had to be there": {
+    "cover": "/aoty/covers/2026/elucid-and-sebb-bash-i-guess-u-had-to-be-there.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5d/73/03/5d7303d5-0d56-5184-5582-755078a95885/5063858588972_cover.jpg/300x300bb.jpg"
+  },
+  "emma ogier - fly 1111": {
+    "cover": "/aoty/covers/2026/emma-ogier-fly-1111.jpg",
+    "coverFrom": "https://e-cdns-images.dzcdn.net/images/cover/8df64c26a33ba072b22745951841f29c/300x300-000000-80-0-0.jpg"
+  },
+  "emperor x - unified field": {
+    "cover": "/aoty/covers/2026/emperor-x-unified-field.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/51/5b/1d515b51-91c5-ea42-9756-2d9bc00366f5/64060.jpg/300x300bb.jpg"
   },
   "ezra collective - here because of hope": {
     "cover": "/aoty/covers/2026/ezra-collective-here-because-of-hope.jpg",
@@ -99,9 +399,41 @@
     "cover": "/aoty/covers/2026/fat-dog-cancel-me-i-m-tired.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/16/85/b0/1685b0c1-616c-8246-a249-45eee3fb2082/887828056866.png/300x300bb.jpg"
   },
+  "fatboi sharif & child actor - crayola circles": {
+    "cover": "/aoty/covers/2026/fatboi-sharif-and-child-actor-crayola-circles.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3a/72/c0/3a72c077-51a6-c78b-2268-0e73872fedc2/5063904502938_cover.jpg/300x300bb.jpg"
+  },
+  "father dionysios tabakis - paradise metal": {
+    "cover": "/aoty/covers/2026/father-dionysios-tabakis-paradise-metal.jpg",
+    "coverFrom": "https://music.apple.com/us/album/paradise-metal/6779683315"
+  },
+  "fatoumata diawara - massa": {
+    "cover": "/aoty/covers/2026/fatoumata-diawara-massa.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/3a/67/d43a6713-c037-a8a7-5fe7-39d76db137f1/3663729433367_cover.jpg/300x300bb.jpg"
+  },
   "fcukers - ö": {
     "cover": "/aoty/covers/2026/fcukers-o.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/87/b3/85/87b38597-7032-1783-bcd6-7e77af31df9a/5054429208382.png/300x300bb.jpg"
+  },
+  "feeble little horse - bitknot": {
+    "cover": "/aoty/covers/2026/feeble-little-horse-bitknot.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/86/c2/73/86c27309-6d66-2f09-06a7-5126fddddd56/463.jpg/300x300bb.jpg"
+  },
+  "fight bite - party!": {
+    "cover": "/aoty/covers/2026/fight-bite-party.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2b/04/4b/2b044b35-7238-dc03-8517-7c79d46b0377/859736888075_cover.jpg/300x300bb.jpg"
+  },
+  "fine - jazz dreams": {
+    "cover": "/aoty/covers/2026/fine-jazz-dreams.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/77/f2/99/77f2995c-1667-d439-227b-f31337fd3938/cover_4068992998596.jpg/300x300bb.jpg"
+  },
+  "finn loxbo - lummernikt": {
+    "cover": "/aoty/covers/2026/finn-loxbo-lummernikt.jpg",
+    "coverFrom": "https://finnloxbo.bandcamp.com/album/lummernikt"
+  },
+  "fire-toolz - lavender networks": {
+    "cover": "/aoty/covers/2026/fire-toolz-lavender-networks.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ea/21/7f/ea217f5c-6bc7-d73b-2b31-9c1f8f90baff/5056818808029.png/300x300bb.jpg"
   },
   "flea - honora": {
     "cover": "/aoty/covers/2026/flea-honora.jpg",
@@ -111,57 +443,209 @@
     "cover": "/aoty/covers/2026/fontaines-d-c-dopamine-chamber.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/24/10/8c/24108c9c-845b-40f3-6175-9effb95e1d5c/191404167373.png/300x300bb.jpg"
   },
+  "fred again.. & latin mafia - 9 months & 50 hours": {
+    "cover": "/aoty/covers/2026/fred-again-and-latin-mafia-9-months-and-50-hours.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/90/52/6e/90526e94-89c7-8387-458f-1972f7995d48/1200214495824.jpg/300x300bb.jpg"
+  },
   "friko - something worth waiting for": {
     "cover": "/aoty/covers/2026/friko-something-worth-waiting-for.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/10/00/64/10006422-4d53-cc51-0a40-7ea5733158f8/00880882713553_Cover.jpg/300x300bb.jpg"
+  },
+  "gb - herzsprung": {
+    "cover": "/aoty/covers/2026/gb-herzsprung.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/01/6b/23/016b23c2-a5dd-41a1-62ae-800e42389486/191400611573.png/300x300bb.jpg"
+  },
+  "gbsr duo & taylor maclennan - morton feldman: trios": {
+    "cover": "/aoty/covers/2026/gbsr-duo-and-taylor-maclennan-morton-feldman-trios.jpg",
+    "coverFrom": "https://anothertimbre.bandcamp.com/album/trios-6-disc-box-set"
+  },
+  "genesis owusu - redstar wu & the worldwide scourge": {
+    "cover": "/aoty/covers/2026/genesis-owusu-redstar-wu-and-the-worldwide-scourge.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/31/6e/cf/316ecf81-83aa-2da6-f65d-a2a1bdab4274/cover.jpg/300x300bb.jpg"
+  },
+  "georgia gets by - heavy meadow": {
+    "cover": "/aoty/covers/2026/georgia-gets-by-heavy-meadow.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6d/0b/57/6d0b57cd-7b9a-4f7e-cdf6-d2fbdb1983b9/422258.jpg/300x300bb.jpg"
   },
   "getdown services - massive champion": {
     "cover": "/aoty/covers/2026/getdown-services-massive-champion.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fb/3f/3f/fb3f3fd3-209c-7924-99d0-dd1328cc48ed/cover.jpg/300x300bb.jpg"
   },
+  "gilla band - pugnello": {
+    "cover": "/aoty/covers/2026/gilla-band-pugnello.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0e/eb/6e/0eeb6e9a-7e00-d00d-d508-e75627e4a5cf/191402061673.png/300x300bb.jpg"
+  },
+  "girl ultra - rrromeo": {
+    "cover": "/aoty/covers/2026/girl-ultra-rrromeo.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/c9/79/9ac979e8-09de-e45d-26a9-7ab214663756/5054429206838.png/300x300bb.jpg"
+  },
   "gorillaz - the mountain": {
     "cover": "/aoty/covers/2026/gorillaz-the-mountain.jpg",
-    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/b2/b9/7cb2b942-8688-a6a3-8cc1-8e8639650a7d/820200336705.jpg/300x300bb.jpg"
+    "coverFrom": "https://music.apple.com/us/album/the-mountain/1837237742"
+  },
+  "grace ives - girlfriend": {
+    "cover": "/aoty/covers/2026/grace-ives-girlfriend.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/42/1d/79/421d79e5-fbc6-96b6-c946-53be353ccdb9/25UM2IM01547.rgb.jpg/300x300bb.jpg"
   },
   "greazy alice - as time goes by": {
     "cover": "/aoty/covers/2026/greazy-alice-as-time-goes-by.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a8/69/f3/a869f39b-5384-20fc-8d50-a1d12c5bfa14/5029432028937.jpg/300x300bb.jpg"
   },
+  "greg freeman - all set the bone": {
+    "cover": "/aoty/covers/2026/greg-freeman-all-set-the-bone.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/96/7d/98/967d98f0-752c-b745-a24b-a266f4eff2f9/8721555628380.png/300x300bb.jpg"
+  },
+  "greg mendez - beauty land": {
+    "cover": "/aoty/covers/2026/greg-mendez-beauty-land.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/75/a3/41/75a341d8-5858-c0ea-3bd9-1a3f02bc202f/63326.jpg/300x300bb.jpg"
+  },
+  "gregory uhlmann - extra stars": {
+    "cover": "/aoty/covers/2026/gregory-uhlmann-extra-stars.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/52/4e/05/524e051a-9d8f-bca3-614c-455e23dbd88f/121639.jpg/300x300bb.jpg"
+  },
+  "gun outfit - process and reality": {
+    "cover": "/aoty/covers/2026/gun-outfit-process-and-reality.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/00/41/e8/0041e8b4-2390-79ae-2935-2920f3e92c10/828887117716_cover.jpg/300x300bb.jpg"
+  },
+  "guttersnipe - extinction burst!": {
+    "cover": "/aoty/covers/2026/guttersnipe-extinction-burst.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/46/20/e9/4620e98a-dcc5-bfaa-59ad-da7f26d81b5a/769152436760.jpg/300x300bb.jpg"
+  },
+  "haai - digitise": {
+    "cover": "/aoty/covers/2026/haai-digitise.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/06/c6/a2/06c6a20f-a553-57ec-c832-79ec76a1a105/5400863212117.jpg/300x300bb.jpg"
+  },
+  "hana stretton - tiarn": {
+    "cover": "/aoty/covers/2026/hana-stretton-tiarn.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/92/cb/80/92cb80d8-d185-2ec6-7966-cb0ac784da21/465985.jpg/300x300bb.jpg"
+  },
+  "harmony index - lights on": {
+    "cover": "/aoty/covers/2026/harmony-index-lights-on.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/0d/c0/fd0dc089-4a78-d3f9-208c-a465bedc71ec/885288263763.jpg/300x300bb.jpg"
+  },
   "haylie davis - wandering star": {
     "cover": "/aoty/covers/2026/haylie-davis-wandering-star.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ff/12/ba/ff12bae5-ab9b-1d93-6d03-145f0d1fac3d/809236004420_cover.jpg/300x300bb.jpg"
+  },
+  "heavensouls - westside trapped": {
+    "cover": "/aoty/covers/2026/heavensouls-westside-trapped.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/23/3c/12/233c129f-c5cd-9a69-c534-c370bce68122/artwork.jpg/300x300bb.jpg"
+  },
+  "hekt - forever": {
+    "cover": "/aoty/covers/2026/hekt-forever.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/42/7d/c9/427dc9ec-fb92-17a8-de6f-e372ede247ed/cover.jpg/300x300bb.jpg"
+  },
+  "helen - linda's head": {
+    "cover": "/aoty/covers/2026/helen-linda-s-head.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cf/4f/61/cf4f61db-ac1f-d0e7-7303-98d6b3f3852d/796441825424.jpg/300x300bb.jpg"
+  },
+  "helllhound - here in the valley": {
+    "cover": "/aoty/covers/2026/helllhound-here-in-the-valley.jpg",
+    "coverFrom": "https://ctatsu.bandcamp.com/album/here-in-the-valley"
+  },
+  "holy tongue - basilikum": {
+    "cover": "/aoty/covers/2026/holy-tongue-basilikum.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f3/45/d3/f345d310-5af3-e1c6-da0c-782c3c96572c/191400680654.png/300x300bb.jpg"
   },
   "horse lords - demand to be taken to heaven alive!": {
     "cover": "/aoty/covers/2026/horse-lords-demand-to-be-taken-to-heaven-alive.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/92/60/b4/9260b4b4-c9c5-d9ca-6748-48df88a7cc5d/63409.jpg/300x300bb.jpg"
   },
+  "hudson freeman - doom country": {
+    "cover": "/aoty/covers/2026/hudson-freeman-doom-country.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/68/21/02/68210250-8904-f4bc-ee04-754ffaa2140a/823375477723_Cover.jpg/300x300bb.jpg"
+  },
+  "ibibio sound machine - chopping mountain": {
+    "cover": "/aoty/covers/2026/ibibio-sound-machine-chopping-mountain.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2d/42/26/2d422660-6a56-d271-abbd-8da2324115d4/65876.jpg/300x300bb.jpg"
+  },
+  "ibrahim alfa jnr - infinite black inside": {
+    "cover": "/aoty/covers/2026/ibrahim-alfa-jnr-infinite-black-inside.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8c/65/4d/8c654d0c-87df-c27c-10aa-95018046c430/820200624369.jpg/300x300bb.jpg"
+  },
+  "iceage - for love of grace & the hereafter": {
+    "cover": "/aoty/covers/2026/iceage-for-love-of-grace-and-the-hereafter.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ff/57/5c/ff575ca3-6107-544a-872b-2f76c6a305f3/184923136166_cover.jpg/300x300bb.jpg"
+  },
+  "immanuel wilkins quartet - live at the village vanguard vol. 1": {
+    "cover": "/aoty/covers/2026/immanuel-wilkins-quartet-live-at-the-village-vanguard-vol-1.jpg",
+    "coverFrom": "https://music.apple.com/us/album/immanuel-wilkins-quartet-live-at-the-village-vanguard/1872550960"
+  },
   "interpol - this mirror weighs a ton": {
     "cover": "/aoty/covers/2026/interpol-this-mirror-weighs-a-ton.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/55/d4/e0/55d4e024-14d5-48d3-cd2b-2f4d8ca3a1d8/0720841306801_Cover.jpg/300x300bb.jpg"
   },
+  "isaiah rashad - it's been awful": {
+    "cover": "/aoty/covers/2026/isaiah-rashad-it-s-been-awful.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4f/fd/27/4ffd274c-e2cd-078e-8e2a-8c0e33d33090/093624858119.jpg/300x300bb.jpg"
+  },
+  "ivy knight - iron mountain": {
+    "cover": "/aoty/covers/2026/ivy-knight-iron-mountain.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/59/dc/d8/59dcd88a-52ed-50bb-1cae-3fcb583d3b7e/193436458801_IRONMOUNTIANFRONTFINAL.jpg/300x300bb.jpg"
+  },
+  "j. tripp - heart of the total eclipse": {
+    "cover": "/aoty/covers/2026/j-tripp-heart-of-the-total-eclipse.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/df/50/39/df503919-f50c-6418-c3fb-bacd8166e8d2/885288847253.jpg/300x300bb.jpg"
+  },
   "jack white - frozen charlotte": {
     "cover": "/aoty/covers/2026/jack-white-frozen-charlotte.jpg",
-    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/18/a9/b9/18a9b9e3-be44-feea-4eb9-864c37ccff3b/67165.jpg/300x300bb.jpg"
+    "coverFrom": "https://music.apple.com/us/album/frozen-charlotte/6766302423"
+  },
+  "jaeychino - if you knew": {
+    "cover": "/aoty/covers/2026/jaeychino-if-you-knew.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/4e/65/e24e65fa-0f10-9389-cfc2-2641fee81f2f/808391383029.jpg/300x300bb.jpg"
   },
   "jalen ngonda - doctrine of love": {
     "cover": "/aoty/covers/2026/jalen-ngonda-doctrine-of-love.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9e/0b/64/9e0b64fb-d05e-9399-8df0-c0cb32a5d1a3/123843.jpg/300x300bb.jpg"
   },
+  "jam city - my world": {
+    "cover": "/aoty/covers/2026/jam-city-my-world.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/02/d7/a5/02d7a5f7-fef5-dc09-ef4b-f7fcf2ab522f/4742.jpg/300x300bb.jpg"
+  },
   "james blake - trying times": {
     "cover": "/aoty/covers/2026/james-blake-trying-times.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f2/44/f7/f244f787-d498-d60d-4a32-3ad34c1f43d6/00198704897474_Cover.jpg/300x300bb.jpg"
+  },
+  "jana horn - jana horn": {
+    "cover": "/aoty/covers/2026/jana-horn-jana-horn.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/85/74/9d/85749ddd-d533-4dc4-e8ce-0c54ace3dd7f/59454.jpg/300x300bb.jpg"
   },
   "jeff parker & eta ivtet - happy today": {
     "cover": "/aoty/covers/2026/jeff-parker-and-eta-ivtet-happy-today.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a1/7e/9a/a17e9a6b-1385-dc8d-72ce-dcec073ebc1e/075597893038.jpg/300x300bb.jpg"
   },
+  "jess williamson - a mile south of heaven": {
+    "cover": "/aoty/covers/2026/jess-williamson-a-mile-south-of-heaven.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/ba/62/eeba6255-f295-2431-42de-56c550e4e1a3/3605.jpg/300x300bb.jpg"
+  },
+  "jessie ware - superbloom": {
+    "cover": "/aoty/covers/2026/jessie-ware-superbloom.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0a/6a/76/0a6a76c2-5ab3-ac42-3ccf-e8728fbac88a/ticket.jhqdkknj.jpg/300x300bb.jpg"
+  },
+  "jill scott - to whom this may concern": {
+    "cover": "/aoty/covers/2026/jill-scott-to-whom-this-may-concern.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c0/b0/a7/c0b0a7f1-ff3f-5f5d-f886-1a5aee7a2a90/199806706664.jpg/300x300bb.jpg"
+  },
+  "john mcguire - double string trios": {
+    "cover": "/aoty/covers/2026/john-mcguire-double-string-trios.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/68/d0/e268d00d-e661-407e-9897-0771ed34be8b/63997.jpg/300x300bb.jpg"
+  },
   "johnny blue skies & the dark clouds - mutiny after midnight": {
     "cover": "/aoty/covers/2026/johnny-blue-skies-and-the-dark-clouds-mutiny-after-midnight.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1d/82/e8/1d82e855-19cf-e869-ae05-a79b6c95989e/075679576415.jpg/300x300bb.jpg"
   },
+  "josh johnson - animative": {
+    "cover": "/aoty/covers/2026/josh-johnson-animative.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f6/6c/69/f66c69d5-77b4-2e61-dfc9-82769c7829bd/075597891737.jpg/300x300bb.jpg"
+  },
   "joshua idehen - i know you're hurting...": {
     "cover": "/aoty/covers/2026/joshua-idehen-i-know-you-re-hurting.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/66/a2/41/66a24109-eaaf-f029-da9f-9430a1e41680/5400863195861_cover.jpg/300x300bb.jpg"
+  },
+  "joyce manor - i used to go to this bar": {
+    "cover": "/aoty/covers/2026/joyce-manor-i-used-to-go-to-this-bar.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/30/f2/be/30f2be95-3c41-e308-d189-40e12166f8ce/0045778805761.png/300x300bb.jpg"
   },
   "julia holter - materia": {
     "cover": "/aoty/covers/2026/julia-holter-materia.jpg",
@@ -171,21 +655,73 @@
     "cover": "/aoty/covers/2026/julia-jacklin-the-gem.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/93/40/a39340a9-676b-4099-c126-fcdd6b2f0bfe/191400094277.png/300x300bb.jpg"
   },
+  "jump source - fold": {
+    "cover": "/aoty/covers/2026/jump-source-fold.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a9/74/d5/a974d5e2-d288-d8cc-8d19-1cc226cc4f00/4486.jpg/300x300bb.jpg"
+  },
+  "june mcdoom - follow the light": {
+    "cover": "/aoty/covers/2026/june-mcdoom-follow-the-light.jpg",
+    "coverFrom": "https://music.apple.com/us/album/follow-the-light/6795561601"
+  },
+  "jungle - sunshine": {
+    "cover": "/aoty/covers/2026/jungle-sunshine.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/8e/bb/9a8ebb8b-2363-4e2a-b52e-9786decb80a1/820200658401.jpg/300x300bb.jpg"
+  },
+  "k wata - give u space": {
+    "cover": "/aoty/covers/2026/k-wata-give-u-space.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a5/98/5d/a5985dcd-2659-33aa-9a03-067736199c28/8718723318952.jpg/300x300bb.jpg"
+  },
   "kacey musgraves - middle of nowhere": {
     "cover": "/aoty/covers/2026/kacey-musgraves-middle-of-nowhere.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/54/34/80/54348027-2a5d-c1d4-28cf-4570080baf0d/ticket.ntlfhbfe.jpg/300x300bb.jpg"
+  },
+  "kali malone - burning song": {
+    "cover": "/aoty/covers/2026/kali-malone-burning-song.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/57/a1/bc/57a1bc85-11d9-7e5f-a89d-3db4223c9080/67462.jpg/300x300bb.jpg"
+  },
+  "karol g - no me arrepiento de sentir tanto": {
+    "cover": "/aoty/covers/2026/karol-g-no-me-arrepiento-de-sentir-tanto.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/300x300bb.jpg"
+  },
+  "kelela - new avatar": {
+    "cover": "/aoty/covers/2026/kelela-new-avatar.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7a/a8/9e/7aa89e2c-ebb2-f4c4-fc20-42b17b465601/5056818808807.png/300x300bb.jpg"
+  },
+  "kelsey lu - so help me god": {
+    "cover": "/aoty/covers/2026/kelsey-lu-so-help-me-god.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a8/d7/d7/a8d7d74e-5949-3069-c8c6-580248124d7e/823375003397_Cover.jpg/300x300bb.jpg"
   },
   "kevin morby - little wide open": {
     "cover": "/aoty/covers/2026/kevin-morby-little-wide-open.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d9/ed/a5/d9eda5bd-06a0-af77-9f9e-74bda5ee061d/61710.jpg/300x300bb.jpg"
   },
+  "kibo - kwengletaria: ragamyff": {
+    "cover": "/aoty/covers/2026/kibo-kwengletaria-ragamyff.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5f/b2/a5/5fb2a5d8-b8e3-6ec8-8b15-6883bbc80230/820233834698.jpg/300x300bb.jpg"
+  },
   "kim gordon - play me": {
     "cover": "/aoty/covers/2026/kim-gordon-play-me.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0a/3d/56/0a3d5627-c6e4-cc2a-e64f-0058a0791454/191401219877.png/300x300bb.jpg"
   },
+  "kim petras - detour": {
+    "cover": "/aoty/covers/2026/kim-petras-detour.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e7/ef/f6/e7eff66e-a91f-768e-6bb2-ab1ee29accb6/885288403442.jpg/300x300bb.jpg"
+  },
+  "kiwi jr. - blowin' up": {
+    "cover": "/aoty/covers/2026/kiwi-jr-blowin-up.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/38/c1/24/38c124f2-9c2c-648b-00dc-676699c06a50/65680.jpg/300x300bb.jpg"
+  },
+  "klara lewis - opening": {
+    "cover": "/aoty/covers/2026/klara-lewis-opening.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fa/76/b8/fa76b88c-e6fc-a3f3-d243-494c80f7f658/880918279374.jpg/300x300bb.jpg"
+  },
+  "knats - a great day in newcastle": {
+    "cover": "/aoty/covers/2026/knats-a-great-day-in-newcastle.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/04/65/f9/0465f93b-7e5b-ff0e-8c03-d39a08bdb48f/26UMGIM44782.rgb.jpg/300x300bb.jpg"
+  },
   "kneecap - fenian": {
     "cover": "/aoty/covers/2026/kneecap-fenian.jpg",
-    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/84/a8/1e/84a81ea5-5a09-7672-19af-53efeb997fbc/5400863202606_cover.jpg/300x300bb.jpg"
+    "coverFrom": "https://music.apple.com/us/album/fenian/1862223497"
   },
   "kristin hersh - sugar on blackstone": {
     "cover": "/aoty/covers/2026/kristin-hersh-sugar-on-blackstone.jpg",
@@ -203,21 +739,82 @@
     "cover": "/aoty/covers/2026/lambchop-punching-the-clown.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/77/b5/9d/77b59de7-aad1-ea11-bee2-b8ff72a388d4/65215.jpg/300x300bb.jpg"
   },
+  "lancer - giving up": {
+    "cover": "/aoty/covers/2026/lancer-giving-up.jpg",
+    "coverFrom": "https://music.apple.com/us/album/giving-up/6824537798"
+  },
+  "laurie anderson & sexmob - let x=x (live)": {
+    "cover": "/aoty/covers/2026/laurie-anderson-and-sexmob-let-x-x-live.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/07/2d/ad/072dad56-2dff-7474-9013-ef6964bb6667/075597893335.jpg/300x300bb.jpg"
+  },
+  "le ren - don't be funny without me": {
+    "cover": "/aoty/covers/2026/le-ren-don-t-be-funny-without-me.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/65/03/8c650324-5d50-1a6b-cfc3-89db7eafff36/127690.jpg/300x300bb.jpg"
+  },
   "lee \"scratch\" perry & mouse on mars - spatial, no problem": {
     "cover": "/aoty/covers/2026/lee-scratch-perry-and-mouse-on-mars-spatial-no-problem.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/36/05/c63605dc-e48c-7c73-d6b6-35f50a8c4240/887828054862.png/300x300bb.jpg"
+  },
+  "leila bordreuil + kali malone - music for intersecting planes": {
+    "cover": "/aoty/covers/2026/leila-bordreuil-kali-malone-music-for-intersecting-planes.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/93/14/7f/93147f5d-bdc4-e30b-c14d-101beb40d35b/60762.jpg/300x300bb.jpg"
+  },
+  "les louanges - alouette!": {},
+  "lex walton - ultimate love forever": {
+    "cover": "/aoty/covers/2026/lex-walton-ultimate-love-forever.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f9/af/6e/f9af6eb0-3059-32f1-25fc-ab212f54e997/098787175769.png/300x300bb.jpg"
   },
   "lily allen - west end girl": {
     "cover": "/aoty/covers/2026/lily-allen-west-end-girl.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dc/0d/ba/dc0dbabe-8b7a-cfbe-4d84-4d43147a8cb4/4099964220278.jpg/300x300bb.jpg"
   },
+  "lily seabird - lightspheres on their way": {
+    "cover": "/aoty/covers/2026/lily-seabird-lightspheres-on-their-way.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a4/e6/1a/a4e61a45-97ef-0f54-7952-472874493721/66245.jpg/300x300bb.jpg"
+  },
+  "lip critic - theft world": {
+    "cover": "/aoty/covers/2026/lip-critic-theft-world.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/cf/05/3bcf058c-3257-5e5e-1e60-aa1183777234/0720841306498_Cover.jpg/300x300bb.jpg"
+  },
+  "loidis - from the toolkit of lovers": {
+    "cover": "/aoty/covers/2026/loidis-from-the-toolkit-of-lovers.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c8/f9/d9/c8f9d9c0-9acc-72a7-1cc3-83ce7a0e3c84/4062548149920.png/300x300bb.jpg"
+  },
+  "lolina - monopoly of mistakes": {
+    "cover": "/aoty/covers/2026/lolina-monopoly-of-mistakes.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/f6/23/edf62331-8263-c637-0263-767a4f3ff0b0/4062548143423.png/300x300bb.jpg"
+  },
+  "loraine james - detached from the rest of you": {
+    "cover": "/aoty/covers/2026/loraine-james-detached-from-the-rest-of-you.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cb/a5/8f/cba58f3a-9c56-af5f-0574-f3bcf2d1468a/124199.jpg/300x300bb.jpg"
+  },
+  "los thuthanaka - wak'a": {
+    "cover": "/aoty/covers/2026/los-thuthanaka-wak-a.jpg",
+    "coverFrom": "https://losthuthanaka.bandcamp.com/album/waka"
+  },
+  "loukeman - sd-3": {
+    "cover": "/aoty/covers/2026/loukeman-sd-3.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/47/32/00/47320002-2175-3cac-ada8-c936e66a362c/196874113424.jpg/300x300bb.jpg"
+  },
+  "low cut connie - livin in the usa": {
+    "cover": "/aoty/covers/2026/low-cut-connie-livin-in-the-usa.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/54/f7/f6/54f7f6e2-732c-8c48-df10-c25746a04820/8721465623284.png/300x300bb.jpg"
+  },
   "lucinda williams - world's gone wrong": {
     "cover": "/aoty/covers/2026/lucinda-williams-world-s-gone-wrong.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/b2/54/8db254eb-2eac-926f-8df9-2ec916878ed9/199538588934.jpg/300x300bb.jpg"
   },
+  "lucy liyou - mr cobra": {
+    "cover": "/aoty/covers/2026/lucy-liyou-mr-cobra.jpg",
+    "coverFrom": "https://lucyliyou.bandcamp.com/album/mr-cobra"
+  },
   "madonna - confessions ii": {
     "cover": "/aoty/covers/2026/madonna-confessions-ii.jpg",
     "coverFrom": "https://e-cdns-images.dzcdn.net/images/cover/368e162b61376cf1a35311d69e5744c8/300x300-000000-80-0-0.jpg"
+  },
+  "mamer - all the joys, all the pains": {
+    "cover": "/aoty/covers/2026/mamer-all-the-joys-all-the-pains.jpg",
+    "coverFrom": "https://modernskyworldmusic.bandcamp.com/album/bar-xatte-em-bar-ay-em-all-the-joys-all-the-pains"
   },
   "man/woman/chainsaw - cannonball": {
     "cover": "/aoty/covers/2026/man-woman-chainsaw-cannonball.jpg",
@@ -227,13 +824,41 @@
     "cover": "/aoty/covers/2026/mandy-indiana-urgh.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/ad/06/15ad06af-36f4-978f-542c-a4c37f77c296/59392.jpg/300x300bb.jpg"
   },
+  "marci - mask lady and late night girl": {
+    "cover": "/aoty/covers/2026/marci-mask-lady-and-late-night-girl.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/26/52/cd/2652cdb3-7e89-2495-9925-e47253f7fbfe/66682.jpg/300x300bb.jpg"
+  },
+  "margaret glaspy - i am both": {
+    "cover": "/aoty/covers/2026/margaret-glaspy-i-am-both.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/4d/c5/e54dc528-0655-d1dc-cfc4-aa4e56ceff54/00880882697952_Cover.jpg/300x300bb.jpg"
+  },
+  "mariá portugal - erosão percussion trio": {
+    "cover": "/aoty/covers/2026/maria-portugal-erosao-percussion-trio.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b8/fb/f7/b8fbf743-d6ec-5113-e743-569924c3fbaf/4260437162368_3000.jpg/300x300bb.jpg"
+  },
+  "marina herlop - dja dja": {
+    "cover": "/aoty/covers/2026/marina-herlop-dja-dja.jpg",
+    "coverFrom": "https://music.apple.com/us/album/dja-dja/6793133608"
+  },
   "marisa anderson - the anthology of unamerican folk music": {
     "cover": "/aoty/covers/2026/marisa-anderson-the-anthology-of-unamerican-folk-music.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/63/eb/43/63eb439d-554f-f4f0-f805-c0bc095a8639/790377065466.png/300x300bb.jpg"
   },
+  "marvin tate - controlled burn": {
+    "cover": "/aoty/covers/2026/marvin-tate-controlled-burn.jpg",
+    "coverFrom": "https://marvin-tate.bandcamp.com/album/controlled-burn"
+  },
   "mary in the junkyard - role model hermit": {
     "cover": "/aoty/covers/2026/mary-in-the-junkyard-role-model-hermit.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/eb/81/15eb819d-bdf1-4456-86e6-30ab051a2e27/823375027874_Cover.jpg/300x300bb.jpg"
+  },
+  "mastodon - marrow deep": {
+    "cover": "/aoty/covers/2026/mastodon-marrow-deep.jpg",
+    "coverFrom": "https://music.apple.com/us/album/marrow-deep/6781040477"
+  },
+  "maxime denuc - club imperiale": {
+    "cover": "/aoty/covers/2026/maxime-denuc-club-imperiale.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/56/d9/23/56d92363-6861-59c5-bcc9-52e10da6288e/4062548147575.png/300x300bb.jpg"
   },
   "memorials - all clouds bring not rain": {
     "cover": "/aoty/covers/2026/memorials-all-clouds-bring-not-rain.jpg",
@@ -243,49 +868,149 @@
     "cover": "/aoty/covers/2026/mildred-fenceline.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6e/30/52/6e3052e3-92c4-bde6-0d7a-d7f5adb97e7e/cover.jpg/300x300bb.jpg"
   },
+  "ministry - hate to go – take out or delivery": {
+    "cover": "/aoty/covers/2026/ministry-hate-to-go-take-out-or-delivery.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cf/ed/e1/cfede164-fece-66ee-7ec0-1effe4c4f2c3/889466733468.jpg/300x300bb.jpg"
+  },
+  "miss grit - under my umbrella": {
+    "cover": "/aoty/covers/2026/miss-grit-under-my-umbrella.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/62/1e/7d/621e7db9-3cc4-6094-4511-35ee7dbbebcc/5400863196806.jpg/300x300bb.jpg"
+  },
   "mitski - nothing's about to happen to me": {
     "cover": "/aoty/covers/2026/mitski-nothing-s-about-to-happen-to-me.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/49/55/e4/4955e4d7-f47b-cc11-d8bc-12755a6427a3/61012.jpg/300x300bb.jpg"
   },
+  "mon rovîa - bloodline": {
+    "cover": "/aoty/covers/2026/mon-rovia-bloodline.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fe/52/34/fe523411-9a40-f936-c063-167c768ac7bd/067003181457.png/300x300bb.jpg"
+  },
+  "ms ray - melt": {
+    "cover": "/aoty/covers/2026/ms-ray-melt.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0a/d5/52/0ad552aa-d6e9-f529-f45b-d3188b98d8ed/193436452762_MeltEPCover.jpg/300x300bb.jpg"
+  },
   "my new band believe - my new band believe": {
     "cover": "/aoty/covers/2026/my-new-band-believe-my-new-band-believe.jpg",
-    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1f/d1/7a/1fd17a69-ee3c-0f0a-ce28-fbc990935d7f/191402060072.png/300x300bb.jpg"
+    "coverFrom": "https://music.apple.com/us/album/my-new-band-believe/1866890640"
+  },
+  "nashpaints - everyone good is called molly": {
+    "cover": "/aoty/covers/2026/nashpaints-everyone-good-is-called-molly.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9b/32/2c/9b322cc6-e47a-7c69-8bd8-cff7089b66bb/8718723307598.jpg/300x300bb.jpg"
   },
   "neil young & the chrome hearts - second song": {
     "cover": "/aoty/covers/2026/neil-young-and-the-chrome-hearts-second-song.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/55/42/55/554255fb-ab31-d614-16a3-df9fb2eb3ca1/093624820208.jpg/300x300bb.jpg"
   },
+  "neurosis - an undying love for a burning world": {
+    "cover": "/aoty/covers/2026/neurosis-an-undying-love-for-a-burning-world.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/e1/f6/b9e1f691-4ea1-3c6e-1e85-7fb3101b89c9/769152436630.jpg/300x300bb.jpg"
+  },
+  "nia archives - emotional junglist": {
+    "cover": "/aoty/covers/2026/nia-archives-emotional-junglist.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cd/04/ea/cd04ea55-727d-782a-5ca6-265e0ecc1040/26UMGIM39397.rgb.jpg/300x300bb.jpg"
+  },
+  "nirosta steel - my skyscraper": {
+    "cover": "/aoty/covers/2026/nirosta-steel-my-skyscraper.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c8/b3/57/c8b35745-4fb9-e1a9-9c12-80c7b5431303/10138.jpg/300x300bb.jpg"
+  },
+  "nixon boyd - every time we turn a corner": {
+    "cover": "/aoty/covers/2026/nixon-boyd-every-time-we-turn-a-corner.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/49/35/35/49353549-bac4-6e2c-9fb4-228154fab21c/123970.jpg/300x300bb.jpg"
+  },
+  "nu jazz - un jazz": {
+    "cover": "/aoty/covers/2026/nu-jazz-un-jazz.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/23/95/fd/2395fdda-31af-8afa-e542-292d5fd3e548/881453004230_cover.jpg/300x300bb.jpg"
+  },
+  "nubiyan twist - chasing shadows": {
+    "cover": "/aoty/covers/2026/nubiyan-twist-chasing-shadows.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ba/e1/3e/bae13e44-5367-bb4e-51fe-255e465a2968/4062548154290.png/300x300bb.jpg"
+  },
   "olivia rodrigo - you seem pretty sad for a girl so in love": {
     "cover": "/aoty/covers/2026/olivia-rodrigo-you-seem-pretty-sad-for-a-girl-so-in-love.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/92/51/b9925128-dac6-2cef-5674-d5ebbe1a4e83/26UMGIM75556.rgb.jpg/300x300bb.jpg"
+  },
+  "olof dreijer - loud bloom": {
+    "cover": "/aoty/covers/2026/olof-dreijer-loud-bloom.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/19/4c/d2/194cd2d1-1a4e-f83b-0ee3-26a9d37ccdf7/823375233466_Cover.jpg/300x300bb.jpg"
+  },
+  "open mike eagle & kenny segal - doomed!": {
+    "cover": "/aoty/covers/2026/open-mike-eagle-and-kenny-segal-doomed.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/d2/49/fdd24946-305e-ade3-0209-cdfc2868cd68/5063961889331_cover.jpg/300x300bb.jpg"
+  },
+  "oren ambarchi - cooked": {
+    "cover": "/aoty/covers/2026/oren-ambarchi-cooked.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9f/47/11/9f471166-00f3-9e78-3973-c52fe3016438/781484099420.png/300x300bb.jpg"
   },
   "orville peck - mule": {
     "cover": "/aoty/covers/2026/orville-peck-mule.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9c/d3/8a/9cd38a73-e35a-def5-5e6d-1bb2ee402b18/093624821175.jpg/300x300bb.jpg"
   },
+  "overmono - pure devotion": {
+    "cover": "/aoty/covers/2026/overmono-pure-devotion.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6a/cd/25/6acd2504-b1ef-8988-8fe0-240a5a25e0bc/191404166871.png/300x300bb.jpg"
+  },
   "overpass - elsewhere, always": {
     "cover": "/aoty/covers/2026/overpass-elsewhere-always.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/45/18/e1/4518e120-dcad-e4e7-8812-6019a60784ff/199538859300.jpg/300x300bb.jpg"
+  },
+  "ovven - gnawing at the cord": {
+    "cover": "/aoty/covers/2026/ovven-gnawing-at-the-cord.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/54/98/15549838-0ba1-9513-bbf0-1946241042fc/967303.jpg/300x300bb.jpg"
   },
   "panda bear & sonic boom - a ? of when": {
     "cover": "/aoty/covers/2026/panda-bear-and-sonic-boom-a-of-when.jpg",
     "coverFrom": "https://pandabearmusic.bandcamp.com/album/a-of-when"
   },
+  "paris paloma - the fatal flaw": {
+    "cover": "/aoty/covers/2026/paris-paloma-the-fatal-flaw.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/59/2e/fc/592efc3e-9a3c-3df5-00c4-40f7777145b5/067003188159.png/300x300bb.jpg"
+  },
   "paul mccartney - the boys of dungeon lane": {
     "cover": "/aoty/covers/2026/paul-mccartney-the-boys-of-dungeon-lane.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e2/f4/de/e2f4de72-31a9-59ad-27bf-66c4a86fac61/26UM1IM13715.rgb.jpg/300x300bb.jpg"
+  },
+  "paycheque - paycheque": {
+    "cover": "/aoty/covers/2026/paycheque-paycheque.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0a/dd/21/0add2135-249d-ac02-ee16-403657c5ed67/cover.jpg/300x300bb.jpg"
   },
   "peaches - no lube so rude": {
     "cover": "/aoty/covers/2026/peaches-no-lube-so-rude.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3d/48/6f/3d486f86-997b-90e2-1f3f-c29b62c76bef/121177.jpg/300x300bb.jpg"
   },
+  "phillip golub - partisan ship": {
+    "cover": "/aoty/covers/2026/phillip-golub-partisan-ship.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/61/f7/fd61f716-8b4f-c922-8a2f-74cd9d212604/21235.jpg/300x300bb.jpg"
+  },
   "phoebe bridgers - lost weekend": {
     "cover": "/aoty/covers/2026/phoebe-bridgers-lost-weekend.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/aa/9e/a6/aa9ea64a-bbf2-470e-b447-fa407b4645fa/66852.jpg/300x300bb.jpg"
   },
+  "picture - uuuuuuuu": {
+    "cover": "/aoty/covers/2026/picture-uuuuuuuu.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/32/20/5e/32205ec2-9c99-090f-2a7c-808e5ad77a23/8718723326063.jpg/300x300bb.jpg"
+  },
   "pigeon - outtanational": {
     "cover": "/aoty/covers/2026/pigeon-outtanational.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/1c/f7/641cf7a2-6296-1eaa-94a3-92ec82510043/121398.jpg/300x300bb.jpg"
+  },
+  "piss - you made me / skin on linen": {
+    "cover": "/aoty/covers/2026/piss-you-made-me-skin-on-linen.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e8/de/b7/e8deb7a4-aa6f-a232-b44f-c8b9ab1fdd2d/098787175363.png/300x300bb.jpg"
+  },
+  "poison ruïn - hymns from the hills": {
+    "cover": "/aoty/covers/2026/poison-ruin-hymns-from-the-hills.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/ac/c8/bfacc82c-a822-ee2e-267b-caa5a1d4c935/781676546015.jpg/300x300bb.jpg"
+  },
+  "protomartyr - hotel usona": {
+    "cover": "/aoty/covers/2026/protomartyr-hotel-usona.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8c/dd/cc/8cddcc79-f688-f2c3-8bae-0f4d839a4b0a/887828057160.png/300x300bb.jpg"
+  },
+  "puscifer - normal isn't": {
+    "cover": "/aoty/covers/2026/puscifer-normal-isn-t.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/98/81/d6/9881d6e7-eb47-7ba9-e3b1-0ee040092d5e/4099964214734.jpg/300x300bb.jpg"
+  },
+  "quiet light - blue angel sparkling silver 2": {
+    "cover": "/aoty/covers/2026/quiet-light-blue-angel-sparkling-silver-2.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/26/92/8a/26928a3a-030e-3f28-ed77-c67bb9c08105/198704947742_Cover.jpg/300x300bb.jpg"
   },
   "radie peat - no human tongue can tell": {
     "cover": "/aoty/covers/2026/radie-peat-no-human-tongue-can-tell.jpg",
@@ -295,21 +1020,97 @@
     "cover": "/aoty/covers/2026/ratboys-singin-to-an-empty-chair.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4d/59/0c/4d590c9c-5890-3d94-e547-a92434031baa/3805.jpg/300x300bb.jpg"
   },
+  "raye - this music may contain hope": {
+    "cover": "/aoty/covers/2026/raye-this-music-may-contain-hope.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/05/10/5005106d-bb8a-32db-1172-f18405cf4a46/820200038890.jpg/300x300bb.jpg"
+  },
+  "remi wolf - mud": {
+    "cover": "/aoty/covers/2026/remi-wolf-mud.jpg",
+    "coverFrom": "https://e-cdns-images.dzcdn.net/images/cover/32a387a575b7b25cfbe4a52571092d91/300x300-000000-80-0-0.jpg"
+  },
   "richard thompson - hippies, thugs and heroes": {
     "cover": "/aoty/covers/2026/richard-thompson-hippies-thugs-and-heroes.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9e/7b/a3/9e7ba32a-6655-c8eb-0751-7751ce7276fe/3687.jpg/300x300bb.jpg"
+  },
+  "rip magic - 1,2,3": {
+    "cover": "/aoty/covers/2026/rip-magic-1-2-3.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/55/c5/2555c59f-6d23-94dc-a86c-82ca02901421/0720841363637_Cover.jpg/300x300bb.jpg"
+  },
+  "robyn - sexistential": {
+    "cover": "/aoty/covers/2026/robyn-sexistential.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/3d/16/413d16f4-c9a1-9c4b-11c2-cae616a49f9d/889030046772.png/300x300bb.jpg"
+  },
+  "roc marciano - 656": {
+    "cover": "/aoty/covers/2026/roc-marciano-656.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/63/1e/9b/631e9bb5-b1ac-8fa8-9c4d-23f70560ef0e/8721465577143.png/300x300bb.jpg"
+  },
+  "rylo rodriguez - s.k.a.t.e.": {
+    "cover": "/aoty/covers/2026/rylo-rodriguez-s-k-a-t-e.jpg",
+    "coverFrom": "https://e-cdns-images.dzcdn.net/images/cover/417810be61b6df9a5f3a8c3357a428f4/300x300-000000-80-0-0.jpg"
+  },
+  "sam and louise sullivan - love & devotion": {
+    "cover": "/aoty/covers/2026/sam-and-louise-sullivan-love-and-devotion.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/75/80/53/7580533b-4045-5f1a-54e6-2c1ed40744ad/8721555378872.png/300x300bb.jpg"
+  },
+  "sarah davachi - the will of tongues": {
+    "cover": "/aoty/covers/2026/sarah-davachi-the-will-of-tongues.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/52/17/88/5217880c-15fd-edd0-dd1b-85b0daf044eb/5056818809552.png/300x300bb.jpg"
+  },
+  "seefeel - sol.hz": {
+    "cover": "/aoty/covers/2026/seefeel-sol-hz.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/98/74/70/98747071-1afa-fd9b-348b-2bb1dd5ce34a/5056818805905.png/300x300bb.jpg"
   },
   "shabaka - of the earth": {
     "cover": "/aoty/covers/2026/shabaka-of-the-earth.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/91/db/6c/91db6c86-abdd-9ca4-47cb-354cd6122b68/5056818806902.png/300x300bb.jpg"
   },
+  "shabazz palaces - it's a style sport": {
+    "cover": "/aoty/covers/2026/shabazz-palaces-it-s-a-style-sport.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/00/7d/e8/007de8b1-fd14-3ab6-639b-c6128f628a65/098787171563.png/300x300bb.jpg"
+  },
+  "shackleton - euphoria bound": {
+    "cover": "/aoty/covers/2026/shackleton-euphoria-bound.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/7d/62/5e7d62d1-a17b-c9fa-0029-3ef704e8ee7c/4062548132809.png/300x300bb.jpg"
+  },
+  "shane parish - autechre guitar": {
+    "cover": "/aoty/covers/2026/shane-parish-autechre-guitar.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9b/18/c9/9b18c9b4-ff6e-6e43-b844-b5d897c19032/195269398583.jpg/300x300bb.jpg"
+  },
+  "sheherazaad - khudgarzi": {
+    "cover": "/aoty/covers/2026/sheherazaad-khudgarzi.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/53/5c/b6/535cb6da-5a7f-e562-2661-ee701b075d9f/3663729442420_cover.jpg/300x300bb.jpg"
+  },
+  "shiv and the carvers - always watching": {
+    "cover": "/aoty/covers/2026/shiv-and-the-carvers-always-watching.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fb/c9/72/fbc97210-6e5e-fdeb-b7b4-92f6fda5fb5a/820200924230.jpg/300x300bb.jpg"
+  },
+  "shy one - mali": {
+    "cover": "/aoty/covers/2026/shy-one-mali.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/56/8c/03/568c034c-2b22-ba00-3fe9-b06a99bce703/4062548136500.png/300x300bb.jpg"
+  },
   "shygirl - swallow!": {
     "cover": "/aoty/covers/2026/shygirl-swallow.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/54/77/a75477a8-1f9f-ffd6-37c5-774c1ceb6cfb/5056556184614_cover.jpg/300x300bb.jpg"
   },
+  "sideshow - tigray funk": {
+    "cover": "/aoty/covers/2026/sideshow-tigray-funk.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/28/63/05/2863052e-3c4b-fe72-288e-7fd41feb7d12/5056818807800.png/300x300bb.jpg"
+  },
+  "simo cell & abdullah miniawy - dying is the internet": {
+    "cover": "/aoty/covers/2026/simo-cell-and-abdullah-miniawy-dying-is-the-internet.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/0c/4f/9d0c4fe4-4969-a91b-882a-bcf4905ad2fe/6154317589551.jpg/300x300bb.jpg"
+  },
   "slayyyter - wor$t girl in america": {
     "cover": "/aoty/covers/2026/slayyyter-wor-t-girl-in-america.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e7/41/d8/e741d8f3-f8db-d401-5d93-fdfd69d8f17e/196873835891.jpg/300x300bb.jpg"
+  },
+  "slayyyter - worst girl in america": {
+    "cover": "/aoty/covers/2026/slayyyter-worst-girl-in-america.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e7/41/d8/e741d8f3-f8db-d401-5d93-fdfd69d8f17e/196873835891.jpg/300x300bb.jpg"
+  },
+  "slippers - slippers 08": {
+    "cover": "/aoty/covers/2026/slippers-slippers-08.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/29/38/11/2938118f-42eb-65aa-f1f0-d61e1dd4d6d0/63769.jpg/300x300bb.jpg"
   },
   "sml - spontaneous music live": {
     "cover": "/aoty/covers/2026/sml-spontaneous-music-live.jpg",
@@ -319,9 +1120,29 @@
     "cover": "/aoty/covers/2026/snocaps-snocaps.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6f/ac/5a/6fac5a14-fc04-78b5-8840-5a9b656a0c8f/0045778815364.png/300x300bb.jpg"
   },
+  "sophia stel - the greatest album of all time": {
+    "cover": "/aoty/covers/2026/sophia-stel-the-greatest-album-of-all-time.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ce/e7/69/cee7695d-0ef9-3d6d-f389-ecd6bd1a7d9e/823375417651_Cover.jpg/300x300bb.jpg"
+  },
   "squeeze - trixies": {
     "cover": "/aoty/covers/2026/squeeze-trixies.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/23/be/a623beed-1659-48d1-83de-1c35260f9d1e/4099964217681.jpg/300x300bb.jpg"
+  },
+  "squirrel flower - say a prayer to the gods of getting going": {
+    "cover": "/aoty/covers/2026/squirrel-flower-say-a-prayer-to-the-gods-of-getting-going.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/d9/0c/c6d90c28-8f1e-923c-f937-d8c8e5c298f8/644110052698.png/300x300bb.jpg"
+  },
+  "standing on the corner - standing on the corner ii": {
+    "cover": "/aoty/covers/2026/standing-on-the-corner-standing-on-the-corner-ii.jpg",
+    "coverFrom": "https://e-cdns-images.dzcdn.net/images/cover/a2ce91f10c5da76681ba0b11665b2c2d/300x300-000000-80-0-0.jpg"
+  },
+  "star moles - highway to hell": {
+    "cover": "/aoty/covers/2026/star-moles-highway-to-hell.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/25/51/ca/2551ca03-e68e-5010-fe5c-8216981fd059/69955.jpg/300x300bb.jpg"
+  },
+  "styrofoam winos - any river": {
+    "cover": "/aoty/covers/2026/styrofoam-winos-any-river.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d3/74/74/d374743a-38d3-e7b4-e885-c7c76a252f51/63399.jpg/300x300bb.jpg"
   },
   "sunn 0))) - sunn 0)))": {
     "cover": "/aoty/covers/2026/sunn-0-sunn-0.jpg",
@@ -329,11 +1150,15 @@
   },
   "tara clerkin trio - somewhere good": {
     "cover": "/aoty/covers/2026/tara-clerkin-trio-somewhere-good.jpg",
-    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/70/11/92/70119289-12e1-a4e7-9a76-263603d72b26/5037300564623.jpg/300x300bb.jpg"
+    "coverFrom": "https://music.apple.com/us/album/somewhere-good/1878495025"
   },
   "teenage fanclub - do not dare to dream": {
     "cover": "/aoty/covers/2026/teenage-fanclub-do-not-dare-to-dream.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/38/e2/8c38e2b3-41f2-d79b-cd7d-60d2fa7564df/66807.jpg/300x300bb.jpg"
+  },
+  "teller bank$ - noah": {
+    "cover": "/aoty/covers/2026/teller-bank-noah.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/63/cd/0c/63cd0c20-05c3-ac24-cd16-2302138d3793/artwork.jpg/300x300bb.jpg"
   },
   "the avalanches - no bad memories": {
     "cover": "/aoty/covers/2026/the-avalanches-no-bad-memories.jpg",
@@ -347,33 +1172,61 @@
     "cover": "/aoty/covers/2026/the-coral-388.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f8/b1/00/f8b100a7-cc02-d415-e7aa-904ff87bce6e/198704904455_Cover.jpg/300x300bb.jpg"
   },
+  "the crying nudes - dj": {
+    "cover": "/aoty/covers/2026/the-crying-nudes-dj.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f3/06/9a/f3069ae4-f734-1d64-fc09-f5fc5949a852/840200579919_cover.jpg/300x300bb.jpg"
+  },
   "the durutti column - renascent": {
     "cover": "/aoty/covers/2026/the-durutti-column-renascent.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/71/87/d6/7187d61d-eb20-1776-bc07-796c24d16b78/5061017258988.jpg/300x300bb.jpg"
+  },
+  "the femcels - i have to get hotter": {
+    "cover": "/aoty/covers/2026/the-femcels-i-have-to-get-hotter.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9d/7c/63/9d7c6389-a2a5-e310-f2ce-3e7317875e1a/artwork.jpg/300x300bb.jpg"
+  },
+  "the handover - new old medicine": {
+    "cover": "/aoty/covers/2026/the-handover-new-old-medicine.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/f2/c4/edf2c435-5c3c-e157-169a-a112e89476cb/881626014608_cover.jpg/300x300bb.jpg"
   },
   "the lemon twigs - look for your mind!": {
     "cover": "/aoty/covers/2026/the-lemon-twigs-look-for-your-mind.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/66/8b/c8/668bc89c-6bff-2485-6d84-4ab11b8abed2/cover.jpg/300x300bb.jpg"
   },
+  "the messthetics & james brandon lewis - deface the currency": {
+    "cover": "/aoty/covers/2026/the-messthetics-and-james-brandon-lewis-deface-the-currency.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/19/50/92/1950928e-030c-5499-9a3a-7d820392fb02/25UM1IM96684.rgb.jpg/300x300bb.jpg"
+  },
   "the molotovs - wasted on youth": {
     "cover": "/aoty/covers/2026/the-molotovs-wasted-on-youth.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6f/75/75/6f757575-ac91-9560-fac7-d8c0e80c997a/8721215562078.jpg/300x300bb.jpg"
+  },
+  "the olivia tremor control - the same place": {
+    "cover": "/aoty/covers/2026/the-olivia-tremor-control-the-same-place.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/31/75/f4/3175f4fe-2d4e-f8e7-8f3c-47af09f183b3/760137221432.png/300x300bb.jpg"
   },
   "the rolling stones - foreign tongues": {
     "cover": "/aoty/covers/2026/the-rolling-stones-foreign-tongues.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1c/cd/86/1ccd867e-7def-1fbe-e4d0-90b1cad7936f/26UM1IM29303.rgb.jpg/300x300bb.jpg"
   },
+  "the scythe - strictly 4 the scythe": {
+    "cover": "/aoty/covers/2026/the-scythe-strictly-4-the-scythe.jpg",
+    "coverFrom": "https://music.apple.com/us/album/strictly-4-the-scythe/1888625054"
+  },
   "the sleeves - the sleeves": {
     "cover": "/aoty/covers/2026/the-sleeves-the-sleeves.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/c3/2f/64c32fdd-c724-42a5-caf0-5772f74eb493/artwork.jpg/300x300bb.jpg"
   },
+  "the strokes - reality awaits": {
+    "cover": "/aoty/covers/2026/the-strokes-reality-awaits.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8c/b5/73/8cb573b1-f77f-6962-a5fd-6d714440498a/196874161005.jpg/300x300bb.jpg"
+  },
   "the tubs - hard life": {
     "cover": "/aoty/covers/2026/the-tubs-hard-life.jpg",
-    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4c/40/52/4c40521e-cc56-e096-99d0-eaed66ccd22a/66347.jpg/300x300bb.jpg"
+    "coverFrom": "https://music.apple.com/us/album/hard-life/6773860569"
   },
   "the womack sisters - the womack sisters": {
     "cover": "/aoty/covers/2026/the-womack-sisters-the-womack-sisters.jpg",
-    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d6/53/4c/d6534c0d-f9d3-2075-5c59-e7dbcc1dc797/125866.jpg/300x300bb.jpg"
+    "coverFrom": "https://music.apple.com/us/album/the-womack-sisters/1892924754"
   },
   "this is lorelei - the singer in my band": {
     "cover": "/aoty/covers/2026/this-is-lorelei-the-singer-in-my-band.jpg",
@@ -383,13 +1236,65 @@
     "cover": "/aoty/covers/2026/thomas-dollbaum-birds-of-paradise.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/73/21/f4/7321f4dd-c0d0-35d7-147d-b5ea725fe39a/61467.jpg/300x300bb.jpg"
   },
+  "thoom - everyday, everything is at stake": {
+    "cover": "/aoty/covers/2026/thoom-everyday-everything-is-at-stake.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/eb/a9/b7/eba9b74c-b507-8c76-b69f-f4d44f96cf6e/8721554073761.png/300x300bb.jpg"
+  },
+  "tiffany day - halo": {
+    "cover": "/aoty/covers/2026/tiffany-day-halo.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6d/65/63/6d6563ef-6376-65fe-f1a4-2453c05dfd24/663918834473.jpg/300x300bb.jpg"
+  },
+  "tinashe - popstar": {
+    "cover": "/aoty/covers/2026/tinashe-popstar.jpg",
+    "coverFrom": "https://music.apple.com/us/album/popstar/6789739137"
+  },
+  "tomeka reid quartet - dance! skip! hop!": {
+    "cover": "/aoty/covers/2026/tomeka-reid-quartet-dance-skip-hop.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e8/ce/43/e8ce43b7-d389-c9c2-4b2e-0de386cb8575/199806918883.jpg/300x300bb.jpg"
+  },
+  "tomora - come closer": {
+    "cover": "/aoty/covers/2026/tomora-come-closer.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/46/10/7f/46107fb0-ccff-4370-49f4-3ddd29b2729c/25UM2IM08119.rgb.jpg/300x300bb.jpg"
+  },
+  "tony bontana - my name": {
+    "cover": "/aoty/covers/2026/tony-bontana-my-name.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4d/d5/3f/4dd53f0e-a110-c35a-1fd3-63ee1a2dc2a4/artwork.jpg/300x300bb.jpg"
+  },
+  "topdown dialectic - false lp a": {
+    "cover": "/aoty/covers/2026/topdown-dialectic-false-lp-a.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b3/9d/8e/b39d8e85-b8e2-0d1d-396f-625c054ca157/820233372305.jpg/300x300bb.jpg"
+  },
   "tori amos - in times of dragons": {
     "cover": "/aoty/covers/2026/tori-amos-in-times-of-dragons.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/64/50/2f/64502f82-6f92-225a-2f5e-5a5bce8f2e1b/26UMGIM01544.rgb.jpg/300x300bb.jpg"
   },
+  "trio imagination - creative inspirations": {
+    "cover": "/aoty/covers/2026/trio-imagination-creative-inspirations.jpg",
+    "coverFrom": "https://davidvirelles.bandcamp.com/album/creative-inspirations"
+  },
+  "troye sivan - she's the best": {
+    "cover": "/aoty/covers/2026/troye-sivan-she-s-the-best.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dd/f8/64/ddf86493-0797-459b-e6f1-a680096e026e/26UM1IM00508.rgb.jpg/300x300bb.jpg"
+  },
+  "truckviolence - the weathervane is my body": {
+    "cover": "/aoty/covers/2026/truckviolence-the-weathervane-is-my-body.jpg",
+    "coverFrom": "https://music.apple.com/us/album/the-weathervane-is-my-body/1887895352"
+  },
+  "trueno - turrazo": {
+    "cover": "/aoty/covers/2026/trueno-turrazo.jpg",
+    "coverFrom": "https://music.apple.com/us/album/turr4zo/1889590760"
+  },
+  "twisted teens - blame the clown": {
+    "cover": "/aoty/covers/2026/twisted-teens-blame-the-clown.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/a7/2c/a7a72c6c-2935-29a5-1112-a0fa8ecbc736/199806801161.jpg/300x300bb.jpg"
+  },
+  "twisted teens - florida water blues": {
+    "cover": "/aoty/covers/2026/twisted-teens-florida-water-blues.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6c/56/4a/6c564aa1-fbb7-ff8d-4736-35c4dd6297a3/artwork.jpg/300x300bb.jpg"
+  },
   "twisted teens - the holy cross tigers": {
     "cover": "/aoty/covers/2026/twisted-teens-the-holy-cross-tigers.jpg",
-    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ef/13/ce/ef13ce0b-fcbc-dd59-fa1f-9293d7271f02/098787175561.png/300x300bb.jpg"
+    "coverFrom": "https://music.apple.com/us/album/the-holy-cross-tigers/6797957482"
   },
   "tyler ballgame - for the first time, again": {
     "cover": "/aoty/covers/2026/tyler-ballgame-for-the-first-time-again.jpg",
@@ -399,20 +1304,88 @@
     "cover": "/aoty/covers/2026/underscores-u.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/34/e9/68/34e9680c-152b-9fc6-07e7-8f253e76d8f2/810090098852_Cover.jpg/300x300bb.jpg"
   },
+  "upper wilds - mercury": {
+    "cover": "/aoty/covers/2026/upper-wilds-mercury.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/89/60/7f/89607f9d-540f-88c9-5172-09aae793908a/790377065961.png/300x300bb.jpg"
+  },
   "vanishing twin - archives": {
     "cover": "/aoty/covers/2026/vanishing-twin-archives.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ae/30/8a/ae308ac7-2399-08e0-3e6a-094547a40e1c/809236006127_cover.jpg/300x300bb.jpg"
+  },
+  "various artists - you were so close": {
+    "cover": "/aoty/covers/2026/various-artists-you-were-so-close.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/33/84/0c/33840cba-21f4-5812-4c8f-62f6b72fa95f/5060165488797.jpg/300x300bb.jpg"
+  },
+  "victoryland - my heart is a room with no cameras in it": {
+    "cover": "/aoty/covers/2026/victoryland-my-heart-is-a-room-with-no-cameras-in-it.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7f/58/de/7f58de83-22e1-af30-4c42-8998832d98dd/68722.jpg/300x300bb.jpg"
   },
   "vince staples - cry baby": {
     "cover": "/aoty/covers/2026/vince-staples-cry-baby.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3e/40/16/3e401628-6974-3bbd-b2c0-e73708f8715f/26CRGIM53564.rgb.jpg/300x300bb.jpg"
   },
+  "weird baile - collected rips 2004-2024": {
+    "cover": "/aoty/covers/2026/weird-baile-collected-rips-2004-2024.jpg",
+    "coverFrom": "https://weirdbaile.bandcamp.com/album/collected-rips-2004-2024"
+  },
   "wendy eisenberg - wendy eisenberg": {
     "cover": "/aoty/covers/2026/wendy-eisenberg-wendy-eisenberg.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1a/be/c4/1abec466-45aa-9e41-62e9-4b9ead9af44f/61214.jpg/300x300bb.jpg"
   },
+  "wesley joseph - forever ends someday": {
+    "cover": "/aoty/covers/2026/wesley-joseph-forever-ends-someday.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/64/c3/0e/64c30ef4-59aa-db79-a194-9c949f2bdbee/61096.jpg/300x300bb.jpg"
+  },
   "westside cowboy - it goes on": {
     "cover": "/aoty/covers/2026/westside-cowboy-it-goes-on.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/38/5d/08385d46-5a7d-20c6-fb6d-eddd0fa1168a/26UMGIM54625.rgb.jpg/300x300bb.jpg"
+  },
+  "widowspeak - roses": {
+    "cover": "/aoty/covers/2026/widowspeak-roses.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/79/5b/27795b95-9d38-4992-6d16-5404f764e9ad/cover.jpg/300x300bb.jpg"
+  },
+  "wild pink - still coming down": {
+    "cover": "/aoty/covers/2026/wild-pink-still-coming-down.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/a4/53/64a45392-5e27-3233-d535-792de8d61eda/126675.jpg/300x300bb.jpg"
+  },
+  "wild up - julius eastman vol. 5: gay guerilla": {
+    "cover": "/aoty/covers/2026/wild-up-julius-eastman-vol-5-gay-guerilla.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/63/86/09/63860969-8b79-8847-f278-70dfc89e7de4/4062548142563.png/300x300bb.jpg"
+  },
+  "willow - the thread": {
+    "cover": "/aoty/covers/2026/willow-the-thread.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/37/b0/1d/37b01d7a-a506-7b17-2dea-6f17fba1407b/5026854988580.jpg/300x300bb.jpg"
+  },
+  "wishy - nature's pill": {
+    "cover": "/aoty/covers/2026/wishy-nature-s-pill.jpg",
+    "coverFrom": "https://music.apple.com/us/album/natures-pill/1896264132"
+  },
+  "worldpeace dmt - stick around for tea": {
+    "cover": "/aoty/covers/2026/worldpeace-dmt-stick-around-for-tea.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fe/86/49/fe864971-8751-a93f-bc94-1e480f907192/823375446927_Cover.jpg/300x300bb.jpg"
+  },
+  "worm - necropalace": {
+    "cover": "/aoty/covers/2026/worm-necropalace.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a5/ed/c6/a5edc6e6-5dec-f8f8-17fa-d926cd76b0cc/196873521664.jpg/300x300bb.jpg"
+  },
+  "xaviersobased - xavier": {
+    "cover": "/aoty/covers/2026/xaviersobased-xavier.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/f0/76/bbf0766d-4c8a-8e9c-80b3-e91e5c4f347c/075679588029.jpg/300x300bb.jpg"
+  },
+  "yhwh nailgun - magazine": {
+    "cover": "/aoty/covers/2026/yhwh-nailgun-magazine.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d8/05/f1/d805f16b-7b05-e45d-1dca-d0272303f1aa/191400093775.png/300x300bb.jpg"
+  },
+  "zach bryan - with heaven on top": {
+    "cover": "/aoty/covers/2026/zach-bryan-with-heaven-on-top.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cf/15/82/cf158280-e899-3a6f-3060-b55255200a3c/093624823384.jpg/300x300bb.jpg"
+  },
+  "zayallcaps - my uncle told me some real ass sh*t on the phone yesterday": {
+    "cover": "/aoty/covers/2026/zayallcaps-my-uncle-told-me-some-real-ass-sh-t-on-the-phone-yesterday.jpg",
+    "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/0d/3d/280d3dcf-53f8-a8b9-8c1c-0778dffaa159/1209617.jpg/300x300bb.jpg"
+  },
+  "zel - still right here": {
+    "cover": "/aoty/covers/2026/zel-still-right-here.jpg",
+    "coverFrom": "https://music.apple.com/us/album/still-right-here/6798777951?l=fr-FR"
   }
 }
