@@ -105,7 +105,7 @@ function runBatch_(sheet) {
   var width = sheet.getLastColumn();
   var values = sheet.getRange(1, 1, last, width).getValues();
 
-  var checked = 0, found = { listen: 0, buy: 0, cover: 0 }, left = 0;
+  var checked = 0, found = { listen: 0, buy: 0, cover: 0 }, left = 0, moved = 0;
   for (var r = 1; r < values.length; r++) {
     var album = String(values[r][0] || '').trim();
     if (!album || String(values[r][cols.check - 1] || '').trim()) continue;
@@ -123,6 +123,12 @@ function runBatch_(sheet) {
       cover: String(values[r][cols.cover - 1] || '').trim(),
     };
     var out = lookUp_(split.artist, split.title, have);
+    // The lookups are slow; if the tab was sorted (or rows inserted) meanwhile, this row
+    // now holds a different album. Skip it rather than write one album's links onto another.
+    if (String(sheet.getRange(row, 1).getValue() || '').trim() !== album) {
+      moved++;
+      continue;
+    }
     if (out.listen && !have.listen) { sheet.getRange(row, cols.listen).setValue(out.listen); found.listen++; }
     if (out.buy && !have.buy) { sheet.getRange(row, cols.buy).setValue(out.buy); found.buy++; }
     if (out.cover && !have.cover) { sheet.getRange(row, cols.cover).setValue(out.cover); found.cover++; }
@@ -131,8 +137,10 @@ function runBatch_(sheet) {
     checked++;
   }
   var message = 'Checked ' + checked + ' albums: ' + found.listen + ' Listen, ' + found.buy + ' Buy, ' +
-    found.cover + ' covers added.' + (left ? ' ' + left + ' still to check; run again.' : ' Every row is checked.');
-  return { done: left === 0, message: message };
+    found.cover + ' covers added.' +
+    (moved ? ' ' + moved + ' skipped because the rows moved during the run (was the tab sorted?); run again.' : '') +
+    (left ? ' ' + left + ' still to check; run again.' : (moved ? '' : ' Every row is checked.'));
+  return { done: left === 0 && moved === 0, message: message };
 }
 
 function ensureColumns_(sheet) {
