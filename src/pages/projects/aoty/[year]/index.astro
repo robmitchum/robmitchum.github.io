@@ -28,8 +28,7 @@ const live = meta.status === 'live';
       </div>
       <div class="mast-side">
         <span class="for">For the year {meta.year}</span>
-        <span>Compiled from {year.pubs.length} publications’ year-end lists{live && ' so far'}</span>
-        <span>{year.albums.length} albums charted</span>
+        <span>{year.pubs.length} publications’ year-end lists, {year.albums.length} albums charted</span>
         {live && year.updated && <span class="upd">Last updated <time datetime={year.updated}>{fmtDate(year.updated)}</time></span>}
         <a class="pill pill--on-green" href={sheetUrl(meta)} target="_blank" rel="noopener" style="margin-top:8px">The data: {meta.year} spreadsheet <span aria-hidden="true">↗</span></a>
       </div>
