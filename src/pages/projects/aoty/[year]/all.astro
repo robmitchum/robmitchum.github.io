@@ -4,7 +4,7 @@ import AotyLayout from '../../../../layouts/AotyLayout.astro';
 import { cardPath, cardAlt } from '../../../../lib/aoty-card';
 import ChartHead from '../../../../components/aoty/ChartHead.astro';
 import ChartRow from '../../../../components/aoty/ChartRow.astro';
-import { MISS, years, hasChart, loadYear, sheetUrl } from '../../../../lib/aoty';
+import { MISS, years, hasChart, loadYear, sheetUrl, fmtDate } from '../../../../lib/aoty';
 
 export function getStaticPaths() {
   return years.filter((y) => hasChart(y.year)).map((y) => ({ params: { year: String(y.year) } }));
@@ -12,6 +12,7 @@ export function getStaticPaths() {
 const year = loadYear(Number(Astro.params.year));
 const { meta } = year;
 const showPrev = year.prevLabel !== null;
+const live = year.meta.status === 'live';
 ---
 <AotyLayout image={cardPath(year)} imageAlt={cardAlt(year)} title={`Every album: ${meta.year}`} description={`All ${year.albums.length} albums on ${year.pubs.length} year-end lists for ${meta.year}, in Consensus order.`}>
   <div class="aoty-page">
@@ -23,6 +24,7 @@ const showPrev = year.prevLabel !== null;
       <div class="mast-side">
         <span class="for">All {year.albums.length}</span>
         <span>Every album on any of the {year.pubs.length} lists</span>
+        {live && year.updated && <span class="upd">Last updated <time datetime={year.updated}>{fmtDate(year.updated)}</time></span>}
         <a class="pill pill--on-green" href={`/projects/aoty/${meta.year}/`} style="margin-top:8px">Back to the chart</a>
       </div>
     </header>

@@ -39,6 +39,7 @@
   justify-content: space-between; gap: 12px 32px; }
 .aoty .mast h1 { margin: 0; font-size: clamp(48px, 8vw, 84px); line-height: 0.95; letter-spacing: 0.01em; }
 .aoty .mast-side { display: flex; flex-direction: column; align-items: flex-end; gap: 2px; font-size: 14px; text-align: right; }
+.aoty .mast-side .upd { font-weight: 700; }
 .aoty .mast-side .for { font-weight: 900; font-size: 22px; text-transform: uppercase; }
 .aoty .bar-under { height: 6px; background: var(--ink); }
 .aoty .side-head { background: var(--green); color: #fff; padding: 12px 18px 10px; display: flex; flex-direction: column; gap: 2px; }
