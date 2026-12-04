@@ -42,7 +42,7 @@ const showPrev = year.prevLabel !== null;
   </div>
 </AotyLayout>
 <script>
-  import { wireToggles } from '../../../../components/aoty/toggles';
+  import { wireToggles, openAlbumFromHash } from '../../../../components/aoty/toggles';
   wireToggles();
   const input = document.querySelector<HTMLInputElement>('[data-find]')!;
   const rows = [...document.querySelectorAll<HTMLElement>('[data-list] [data-pos]')];
@@ -53,4 +53,12 @@ const showPrev = year.prevLabel !== null;
     rows.forEach((r, i) => { const hit = !q || text[i].includes(q); r.hidden = !hit; any ||= hit; });
     document.querySelector<HTMLElement>('[data-none]')!.hidden = any;
   });
+  // Search links here as #album-<slug>: clear any filter so the row is visible, then open it.
+  const jump = () => openAlbumFromHash(() => {
+    if (!input.value) return;
+    input.value = '';
+    input.dispatchEvent(new Event('input'));
+  });
+  jump();
+  addEventListener('hashchange', jump);
 </script>

@@ -1,0 +1,88 @@
+---
+// "Search": type an artist or album, see where it ranks this year (or that it hasn't made a list).
+// Every album rides along as compact JSON; results link to the album's row on the chart
+// (top 200) or on the full list, where jumpToAlbum() opens its breakdown.
+import { CHART_SIZE, type Year } from '../../lib/aoty';
+interface Props { year: Year }
+const { year } = Astro.props;
+const y = year.meta.year;
+const data = {
+  n: year.pubs.length,
+  chart: CHART_SIZE,
+  live: year.meta.status === 'live',
+  chartUrl: `/projects/aoty/${y}/`,
+  allUrl: `/projects/aoty/${y}/all/`,
+  albums: year.albums.map((a) => [a.artist, a.title, a.pos, a.lists, a.slug]),
+};
+---
+<section class="pick find" aria-labelledby="find-h" data-find-box>
+  <div class="pick-head"><h2 class="anton" id="find-h">Search</h2><span>Where does it rank?</span></div>
+  <div class="pick-body">
+    <label>Artist or album
+      <input type="search" data-q placeholder="e.g. Phoebe Bridgers" autocomplete="off" spellcheck="false" aria-describedby="find-status" />
+    </label>
+    <ol class="find-list" data-results aria-label="Matching albums"></ol>
+    <p class="find-status" id="find-status" data-status aria-live="polite">Type at least two letters.</p>
+    <noscript><p class="find-status">Search needs JavaScript. <a href={data.allUrl}>The full list</a> has every album.</p></noscript>
+  </div>
+  <script type="application/json" data-find-json set:html={JSON.stringify(data).replace(/</g, '\\u003c')}></script>
+</section>
+
+<script>
+  type Row = [string, string, number, number, string];
+  const SHOWN = 6;
+  const fold = (s: string) => s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/&/g, 'and').replace(/[^a-z0-9$ ]+/g, ' ').replace(/\s+/g, ' ').trim();
+
+  for (const root of document.querySelectorAll<HTMLElement>('[data-find-box]')) {
+    const d = JSON.parse(root.querySelector('[data-find-json]')!.textContent!) as
+      { n: number; chart: number; live: boolean; chartUrl: string; allUrl: string; albums: Row[] };
+    const input = root.querySelector<HTMLInputElement>('[data-q]')!;
+    const list = root.querySelector<HTMLOListElement>('[data-results]')!;
+    const status = root.querySelector<HTMLElement>('[data-status]')!;
+    const idx = d.albums.map((r) => ({ r, artist: fold(r[0]), title: fold(r[1]), both: fold(`${r[0]} ${r[1]}`) }));
+    const href = (r: Row) => `${r[2] <= d.chart ? d.chartUrl : d.allUrl}#album-${r[4]}`;
+
+    function run() {
+      const q = fold(input.value);
+      list.replaceChildren();
+      if (q.length < 2) { status.textContent = 'Type at least two letters.'; return; }
+      const words = q.split(' ');
+      // Every word has to appear somewhere in "artist title"; exact and starts-with matches sort first, then by rank.
+      const hits = idx
+        .filter((x) => words.every((w) => x.both.includes(w)))
+        .map((x) => ({ x, w: x.artist === q || x.title === q ? 0 : x.artist.startsWith(q) || x.title.startsWith(q) ? 1 : 2 }))
+        .sort((a, b) => a.w - b.w || a.x.r[2] - b.x.r[2]);
+      if (!hits.length) {
+        status.textContent = `“${input.value.trim()}” isn’t on any of the ${d.n} lists${d.live ? ' so far' : ''}.`;
+        return;
+      }
+      for (const { x: { r } } of hits.slice(0, SHOWN)) {
+        const li = document.createElement('li');
+        const a = document.createElement('a');
+        a.href = href(r);
+        a.className = r[2] <= d.chart ? 'in' : 'out';
+        const n = document.createElement('span'); n.className = 'fn'; n.textContent = String(r[2]);
+        const tt = document.createElement('span'); tt.className = 'ftt';
+        const t = document.createElement('span'); t.className = 't nc'; t.textContent = r[1];
+        const ar = document.createElement('span'); ar.className = 'a nc'; ar.textContent = r[0];
+        const m = document.createElement('span'); m.className = 'fm';
+        m.textContent = `${r[2] <= d.chart ? `No. ${r[2]} in the Consensus ${d.chart}` : `Outside the ${d.chart} (No. ${r[2]})`} · ${r[3]} list${r[3] === 1 ? '' : 's'}`;
+        tt.append(t, ar, m);
+        a.append(n, tt);
+        a.setAttribute('aria-label', `${r[1]} by ${r[0]}: ${m.textContent}`);
+        li.append(a);
+        list.append(li);
+      }
+      status.textContent = hits.length > SHOWN
+        ? `${hits.length} matches; showing the top ${SHOWN}. Keep typing to narrow it down.`
+        : `${hits.length} match${hits.length === 1 ? '' : 'es'}.`;
+    }
+    input.addEventListener('input', run);
+    input.addEventListener('keydown', (e) => {
+      if (e.key !== 'Enter') return;
+      const first = list.querySelector<HTMLAnchorElement>('a');
+      if (first) { e.preventDefault(); first.click(); }
+    });
+  }
+</script>
+
