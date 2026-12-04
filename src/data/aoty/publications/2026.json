@@ -76,5 +76,17 @@
     "name": "Gorilla vs. Bear",
     "url": "https://www.gorillavsbear.net/gorilla-vs-bears-albums-of-2026/",
     "added": "2026-12-01"
+  },
+  {
+    "abbr": "RS",
+    "name": "Rolling Stone",
+    "url": "https://www.rollingstone.com/music/music-lists/best-albums-of-2026-1235656512/",
+    "added": "2026-12-03"
+  },
+  {
+    "abbr": "OC",
+    "name": "Our Culture",
+    "url": "https://ourculturemag.com/the-100-best-albums-of-2026/",
+    "added": "2026-12-03"
   }
 ]
