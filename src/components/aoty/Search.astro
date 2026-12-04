@@ -22,7 +22,7 @@ const data = {
       <input type="search" data-q placeholder="e.g. Phoebe Bridgers" autocomplete="off" spellcheck="false" aria-describedby="find-status" />
     </label>
     <ol class="find-list" data-results aria-label="Matching albums"></ol>
-    <p class="find-status" id="find-status" data-status aria-live="polite">Type at least two letters.</p>
+    <p class="find-status" id="find-status" data-status aria-live="polite"></p>
     <noscript><p class="find-status">Search needs JavaScript. <a href={data.allUrl}>The full list</a> has every album.</p></noscript>
   </div>
   <script type="application/json" data-find-json set:html={JSON.stringify(data).replace(/</g, '\\u003c')}></script>
@@ -45,7 +45,7 @@ const data = {
     function run() {
       const q = fold(input.value);
       list.replaceChildren();
-      if (q.length < 2) { status.textContent = 'Type at least two letters.'; return; }
+      if (q.length < 2) { status.textContent = ''; return; }
       const words = q.split(' ');
       // Every word has to appear somewhere in "artist title"; exact and starts-with matches sort first, then by rank.
       const hits = idx
