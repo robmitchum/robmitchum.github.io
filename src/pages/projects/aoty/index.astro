@@ -3,13 +3,13 @@
 // Main-site look with the green Consensus-chart pieces embedded (notes/phase-5-aoty-archive.md).
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import PickOne from '../../../components/aoty/PickOne.astro';
-import { years, hasChart, loadYear, sheetUrl, hubText, inline, fmt1, CHART_SIZE, SLEEPER_LISTS } from '../../../lib/aoty';
+import Search from '../../../components/aoty/Search.astro';
+import { years, hasChart, loadYear, sheetUrl, hubText, inline, CHART_SIZE } from '../../../lib/aoty';
 import '../../../styles/aoty.css';
 
 const charted = years.filter((y) => hasChart(y.year));
 const current = loadYear(charted[0].year);
 const top10 = current.albums.slice(0, 10);
-const sleeper = current.sleepers[0];
 const status = current.meta.status === 'live' ? `${current.pubs.length} lists so far` : 'Final';
 
 const sections = [
@@ -61,17 +61,7 @@ const cover = (y: (typeof years)[number]) => y.no1Cover ?? (hasChart(y.year) ? l
         </div>
         <div class="ty-side">
           <PickOne year={current} />
-          <a class="tile" href={`/projects/aoty/${current.meta.year}/#sleepers-h`}>
-            <span class="tile-head anton">Sleepers</span>
-            {sleeper ? <>
-            <span class="kick tile-k">Top sleeper: few lists, high marks</span>
-            <span class="nc tile-t">{sleeper.title} <span class="tile-a">· {sleeper.artist}</span></span>
-            <span class="tile-m">{sleeper.lists} lists · average spot {fmt1(sleeper.avg)}</span>
-            </> : <>
-            <span class="kick tile-k">Few lists, high marks</span>
-            <span class="tile-m">Albums that appear on fewer lists, but are usually highly ranked. Will start populating after {SLEEPER_LISTS} lists have been added.</span>
-            </>}
-          </a>
+          <Search year={current} />
         </div>
       </div>
     </section>
@@ -169,14 +159,6 @@ const cover = (y: (typeof years)[number]) => y.no1Cover ?? (hasChart(y.year) ? l
   .ty-list .li { text-align: right; font-size: 14px; }
   .ty-btns { display: flex; flex-wrap: wrap; gap: 10px; padding-top: 20px; }
 
-  .tile { display: flex; flex-direction: column; gap: 6px; border: 2px solid var(--ink); background: #fff; padding: 0 0 14px; }
-  .tile:hover { border-color: var(--green); }
-  .tile > span:not(.tile-head) { padding: 0 16px; }
-  .tile-head { display: block; background: var(--green); color: #fff; padding: 8px 16px; font-size: 30px; line-height: 1; margin-bottom: 6px; }
-  .tile-k { font-size: 11px; color: var(--green); }
-  .tile-t { font-weight: 700; font-size: 18px; line-height: 1.15; }
-  .tile-a { font-weight: 400; font-size: 14px; }
-  .tile-m { font-size: 13px; color: var(--soft); }
 
   .method { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 48px; }
   @media (max-width: 900px) { .method { grid-template-columns: 1fr; } }

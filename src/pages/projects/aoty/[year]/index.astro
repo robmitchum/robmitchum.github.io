@@ -4,6 +4,7 @@ import { cardPath, cardAlt } from '../../../../lib/aoty-card';
 import ChartHead from '../../../../components/aoty/ChartHead.astro';
 import ChartRow from '../../../../components/aoty/ChartRow.astro';
 import PickOne from '../../../../components/aoty/PickOne.astro';
+import Search from '../../../../components/aoty/Search.astro';
 import Sleepers from '../../../../components/aoty/Sleepers.astro';
 import Publications from '../../../../components/aoty/Publications.astro';
 import { CHART_SIZE, MISS, years, hasChart, loadYear, sheetUrl } from '../../../../lib/aoty';
@@ -46,6 +47,7 @@ const live = meta.status === 'live';
         </div>
       </section>
       <aside class="aoty-side" aria-label="More from this year">
+        <Search year={year} />
         <PickOne year={year} />
         <Publications year={year} />
         <Sleepers year={year} />
@@ -67,7 +69,7 @@ const live = meta.status === 'live';
 </AotyLayout>
 
 <script>
-  import { wireToggles } from '../../../../components/aoty/toggles';
+  import { wireToggles, openAlbumFromHash } from '../../../../components/aoty/toggles';
   wireToggles();
   // Show the chart 50 at a time. Without JavaScript every row stays visible.
   const chart = document.querySelector<HTMLElement>('[data-chart]');
@@ -94,5 +96,12 @@ const live = meta.status === 'live';
       history.replaceState(null, '', `?show=${shown}`);
       first.querySelector<HTMLElement>('button')?.focus();
     });
+    // Search links here as #album-<slug>: page far enough down to reach that row, then open it.
+    const jump = () => openAlbumFromHash((row) => {
+      const i = rows.indexOf(row);
+      if (i >= shown) show(Math.ceil((i + 1) / step) * step);
+    });
+    jump();
+    addEventListener('hashchange', jump);
   }
 </script>
