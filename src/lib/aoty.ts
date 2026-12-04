@@ -98,6 +98,7 @@ export interface Year {
   outliers: Publication[];
   gainer: Album | null;
   prevLabel: string | null;
+  updated: string | null; // newest list's "added" date (YYYY-MM-DD), if lists have dates
 }
 
 export function slugify(s: string) {
@@ -210,7 +211,8 @@ export function loadYear(year: number): Year {
   const outliers = [...pubs].sort((a, b) => b.avgScore - a.avgScore || b.solo - a.solo || a.name.localeCompare(b.name));
   outliers.forEach((p, i) => { p.outlier = i + 1; });
 
-  const y: Year = { meta, pubs, albums, sleepers, outliers, gainer, prevLabel };
+  const updated = (pubMeta.map((p) => p.added).filter(Boolean) as string[]).sort().at(-1) ?? null;
+  const y: Year = { meta, pubs, albums, sleepers, outliers, gainer, prevLabel, updated };
   cache.set(year, y);
   return y;
 }
@@ -252,6 +254,11 @@ export function buyStore(url: string) {
   return host || 'the store';
 }
 
+// "December 3, 2026" from "2026-12-03" (read as a calendar date, no time zone shift).
+export const fmtDate = (iso: string) => {
+  const [y, m, d] = iso.split('-').map(Number);
+  return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+};
 export const fmt1 = (x: number) => x.toFixed(1);
 
 // Hub page text from src/data/aoty/hub.md ("## Heading" sections). Blank → placeholder.

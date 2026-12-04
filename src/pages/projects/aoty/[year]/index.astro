@@ -7,7 +7,7 @@ import PickOne from '../../../../components/aoty/PickOne.astro';
 import Search from '../../../../components/aoty/Search.astro';
 import Sleepers from '../../../../components/aoty/Sleepers.astro';
 import Publications from '../../../../components/aoty/Publications.astro';
-import { CHART_SIZE, MISS, years, hasChart, loadYear, sheetUrl } from '../../../../lib/aoty';
+import { CHART_SIZE, MISS, years, hasChart, loadYear, sheetUrl, fmtDate } from '../../../../lib/aoty';
 
 export function getStaticPaths() {
   return years.filter((y) => hasChart(y.year)).map((y) => ({ params: { year: String(y.year) } }));
@@ -30,6 +30,7 @@ const live = meta.status === 'live';
         <span class="for">For the year {meta.year}</span>
         <span>Compiled from {year.pubs.length} publications’ year-end lists{live && ' so far'}</span>
         <span>{year.albums.length} albums charted</span>
+        {live && year.updated && <span class="upd">Last updated <time datetime={year.updated}>{fmtDate(year.updated)}</time></span>}
         <a class="pill pill--on-green" href={sheetUrl(meta)} target="_blank" rel="noopener" style="margin-top:8px">The data: {meta.year} spreadsheet <span aria-hidden="true">↗</span></a>
       </div>
     </header>
