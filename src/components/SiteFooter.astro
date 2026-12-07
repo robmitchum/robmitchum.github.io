@@ -1,4 +1,8 @@
 ---
+// Design credit: the main site's look is after the Montréal 1976 Olympics graphics; the
+// Albums of the Year pages are after Billboard's "Grid" chart design (notes/phase-5-aoty.md).
+interface Props { credit?: 'montreal' | 'billboard' }
+const { credit = 'montreal' } = Astro.props;
 ---
 <footer class="site-footer">
   <hr class="rule" />
@@ -11,8 +15,17 @@
     </span>
   </div>
   <p class="wrap credit">
-    Design inspired by Georges Huel and Pierre-Yves Pelletier’s graphics for the Montréal 1976 Olympics.{' '}
-    <a href="https://canadamodern.org/georges-huel-montreal-olympics-art1/">Read about their work at Canada Modern</a>.
+    {credit === 'billboard' ? (
+      <>
+        Design inspired by Billboard’s “Grid” chart design, 1984–2001.{' '}
+        <a href="https://billboardchartrewind.wordpress.com/2018/09/24/the-grid-design/">Read about it at Billboard Chart Rewind</a>.
+      </>
+    ) : (
+      <>
+        Design inspired by Georges Huel and Pierre-Yves Pelletier’s graphics for the Montréal 1976 Olympics.{' '}
+        <a href="https://canadamodern.org/georges-huel-montreal-olympics-art1/">Read about their work at Canada Modern</a>.
+      </>
+    )}
   </p>
 </footer>
 

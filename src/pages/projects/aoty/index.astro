@@ -25,7 +25,7 @@ const acknowledgements = [
 const intro = hubText('intro');
 const cover = (y: (typeof years)[number]) => y.no1Cover ?? (hasChart(y.year) ? loadYear(y.year).albums[0].links.cover : undefined);
 ---
-<BaseLayout title="Albums of the Year" section="var(--projects)" image="/og-aoty.png" imageAlt="The Consensus 200: Albums of the Year, year-end album lists compiled into one chart" description="Every December, the year-end album lists from dozens of publications, compiled into one ranking: the Consensus 200, 2013 to now.">
+<BaseLayout title="Albums of the Year" credit="billboard" section="var(--projects)" image="/og-aoty.png" imageAlt="The Consensus 200: Albums of the Year, year-end album lists compiled into one chart" description="Every December, the year-end album lists from dozens of publications, compiled into one ranking: the Consensus 200, 2013 to now.">
   <div class="wrap aoty hub">
     <section class="hero">
       <div class="hero-title">

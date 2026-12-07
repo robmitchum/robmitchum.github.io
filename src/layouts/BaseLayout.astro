@@ -3,7 +3,7 @@ import '../styles/main.css';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 
-interface Props { title?: string; description?: string; section?: string; image?: string; imageAlt?: string }
+interface Props { title?: string; description?: string; section?: string; image?: string; imageAlt?: string; credit?: 'montreal' | 'billboard' }
 const {
   title,
   description = 'Music writing, science writing, and side projects by Rob Mitchum.',
@@ -11,6 +11,7 @@ const {
   // Share card (1200×630). Sources: src/pages/_og-cards/ (notes/phase-5-aoty-2026.md).
   image = '/og-site.png',
   imageAlt = 'Rob Mitchum: Music writing, science writing, and side projects',
+  credit,
 } = Astro.props;
 const fullTitle = title ? `${title} · Rob Mitchum` : 'Rob Mitchum';
 const canonical = new URL(Astro.url.pathname, Astro.site);
@@ -40,6 +41,6 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <a class="skip" href="#main">Skip to content</a>
     <SiteHeader />
     <main id="main"><slot /></main>
-    <SiteFooter />
+    <SiteFooter credit={credit} />
   </body>
 </html>
