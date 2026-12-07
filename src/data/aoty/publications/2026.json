@@ -88,5 +88,23 @@
     "name": "Our Culture",
     "url": "https://ourculturemag.com/the-100-best-albums-of-2026/",
     "added": "2026-12-03"
+  },
+  {
+    "abbr": "CMPLX",
+    "name": "Complex",
+    "url": "https://www.complex.com/music/a/dimassanfiorenzo/best-albums-2026",
+    "added": "2026-12-06"
+  },
+  {
+    "abbr": "STILL",
+    "name": "Still Listening",
+    "url": "https://www.stilllisteningmagazine.com/features/the-top-50-albums-of-2026",
+    "added": "2026-12-06"
+  },
+  {
+    "abbr": "SLANT",
+    "name": "Slant",
+    "url": "https://www.slantmagazine.com/music/the-50-best-albums-of-2026/",
+    "added": "2026-12-06"
   }
 ]
