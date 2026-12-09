@@ -106,5 +106,29 @@
     "name": "Slant",
     "url": "https://www.slantmagazine.com/music/the-50-best-albums-of-2026/",
     "added": "2026-12-06"
+  },
+  {
+    "abbr": "TREBLE",
+    "name": "Treble",
+    "url": "https://www.treblezine.com/the-50-best-albums-of-2026/",
+    "added": "2026-12-08"
+  },
+  {
+    "abbr": "QTUS",
+    "name": "The Quietus",
+    "url": "https://thequietus.com/tq-charts/albums-of-the-year/best-music-2026-2/",
+    "added": "2026-12-08"
+  },
+  {
+    "abbr": "BLBRD",
+    "name": "Billboard",
+    "url": "https://www.billboard.com/lists/best-albums-2026/",
+    "added": "2026-12-08"
+  },
+  {
+    "abbr": "FADER",
+    "name": "The Fader",
+    "url": "https://www.thefader.com/2026/12/08/the-50-best-albums-of-2026",
+    "added": "2026-12-08"
   }
 ]
