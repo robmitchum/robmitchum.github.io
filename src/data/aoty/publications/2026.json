@@ -130,5 +130,47 @@
     "name": "The Fader",
     "url": "https://www.thefader.com/2026/12/08/the-50-best-albums-of-2026",
     "added": "2026-12-08"
+  },
+  {
+    "abbr": "FLOOD",
+    "name": "Flood Magazine",
+    "url": "https://floodmagazine.com/237609/the-best-albums-of-2026/",
+    "added": "2026-12-13"
+  },
+  {
+    "abbr": "NORIP",
+    "name": "No Ripcord",
+    "url": "https://www.noripcord.com/the-best-albums-of-2026/",
+    "added": "2026-12-13"
+  },
+  {
+    "abbr": "DORK",
+    "name": "Dork",
+    "url": "https://readdork.com/dork2026",
+    "added": "2026-12-13"
+  },
+  {
+    "abbr": "MONDO",
+    "name": "MondoSonoro",
+    "url": "https://www.mondosonoro.com/blog-musica/mejores-discos-2026-internacional/",
+    "added": "2026-12-13"
+  },
+  {
+    "abbr": "FIRE",
+    "name": "Fire Note",
+    "url": "https://thefirenote.com/features/the-fire-note-blazing-top-50-albums-of-2026/",
+    "added": "2026-12-13"
+  },
+  {
+    "abbr": "ALBUM",
+    "name": "Albumism",
+    "url": "https://albumism.com/lists/best-albums-of-2026-index",
+    "added": "2026-12-13"
+  },
+  {
+    "abbr": "OBSCR",
+    "name": "Obscure Sound",
+    "url": "https://www.obscuresound.com/2026/12/best-albums-of-2026/",
+    "added": "2026-12-13"
   }
 ]
