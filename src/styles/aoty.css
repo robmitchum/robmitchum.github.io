@@ -141,26 +141,56 @@ a.chip:hover { border-color: var(--green); }
 .top10 .cs { font-size: 12px; color: var(--soft); white-space: nowrap; }
 .top10 .cs.in { color: var(--green); font-weight: 800; }
 
-/* Pick one */
-.pick { border: 2px solid var(--ink); background: #fff; }
+/* Pick one (components/aoty/PickOne.astro). .pick-head / .pick-body are shared with Search. */
+.pick { border: 2px solid var(--ink); background: #fff; container-type: inline-size; }
 .pick-head { background: var(--green); color: #fff; padding: 10px 16px; display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
 .pick-head h2 { margin: 0; font-size: 30px; line-height: 1; letter-spacing: 0; }
 .pick-head span { font-size: 12px; font-weight: 600; }
 .pick-body { padding: 16px; display: flex; flex-direction: column; gap: 14px; }
 .pick label { display: flex; flex-direction: column; gap: 4px; font-weight: 800; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; }
 .pick select { font: 600 14px 'Libre Franklin Variable', sans-serif; padding: 8px 10px; min-height: 44px; border: 1px solid var(--ink); border-radius: 0; background: var(--paper); color: var(--ink); }
-.pick-result { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 14px; align-items: start; }
-.pick-cover { width: 112px; height: 112px; background: var(--tint); border: 1px solid var(--ink); display: flex; align-items: center; justify-content: center; overflow: hidden; }
-.pick-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.pick-info { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
-.pick-info .t { font-weight: 700; font-size: 18px; line-height: 1.15; }
-.pick-info .a { font-size: 14px; }
-.pick-info .why { font-size: 12px; line-height: 1.45; color: var(--soft); white-space: pre-line; }
-.pick-foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
-.pick-foot .count { font-size: 12px; color: var(--soft); }
-.pick-foot button { font: 800 14px var(--font); padding: 8px 18px; min-height: 44px; border-radius: 999px; border: 0; background: var(--green); color: #fff; cursor: pointer; }
-.pick-foot button:hover { background: var(--ink); }
 .pick [hidden] { display: none; }
+.pick .count { font-size: 12px; color: var(--soft); }
+
+/* The reel: a strip of covers that slides under a fixed frame */
+.pick { --cv: clamp(88px, 34cqi, 136px); }
+.pick-reel { position: relative; height: calc(var(--cv) + 24px); overflow: hidden; background: var(--ink); border-bottom: 2px solid var(--ink); }
+.pick-strip { position: absolute; top: 12px; left: 0; display: flex; column-gap: 8px; will-change: transform; }
+.pick-strip .cv { width: var(--cv); height: var(--cv); flex: none; background: #333; overflow: hidden; }
+.pick-strip img { width: 100%; height: 100%; display: block; object-fit: cover; }
+.pick-strip .cv:not(.on) > * { opacity: 0.45; transition: opacity 0.3s; }
+.pick-reel.spinning .pick-strip .cv > * { opacity: 0.85; }
+.pick-strip .txt { background: var(--tint); color: var(--ink); padding: 8px; display: flex; flex-direction: column; gap: 3px; }
+.pick-strip .txt b { font: 400 calc(var(--cv) * 0.26)/0.9 Anton, Impact, sans-serif; color: var(--green); }
+.pick-strip .txt span { font-weight: 700; font-size: 12px; line-height: 1.15; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; }
+.pick-strip .txt .ar { font-size: 11px; color: var(--soft); -webkit-line-clamp: 2; }
+.pick-frame { position: absolute; top: 7px; left: 50%; width: calc(var(--cv) + 10px); height: calc(var(--cv) + 10px); transform: translateX(-50%);
+  border: 4px solid var(--green-mid); pointer-events: none; }
+.pick-frame::before, .pick-frame::after { content: ''; position: absolute; left: 50%; transform: translateX(-50%); border: 7px solid transparent; }
+.pick-frame::before { top: -8px; border-top-color: var(--green-mid); border-bottom: 0; }
+.pick-frame::after { bottom: -8px; border-bottom-color: var(--green-mid); border-top: 0; }
+
+/* The result */
+.pick-result { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 14px; align-items: start; min-height: 104px; }
+.pick-rank { font: 400 60px/0.86 Anton, Impact, sans-serif; color: var(--green); text-align: right; font-variant-numeric: tabular-nums; min-width: 1.5ch; }
+.pick-rank.long { font-size: 44px; }
+.pick-rank small { display: block; font: 800 10px/1 'Libre Franklin Variable', sans-serif; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink); margin-bottom: 4px; }
+.pick-info { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.pick-info .t { font-weight: 700; font-size: 18px; line-height: 1.15; overflow-wrap: anywhere; }
+.pick-info .a { font-size: 14px; overflow-wrap: anywhere; }
+.pick-info .why { font-size: 12px; line-height: 1.45; color: var(--soft); white-space: pre-line; }
+.pick-hint { grid-column: 1 / -1; margin: 0; font-size: 14px; line-height: 1.45; color: var(--soft); }
+.pick-result.idle .pick-rank, .pick-result.idle .pick-info { display: none; }
+.pick-result:not(.idle) .pick-hint { display: none; }
+.pick-result .pick-rank, .pick-result .pick-info { transition: opacity 0.25s; }
+.pick-result.hide .pick-rank, .pick-result.hide .pick-info { opacity: 0; }
+.pick-btns { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.pick-btns .pill { font-size: 13px; padding: 7px 14px; min-height: 40px; }
+.pick-spin { font-size: 20px; letter-spacing: 0.03em; padding: 10px 22px 9px; min-height: 44px; border-radius: 999px; border: 0; background: var(--green); color: #fff; cursor: pointer; }
+.pick-spin:hover { background: var(--ink); }
+.pick-spin:disabled { background: var(--green-mid); cursor: default; }
+.pick-filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; border-top: 1px solid var(--ink); padding-top: 12px; }
+@media (prefers-reduced-motion: reduce) { .pick-strip .cv > *, .pick-result .pick-rank, .pick-result .pick-info { transition: none; } }
 
 /* Search box (components/aoty/Search.astro); results are built by script, so styles live here */
 .find input { font: 600 15px 'Libre Franklin Variable', sans-serif; padding: 8px 10px; min-height: 44px; border: 1px solid var(--ink); border-radius: 0; background: var(--paper); color: var(--ink); text-transform: none; letter-spacing: 0; }

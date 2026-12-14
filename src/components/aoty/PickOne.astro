@@ -1,6 +1,7 @@
 ---
-// "Pick One": a random album from the whole year, filtered by two dropdowns.
-// The album data rides along as JSON; scripts/aoty-pick.ts does the picking.
+// "Pick One": spin a reel of covers and land on a random album from the year, filtered by two
+// dropdowns. Same picker as before, now with the slot-reel display from the Web Tiles test
+// (notes/web-tiles.md). Years without covers (before 2025) spin text cards instead.
 import { CHART_SIZE, buyStore, buyUrl, listenUrl, type Year } from '../../lib/aoty';
 interface Props { year: Year }
 const { year } = Astro.props;
@@ -28,38 +29,38 @@ const data = {
 ---
 <section class="pick" aria-labelledby="pick-h" data-pick>
   <div class="pick-head"><h2 class="anton" id="pick-h">Pick One</h2><span>From all {year.albums.length}</span></div>
+  <div class="pick-reel" aria-hidden="true"><div class="pick-strip" data-strip></div><div class="pick-frame"></div></div>
   <div class="pick-body">
-    <label>Pick from
-      <select data-filter>
-        {filters.map(([id, label]) => <option value={id} selected={id === 'any'}>{label}</option>)}
-      </select>
-    </label>
-    <label>On whose list
-      <select data-pub>
-        <option value="all">Any publication</option>
-        {[...year.pubs].sort((a, b) => a.name.localeCompare(b.name)).map((p) => <option value={p.idx}>{p.name}</option>)}
-      </select>
-    </label>
-    <div class="pick-result" data-result>
-      <div class="pick-cover" data-cover>
-        <svg width="72" height="72" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="25" fill="none" stroke-width="6" stroke="#00703A"></circle><circle cx="32" cy="32" r="16" fill="none" stroke-width="6" stroke="#7CC49A"></circle><circle cx="32" cy="32" r="7" fill="none" stroke-width="6" stroke="#00703A"></circle></svg>
-      </div>
-      <div class="pick-info" aria-live="polite">
+    <div class="pick-result idle" data-result aria-live="polite">
+      <p class="pick-hint">Can't decide what to play next? Spin for a random album from {year.meta.year}'s lists.</p>
+      <div class="pick-rank"><small>No.</small><span data-rank></span></div>
+      <div class="pick-info">
         <span class="t nc" data-t></span>
         <span class="a nc" data-a></span>
         <span class="why" data-why></span>
-        <span class="pills" style="display:flex;flex-wrap:wrap;gap:6px;padding-top:2px">
-          <a class="pill" data-buy href="#" hidden>Buy <span aria-hidden="true">↗</span></a>
-          <a class="pill" data-listen href="#">Listen <span aria-hidden="true">↗</span></a>
-        </span>
       </div>
     </div>
     <p data-none hidden style="margin:0;font-size:13px">Nothing matches both choices. Try a wider filter.</p>
-    <noscript><p style="margin:0;font-size:13px">The picker needs JavaScript. The full list is below.</p></noscript>
-    <div class="pick-foot">
-      <span class="count" data-count></span>
-      <button type="button" data-another>Another one</button>
+    <noscript><p style="margin:0;font-size:13px">The picker needs JavaScript. The full list is on this page.</p></noscript>
+    <div class="pick-btns">
+      <button type="button" class="pick-spin anton" data-spin>Spin</button>
+      <a class="pill" data-listen href="#" target="_blank" rel="noopener" hidden>Listen <span aria-hidden="true">↗</span></a>
+      <a class="pill" data-buy href="#" target="_blank" rel="noopener" hidden>Buy <span aria-hidden="true">↗</span></a>
     </div>
+    <div class="pick-filters">
+      <label>Pick from
+        <select data-filter>
+          {filters.map(([id, label]) => <option value={id} selected={id === 'any'}>{label}</option>)}
+        </select>
+      </label>
+      <label>On whose list
+        <select data-pub>
+          <option value="all">Any publication</option>
+          {[...year.pubs].sort((a, b) => a.name.localeCompare(b.name)).map((p) => <option value={p.idx}>{p.name}</option>)}
+        </select>
+      </label>
+    </div>
+    <span class="count" data-count></span>
   </div>
   <script type="application/json" data-pick-json set:html={JSON.stringify(data).replace(/</g, '\\u003c')}></script>
 </section>
@@ -67,11 +68,16 @@ const data = {
 <script>
   type A = { a: string; t: string; pos: number; li: number; tt: number; o: number; b: [number, number]; p: number[]; sl: number;
     buy: string | null; store: string; listen: string; cover: string | null };
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   for (const root of document.querySelectorAll<HTMLElement>('[data-pick]')) {
     const d = JSON.parse(root.querySelector('[data-pick-json]')!.textContent!) as { n: number; chart: number; pubs: string[]; albums: A[] };
     const $ = <T extends Element>(s: string) => root.querySelector<T>(s)!;
     const filter = $<HTMLSelectElement>('[data-filter]');
     const pub = $<HTMLSelectElement>('[data-pub]');
+    const strip = $<HTMLElement>('[data-strip]');
+    const reel = $<HTMLElement>('.pick-reel');
+    const result = $<HTMLElement>('[data-result]');
+    const spinBtn = $<HTMLButtonElement>('[data-spin]');
     const tests: Record<string, (a: A) => boolean> = {
       any: () => true,
       top50: (a) => a.pos <= 50,
@@ -83,45 +89,110 @@ const data = {
       sleeper: (a) => a.sl > 0,
       solo: (a) => a.li === 1,
     };
-    let last = -1;
-    function draw(reroll: boolean) {
+    let pool: A[] = [];
+    let cur: A | null = null;
+    let busy = false;
+    const rand = <T,>(xs: T[]) => xs[Math.floor(Math.random() * xs.length)];
+
+    // One reel cell: the cover, or (no cover) a text card with rank, title and artist.
+    function cell(a: A) {
+      const c = document.createElement('div');
+      c.className = 'cv';
+      if (a.cover) {
+        const img = document.createElement('img');
+        img.src = a.cover; img.alt = ''; img.decoding = 'async';
+        c.append(img);
+      } else {
+        c.classList.add('txt');
+        const n = document.createElement('b'); n.textContent = String(a.pos);
+        const t = document.createElement('span'); t.className = 'nc'; t.textContent = a.t;
+        const ar = document.createElement('span'); ar.className = 'nc ar'; ar.textContent = a.a;
+        c.append(n, t, ar);
+      }
+      return c;
+    }
+    const gap = () => parseFloat(getComputedStyle(strip).columnGap) || 8;
+    const cw = () => (strip.firstElementChild as HTMLElement | null)?.getBoundingClientRect().width ?? 120; // exact, not rounded: error adds up over 30+ cells
+    const offsetFor = (i: number) => reel.clientWidth / 2 - (i * (cw() + gap()) + cw() / 2);
+    function lay(items: A[], center: number) {
+      strip.replaceChildren(...items.map(cell));
+      strip.style.transform = `translateX(${offsetFor(center)}px)`;
+      return [...strip.children] as HTMLElement[];
+    }
+
+    function refilter() {
       const test = tests[filter.value] ?? tests.any;
       const p = pub.value === 'all' ? -1 : Number(pub.value);
-      const pool = d.albums.filter((a) => test(a) && (p < 0 || a.p.includes(p)));
-      $('[data-count]').textContent = `${pool.length} album${pool.length === 1 ? '' : 's'} match`;
-      $<HTMLElement>('[data-result]').hidden = !pool.length;
+      pool = d.albums.filter((a) => test(a) && (p < 0 || a.p.includes(p)));
+      $('[data-count]').textContent = `${pool.length} album${pool.length === 1 ? '' : 's'} to pick from`;
       $<HTMLElement>('[data-none]').hidden = !!pool.length;
-      $<HTMLButtonElement>('[data-another]').disabled = pool.length < 2;
-      if (!pool.length) return;
-      let i = Math.floor(Math.random() * pool.length);
-      if (reroll && pool.length > 1 && pool[i].pos === last) i = (i + 1) % pool.length;
-      const a = pool[i];
-      last = a.pos;
+      spinBtn.disabled = !pool.length;
+    }
+
+    function show(a: A) {
+      $('[data-rank]').textContent = String(a.pos);
+      $<HTMLElement>('.pick-rank').classList.toggle('long', a.pos >= 100);
       $('[data-t]').textContent = a.t;
       $('[data-a]').textContent = a.a;
-      const bits = [a.li === 1 ? 'On 1 list' : `On ${a.li} of ${d.n} lists`,
-        a.pos <= d.chart ? `No. ${a.pos} in the Consensus ${d.chart}` : `Outside the ${d.chart} (No. ${a.pos})`,
-        a.li === 1 ? `No. ${a.b[0]} at ${d.pubs[a.b[1]]}` : `Best: No. ${a.b[0]} at ${d.pubs[a.b[1]]}`];
-      $('[data-why]').textContent = bits.join('\n'); // one stat per line (white-space: pre-line)
+      const pubName = d.pubs[a.b[1]];
+      const best = a.o > 1 ? `No. 1 on ${a.o} lists` : a.li === 1 ? `No. ${a.b[0]} at ${pubName}` : `Best: No. ${a.b[0]} at ${pubName}`;
+      const where = a.pos <= d.chart ? `On ${a.li} of ${d.n} lists` : `Outside the ${d.chart} · on ${a.li} of ${d.n} lists`;
+      $('[data-why]').textContent = `${where}\n${best}`;
+      const listen = $<HTMLAnchorElement>('[data-listen]');
+      listen.href = a.listen; listen.hidden = false;
+      listen.setAttribute('aria-label', `Listen to ${a.t} by ${a.a}`);
       const buy = $<HTMLAnchorElement>('[data-buy]');
       buy.hidden = !a.buy;
       if (a.buy) { buy.href = a.buy; buy.setAttribute('aria-label', `Buy ${a.t} by ${a.a} at ${a.store}`); }
-      const listen = $<HTMLAnchorElement>('[data-listen]');
-      listen.href = a.listen;
-      listen.setAttribute('aria-label', `Listen to ${a.t} by ${a.a}`);
-      const cover = $<HTMLElement>('[data-cover]');
-      const svg = cover.querySelector('svg');
-      cover.querySelector('img')?.remove();
-      if (a.cover) {
-        const img = document.createElement('img');
-        img.src = a.cover; img.alt = `Cover of ${a.t}`; img.width = 112; img.height = 112;
-        cover.append(img);
-        if (svg) svg.style.display = 'none';
-      } else if (svg) svg.style.display = '';
     }
-    filter.addEventListener('change', () => draw(false));
-    pub.addEventListener('change', () => draw(false));
-    $('[data-another]').addEventListener('click', () => draw(true));
-    draw(false);
+
+    async function spin() {
+      if (busy || !pool.length) return;
+      busy = true; spinBtn.disabled = true;
+      let target = rand(pool);
+      if (pool.length > 1) while (target === cur) target = rand(pool);
+      result.classList.remove('idle'); result.classList.add('hide');
+      const lead = 3, run = reduce ? 1 : 30;
+      const items: A[] = [];
+      for (let i = 0; i < lead; i++) items.push(rand(d.albums));
+      items.push(cur ?? d.albums[0]);
+      for (let i = 0; i < run; i++) items.push(rand(pool));
+      const ti = items.length;
+      items.push(target);
+      for (let i = 0; i < 4; i++) items.push(rand(d.albums));
+      const els = lay(items, lead);
+      els[lead].classList.add('on');
+      reel.classList.add('spinning');
+      const from = offsetFor(lead), to = offsetFor(ti);
+      const anim = strip.animate(
+        reduce ? [{ transform: `translateX(${to}px)`, opacity: 0 }, { transform: `translateX(${to}px)`, opacity: 1 }]
+               : [{ transform: `translateX(${from}px)` }, { transform: `translateX(${to - 12}px)`, offset: 0.9 }, { transform: `translateX(${to}px)` }],
+        { duration: reduce ? 250 : 2400, easing: reduce ? 'linear' : 'cubic-bezier(.15,.75,.25,1)', fill: 'forwards' });
+      await anim.finished;
+      strip.style.transform = `translateX(${to}px)`;
+      anim.cancel();
+      reel.classList.remove('spinning');
+      els[lead].classList.remove('on');
+      els[ti].classList.add('on');
+      cur = target;
+      show(target);
+      result.classList.remove('hide');
+      spinBtn.textContent = 'Spin again';
+      spinBtn.disabled = false;
+      busy = false;
+    }
+
+    // Idle reel: the top of the chart, No. 1 in the middle.
+    const idle = [...d.albums.slice(-4), ...d.albums.slice(0, 5)];
+    lay(idle, 4)[4].classList.add('on');
+    refilter();
+    filter.addEventListener('change', refilter);
+    pub.addEventListener('change', refilter);
+    spinBtn.addEventListener('click', spin);
+    new ResizeObserver(() => {
+      if (busy) return;
+      const on = strip.querySelector('.on');
+      if (on) strip.style.transform = `translateX(${offsetFor([...strip.children].indexOf(on))}px)`;
+    }).observe(reel);
   }
 </script>
