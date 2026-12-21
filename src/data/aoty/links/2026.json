@@ -1575,7 +1575,10 @@
     "cover": "/aoty/covers/2026/leo-chadburn-phaedra-ensemble-english-dancing-master.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b0/10/bb/b010bb99-c60f-2ff2-4af4-7700c2c038a9/885288561104.jpg/300x300bb.jpg"
   },
-  "les louanges - alouette!": {},
+  "les louanges - alouette!": {
+    "cover": "/aoty/covers/2026/les-louanges-alouette.jpg",
+    "locked": true
+  },
   "levi taschuk - dyna dyvest": {
     "cover": "/aoty/covers/2026/levi-taschuk-dyna-dyvest.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/e5/1f/a3e51fd8-1e16-1198-79dd-d0a83b5c5a8a/artwork.jpg/300x300bb.jpg"
@@ -2160,7 +2163,10 @@
     "cover": "/aoty/covers/2026/raye-this-music-may-contain-hope.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/05/10/5005106d-bb8a-32db-1172-f18405cf4a46/820200038890.jpg/300x300bb.jpg"
   },
-  "relentless youth club - dźivo droma": {},
+  "relentless youth club - dźivo droma": {
+    "cover": "/aoty/covers/2026/relentless-youth-club-dzivo-droma.jpg",
+    "locked": true
+  },
   "remi wolf - mud": {
     "cover": "/aoty/covers/2026/remi-wolf-mud.jpg",
     "coverFrom": "https://e-cdns-images.dzcdn.net/images/cover/32a387a575b7b25cfbe4a52571092d91/300x300-000000-80-0-0.jpg"
@@ -2941,7 +2947,10 @@
     "cover": "/aoty/covers/2026/willow-the-thread.jpg",
     "coverFrom": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/37/b0/1d/37b01d7a-a506-7b17-2dea-6f17fba1407b/5026854988580.jpg/300x300bb.jpg"
   },
-  "wingdings - wingdings": {},
+  "wingdings - wingdings": {
+    "cover": "/aoty/covers/2026/wingdings-wingdings.jpg",
+    "locked": true
+  },
   "wishy - nature's pill": {
     "cover": "/aoty/covers/2026/wishy-nature-s-pill.jpg",
     "coverFrom": "https://music.apple.com/us/album/natures-pill/1896264132"
