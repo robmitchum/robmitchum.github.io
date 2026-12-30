@@ -232,5 +232,29 @@
     "name": "Hot Press",
     "url": "https://www.hotpress.com/music/the-50-best-albums-of-2026-23173275",
     "added": "2026-12-21"
+  },
+  {
+    "abbr": "BPM",
+    "name": "Beats Per Minute",
+    "url": "https://beatsperminute.com/u/staff/lists/bpms-top-50-albums-of-2026",
+    "added": "2026-12-30"
+  },
+  {
+    "abbr": "DIS",
+    "name": "Drowned in Sound",
+    "url": "https://www.drownedinsound.org/drowned-in-sounds-favourite-albums-of-2026/",
+    "added": "2026-12-30"
+  },
+  {
+    "abbr": "UTR",
+    "name": "Under the Radar",
+    "url": "https://www.undertheradarmag.com/lists/under_the_radar_top_100_albums_of_2026",
+    "added": "2026-12-30"
+  },
+  {
+    "abbr": "PSTRH",
+    "name": "Post-Trash",
+    "url": "https://post-trash.com/news/2026/12/3/staff-picks",
+    "added": "2026-12-30"
   }
 ]
