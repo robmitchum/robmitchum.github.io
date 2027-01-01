@@ -3,270 +3,427 @@
     "abbr": "RT",
     "name": "Rough Trade",
     "url": "https://blog.roughtrade.com/albums-of-the-year-2026/",
-    "added": "2026-11-28"
+    "added": "2026-11-28",
+    "country": "UK"
   },
   {
     "abbr": "UNCUT",
     "name": "Uncut",
     "url": "https://www.yearendlists.com/2026/uncut-80-best-albums-of-2026",
-    "added": "2026-11-28"
+    "added": "2026-11-28",
+    "country": "UK"
   },
   {
     "abbr": "MOJO",
     "name": "Mojo",
     "url": "https://www.yearendlists.com/2026/mojo-the-75-best-albums-of-2026",
-    "added": "2026-11-28"
+    "added": "2026-11-28",
+    "country": "UK"
   },
   {
     "abbr": "EXCL",
     "name": "Exclaim!",
     "url": "https://exclaim.ca/music/article/exclaim-s-50-best-albums-of-2026",
-    "added": "2026-11-30"
+    "added": "2026-11-30",
+    "country": "CA"
   },
   {
     "abbr": "POPMT",
     "name": "PopMatters",
     "url": "https://www.popmatters.com/80-best-albums-of-2026",
-    "added": "2026-11-30"
+    "added": "2026-11-30",
+    "country": "US"
   },
   {
     "abbr": "PASTE",
     "name": "Paste",
     "url": "https://www.pastemagazine.com/music/aoty/the-50-best-albums-of-2026",
-    "added": "2026-11-30"
+    "added": "2026-11-30",
+    "country": "US"
   },
   {
     "abbr": "WIRE",
     "name": "The Wire",
     "url": "https://www.yearendlists.com/2026/the-wire-top-50-albums-of-2026",
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "country": "UK"
   },
   {
     "abbr": "PFORK",
     "name": "Pitchfork",
     "url": "https://pitchfork.com/story/best-albums-2026/",
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "country": "US"
   },
   {
     "abbr": "CONS",
     "name": "Consequence",
     "url": "https://consequence.net/list/50-best-albums-of-2026/",
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "country": "US"
   },
   {
     "abbr": "SGUM",
     "name": "Stereogum",
     "url": "https://stereogum.com/2520250/the-50-best-albums-of-2026/lists/year-in-review/2026-in-review",
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "country": "US"
   },
   {
     "abbr": "LINE",
     "name": "The Line of Best Fit",
     "url": "https://www.thelineofbestfit.com/features/articles/2026-best-albums-ranked",
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "country": "UK"
   },
   {
     "abbr": "CRACK",
     "name": "Crack Magazine",
     "url": "https://crackmagazine.net/article/list-article/best-albums-2026/",
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "country": "UK"
   },
   {
     "abbr": "GVSB",
     "name": "Gorilla vs. Bear",
     "url": "https://www.gorillavsbear.net/gorilla-vs-bears-albums-of-2026/",
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "country": "US"
   },
   {
     "abbr": "RS",
     "name": "Rolling Stone",
     "url": "https://www.rollingstone.com/music/music-lists/best-albums-of-2026-1235656512/",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "country": "US"
   },
   {
     "abbr": "OC",
     "name": "Our Culture",
     "url": "https://ourculturemag.com/the-100-best-albums-of-2026/",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "country": "UK"
   },
   {
     "abbr": "CMPLX",
     "name": "Complex",
     "url": "https://www.complex.com/music/a/dimassanfiorenzo/best-albums-2026",
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "country": "US"
   },
   {
     "abbr": "STILL",
     "name": "Still Listening",
     "url": "https://www.stilllisteningmagazine.com/features/the-top-50-albums-of-2026",
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "country": "UK"
   },
   {
     "abbr": "SLANT",
     "name": "Slant",
     "url": "https://www.slantmagazine.com/music/the-50-best-albums-of-2026/",
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "country": "US"
   },
   {
     "abbr": "TREBLE",
     "name": "Treble",
     "url": "https://www.treblezine.com/the-50-best-albums-of-2026/",
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "country": "US"
   },
   {
     "abbr": "QTUS",
     "name": "The Quietus",
     "url": "https://thequietus.com/tq-charts/albums-of-the-year/best-music-2026-2/",
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "country": "UK"
   },
   {
     "abbr": "BLBRD",
     "name": "Billboard",
     "url": "https://www.billboard.com/lists/best-albums-2026/",
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "country": "US"
   },
   {
     "abbr": "FADER",
     "name": "The Fader",
     "url": "https://www.thefader.com/2026/12/08/the-50-best-albums-of-2026",
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "country": "US"
   },
   {
     "abbr": "FLOOD",
     "name": "Flood Magazine",
     "url": "https://floodmagazine.com/237609/the-best-albums-of-2026/",
-    "added": "2026-12-13"
+    "added": "2026-12-13",
+    "country": "US"
   },
   {
     "abbr": "NORIP",
     "name": "No Ripcord",
     "url": "https://www.noripcord.com/the-best-albums-of-2026/",
-    "added": "2026-12-13"
+    "added": "2026-12-13",
+    "country": "UK"
   },
   {
     "abbr": "DORK",
     "name": "Dork",
     "url": "https://readdork.com/dork2026",
-    "added": "2026-12-13"
+    "added": "2026-12-13",
+    "country": "UK"
   },
   {
     "abbr": "MONDO",
     "name": "MondoSonoro",
     "url": "https://www.mondosonoro.com/blog-musica/mejores-discos-2026-internacional/",
-    "added": "2026-12-13"
+    "added": "2026-12-13",
+    "country": "ES"
   },
   {
     "abbr": "FIRE",
     "name": "Fire Note",
     "url": "https://thefirenote.com/features/the-fire-note-blazing-top-50-albums-of-2026/",
-    "added": "2026-12-13"
+    "added": "2026-12-13",
+    "country": "US"
   },
   {
     "abbr": "ALBSM",
     "name": "Albumism",
     "url": "https://albumism.com/lists/best-albums-of-2026-index",
-    "added": "2026-12-13"
+    "added": "2026-12-13",
+    "country": "US"
   },
   {
     "abbr": "OBSCR",
     "name": "Obscure Sound",
     "url": "https://www.obscuresound.com/2026/12/best-albums-of-2026/",
-    "added": "2026-12-13"
+    "added": "2026-12-13",
+    "country": "US"
   },
   {
     "abbr": "KRNG",
     "name": "Kerrang!",
     "url": "https://www.kerrang.com/a-year-in-noise-the-50-best-albums-of-2026-mastodon-evanescence-enter-shikari-green-lung-unpeople-lamb-of-god-loathe-converge-president",
-    "added": "2026-12-20"
+    "added": "2026-12-20",
+    "country": "UK"
   },
   {
     "abbr": "NT",
     "name": "Northern Transmissions",
     "url": "https://northerntransmissions.com/northern-transmissions-best-albums-of-2026/",
-    "added": "2026-12-20"
+    "added": "2026-12-20",
+    "country": "CA"
   },
   {
     "abbr": "GODTV",
     "name": "God Is In The TV",
     "url": "https://www.godisinthetvzine.co.uk/2026/12/16/god-is-in-the-tv-top-50-albums-of-the-year-2026-poll-results-25-to-1/",
-    "added": "2026-12-20"
+    "added": "2026-12-20",
+    "country": "UK"
   },
   {
     "abbr": "FAROUT",
     "name": "Far Out",
     "url": "https://faroutmagazine.co.uk/the-50-best-albums-of-2026/",
-    "added": "2026-12-20"
+    "added": "2026-12-20",
+    "country": "UK"
   },
   {
     "abbr": "CLASH",
     "name": "Clash",
     "url": "https://www.clashmusic.com/features/albums-of-the-year-2026/",
-    "added": "2026-12-20"
+    "added": "2026-12-20",
+    "country": "UK"
   },
   {
     "abbr": "ATM",
     "name": "Across The Margin",
     "url": "https://acrossthemargin.com/the-50-best-albums-of-2026-across-the-margin/",
-    "added": "2026-12-21"
+    "added": "2026-12-21",
+    "country": "US"
   },
   {
     "abbr": "NME",
     "name": "NME",
     "url": "https://www.nme.com/lists/end-of-year/best-albums-2026-3979017",
-    "added": "2026-12-21"
+    "added": "2026-12-21",
+    "country": "UK"
   },
   {
     "abbr": "GRDN",
     "name": "The Guardian",
     "url": "https://www.theguardian.com/music/ng-interactive/2026/dec/07/50-best-albums-of-2026",
-    "added": "2026-12-21"
+    "added": "2026-12-21",
+    "country": "UK"
   },
   {
     "abbr": "MOMH",
     "name": "musicOMH",
     "url": "https://www.musicomh.com/features/lists/musicomhs-top-50-albums-of-2026",
-    "added": "2026-12-21"
+    "added": "2026-12-21",
+    "country": "UK"
   },
   {
     "abbr": "HOTPR",
     "name": "Hot Press",
     "url": "https://www.hotpress.com/music/the-50-best-albums-of-2026-23173275",
-    "added": "2026-12-21"
+    "added": "2026-12-21",
+    "country": "IE"
   },
   {
     "abbr": "BPM",
     "name": "Beats Per Minute",
     "url": "https://beatsperminute.com/u/staff/lists/bpms-top-50-albums-of-2026",
-    "added": "2026-12-30"
+    "added": "2026-12-30",
+    "country": "US"
   },
   {
     "abbr": "DIS",
     "name": "Drowned in Sound",
     "url": "https://www.drownedinsound.org/drowned-in-sounds-favourite-albums-of-2026/",
-    "added": "2026-12-30"
+    "added": "2026-12-30",
+    "country": "UK"
   },
   {
     "abbr": "UTR",
     "name": "Under the Radar",
     "url": "https://www.undertheradarmag.com/lists/under_the_radar_top_100_albums_of_2026",
-    "added": "2026-12-30"
+    "added": "2026-12-30",
+    "country": "US"
   },
   {
     "abbr": "PSTRH",
     "name": "Post-Trash",
     "url": "https://post-trash.com/news/2026/12/3/staff-picks",
-    "added": "2026-12-30"
+    "added": "2026-12-30",
+    "country": "US"
   },
   {
     "abbr": "DBLJ",
     "name": "Double J",
     "url": "https://www.abc.net.au/news/2026-12-09/50-best-albums-2026-madonna-fontaines-raye-phoebe-bridgers/107456094",
-    "added": "2026-12-30"
+    "added": "2026-12-30",
+    "country": "AU"
   },
   {
     "abbr": "ERMLK",
     "name": "Earmilk",
     "url": "https://earmilk.com/2026/12/28/earmilks-2026-album-of-the-year/",
-    "added": "2026-12-30"
+    "added": "2026-12-30",
+    "country": "US"
+  },
+  {
+    "abbr": "LESINR",
+    "name": "Les Inrocks",
+    "url": "https://www.yearendlists.com/2026/les-inrocks-best-albums-of-2026",
+    "added": "2026-11-30",
+    "country": "FR",
+    "kind": "short"
+  },
+  {
+    "abbr": "TIMEOUT",
+    "name": "Time Out",
+    "url": "https://www.timeout.com/music/best-albums-of-2026",
+    "added": "2026-11-30",
+    "country": "UK",
+    "kind": "short"
+  },
+  {
+    "abbr": "DAZED",
+    "name": "Dazed",
+    "url": "https://www.dazeddigital.com/music/article/71423/1/the-20-best-albums-of-2026-ranked-underscores-charli-xcx-kelela-tinashe",
+    "added": "2026-11-30",
+    "country": "UK",
+    "kind": "short"
+  },
+  {
+    "abbr": "L&Q",
+    "name": "Loud and Quiet",
+    "url": "https://loudandquiet.substack.com/p/loud-and-quiet-albums-of-the-year-2026",
+    "added": "2026-11-30",
+    "country": "UK",
+    "kind": "short"
+  },
+  {
+    "abbr": "LTW",
+    "name": "Louder Than War",
+    "url": "https://louderthanwar.com/louder-than-war-top-100-albums-of-the-year/",
+    "added": "2026-12-01",
+    "country": "UK",
+    "kind": "short"
+  },
+  {
+    "abbr": "NPR",
+    "name": "NPR Music",
+    "url": "https://www.npr.org/2026/12/07/nx-s1-6060297/npr-music-26-best-albums-2026",
+    "added": "2026-12-08",
+    "country": "US",
+    "kind": "short"
+  },
+  {
+    "abbr": "KCRW",
+    "name": "KCRW",
+    "url": "https://www.kcrw.com/pages/music-best-of-2026",
+    "added": "2026-12-08",
+    "country": "US",
+    "kind": "short"
+  },
+  {
+    "abbr": "RA",
+    "name": "Resident Advisor",
+    "url": "https://ra.co/features/4535",
+    "added": "2026-12-13",
+    "country": "UK",
+    "kind": "short"
+  },
+  {
+    "abbr": "DIY",
+    "name": "DIY",
+    "url": "https://diymag.com/feature/diy-albums-of-the-year-2026",
+    "added": "2026-12-21",
+    "country": "UK",
+    "kind": "short"
+  },
+  {
+    "abbr": "MXDWN",
+    "name": "mxdwn",
+    "url": "https://music.mxdwn.com/2026/12/16/features/top-40-best-albums-of-2026-album-of-the-year/",
+    "added": "2026-12-21",
+    "country": "US",
+    "kind": "short"
+  },
+  {
+    "abbr": "ACL",
+    "name": "A Closer Listen",
+    "url": "https://acloserlisten.com/2026/12/18/acl-2026-the-top-20-albums-of-the-year/",
+    "added": "2026-12-21",
+    "country": "US",
+    "kind": "short"
+  },
+  {
+    "abbr": "SPEC",
+    "name": "Spectrum Culture",
+    "url": "https://spectrumculture.com/2026/12/17/top-20-albums-of-2026/",
+    "added": "2026-12-21",
+    "country": "US",
+    "kind": "short"
+  },
+  {
+    "abbr": "MAGN",
+    "name": "Magnet",
+    "url": "https://magnetmagazine.com/2026/12/23/magnets-top-30-albums-of-2026/",
+    "added": "2026-12-30",
+    "country": "US",
+    "kind": "short"
+  },
+  {
+    "abbr": "THEALT",
+    "name": "The Alternative",
+    "url": "https://www.getalternative.com/the-alts-top-records-of-2026-and-awards/",
+    "added": "2026-12-30",
+    "country": "US",
+    "kind": "short"
   }
 ]
