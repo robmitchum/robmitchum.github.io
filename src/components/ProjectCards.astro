@@ -5,7 +5,7 @@ import '@fontsource/anton/400.css';
 import SectionIcon from './SectionIcon.astro';
 import MonthBars from './diary/MonthBars.astro';
 import { years, hasChart, loadYear, CHART_SIZE } from '../lib/aoty';
-import { diaryYears, loadDiary, stats, fmtDate, num } from '../lib/diary';
+import { diaryYears, loadDiary, stats, fmtDate, count } from '../lib/diary';
 
 const aotyYear = loadYear(years.filter((y) => hasChart(y.year))[0].year);
 const top5 = aotyYear.albums.slice(0, 5);
@@ -34,7 +34,7 @@ const ds = stats(loadDiary(dYear));
       <span class="pod pod--dark-text">Diary</span>
     </span>
     <span class="card-title">Listening Diary {dYear}</span>
-    <span>Every album, live show and playlist, logged as I play it. {num(ds.total)} entries through {fmtDate(ds.last, true)}.</span>
+    <span>Every album, live show and playlist, logged as I play it. {count(ds.total, 'entry', 'entries')} through {fmtDate(ds.last, true)}.</span>
     <span class="viz diary-viz" aria-hidden="true">
       <MonthBars byMonth={ds.byMonth} lastMonth={ds.lastMonth} year={dYear} mini />
       <span class="dv-cap"><span>Jan</span><span>Entries per month</span><span>Dec</span></span>

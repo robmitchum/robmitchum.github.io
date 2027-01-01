@@ -22,9 +22,10 @@ const albumCover = (artist: string, album: string) => coverMap[`album:${norm(art
 const bookCover = (b: Book) => coverMap[`book:${b.isbn || `${norm(b.title)}|${norm(b.author)}`}`]?.url ?? null;
 
 // Newest first. Within a day the sheet is in listening order, so the last row is the latest.
+// In the first days of January the box is topped up with the end of last year's diary.
 export function recentListening(n = SHOWN) {
-  const d = loadDiary(diaryYears[0]);
-  return d.entries.slice(-n).reverse().map((e) => ({ ...e, cover: albumCover(e.artist, e.album) }));
+  const entries = diaryYears.slice(0, 2).reverse().flatMap((y) => loadDiary(y).entries);
+  return entries.slice(-n).reverse().map((e) => ({ ...e, cover: albumCover(e.artist, e.album) }));
 }
 
 export const currentBooks = (n = SHOWN) => (reading.books as Book[]).slice(0, n).map((b) => ({ ...b, cover: bookCover(b) }));

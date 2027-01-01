@@ -28,10 +28,10 @@ const coversPath = resolve(nowDir, 'covers.json');
 const covers = existsSync(coversPath) ? readJson(coversPath) : {};
 
 try {
-  // The newest Listening Diary year
+  // The newest Listening Diary year, topped up from the one before (same as src/lib/now.ts)
   const years = readJson(resolve(root, 'src/data/diary/years.json'));
-  const year = Math.max(...years.map((y) => y.year));
-  const entries = readJson(resolve(root, `src/data/diary/${year}.json`)).entries.slice(-SHOWN).reverse();
+  const recent = years.map((y) => y.year).sort((a, b) => b - a).slice(0, 2).reverse();
+  const entries = recent.flatMap((y) => readJson(resolve(root, `src/data/diary/${y}.json`)).entries).slice(-SHOWN).reverse();
   const books = readJson(resolve(nowDir, 'reading.json')).books.slice(0, SHOWN);
 
   let found = 0, missing = [];
