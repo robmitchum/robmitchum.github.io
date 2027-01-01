@@ -19,6 +19,7 @@ export const fmtDate = (iso: string, long = false) => {
   return `${(long ? MONTHS_LONG : MONTHS)[m - 1]} ${d}`;
 };
 export const num = (n: number) => n.toLocaleString('en-US');
+export const count = (n: number, one: string, many: string) => `${num(n)} ${n === 1 ? one : many}`;
 
 // Type groups used for the log filter and the counts.
 export const typeGroup = (t: string) =>
@@ -50,7 +51,7 @@ export function stats(d: DiaryYear) {
     const a = ARTIST_GROUPS[x.artist] ?? x.artist;
     artists.set(a, (artists.get(a) ?? 0) + 1);
   }
-  const ranked = [...artists].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  const ranked = [...artists].filter(([, n]) => n > 1).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
   // Up to TOP_ARTISTS rows, but never split a tie at the cutoff: drop the whole tied group.
   let cut = Math.min(TOP_ARTISTS, ranked.length);
   if (cut < ranked.length && ranked[cut][1] === ranked[cut - 1][1]) {
@@ -98,7 +99,7 @@ export function stats(d: DiaryYear) {
     live: e.filter((x) => x.type === 'Live Show').length,
     artists: new Set(e.map((x) => x.artist)).size,
     fresh: e.filter(isNew).length,
-    avgYear: Math.round(withYear.reduce((s, x) => s + x.year!, 0) / withYear.length),
+    avgYear: withYear.length ? Math.round(withYear.reduce((s, x) => s + x.year!, 0) / withYear.length) : null,
     activeDays: byDay.size,
     streak,
     byMonth,

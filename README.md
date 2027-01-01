@@ -40,11 +40,17 @@ npm run aoty -- 2025 path/to/file.csv  # or from a CSV you downloaded
 npm run aoty:links -- 2025             # download covers (or, for a sheet without link columns, look links up)
 ```
 
+## Listening Diary (`/projects/listening-diary/`)
+
+- The newest year in `src/data/diary/years.json` is the main page, the homepage card and the "What I'm listening to" box. Earlier years are archived at `/projects/listening-diary/<year>/`, with year links at the top of each page.
+- The nightly build refreshes only the newest year, and doesn't commit what it downloads.
+- **New year:** share the new sheet "anyone with the link can view"; save the finished year for good with `npm run diary -- <old year> --download`; add the new year to `years.json`; run `npm run diary -- <new year> --download` (needs at least one entry); commit.
+
 ## Homepage "Lately" boxes
 
 Three boxes on `/`, three items each with cover art: what I'm listening to, reading and watching (`src/components/NowBoxes.astro`, data via `src/lib/now.ts`).
 
-- **Listening:** the last 3 entries in the Listening Diary (`src/data/diary/<year>.json`, `npm run diary`).
+- **Listening:** the last 3 entries in the Listening Diary, topped up from last year's in early January (`src/data/diary/<year>.json`, `npm run diary`).
 - **Reading:** books with Status "Reading" in the Reading Diary's Log tab (`npm run reading -- --download` → `src/data/now/reading.json`). The download needs the sheet shared "anyone with the link can view".
 - **Watching:** the 3 latest entries from the Letterboxd diary RSS feed, with posters (`npm run watching -- --download` → `src/data/now/watching.json`).
 

@@ -1,0 +1,10 @@
+---
+// Archived Listening Diaries: every year in years.json except the newest, which is the main page.
+import DiaryPage from '../../../components/diary/DiaryPage.astro';
+import { diaryYears } from '../../../lib/diary';
+
+export function getStaticPaths() {
+  return diaryYears.slice(1).map((y) => ({ params: { year: String(y) } }));
+}
+---
+<DiaryPage year={Number(Astro.params.year)} />
