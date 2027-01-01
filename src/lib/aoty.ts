@@ -7,9 +7,13 @@ import { z } from 'astro/zod';
 const yearFiles = import.meta.glob('../data/aoty/[0-9][0-9][0-9][0-9].json', { eager: true, import: 'default' });
 const pubFiles = import.meta.glob('../data/aoty/publications/*.json', { eager: true, import: 'default' });
 const linkFiles = import.meta.glob('../data/aoty/links/*.json', { eager: true, import: 'default' });
+const shortFiles = import.meta.glob('../data/aoty/[0-9][0-9][0-9][0-9]-short.json', { eager: true, import: 'default' });
 import yearsIndex from '../data/aoty/years.json';
+import type { FilterData } from '../components/aoty/rescore';
 
 export const MISS = 75;
+// A miss on a short list (under 50 albums) counts as its length plus this.
+export const SHORT_MISS = 25;
 export const CHART_SIZE = 200;
 export const SLEEPER_MIN = 2;
 // A sleeper is on fewer than this share of the year's lists (so the band widens as lists come in).
@@ -25,6 +29,7 @@ const YearMeta = z.object({
   year: z.number(),
   sheetId: z.string(),
   tab: z.string(),
+  shortTab: z.string().optional(), // tab with lists under 50 albums (<year>-short.json)
   lists: z.number(),
   no1: z.tuple([z.string(), z.string()]),
   no1Apple: z.string().optional(), // Apple Music id, for scripts/aoty-no1-covers.mjs
@@ -37,7 +42,9 @@ const YearMeta = z.object({
 });
 export type YearMeta = z.infer<typeof YearMeta>;
 
-const Pub = z.object({ abbr: z.string(), name: z.string(), url: z.string().url().optional(), short: z.string().optional(), added: z.string().optional() });
+const Pub = z.object({ abbr: z.string(), name: z.string(), url: z.string().url().optional(), short: z.string().optional(), added: z.string().optional(),
+  country: z.string().optional(), // as in the sheet's Info tab; "US" or anything else drives the US / Non-US toggle
+  kind: z.literal('short').optional() }); // on the Short Lists tab
 const YearData = z.object({
   year: z.number(),
   pubs: z.array(z.string()),
@@ -83,6 +90,7 @@ export interface Publication {
   abbr: string;
   name: string;
   url?: string;
+  us?: boolean; // US or not; undefined when the year's publications have no countries
   idx: number;
   size: number; // albums on the list
   avgScore: number; // average Consensus Score of its albums (higher = more unique)
@@ -200,7 +208,7 @@ export function loadYear(year: number): Year {
     const top = on.map((album) => ({ rank: album.placements.find((x) => x.pub === idx)!.rank, album }))
       .sort((a, b) => a.rank - b.rank || a.album.pos - b.album.pos);
     return {
-      abbr: p.abbr, name: p.short ?? p.name, url: p.url, idx,
+      abbr: p.abbr, name: p.short ?? p.name, url: p.url, us: p.country ? p.country === 'US' : undefined, idx,
       size: on.length,
       avgScore: on.reduce((s, a) => s + a.score, 0) / on.length,
       solo: on.filter((a) => a.solo).length,
@@ -231,6 +239,59 @@ function applyPrev(albums: Album[], data: z.infer<typeof YearData>, prevRanks: (
   }).filter((p) => p.lists > 0);
   prev.sort(rankOrder);
   prev.forEach((p, i) => { p.album.prev = i + 1; });
+}
+
+// The chart's list toggles (components/aoty/ListFilters.astro): which ones a year can offer.
+// US / Non-US needs a country on every publication; Classic / Short needs short lists.
+export function filtersFor(year: number) {
+  const file = pubFiles[`../data/aoty/publications/${year}.json`];
+  const list = file ? z.array(Pub).parse(file) : [];
+  return { region: list.length > 0 && list.every((p) => p.country), kind: !!shortFiles[`../data/aoty/${year}-short.json`] };
+}
+
+const ShortData = z.object({
+  year: z.number(), pubs: z.array(z.string()),
+  albums: z.array(z.object({ artist: z.string(), title: z.string(), ranks: z.array(z.number().nullable()) })),
+});
+
+// Every list (Classic and short) and every album, for re-ranking in the browser.
+export function filterData(yearNo: number): FilterData {
+  const year = loadYear(yearNo);
+  const pubList = z.array(Pub).parse(pubFiles[`../data/aoty/publications/${yearNo}.json`]);
+  const links = z.record(z.string(), Link).parse(linkFiles[`../data/aoty/links/${yearNo}.json`] ?? {});
+  const metaOf = (abbr: string) => {
+    const p = pubList.find((x) => x.abbr === abbr);
+    if (!p) throw new Error(`AOTY ${yearNo}: no publication entry for ${abbr}`);
+    return p;
+  };
+  const pubs: FilterData['pubs'] = year.pubs.map((p) => ({
+    name: p.name, url: p.url, us: metaOf(p.abbr).country === 'US', short: false, miss: MISS }));
+  const byKey = new Map(year.albums.map((a) => [a.key, { a, flat: a.placements.flatMap((p) => [p.pub, p.rank]) }]));
+  const raw = shortFiles[`../data/aoty/${yearNo}-short.json`];
+  if (raw) {
+    const s = ShortData.parse(raw);
+    const base = pubs.length;
+    const slugs = new Set(year.albums.map((a) => a.slug));
+    s.pubs.forEach((abbr, i) => {
+      const p = metaOf(abbr);
+      const length = Math.max(...s.albums.map((a) => a.ranks[i] ?? 0));
+      pubs.push({ name: p.short ?? p.name, url: p.url, us: p.country === 'US', short: true, miss: Math.min(MISS, length + SHORT_MISS) });
+    });
+    for (const x of s.albums) {
+      const key = `${x.artist} - ${x.title}`.toLowerCase();
+      let hit = byKey.get(key);
+      if (!hit) {
+        let slug = slugify(`${x.artist} ${x.title}`);
+        while (slugs.has(slug)) slug += '-2';
+        slugs.add(slug);
+        hit = { a: { key, slug, artist: x.artist, title: x.title, links: links[key] ?? {} } as Album, flat: [] };
+        byKey.set(key, hit);
+      }
+      x.ranks.forEach((rank, i) => { if (rank !== null) hit.flat.push(base + i, rank); });
+    }
+  }
+  return { year: yearNo, pubs, albums: [...byKey.values()].map(({ a, flat }) =>
+    [a.artist, a.title, a.slug, flat, listenUrl(a), buyUrl(a), buyStore(buyUrl(a))]) };
 }
 
 // Listen: an album.link page (every streaming service) when we know the Apple Music album,

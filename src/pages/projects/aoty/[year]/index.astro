@@ -4,6 +4,7 @@ import { cardPath, cardAlt } from '../../../../lib/aoty-card';
 import ChartHead from '../../../../components/aoty/ChartHead.astro';
 import ChartRow from '../../../../components/aoty/ChartRow.astro';
 import PickOne from '../../../../components/aoty/PickOne.astro';
+import ListFilters from '../../../../components/aoty/ListFilters.astro';
 import Search from '../../../../components/aoty/Search.astro';
 import Sleepers from '../../../../components/aoty/Sleepers.astro';
 import Publications from '../../../../components/aoty/Publications.astro';
@@ -37,7 +38,8 @@ const live = meta.status === 'live';
 
     <div class="aoty-cols">
       <section class="aoty-main" aria-label="The Consensus 200">
-        <div class="legend">
+        <ListFilters year={year} />
+        <div class="legend" data-legend>
           <span>{showPrev && <><span class="dot">●</span> Moved up 3 or more places since the last update · </>}{year.sleepers.length > 0 && <><strong>Sleeper</strong> also in the Sleepers top 10 · </>}Click an album to see every list it made</span>
           <span style="font-style:italic">Score: average position across all {year.pubs.length} lists, {MISS} for each list missed. Lower is better.</span>
         </div>
@@ -58,7 +60,7 @@ const live = meta.status === 'live';
       <span class="count" data-chart-count>Showing 1–{chart.length} of {CHART_SIZE}</span>
       <span class="btns">
         <a class="btn btn--dark" href={`/projects/aoty/${meta.year}/all/`} data-next hidden>Next {PAGE}</a>
-        <a class="btn" href={`/projects/aoty/${meta.year}/all/`}>Full list: all {year.albums.length} albums</a>
+        <a class="btn" data-full href={`/projects/aoty/${meta.year}/all/`}>Full list: all {year.albums.length} albums</a>
         <a class="btn" href={sheetUrl(meta)} target="_blank" rel="noopener">The spreadsheet <span aria-hidden="true" style="margin-left:5px">↗</span></a>
       </span>
     </div>
@@ -69,39 +71,8 @@ const live = meta.status === 'live';
 </AotyLayout>
 
 <script>
-  import { wireToggles, openAlbumFromHash } from '../../../../components/aoty/toggles';
+  import { wireToggles } from '../../../../components/aoty/toggles';
+  import { wireChart } from '../../../../components/aoty/chart';
   wireToggles();
-  // Show the chart 50 at a time. Without JavaScript every row stays visible.
-  const chart = document.querySelector<HTMLElement>('[data-chart]');
-  if (chart) {
-    const step = Number(chart.dataset.page);
-    const rows = [...chart.querySelectorAll<HTMLElement>('[data-pos]')];
-    const next = document.querySelector<HTMLAnchorElement>('[data-next]')!;
-    const count = document.querySelector('[data-chart-count]')!;
-    const want = Number(new URLSearchParams(location.search).get('show')) || step;
-    let shown = 0;
-    const show = (n: number) => {
-      shown = Math.min(Math.max(n, step), rows.length);
-      rows.forEach((r, i) => { r.hidden = i >= shown; });
-      count.textContent = `Showing 1–${shown} of ${rows.length}`;
-      next.hidden = false;
-      next.textContent = shown < rows.length ? `Next ${Math.min(step, rows.length - shown)}` : 'Keep going: the full list';
-    };
-    show(want);
-    next.addEventListener('click', (e) => {
-      if (shown >= rows.length) return;
-      e.preventDefault();
-      const first = rows[shown];
-      show(shown + step);
-      history.replaceState(null, '', `?show=${shown}`);
-      first.querySelector<HTMLElement>('button')?.focus();
-    });
-    // Search links here as #album-<slug>: page far enough down to reach that row, then open it.
-    const jump = () => openAlbumFromHash((row) => {
-      const i = rows.indexOf(row);
-      if (i >= shown) show(Math.ceil((i + 1) / step) * step);
-    });
-    jump();
-    addEventListener('hashchange', jump);
-  }
+  wireChart();
 </script>

@@ -1,0 +1,27 @@
+---
+// Toggles above the chart: US / Non-US publications, Classic / Short lists. They re-rank
+// the chart in the browser (chart.ts). "Classic, all publications" is the page as built.
+import { filtersFor, type Year } from '../../lib/aoty';
+interface Props { year: Year }
+const { year } = Astro.props;
+const on = filtersFor(year.meta.year);
+const groups = [
+  ...(on.region ? [{ name: 'region', label: 'Publications', opts: [['all', 'All'], ['us', 'US'], ['non-us', 'Non-US']], start: 'all' }] : []),
+  ...(on.kind ? [{ name: 'lists', label: 'Lists', opts: [['all', 'All'], ['classic', 'Classic'], ['short', 'Short']], start: 'classic' }] : []),
+];
+---
+{groups.length > 0 && (
+  <form class="lf" data-filters data-src={`/projects/aoty/${year.meta.year}/lists.json`} hidden>
+    {groups.map((g) => (
+      <fieldset>
+        <legend>{g.label}</legend>
+        <span class="seg">
+          {g.opts.map(([v, label]) => (
+            <label><input type="radio" name={g.name} value={v} checked={v === g.start} data-start={v === g.start ? '' : undefined} /><span>{label}</span></label>
+          ))}
+        </span>
+      </fieldset>
+    ))}
+    <p class="lf-status" data-filter-status aria-live="polite">{year.pubs.length} lists, {year.albums.length} albums</p>
+  </form>
+)}
