@@ -43,7 +43,7 @@ const YearMeta = z.object({
 export type YearMeta = z.infer<typeof YearMeta>;
 
 const Pub = z.object({ abbr: z.string(), name: z.string(), url: z.string().url().optional(), short: z.string().optional(), added: z.string().optional(),
-  country: z.string().optional(), // two letters; "US" or anything else drives the US / International toggle
+  country: z.string().optional(), // as in the sheet's Info tab; "US" or anything else drives the US / International toggle
   kind: z.literal('short').optional() }); // on the Short Lists tab
 const YearData = z.object({
   year: z.number(),

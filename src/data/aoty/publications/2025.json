@@ -9,7 +9,7 @@
     "abbr": "EXCL",
     "name": "Exclaim!",
     "url": "https://exclaim.ca/music/article/exclaim-s-50-best-albums-of-2025",
-    "country": "CA"
+    "country": "Canada"
   },
   {
     "abbr": "LINE",
@@ -117,7 +117,7 @@
     "abbr": "DBLJ",
     "name": "Double J",
     "url": "https://www.abc.net.au/news/2025-12-10/double-j-50-best-albums-of-2025/106096938",
-    "country": "AU"
+    "country": "Australia"
   },
   {
     "abbr": "ERMLK",
@@ -147,7 +147,7 @@
     "abbr": "MONDO",
     "name": "MondoSonoro",
     "url": "https://www.mondosonoro.com/noticias-actualidad-musical/diciembre-2025-mondo-sonoro/",
-    "country": "ES"
+    "country": "Spain"
   },
   {
     "abbr": "NORIP",
@@ -171,6 +171,6 @@
     "abbr": "NT",
     "name": "Northern Transmissions",
     "url": "https://northerntransmissions.com/northern-transmissions-best-albums-of-2025/",
-    "country": "CA"
+    "country": "Canada"
   }
 ]

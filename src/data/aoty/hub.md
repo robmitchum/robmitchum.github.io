@@ -22,6 +22,7 @@ I only choose lists that meet the following criteria:
 - A list voted on by a staff, not a single person.
 - A list that covers multiple genres, not just metal, rap, etc.
 - At least 50 albums are listed (though I only take the top 50).
+- In 2026, I started adding lists with less than 50 ranked albums. You can toggle these lists on or off in the chart.
 
 ## How albums are ranked
 I list albums 1-50 according to their rank on each list. So low numbers are good, like golf. The "Consensus Score" takes the average ranking across all lists and penalizes an album for every list it doesn't appear on, by assigning a pseudo-rank of 75.
