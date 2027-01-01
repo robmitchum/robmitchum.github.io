@@ -2,11 +2,13 @@
 import type { Year } from '../../lib/aoty';
 interface Props { year: Year }
 const { year } = Astro.props;
+const coded = year.pubs.every((p) => p.us !== undefined);
 ---
 <section aria-labelledby="publications-h">
   <div class="side-head"><span class="kick">The lists, most to least unique</span><h2 class="anton" id="publications-h">Publications</h2></div>
   <div class="bar-under"></div>
   <p class="side-note">The lists included in the overall tally, in order of most unique list. Each publication is ranked by its average Consensus Score with a higher score meaning a more unique list. Solo picks are albums no other list included. Click a publication for its top 10.</p>
+  {coded && <p class="pub-key"><span><i class="pub-dot us" aria-hidden="true"></i>US</span><span><i class="pub-dot non" aria-hidden="true"></i>Non-US</span></p>}
   <div class="mini outliers" role="table" aria-label={`Publications, ${year.meta.year}`}>
     <div class="hd" role="row">
       <span role="columnheader" style="text-align:center">No.</span>
@@ -19,7 +21,7 @@ const { year } = Astro.props;
         <div class="row" role="row">
           <span class="n" role="cell">{p.outlier}</span>
           <span role="cell" style="min-width:0">
-            <button type="button" class="open-btn" aria-expanded="false" aria-controls={`pub-${p.abbr}`}><span class="t nc">{p.name}</span></button>
+            <button type="button" class="open-btn" aria-expanded="false" aria-controls={`pub-${p.abbr}`}>{coded && <i class:list={['pub-dot', p.us ? 'us' : 'non']} aria-hidden="true"></i>}<span class="t nc">{p.name}</span>{coded && <span class="skip">, {p.us ? 'US' : 'Non-US'}</span>}</button>
           </span>
           <span class="r tnum" role="cell" style="font-weight:600">{p.avgScore.toFixed(1)}</span>
           <span class="r tnum" role="cell">{p.solo}</span>

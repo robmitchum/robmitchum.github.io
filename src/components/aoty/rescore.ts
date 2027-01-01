@@ -5,7 +5,7 @@ export interface FilterPub { name: string; url?: string; us: boolean; short: boo
 // artist, title, slug, [pub, rank, pub, rank, …], listen URL, buy URL, store
 export type FilterAlbum = [string, string, string, number[], string, string, string];
 export interface FilterData { year: number; pubs: FilterPub[]; albums: FilterAlbum[] }
-export type Region = 'all' | 'us' | 'intl';
+export type Region = 'all' | 'us' | 'non-us';
 export type Kind = 'all' | 'classic' | 'short';
 export interface Ranked { album: FilterAlbum; on: [number, number][]; lists: number; top10s: number; no1s: number; score: number; pos: number }
 

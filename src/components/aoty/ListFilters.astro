@@ -1,12 +1,12 @@
 ---
-// Toggles above the chart: US / International publications, Classic / Short lists. They re-rank
+// Toggles above the chart: US / Non-US publications, Classic / Short lists. They re-rank
 // the chart in the browser (chart.ts). "Classic, all publications" is the page as built.
 import { filtersFor, type Year } from '../../lib/aoty';
 interface Props { year: Year }
 const { year } = Astro.props;
 const on = filtersFor(year.meta.year);
 const groups = [
-  ...(on.region ? [{ name: 'region', label: 'Publications', opts: [['all', 'All'], ['us', 'US'], ['intl', 'International']], start: 'all' }] : []),
+  ...(on.region ? [{ name: 'region', label: 'Publications', opts: [['all', 'All'], ['us', 'US'], ['non-us', 'Non-US']], start: 'all' }] : []),
   ...(on.kind ? [{ name: 'lists', label: 'Lists', opts: [['all', 'All'], ['classic', 'Classic'], ['short', 'Short']], start: 'classic' }] : []),
 ];
 ---

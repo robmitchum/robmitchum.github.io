@@ -43,7 +43,7 @@ const YearMeta = z.object({
 export type YearMeta = z.infer<typeof YearMeta>;
 
 const Pub = z.object({ abbr: z.string(), name: z.string(), url: z.string().url().optional(), short: z.string().optional(), added: z.string().optional(),
-  country: z.string().optional(), // as in the sheet's Info tab; "US" or anything else drives the US / International toggle
+  country: z.string().optional(), // as in the sheet's Info tab; "US" or anything else drives the US / Non-US toggle
   kind: z.literal('short').optional() }); // on the Short Lists tab
 const YearData = z.object({
   year: z.number(),
@@ -90,6 +90,7 @@ export interface Publication {
   abbr: string;
   name: string;
   url?: string;
+  us?: boolean; // US or not; undefined when the year's publications have no countries
   idx: number;
   size: number; // albums on the list
   avgScore: number; // average Consensus Score of its albums (higher = more unique)
@@ -207,7 +208,7 @@ export function loadYear(year: number): Year {
     const top = on.map((album) => ({ rank: album.placements.find((x) => x.pub === idx)!.rank, album }))
       .sort((a, b) => a.rank - b.rank || a.album.pos - b.album.pos);
     return {
-      abbr: p.abbr, name: p.short ?? p.name, url: p.url, idx,
+      abbr: p.abbr, name: p.short ?? p.name, url: p.url, us: p.country ? p.country === 'US' : undefined, idx,
       size: on.length,
       avgScore: on.reduce((s, a) => s + a.score, 0) / on.length,
       solo: on.filter((a) => a.solo).length,
@@ -241,7 +242,7 @@ function applyPrev(albums: Album[], data: z.infer<typeof YearData>, prevRanks: (
 }
 
 // The chart's list toggles (components/aoty/ListFilters.astro): which ones a year can offer.
-// US / International needs a country on every publication; Classic / Short needs short lists.
+// US / Non-US needs a country on every publication; Classic / Short needs short lists.
 export function filtersFor(year: number) {
   const file = pubFiles[`../data/aoty/publications/${year}.json`];
   const list = file ? z.array(Pub).parse(file) : [];
